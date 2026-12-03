@@ -21,7 +21,7 @@ export default async function IntegralsLibrary() {
           <span aria-hidden="true">→</span>
         </a>
         <a href="/cbse/grade-12/ch-7/mcq">
-          <span><strong>Try free MCQs</strong><small>30 questions with solutions</small></span>
+          <span><strong>30 MCQ practice · ₹30</strong><small>30 questions with solutions</small></span>
           <span aria-hidden="true">→</span>
         </a>
         <a href="/cbse/grade-12/board-package"><span><strong>Board Exam Package · ₹1,500</strong><small>All CBSE board papers and MCQs, 13 chapters · JEE not included</small></span><span aria-hidden="true">→</span></a>

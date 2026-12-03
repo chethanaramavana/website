@@ -91,7 +91,7 @@ export default async function Grade12BoardPackage() {
           <article><span className="package-icon"><Target aria-hidden="true"/></span><h2>Focus on the board exam</h2><p>Only CBSE board-pattern material. No JEE questions, so every minute of practice goes into the board exam.</p></article>
         </section>
 
-        <section className="package-growth"><span className="package-icon"><CalendarDays aria-hidden="true"/></span><div><h2>A collection that grows until your exam</h2><p>During the package period we will add more board-pattern papers and last-minute exam preparation tips for CBSE Grade 12. Additions published by 31 May 2027 are included at no extra charge. Their number and release dates are not fixed.</p><p>Free notes and free quizzes remain free. Individual purchases remain available if you only need a few chapters. This package covers CBSE Grade 12 board practice only; JEE papers, other grades and live tuition are not included.</p></div></section>
+        <section className="package-growth"><span className="package-icon"><CalendarDays aria-hidden="true"/></span><div><h2>A collection that grows until your exam</h2><p>During the package period we will add more board-pattern papers and last-minute exam preparation tips for CBSE Grade 12. Additions published by 31 May 2027 are included at no extra charge. Their number and release dates are not fixed.</p><p>Chapter notes remain free to read after sign-in. All chapter MCQs are included in this paid package. Individual purchases remain available if you only need a few chapters. This package covers CBSE Grade 12 board practice only; JEE papers, other grades and live tuition are not included.</p></div></section>
 
         <section id="included" className="package-included"><h2>{owned ? 'Your package materials' : 'Included now'}</h2>{!owned && <p>Choose a chapter. Paid activities require an active package or their individual access.</p>}
           <h3>Chapter papers</h3>
@@ -101,7 +101,7 @@ export default async function Grade12BoardPackage() {
           <h3>Chapter practice: CBSE 40-mark papers and 20-mark MCQ test</h3>
           <div className="package-links">{chapters.map((c) => <a key={c.number} href={c.path}><span className="package-num">{c.number}</span><span>{c.title}<small>3 board papers · 1 MCQ test</small></span><ArrowRight aria-hidden="true"/></a>)}</div>
           <h3>Chapter MCQ quizzes</h3>
-          <div className="package-links">{chapters.map((c) => <a key={c.number} href={quizPath(c.number, 12)}><span className="package-num">{c.number}</span><span>{c.title}<small>{quizCount()} MCQs{quizPrice(c.number, 12) === 0 ? ' · free for everyone' : ''}</small></span><ArrowRight aria-hidden="true"/></a>)}</div>
+          <div className="package-links">{chapters.map((c) => <a key={c.number} href={quizPath(c.number, 12)}><span className="package-num">{c.number}</span><span>{c.title}<small>{quizCount()} MCQs · included in this package</small></span><ArrowRight aria-hidden="true"/></a>)}</div>
         </section>
 
         <section className="package-faq"><h2>Questions</h2>

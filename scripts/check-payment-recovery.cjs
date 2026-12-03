@@ -23,6 +23,9 @@ const request=id=>new Request('https://example.test/api',{method:'POST',body:JSO
  insert('historical','cbse-10-ch-6-50',1000,'approved');assert(await hasMcqAccess(user,6));assert(!await hasMcqAccess({...user,userId:'bob'},6));
  insert('integral','integrals-pdf-board-01',1000,'approved');assert(await hasIntegralsAccess(user,'integrals-pdf-board-01'));
  insert('base','maths-basics-5-8',9000,'approved');insert('extension','maths-basics-9-10',11000,'approved');assert(await hasBasicsPackage(user));assert(await hasBasicsPackage(user,'extension'));
+ reset();insert('zeroapproved','cbse-10-ch-9-50',0,'approved');insert('zeropending','cbse-10-ch-9-50',0);
+ assert(!await hasMcqAccess(user,9),'Zero-value approval cannot unlock an MCQ');
+ assert.equal((await recoverPurchase('alice','cbse-10-ch-9-50',config)).approved,false);assert.equal(calls.length,0,'Zero-value orders are not captured or recovered');
  reset();insert('pending','cbse-10-ch-6-50',2000);assert(!await hasMcqAccess(user,6));
  reset();insert('old','written',2500);insert('new','written',3000,'pending','alice','2026-02-01 00:00:00');lists.old=[payment('old',2500)];
  let r=await order(request('written'));assert.equal(r.status,200);assert((await r.json()).alreadyPaid);assert(!calls.some(c=>c.url.endsWith('/v1/orders')));assert.equal(sql.prepare("SELECT status FROM payment_requests WHERE id='old'").get().status,'approved');

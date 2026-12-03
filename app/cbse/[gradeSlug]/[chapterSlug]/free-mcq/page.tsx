@@ -14,6 +14,6 @@ async function chapterOf({params}:Props) {
 export async function generateMetadata(props:Props) {
   const { grade, chapter } = await chapterOf(props);
   if (grade === 6 || grade === 7 || grade === 8) { const names: Record<number, string> = grade === 6 ? {...cbse6QuizChapters} : grade === 7 ? {...cbse7QuizChapters} : Object.fromEntries(Object.entries(cbse8QuizChapters).map(([k, v]) => [Number(k) - 1, v])); return { title: `₹30 ${names[chapter-1]} Quiz — 30 MCQs | CBSE Class ${grade} | Ramavana Mathematical Center`, description: `CBSE Class ${grade} ${names[chapter-1]} practice: 30 MCQs with 10 higher-order questions, 4 assertion–reason questions and worked solutions. Google login. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade) } }; }
-  return { title: `${quizPrice(chapter) === 0 ? "Free" : "₹20"} ${freeQuizChapters[chapter-1]} Quiz — 30 MCQs | Ramavana Mathematical Center`, description: `CBSE Class 10 practice with 4 assertion–reason questions, marks and worked solutions. Google login. ${quizPrice(chapter) === 0 ? "Free" : "₹20 per chapter"}.`, alternates: { canonical: quizPath(chapter) } };
+  return { title: `₹20 ${freeQuizChapters[chapter-1]} Quiz — 30 MCQs | Ramavana Mathematical Center`, description: `CBSE Class 10 practice with 4 assertion–reason questions, marks and worked solutions. Google login. ₹20 per chapter.`, alternates: { canonical: quizPath(chapter) } };
 }
 export default async function Page(props:Props){ const { grade, chapter } = await chapterOf(props); permanentRedirect(quizPath(chapter, grade)); }

@@ -8,10 +8,10 @@ type Payment = { id?: string; order_id?: string; amount?: number; currency?: str
 // An approved purchase remains valid at its original price.
 export async function recoverPurchase(userId: string, paperId: string, config: Configuration, captureAuthorized = false) {
   const db = getDatabase();
-  const approved = () => db.prepare("SELECT id FROM payment_requests WHERE user_id = ? AND paper_id = ? AND status = 'approved' LIMIT 1").bind(userId, paperId).first();
+  const approved = () => db.prepare("SELECT id FROM payment_requests WHERE user_id = ? AND paper_id = ? AND amount_paise > 0 AND status = 'approved' LIMIT 1").bind(userId, paperId).first();
   if (await approved()) return { approved: true, status: 'approved' };
   const rows = await db.prepare(`SELECT id, transaction_id, amount_paise FROM payment_requests
-    WHERE user_id = ? AND paper_id = ? AND status = 'pending'
+    WHERE user_id = ? AND paper_id = ? AND amount_paise > 0 AND status = 'pending'
       AND substr(transaction_id, 1, 6) = 'order_'
     ORDER BY created_at DESC, id DESC`).bind(userId, paperId).all<StoredPayment>();
   const headers = { authorization: razorpayAuthorization(config.keyId, config.keySecret) };

@@ -32,6 +32,8 @@ Verify the push and report its result. If authentication, network access or perm
 
 All chapter notes require visitor sign-in. Preserve this owner requirement when configuring AdSense; do not make notes public as an approval workaround.
 
+All standalone chapter MCQ quizzes require payment: CBSE Grade 10 costs ₹20 per chapter; other supported grades and boards cost ₹30 per chapter. Do not introduce free MCQ chapters or promotions. Preserve teacher access, approved purchases and applicable paid-package access. Notes remain free to read after sign-in.
+
 The owner explicitly requested mock Google login for local testing. In development on localhost, normal Google sign-in opens `/dev-login`, offering fixed student and teacher test accounts. `/api/dev/login` seeds clearly labelled local access fixtures for the student; it never contacts Razorpay or Google. The banner identifies mock sessions and allows switching or signing out. Production builds and non-loopback hosts reject the mock route and ignore the mock cookie. Preserve these guards.
 
 If the preview database is incomplete, start the dev server once, then run `python scripts/setup-local-preview.py`. It completes existing local Miniflare tables without replacing records and never connects to remote D1. The bundled Python executable can be used when Python is absent from PATH. Keep the current local D1/R2 bindings in `vite.config.ts`; do not point mock tests at remote storage.

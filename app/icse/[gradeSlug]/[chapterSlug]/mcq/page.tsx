@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import FreeQuizPage from '@/app/free-quiz-page';
-import { icseQuizChapters, quizPath, quizPrice } from '@/lib/free-quizzes/catalog';
+import { icseQuizChapters, quizPath } from '@/lib/free-quizzes/catalog';
 
 type Props = { params: Promise<{ gradeSlug: string; chapterSlug: string }> };
 async function chapterOf({ params }: Props) {
@@ -12,7 +12,7 @@ async function chapterOf({ params }: Props) {
   return { grade, chapter, name: names[chapter - 1] };
 }
 export async function generateMetadata(props: Props) {
-  const { grade, chapter, name } = await chapterOf(props), free = quizPrice(chapter, grade, 'ICSE') === 0;
-  return { title: `${free ? 'Free' : '₹30'} ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ${free ? 'Free' : '₹30 per chapter'}.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
+  const { grade, chapter, name } = await chapterOf(props);
+  return { title: `₹30 ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
 }
 export default async function Page(props: Props) { const { grade, chapter } = await chapterOf(props); return <FreeQuizPage chapter={chapter} grade={grade} board="ICSE" />; }

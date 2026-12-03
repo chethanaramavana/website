@@ -5,30 +5,51 @@ const assert = require('node:assert/strict');
 function load(file, dependencies) {
   const exports = {};
   const code = ts.transpileModule(fs.readFileSync(file, 'utf8'), {compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText;
-  vm.runInNewContext(code, {exports, require: name => { assert.ok(name in dependencies, name); return dependencies[name]; }});
+  vm.runInNewContext(code, {exports, Request, Response, URL, Date, console, require: name => { assert.ok(name in dependencies, name); return dependencies[name]; }});
   return exports;
 }
 const g12 = {g12PracticeChapter:n=>n>=1&&n<=13?{number:n,title:'Chapter'}:null,g12PracticeChapters:[],g12PracticeReady:new Set()};
 const catalog = load('lib/free-quizzes/catalog.ts', {'../g12-practice-catalog':g12});
-let paid=false, bundle=false;
+let paid=false, bundle=false, paidAmount;
 const access=load('lib/mcq-access.ts', {
   '@/lib/free-quizzes/catalog':catalog,
-  '@/lib/server':{isAdmin:u=>u.teacher,getDatabase:()=>({prepare:()=>({bind:()=>({first:async()=>paid?{id:'paid'}:null})})})},
+  '@/lib/server':{isAdmin:u=>u.teacher,getDatabase:()=>({prepare:sql=>{assert(sql.includes('amount_paise > 0'));return{bind:()=>({first:async()=>paid&&(paidAmount===undefined||paidAmount>0)?{id:'paid'}:null})};}})},
   './grade10-package-access':{hasGrade10Package:async()=>bundle},
   './grade12-package-access':{hasGrade12Package:async()=>false}
 });
 (async()=>{
   for(let n=1;n<=14;n++) {
-    assert.equal(catalog.quizPrice(n),n%2?0:2000);
-    assert.equal(catalog.quizPriceById(catalog.quizId(n)),n%2?0:2000);
-    assert.equal(await access.hasMcqAccess({},n),n%2===1);
+    assert.equal(catalog.quizPrice(n),2000);
+    assert.equal(catalog.quizPriceById(catalog.quizId(n)),2000);
+    assert.equal(await access.hasMcqAccess({},n),false);
   }
   assert.equal(await access.hasMcqAccess({teacher:true},2),true);
   paid=true;assert.equal(await access.hasMcqAccess({},2),true);
   paid=false;bundle=true;assert.equal(await access.hasMcqAccess({},2),true);
-  assert.equal(catalog.quizPrice(2,11),0);
-  assert.equal(catalog.quizPrice(7,12),0);
+  bundle=false;
+  for (const quiz of catalog.quizListings) {
+    assert.equal(catalog.quizPrice(quiz.chapter,quiz.grade,quiz.board),quiz.board==='CBSE'&&quiz.grade===10?2000:3000);
+    assert.equal(catalog.quizPriceById(quiz.id),catalog.quizPrice(quiz.chapter,quiz.grade,quiz.board));
+    assert.equal(await access.hasMcqAccess({},quiz.chapter,quiz.grade,quiz.board),false,`Unpaid student: ${quiz.id}`);
+    assert.equal(await access.hasMcqAccess({teacher:true},quiz.chapter,quiz.grade,quiz.board),true);
+    paid=true;paidAmount=0;assert.equal(await access.hasMcqAccess({},quiz.chapter,quiz.grade,quiz.board),false,'Zero-value records cannot unlock MCQs');
+    paidAmount=catalog.quizPrice(quiz.chapter,quiz.grade,quiz.board);assert.equal(await access.hasMcqAccess({},quiz.chapter,quiz.grade,quiz.board),true);paid=false;paidAmount=undefined;
+  }
+  assert.equal(catalog.quizPrice(2,11),3000);
+  assert.equal(catalog.quizPrice(7,12),3000);
   assert.equal(catalog.quizPrice(2,12),3000);
   assert.equal(catalog.quizPrice(2,7,'ICSE'),3000);
-  console.log('PASS: all 14 alternating prices, price-by-ID, unpaid student gates, teacher access, existing payments, package access and other grades preserved.');
+  const quizzes=catalog.quizListings.map(q=>({...q,questions:[{answer:0,options:['A','B','C','D']}]}));
+  const server={getRequestUser:async()=>({userId:'unpaid',email:'unpaid@example.test'}),sameOrigin:()=>true,jsonError:(error,status)=>Response.json({error},{status}),getDatabase:()=>{throw Error('Unpaid requests must not reach stored answers');}};
+  const deps={'@/lib/server':server,'@/lib/mcq-access':access,'@/lib/free-quizzes':{freeQuizzes:quizzes}};
+  const submit=load('app/api/free-quiz/route.ts',deps).POST;
+  const draft=load('app/api/mcq-draft/route.ts',{...deps,'@/lib/mcq-draft':{}});
+  const post=body=>new Request('https://example.test/api',{method:'POST',body:JSON.stringify(body)});
+  for(const q of quizzes){
+    const id='11111111-1111-4111-8111-111111111111';
+    assert.equal((await submit(post({id,quizId:q.id,answers:{0:0}}))).status,402,q.id);
+    assert.equal((await draft.GET(new Request(`https://example.test/api?quiz=${q.id}`))).status,403,q.id);
+    assert.equal((await draft.POST(post({quizId:q.id,revision:0,state:{attemptId:id,answers:{0:0}}}))).status,403,q.id);
+  }
+  console.log('PASS: every listed chapter MCQ is paid; unpaid students denied; teacher, approved purchase and package access preserved; price-by-ID matches checkout pricing.');
 })().catch(e=>{console.error(e);process.exitCode=1});

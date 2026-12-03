@@ -15,7 +15,6 @@ export const icse6QuizChapters = ['Knowing Our Numbers', 'Whole Numbers', 'Playi
 export const icse10QuizChapters = ['GST (Goods and Services Tax)', 'Banking (Recurring Deposit Accounts)', 'Shares and Dividend', 'Linear Inequations (in one variable)', 'Quadratic Equations', 'Solving (Simple) Problems (Based on Quadratic Equations)', 'Ratio and Proportion (Including Properties and Uses)', 'Remainder and Factor Theorems', 'Matrices', 'Arithmetic Progression', 'Geometric Progression', 'Reflection', 'Section and Mid-Point Formula', 'Equation of a Line', 'Similarity', 'Loci (Locus and Its Constructions)', 'Circles', 'Tangents and Intersecting Chords', 'Constructions (Circles)', 'Cylinder, Cone and Sphere', 'Trigonometrical Identities', 'Heights and Distances', 'Graphical Representation (Histograms and Ogives)', 'Measures of Central Tendency', 'Probability'];
 /** ICSE chapter names for a grade that has MCQ sets. */
 export const icseQuizChapters = (grade: number) => grade === 6 ? icse6QuizChapters : grade === 10 ? icse10QuizChapters : icse7QuizChapters;
-export const icse7FreeChapters: ReadonlySet<number> = new Set([1, 9, 14, 17, 23]);
 
 export const quizPath = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `/icse/grade-${grade}/ch-${chapter}/mcq` : `/cbse/grade-${grade}/ch-${chapter}/mcq`;
 export const quizId = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `icse-${grade}-ch-${chapter}-30` : `cbse-${grade}-ch-${chapter}-50`;
@@ -49,12 +48,9 @@ export function quizTitle(id:string) {
 
 /** CBSE Grade 10 chapter number of a quiz id (kept for older callers). */
 export function quizChapter(id:string) { const n=Number(/^cbse-10-ch-(\d+)-50$/.exec(id)?.[1]); return Number.isInteger(n)&&n>=1&&n<=14 ? n : null; }
-export function quizPrice(chapter:number, grade=10, board: QuizBoard = 'CBSE') {
-  if (board === 'ICSE') return grade === 6 || grade === 10 ? 3000 : icse7FreeChapters.has(chapter) ? 0 : 3000;
-  if (grade === 6 || grade === 7 || grade === 8) return 3000;
-  if (grade === 10) return chapter % 2 === 1 ? 0 : 2000;
-  if ((grade === 11 && chapter === 2)||(grade===12&&chapter===7)) return 0;
-  if (grade === 12 && g12PracticeChapter(chapter)) return 3000; return chapter <= 5 ? 0 : 2000;
+export function quizPrice(_chapter:number, grade=10, board: QuizBoard = 'CBSE') {
+  // All standalone chapter MCQs are paid; teacher and package access are separate.
+  return board === 'CBSE' && grade === 10 ? 2000 : 3000;
 }
 /** Price in paise of a quiz id, or null when the id is not a quiz. */
 export function quizPriceById(id: string) { const info = quizInfo(id); return info ? quizPrice(info.chapter, info.grade, info.board) : null; }
