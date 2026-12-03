@@ -31,4 +31,26 @@ out.push(q(`A tower’s shadow is ${k}√3 m when the Sun’s elevation is 30°.
 out.push(q(`A vertical pole’s shadow shortens by ${2*k} m when the Sun’s elevation changes from 30° to 60°. Find the pole’s height on level ground.`,`${k}√3 m`,[`${2*k}√3 m`,`${k} m`,`${k}/√3 m`],`For height h, the shadows are h√3 and h/√3. Their difference is 2h/√3 = ${2*k}, so h = ${k}√3 m.`,'Two shadow observations'));
 out.push(q(`From the top of a ${k} m building, the depression angle to a car is 30°. Find the direct line-of-sight distance to the car.`,`${2*k} m`,[`${k}√3 m`,`${k} m`,`${2*k}√3 m`],`The line of sight is the hypotenuse L. sin 30° = ${k}/L, so L = ${2*k} m.`,'Line of sight'));
 out.push(q(`Two poles of heights ${k} m and ${3*k} m stand on level ground. The line joining their tops makes 45° with the horizontal. Find the distance between their bases.`,`${2*k} m`,[`${k} m`,`${4*k} m`,`${2*k}√3 m`],`Height difference = ${3*k} − ${k} = ${2*k}. Since tan 45° = difference/distance = 1, the horizontal separation is ${2*k} m.`,'Two structures'));
+out.slice(-14).forEach((x)=>{const f=heightsFigure(x.topic,k);if(f)x.figure=f;});
 }out.push(ar('On level ground, moving closer to a fixed tower increases the angle of elevation of its top.','For fixed positive height h, tan θ = h/d increases as positive d decreases.',0,'For acute angles, a larger tangent value corresponds to a larger angle.'),ar('An angle of depression is measured from a vertical line.','It is measured downward from the horizontal through the observer.',3,'The horizontal is the reference, so A is false and R true.'),ar('Elevation and depression angles for the same line of sight are equal when the two horizontal reference lines are parallel.','They are alternate interior angles.',0,'Parallel horizontal lines cut by the line of sight give equal alternate interior angles.'),ar('A ladder’s length is the adjacent side when its angle with the ground is used.','A ladder leaning against a vertical wall is the hypotenuse of the right triangle.',3,'The ladder is the hypotenuse, while ground distance is adjacent.'),ar('At 45° solar elevation, a vertical pole’s shadow equals its height on level ground.','tan 45° = 1.',0,'Height/shadow = tan 45° = 1.'),ar('A higher solar elevation gives a shorter shadow for a fixed vertical pole.','The pole’s height remains unchanged.',1,'Both are true, but fixed height alone does not explain the change; the relation shadow = h/tan θ is also needed.'),ar('If eye height is ignored, the calculated object height can be too small.','Trigonometry from the observer’s horizontal eye line gives the height above eye level.',0,'The eye height must be added to the vertical rise obtained from that line.'),ar('For a kite string making 30° with level ground, height equals string length.','The height is string length multiplied by sin 30°, neglecting hand height.',3,'sin 30° = 1/2, so height is half the string length; R is true.'));return out;}
+
+/** A labelled figure for each heights-and-distances MCQ type (k is the number used in that question). */
+function heightsFigure(topic:string,k:number):Question['figure']{
+  switch(topic){
+    case 'Single observation':return{kind:'elevation',values:[30],marks:{angle:'30°',height:`${k} m`,base:'d'}};
+    case 'Tower height':return{kind:'elevation',values:[60],marks:{angle:'60°',height:'h',base:`${k} m`}};
+    case 'Changing inclination':return{kind:'elevation',values:[30],marks:{angle:'30° → 60°',hyp:`${2*k} m (ladder)`,height:'h',sight:'solid'},caption:'The ladder leans on the wall at 30°, then at 60°.'};
+    case 'Horizontal projection':return{kind:'elevation',values:[60],marks:{angle:'60°',hyp:`${2*k} m (ladder)`,base:'d',sight:'solid'}};
+    case 'Two observations':return{kind:'observers-same',values:[30,60],marks:{a1:'30°',a2:'60°',height:'h',d2:'x',d1:`x + ${2*k}√3 m`}};
+    case 'Angle of depression':return{kind:'depression-one',values:[45],marks:{angle:'45°',height:`${k} m`,base:'d'}};
+    case 'Kite applications':return{kind:'elevation',values:[60],marks:{angle:'60°',hyp:`${2*k} m (string)`,height:'h',sight:'solid',object:'line'},names:['K','B','O']};
+    case 'Eye-level adjustment':return{kind:'eye-level',values:[45],marks:{angle:'45°',person:'1.5 m',dist:`${k} m`,building:'h'}};
+    case 'Combined heights':return{kind:'statue',values:[45,60],marks:{a1:'45°',a2:'60°',pedestal:`${k} m`,statue:'flagstaff',dist:`${k} m`},caption:'BC is the tower and CD is the flagstaff.'};
+    case 'Broken tree':return{kind:'broken-tree',values:[30],marks:{angle:'30°',standing:'x',broken:`${3*k} − x`}};
+    case 'Changing shadows':return{kind:'observers-same',values:[30,60],marks:{a1:'30°',a2:'60°',height:'h',d1:`${k}√3 m`,d2:'?'},caption:'The two shadows of the same tower.'};
+    case 'Two shadow observations':return{kind:'observers-same',values:[30,60],marks:{a1:'30°',a2:'60°',height:'h',d2:'x',d1:`x + ${2*k} m`},caption:'The shadow is longer when the Sun is lower.'};
+    case 'Line of sight':return{kind:'depression-one',values:[30],marks:{angle:'30°',height:`${k} m`},caption:'The line of sight AC is the hypotenuse.'};
+    case 'Two structures':return undefined;
+    default:return undefined;
+  }
+}

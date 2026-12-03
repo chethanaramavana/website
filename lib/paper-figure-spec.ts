@@ -1,5 +1,5 @@
 /** Data shape for exam figures in the sample papers. Rendering lives in app/paper-figure.tsx. */
-export const paperFigureKinds = ['tangents', 'concentric', 'bpt', 'sector', 'annulus-sector', 'segment', 'elevation', 'observers-same', 'observers-opposite', 'poles-road', 'building-tower', 'depression-two', 'building-and-tower', 'circum-quad', 'points', 'toy', 'capsule', 'tent', 'vessel', 'cone-cavity', 'playground', 'altitude', 'trapezium'] as const;
+export const paperFigureKinds = ['tangents', 'concentric', 'bpt', 'sector', 'annulus-sector', 'segment', 'elevation', 'observers-same', 'observers-opposite', 'poles-road', 'building-tower', 'depression-two', 'building-and-tower', 'circum-quad', 'points', 'toy', 'capsule', 'tent', 'vessel', 'cone-cavity', 'playground', 'altitude', 'trapezium', 'depression-one', 'broken-tree', 'eye-level', 'balloon', 'building-pole', 'statue', 'cloud'] as const;
 export type PaperFigureKind = (typeof paperFigureKinds)[number];
 export type PaperFigureSpec = { kind: PaperFigureKind; marks?: Record<string, string>; values?: number[]; names?: string[]; caption?: string };
 

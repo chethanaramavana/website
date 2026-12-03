@@ -1,13 +1,13 @@
 import { notFound } from 'next/navigation';
 import FreeQuizPage from '@/app/free-quiz-page';
-import { icse6QuizChapters, icse7QuizChapters, quizPath, quizPrice } from '@/lib/free-quizzes/catalog';
+import { icseQuizChapters, quizPath, quizPrice } from '@/lib/free-quizzes/catalog';
 
 type Props = { params: Promise<{ gradeSlug: string; chapterSlug: string }> };
 async function chapterOf({ params }: Props) {
   const { gradeSlug, chapterSlug } = await params;
   const chapter = Number(/^ch-(\d+)$/.exec(chapterSlug)?.[1]);
-  const grade = gradeSlug === 'grade-6' ? 6 : gradeSlug === 'grade-7' ? 7 : 0;
-  const names = grade === 6 ? icse6QuizChapters : icse7QuizChapters;
+  const grade = gradeSlug === 'grade-6' ? 6 : gradeSlug === 'grade-7' ? 7 : gradeSlug === 'grade-10' ? 10 : 0;
+  const names = icseQuizChapters(grade);
   if (!grade || !Number.isInteger(chapter) || chapter < 1 || chapter > names.length) notFound();
   return { grade, chapter, name: names[chapter - 1] };
 }

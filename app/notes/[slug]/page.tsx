@@ -10,6 +10,7 @@ import icse7Notes from '@/lib/icse7-notes.json';
 import g12ReaderNotes from '@/lib/g12-reader-notes.json';
 import g11ReaderNotes from '@/lib/g11-reader-notes.json';
 import g10ReaderNotes from '@/lib/g10-reader-notes.json';
+import icse10ReaderNotes from '@/lib/icse10-reader-notes.json';
 import g6ReaderNotes from '@/lib/g6-reader-notes.json';
 import icse6ReaderNotes from '@/lib/icse6-reader-notes.json';
 import cbse7ReaderNotes from '@/lib/cbse7-reader-notes.json';
@@ -42,6 +43,8 @@ export default async function ChapterNotesPage({ params }: { params: Promise<{ s
   if (g12Reader) return <ChapterReader data={g12Reader} />;
   const g11Reader = (g11ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g11Reader) return <><ChapterReader data={g11Reader} /><ExploreSims slug={slug} /></>;
+  const icse10Reader = (icse10ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
+  if (icse10Reader) return <ChapterReader data={icse10Reader} />;
   const g10Reader = (g10ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g10Reader) return <><ChapterReader data={g10Reader} /><ExploreSims slug={slug} /></>;
   if(slug === 'g11-straight-lines') return <><FormulaNotes data={straightLines as FormulaNotesData} /><ExploreSims slug={slug} /></>;

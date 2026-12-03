@@ -11,16 +11,20 @@ export const cbse8QuizChapters: Record<number, string> = {5: 'Number Play'};
 export const cbse7QuizChapters = ['Large Numbers Around Us', 'Arithmetic Expressions', 'A Peek Beyond the Point', 'Expressions using Letter-Numbers', 'Parallel and Intersecting Lines', 'Number Play', 'A Tale of Three Intersecting Lines', 'Working with Fractions', 'Geometric Twins', 'Operations with Integers', 'Finding Common Ground', 'Another Peek Beyond the Point', 'Connecting the Dots…', 'Constructions and Tilings', 'Finding the Unknown'];
 /** ICSE Grade 6 (CISCE) chapters with 30-question MCQ sets, ₹30 each. */
 export const icse6QuizChapters = ['Knowing Our Numbers', 'Whole Numbers', 'Playing with Numbers', 'Integers', 'Sets', 'Fractions', 'Decimals', 'Ratio and Proportion', 'Percentage and Unitary Method', 'Speed, Time and Distance', 'Algebraic Expressions', 'Simple Linear Equations', 'Basic Geometrical Ideas', 'Angles, Triangles and Quadrilaterals', 'Three-Dimensional Shapes and Nets', 'Symmetry and Practical Geometry', 'Perimeter, Area and Unit Conversions', 'Data Handling'];
+/** ICSE Grade 10 (Selina Concise) chapters with 30-question MCQ sets, ₹30 each. */
+export const icse10QuizChapters = ['GST (Goods and Services Tax)', 'Banking (Recurring Deposit Accounts)', 'Shares and Dividend', 'Linear Inequations (in one variable)', 'Quadratic Equations', 'Solving (Simple) Problems (Based on Quadratic Equations)', 'Ratio and Proportion (Including Properties and Uses)', 'Remainder and Factor Theorems', 'Matrices', 'Arithmetic Progression', 'Geometric Progression', 'Reflection', 'Section and Mid-Point Formula', 'Equation of a Line', 'Similarity', 'Loci (Locus and Its Constructions)', 'Circles', 'Tangents and Intersecting Chords', 'Constructions (Circles)', 'Cylinder, Cone and Sphere', 'Trigonometrical Identities', 'Heights and Distances', 'Graphical Representation (Histograms and Ogives)', 'Measures of Central Tendency', 'Probability'];
+/** ICSE chapter names for a grade that has MCQ sets. */
+export const icseQuizChapters = (grade: number) => grade === 6 ? icse6QuizChapters : grade === 10 ? icse10QuizChapters : icse7QuizChapters;
 export const icse7FreeChapters: ReadonlySet<number> = new Set([1, 9, 14, 17, 23]);
 
-export const quizPath = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `/icse/grade-${grade}/ch-${chapter}/mcq` : `/cbse/grade-${grade}/ch-${chapter}/${grade === 8 && chapter === 5 ? 'mcq' : 'free-mcq'}`;
+export const quizPath = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `/icse/grade-${grade}/ch-${chapter}/mcq` : `/cbse/grade-${grade}/ch-${chapter}/mcq`;
 export const quizId = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `icse-${grade}-ch-${chapter}-30` : `cbse-${grade}-ch-${chapter}-50`;
 export const quizCount = (_board: QuizBoard = 'CBSE') => 30;
 
 /** Board, grade and chapter of a quiz id, or null. */
 export function quizInfo(id: string): { board: QuizBoard; grade: number; chapter: number } | null {
-  const icse = /^icse-(6|7)-ch-(\d+)-30$/.exec(id);
-  if (icse) { const grade = Number(icse[1]), chapter = Number(icse[2]); const count = grade === 6 ? icse6QuizChapters.length : icse7QuizChapters.length; return chapter >= 1 && chapter <= count ? { board: 'ICSE', grade, chapter } : null; }
+  const icse = /^icse-(6|7|10)-ch-(\d+)-30$/.exec(id);
+  if (icse) { const grade = Number(icse[1]), chapter = Number(icse[2]); const count = icseQuizChapters(grade).length; return chapter >= 1 && chapter <= count ? { board: 'ICSE', grade, chapter } : null; }
   const g6 = /^cbse-(6|7)-ch-(\d+)-50$/.exec(id);
   const g8 = /^cbse-8-ch-(\d+)-50$/.exec(id);
   if (g8) { const chapter = Number(g8[1]); return cbse8QuizChapters[chapter] ? { board: 'CBSE', grade: 8, chapter } : null; }
@@ -36,7 +40,7 @@ export function quizInfo(id: string): { board: QuizBoard; grade: number; chapter
 export function quizTitle(id:string) {
   if(id===quizId(7,12)) return "Class 12 — Integrals"; const g12 = /^cbse-12-ch-(\d+)-50$/.exec(id); if (g12 && g12PracticeChapter(Number(g12[1]))) return `Class 12 — ${g12PracticeChapter(Number(g12[1]))!.title}`; if (id === quizId(2,11)) return "Class 11 — Relations and Functions";
   const info = quizInfo(id);
-  if (info?.board === 'ICSE') return `ICSE Grade ${info.grade} — ${(info.grade === 6 ? icse6QuizChapters : icse7QuizChapters)[info.chapter-1]}`;
+  if (info?.board === 'ICSE') return `ICSE Grade ${info.grade} — ${icseQuizChapters(info.grade)[info.chapter-1]}`;
   if (info?.grade === 6) return `Class 6 — ${cbse6QuizChapters[info.chapter-1]}`;
   if (info?.grade === 7) return `Class 7 — ${cbse7QuizChapters[info.chapter-1]}`;
   if (info?.grade === 8) return `Class 8 — ${cbse8QuizChapters[info.chapter]}`;
@@ -46,7 +50,7 @@ export function quizTitle(id:string) {
 /** CBSE Grade 10 chapter number of a quiz id (kept for older callers). */
 export function quizChapter(id:string) { const n=Number(/^cbse-10-ch-(\d+)-50$/.exec(id)?.[1]); return Number.isInteger(n)&&n>=1&&n<=14 ? n : null; }
 export function quizPrice(chapter:number, grade=10, board: QuizBoard = 'CBSE') {
-  if (board === 'ICSE') return grade === 6 ? 3000 : icse7FreeChapters.has(chapter) ? 0 : 3000;
+  if (board === 'ICSE') return grade === 6 || grade === 10 ? 3000 : icse7FreeChapters.has(chapter) ? 0 : 3000;
   if (grade === 6 || grade === 7 || grade === 8) return 3000;
   if (grade === 10) return chapter % 2 === 1 ? 0 : 2000;
   if ((grade === 11 && chapter === 2)||(grade===12&&chapter===7)) return 0;
@@ -65,5 +69,6 @@ export const quizListings = [
   ...Object.entries(cbse8QuizChapters).map(([n,title]) => ({board:'CBSE' as QuizBoard,grade:8,chapter:Number(n),title,id:quizId(Number(n),8),path:quizPath(Number(n),8),count:30})),
   ...cbse7QuizChapters.map((title,i) => ({board:'CBSE' as QuizBoard,grade:7,chapter:i+1,title,id:quizId(i+1,7),path:quizPath(i+1,7),count:30})),
   ...icse6QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:6,chapter:i+1,title,id:quizId(i+1,6,'ICSE'),path:quizPath(i+1,6,'ICSE'),count:30})),
+  ...icse10QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:10,chapter:i+1,title,id:quizId(i+1,10,'ICSE'),path:quizPath(i+1,10,'ICSE'),count:30})),
   ...icse7QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:7,chapter:i+1,title,id:quizId(i+1,7,'ICSE'),path:quizPath(i+1,7,'ICSE'),count:30})),
 ];

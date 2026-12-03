@@ -1,4 +1,4 @@
-import FreeQuizPage from '@/app/free-quiz-page';
-export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Relations and Functions — 30 MCQs | Ramavana Mathematical Center' };
-export default function Page() { return <FreeQuizPage chapter={1} grade={12} />; }
+import { permanentRedirect } from 'next/navigation';
+
+/** Old address: this MCQ page moved to /cbse/grade-12/ch-1/mcq. */
+export default function Page() { permanentRedirect('/cbse/grade-12/ch-1/mcq'); }

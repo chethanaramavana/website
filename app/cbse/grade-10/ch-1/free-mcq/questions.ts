@@ -1,4 +1,5 @@
-export type Question = { prompt: string; options: string[]; answer: number; solution: string; topic: string; assertion?: boolean };
+import type { PaperFigureSpec } from '@/lib/paper-figure-spec';
+export type Question = { prompt: string; options: string[]; answer: number; solution: string; topic: string; assertion?: boolean; figure?: PaperFigureSpec };
 const arOptions = ['Both A and R are true, and R is the correct explanation of A.', 'Both A and R are true, but R is not the correct explanation of A.', 'A is true, but R is false.', 'A is false, but R is true.'];
 export const questions: Question[] = [
   { prompt: 'Two positive integers have HCF 18 and LCM 540. If one integer is 90, what is the other?', options: ['54', '108', '120', '162'], answer: 1, solution: 'For two positive integers, product = HCF × LCM. The other integer is (18 × 540) ÷ 90 = 108. Indeed, 90 = 18 × 5 and 108 = 18 × 6, where 5 and 6 are coprime.', topic: 'HCF & LCM' },

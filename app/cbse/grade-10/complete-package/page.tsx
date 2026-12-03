@@ -93,7 +93,7 @@ export default async function CompletePackage() {
           <h3>Sample papers</h3>
           <div className="package-links package-links-small">{samplePapers.map(p => <a key={p.id} href={`/cbse/grade-10/ch-${chapterOf(p)}?paper=${p.paperNumber}`}><span className="package-num">SP</span><span>Paper {p.paperNumber}</span><ArrowRight aria-hidden="true"/></a>)}</div>
           <h3>Chapter MCQ quizzes</h3>
-          <a className="rmc-button rmc-button-outline" href="/cbse/grade-10/free-mcq">Open all {freeQuizChapters.length} chapter quizzes <ArrowRight/></a>
+          <a className="rmc-button rmc-button-outline" href="/cbse/grade-10/mcq">Open all {freeQuizChapters.length} chapter quizzes <ArrowRight/></a>
           <h3>Interactive lessons and experiments</h3>
           <div className="package-links">{course.topics.map((slug, i) => <a key={slug} href={basicsLevelPath('grade-10', slug)}><span className="package-num">{i + 1}</span><span>{outline.find(t => t.slug === slug)?.title ?? slug}</span><ArrowRight aria-hidden="true"/></a>)}</div>
         </section>

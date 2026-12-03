@@ -20,7 +20,7 @@ export default async function IntegralsLibrary() {
           <span><strong>Read the free chapter notes</strong><small>22 lessons · 46 worked examples · Interactive diagrams</small></span>
           <span aria-hidden="true">→</span>
         </a>
-        <a href="/cbse/grade-12/ch-7/free-mcq">
+        <a href="/cbse/grade-12/ch-7/mcq">
           <span><strong>Try free MCQs</strong><small>30 questions with solutions</small></span>
           <span aria-hidden="true">→</span>
         </a>

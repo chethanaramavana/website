@@ -2637,7 +2637,18 @@
       "steps": [
        "$\\tan60^\\circ=\\frac h{15}$"
       ],
-      "result": "$15\\sqrt3$ m"
+      "result": "$15\\sqrt3$ m",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        60
+       ],
+       "marks": {
+        "angle": "60°",
+        "height": "h",
+        "base": "15 m"
+       }
+      }
      },
      {
       "question": "A $20$ m rope is tied from the top of a pole to the ground and makes $30^\\circ$ with the ground. Find the height of the pole.",
@@ -2648,7 +2659,19 @@
       "steps": [
        "$\\sin30^\\circ=\\frac h{20}$"
       ],
-      "result": "$10$ m"
+      "result": "$10$ m",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        30
+       ],
+       "marks": {
+        "angle": "30°",
+        "height": "h",
+        "hyp": "20 m (rope)",
+        "sight": "solid"
+       }
+      }
      },
      {
       "question": "A tree breaks; the broken part touches the ground at $30^\\circ$, $8$ m from the foot. Find the original height.",
@@ -2662,7 +2685,20 @@
        "Broken part $=\\frac8{\\cos30^\\circ}=\\frac{16}{\\sqrt3}$",
        "$\\frac{24}{\\sqrt3}=8\\sqrt3$"
       ],
-      "result": "$8\\sqrt3$ m"
+      "result": "$8\\sqrt3$ m",
+      "figure": {
+       "kind": "broken-tree",
+       "values": [
+        30
+       ],
+       "marks": {
+        "angle": "30°",
+        "base": "8 m",
+        "standing": "x",
+        "broken": "y"
+       },
+       "caption": "The tree breaks at C. Its top touches the ground at A."
+      }
      },
      {
       "question": "A kite flies at a height of $60$ m. Its string makes $60^\\circ$ with the ground. Find the length of the string.",
@@ -2673,7 +2709,26 @@
       "steps": [
        "$\\sin60^\\circ=\\frac{60}l\\Rightarrow l=\\frac{120}{\\sqrt3}$"
       ],
-      "result": "$40\\sqrt3$ m"
+      "result": "$40\\sqrt3$ m",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        60
+       ],
+       "marks": {
+        "angle": "60°",
+        "height": "60 m",
+        "hyp": "l (string)",
+        "sight": "solid",
+        "object": "line"
+       },
+       "names": [
+        "K",
+        "B",
+        "O"
+       ],
+       "caption": "K is the kite and O is the point where the string meets the ground."
+      }
      },
      {
       "question": "A $10$ m ladder rests against a wall and makes $60^\\circ$ with the ground. How high up the wall does it reach?",
@@ -2684,7 +2739,20 @@
       "steps": [
        "$\\sin60^\\circ=\\frac h{10}$"
       ],
-      "result": "$5\\sqrt3$ m"
+      "result": "$5\\sqrt3$ m",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        60
+       ],
+       "marks": {
+        "angle": "60°",
+        "height": "h",
+        "hyp": "10 m (ladder)",
+        "sight": "solid"
+       },
+       "caption": "The ladder AC rests against the wall AB."
+      }
      },
      {
       "question": "The angle of elevation of the top of a $50$ m tower from a point on the ground is $45^\\circ$. How far is the point from the foot?",
@@ -2695,7 +2763,18 @@
       "steps": [
        "$\\tan45^\\circ=\\frac{50}d$"
       ],
-      "result": "$50$ m"
+      "result": "$50$ m",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        45
+       ],
+       "marks": {
+        "angle": "45°",
+        "height": "50 m",
+        "base": "d"
+       }
+      }
      },
      {
       "question": "A pole of height $h$ casts a shadow of length $\\sqrt3h$. Find the angle of elevation of the sun.",
@@ -2706,7 +2785,19 @@
       "steps": [
        "$\\tan\\theta=\\frac h{\\sqrt3h}=\\frac1{\\sqrt3}$"
       ],
-      "result": "$30^\\circ$"
+      "result": "$30^\\circ$",
+      "figure": {
+       "kind": "elevation",
+       "values": [
+        30
+       ],
+       "marks": {
+        "angle": "θ",
+        "height": "h",
+        "base": "√3 h (shadow)"
+       },
+       "caption": "BC is the shadow of the pole AB."
+      }
      },
      {
       "question": "A $1.5$ m tall boy stands $28.5$ m from a $30$ m building. Find the angle of elevation of the top.",
@@ -2717,7 +2808,21 @@
       "steps": [
        "$\\tan\\theta=\\frac{30-1.5}{28.5}=1$"
       ],
-      "result": "$45^\\circ$"
+      "result": "$45^\\circ$",
+      "figure": {
+       "kind": "eye-level",
+       "values": [
+        45
+       ],
+       "marks": {
+        "angle": "θ",
+        "person": "1.5 m",
+        "building": "30 m",
+        "rise": "28.5 m",
+        "dist": "28.5 m"
+       },
+       "caption": "Measure the angle from the horizontal line EF at the boy’s eye."
+      }
      }
     ]
    },
@@ -2742,7 +2847,20 @@
       "steps": [
        "$\\tan30^\\circ=\\frac{75}d$"
       ],
-      "result": "$75\\sqrt3$ m"
+      "result": "$75\\sqrt3$ m",
+      "figure": {
+       "kind": "depression-one",
+       "values": [
+        30
+       ],
+       "marks": {
+        "angle": "30°",
+        "elev": "30°",
+        "height": "75 m",
+        "base": "d"
+       },
+       "caption": "The angle of depression at A equals the angle of elevation at C."
+      }
      },
      {
       "question": "From the top of a $7$ m building, the angle of elevation of the top of a tower is $60^\\circ$ and the angle of depression of its foot is $45^\\circ$. Find the height of the tower.",
@@ -2755,7 +2873,21 @@
        "Distance $=\\frac7{\\tan45^\\circ}=7$",
        "Height above the building $=7\\tan60^\\circ=7\\sqrt3$"
       ],
-      "result": "$7(1+\\sqrt3)$ m"
+      "result": "$7(1+\\sqrt3)$ m",
+      "figure": {
+       "kind": "building-and-tower",
+       "values": [
+        60,
+        45
+       ],
+       "marks": {
+        "a1": "60°",
+        "a2": "45°",
+        "building": "7 m",
+        "tower": "h"
+       },
+       "caption": "AB is the building and CD is the tower."
+      }
      },
      {
       "question": "From a $100$ m high point, the angles of depression of two cars on the same side are $30^\\circ$ and $45^\\circ$. Find the distance between the cars.",
@@ -2767,7 +2899,27 @@
       "steps": [
        "$100\\cot30^\\circ-100\\cot45^\\circ=100\\sqrt3-100$"
       ],
-      "result": "$100(\\sqrt3-1)$ m"
+      "result": "$100(\\sqrt3-1)$ m",
+      "figure": {
+       "kind": "depression-two",
+       "values": [
+        30,
+        45
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "45°",
+        "height": "100 m",
+        "gap": "x"
+       },
+       "names": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "caption": "C and D are the two cars."
+      }
      },
      {
       "question": "A man on a cliff $60$ m high sees a boat at angle of depression $60^\\circ$. How far is the boat from the foot of the cliff?",
@@ -2779,7 +2931,20 @@
       "steps": [
        "$d=\\frac{60}{\\tan60^\\circ}=\\frac{60}{\\sqrt3}$"
       ],
-      "result": "$20\\sqrt3$ m"
+      "result": "$20\\sqrt3$ m",
+      "figure": {
+       "kind": "depression-one",
+       "values": [
+        60
+       ],
+       "marks": {
+        "angle": "60°",
+        "elev": "60°",
+        "height": "60 m",
+        "base": "d"
+       },
+       "caption": "AB is the cliff and C is the boat."
+      }
      }
     ]
    },
@@ -2803,7 +2968,21 @@
        "$h=x\\sqrt3,\\quad h=\\frac{x+20}{\\sqrt3}$",
        "$3x=x+20\\Rightarrow x=10$"
       ],
-      "result": "$10\\sqrt3$ m"
+      "result": "$10\\sqrt3$ m",
+      "figure": {
+       "kind": "observers-same",
+       "values": [
+        30,
+        60
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "60°",
+        "height": "h",
+        "d2": "x",
+        "d1": "x + 20 m"
+       }
+      }
      },
      {
       "question": "Two poles of equal height stand on either side of an $80$ m road. From a point between them, the angles of elevation are $60^\\circ$ and $30^\\circ$. Find the height and the distances.",
@@ -2814,7 +2993,20 @@
       "steps": [
        "$h=x\\sqrt3=\\frac{80-x}{\\sqrt3}\\Rightarrow3x=80-x\\Rightarrow x=20$"
       ],
-      "result": "$h=20\\sqrt3$ m; $20$ m and $60$ m"
+      "result": "$h=20\\sqrt3$ m; $20$ m and $60$ m",
+      "figure": {
+       "kind": "poles-road",
+       "values": [
+        60,
+        30
+       ],
+       "marks": {
+        "a1": "60°",
+        "a2": "30°",
+        "width": "80 m",
+        "height": "h"
+       }
+      }
      },
      {
       "question": "The shadow of a tower is $40$ m longer when the sun's altitude is $30^\\circ$ than when it is $60^\\circ$. Find the height.",
@@ -2825,7 +3017,22 @@
       "steps": [
        "$\\frac h{\\tan30^\\circ}-\\frac h{\\tan60^\\circ}=40\\Rightarrow h\\left(\\sqrt3-\\frac1{\\sqrt3}\\right)=40$"
       ],
-      "result": "$20\\sqrt3$ m"
+      "result": "$20\\sqrt3$ m",
+      "figure": {
+       "kind": "observers-same",
+       "values": [
+        30,
+        60
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "60°",
+        "height": "h",
+        "d2": "x",
+        "d1": "x + 40 m"
+       },
+       "caption": "BC is the shorter shadow and BD the longer shadow. The difference CD is 40 m."
+      }
      },
      {
       "question": "A $1.2$ m girl sees a balloon moving horizontally at $88.2$ m height. The angle of elevation changes from $60^\\circ$ to $30^\\circ$. Find the distance the balloon moved.",
@@ -2837,7 +3044,22 @@
        "Height above eye $=87$",
        "$87\\sqrt3-\\frac{87}{\\sqrt3}=\\frac{174}{\\sqrt3}=58\\sqrt3$"
       ],
-      "result": "$58\\sqrt3$ m"
+      "result": "$58\\sqrt3$ m",
+      "figure": {
+       "kind": "balloon",
+       "values": [
+        60,
+        30
+       ],
+       "marks": {
+        "a1": "60°",
+        "a2": "30°",
+        "height": "88.2 m",
+        "person": "1.2 m",
+        "gap": "d"
+       },
+       "caption": "The balloon moves from P to Q at the same height."
+      }
      }
     ]
    },
@@ -2861,7 +3083,21 @@
        "$d=\\frac{60}{\\sqrt3}=20\\sqrt3$",
        "Drop to the top of the pole $=d\\tan30^\\circ=20$"
       ],
-      "result": "$40$ m"
+      "result": "$40$ m",
+      "figure": {
+       "kind": "building-pole",
+       "values": [
+        30,
+        60
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "60°",
+        "building": "60 m",
+        "pole": "h"
+       },
+       "caption": "AB is the building and CD is the pole."
+      }
      },
      {
       "question": "A statue $1.6$ m tall stands on a pedestal. From a point on the ground, the angles of elevation of the top of the statue and of the pedestal are $60^\\circ$ and $45^\\circ$. Find the height of the pedestal.",
@@ -2872,7 +3108,21 @@
       "steps": [
        "$x=h,\\quad \\sqrt3x=h+1.6\\Rightarrow h(\\sqrt3-1)=1.6$"
       ],
-      "result": "$0.8(\\sqrt3+1)$ m"
+      "result": "$0.8(\\sqrt3+1)$ m",
+      "figure": {
+       "kind": "statue",
+       "values": [
+        45,
+        60
+       ],
+       "marks": {
+        "a1": "45°",
+        "a2": "60°",
+        "statue": "1.6 m",
+        "pedestal": "h"
+       },
+       "caption": "BC is the pedestal and CD is the statue."
+      }
      },
      {
       "question": "The angle of elevation of a cloud from $60$ m above a lake is $30^\\circ$, and the angle of depression of its reflection is $60^\\circ$. Find the height of the cloud above the lake.",
@@ -2884,7 +3134,21 @@
        "$H-60=\\frac x{\\sqrt3},\\quad H+60=x\\sqrt3$",
        "$\\frac{H+60}{H-60}=3\\Rightarrow H=120$"
       ],
-      "result": "$120$ m"
+      "result": "$120$ m",
+      "figure": {
+       "kind": "cloud",
+       "values": [
+        30,
+        60
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "60°",
+        "h": "60 m",
+        "H": "H"
+       },
+       "caption": "C is the cloud and C′ is its reflection in the lake."
+      }
      },
      {
       "question": "A car moves towards a tower. The angle of depression from the top changes from $30^\\circ$ to $60^\\circ$ in $6$ seconds. How much longer will it take to reach the tower?",
@@ -2896,7 +3160,26 @@
        "$h\\sqrt3-\\frac h{\\sqrt3}=\\frac{2h}{\\sqrt3}$ in $6$ s",
        "Remaining $\\frac h{\\sqrt3}:$ half of that distance"
       ],
-      "result": "$3$ s"
+      "result": "$3$ s",
+      "figure": {
+       "kind": "depression-two",
+       "values": [
+        30,
+        60
+       ],
+       "marks": {
+        "a1": "30°",
+        "a2": "60°",
+        "height": "h"
+       },
+       "names": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "caption": "The car moves from D to C in 6 seconds."
+      }
      }
     ]
    }

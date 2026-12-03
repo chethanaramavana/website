@@ -171,6 +171,43 @@ function draw(spec: PaperFigureSpec): ReactNode {
       const x1 = 110, x2 = 250, y1 = 55, y2 = 155, r = 50;
       return <g><path d={`M${x1} ${y1}H${x2}A${r} ${r} 0 0 1 ${x2} ${y2}H${x1}A${r} ${r} 0 0 1 ${x1} ${y1}Z`} fill={pale} stroke={ink} strokeWidth="1.8" /><rect x={x1} y={y1} width={x2 - x1} height={y2 - y1} fill="none" stroke={ink} strokeWidth="1.2" strokeDasharray="5 4" />{dim([x1, y1], [x2, y1], m.length, -16)}{dim([x2, y1], [x2, y2], m.width, -14)}</g>;
     }
+    case 'depression-one': {
+      const a = v[0] ?? 30, X = 70, Y = 192, H = 140, d = H / Math.tan(rad(a)), s = Math.min(1, 265 / d), h = H * s, top: P = [X, Y - h], ship: P = [X + d * s, Y], hz: P = [348, top[1]];
+      return <g>{ground(15, 350, Y)}{tower(X, top[1], Y, 18)}{L(top, hz, true, soft, 1.3)}{L(top, ship, false, accent, 1.6)}{rightMark([X, Y], top, ship)}{poly([[ship[0] - 14, Y - 9], [ship[0] + 14, Y - 9], [ship[0] + 9, Y - 1], [ship[0] - 9, Y - 1]], '#dbe8f5')}{dot(top)}{dot(ship)}
+        {name(top, n(0, 'A'), -2, -9)}{name([X, Y], n(1, 'B'), -18, 4)}{name(ship, n(2, 'C'), 0, 18)}{angle(top, hz, ship, m.angle, 46)}{angle(ship, [X, Y], top, m.elev, 30)}{dim([X, top[1]], [X, Y], m.height, -28)}{T((X + ship[0]) / 2, Y + 20, m.base)}{T(330, top[1] - 6, 'horizontal', 'end', soft, 11)}</g>;
+    }
+    case 'broken-tree': {
+      const a = v[0] ?? 30, X = 120, Y = 192, h = 80, d = Math.min(215, h / Math.tan(rad(a))), C: P = [X, Y - h], A: P = [X + d, Y];
+      return <g>{ground(15, 350, Y)}<rect x={X - 6} y={C[1]} width="12" height={h} fill="#e9d8bd" stroke={ink} strokeWidth="1.6" />{L(C, A, false, '#8a5a2b', 4)}{L([X, C[1]], [X, C[1] - h * 0.9], true, soft, 1.2)}{rightMark([X, Y], C, A)}{dot(C)}{dot(A)}
+        {name(C, n(0, 'C'), -14, -4)}{name([X, Y], n(1, 'B'), -14, 14)}{name(A, n(2, 'A'), 8, 16)}{angle(A, [X, Y], C, m.angle, 32)}{dim(C, [X, Y], m.standing, -26)}{side(C, A, m.broken, [X, Y], 16)}{T((X + A[0]) / 2, Y + 20, m.base)}{T(X + 14, C[1] - h * 0.55, m.before ?? '', 'start', soft, 11)}</g>;
+    }
+    case 'eye-level': {
+      const a = v[0] ?? 45, x0 = 60, X = 280, Y = 192, p = 34, E: P = [x0, Y - p], rise = Math.min(140, (X - x0) * Math.tan(rad(a))), F: P = [X, E[1]], top: P = [X, E[1] - rise];
+      return <g>{ground(15, 350, Y)}<rect x={X - 18} y={top[1]} width="36" height={Y - top[1]} fill={pale} stroke={ink} strokeWidth="1.6" />{L([x0, Y], E, false, ink, 3)}<circle cx={x0} cy={E[1] - 7} r="6" fill="white" stroke={ink} strokeWidth="1.6" />{L(E, F, true, soft, 1.3)}{L(E, top, false, accent, 1.6)}{rightMark(F, E, top)}{dot(E)}{dot(top)}{dot(F)}
+        {name(E, n(0, 'E'), -12, -4)}{name(top, n(1, 'A'), 26, 4)}{name(F, n(2, 'F'), 28, 4)}{angle(E, F, top, m.angle, 40)}{dim([x0, E[1]], [x0, Y], m.person, -22)}{dim([X + 18, top[1]], [X + 18, Y], m.building, 16)}{dim([X - 18, top[1]], [X - 18, F[1]], m.rise, -14)}{T((x0 + X) / 2, Y + 20, m.dist)}</g>;
+    }
+    case 'balloon': {
+      const a1 = v[0] ?? 60, a2 = v[1] ?? 30, x0 = 62, Y = 200, p = 22, E: P = [x0, Y - p], h = 125, B1: P = [x0 + h / Math.tan(rad(a1)), E[1] - h], B2: P = [Math.min(340, x0 + h / Math.tan(rad(a2))), E[1] - h], F1: P = [B1[0], E[1]], F2: P = [B2[0], E[1]];
+      return <g>{ground(15, 350, Y)}{L([x0, Y], E, false, ink, 3)}<circle cx={x0} cy={E[1] - 6} r="5" fill="white" stroke={ink} strokeWidth="1.5" />{L(E, [348, E[1]], true, soft, 1.2)}{L(B1, F1, true, soft, 1.2)}{L(B2, F2, true, soft, 1.2)}{L(E, B1, false, accent, 1.5)}{L(E, B2, false, accent, 1.5)}{L([B1[0] + 12, B1[1]], [B2[0] - 12, B2[1]], true, ink, 1.4)}
+        <circle cx={B1[0]} cy={B1[1] - 10} r="10" fill="#f7a8cc" stroke={ink} strokeWidth="1.3" /><circle cx={B2[0]} cy={B2[1] - 10} r="10" fill="#f7a8cc" stroke={ink} strokeWidth="1.3" />{name(B1, n(0, 'P'), -16, -6)}{name(B2, n(1, 'Q'), 16, -6)}{name(E, n(2, 'E'), -12, -2)}
+        {angle(E, F2, B1, m.a1, 56)}{angle(E, F2, B2, m.a2, 90)}{T((B1[0] + B2[0]) / 2, B1[1] - 6, m.gap)}{dim([B2[0], B2[1]], [B2[0], Y], m.height, 18)}{dim([x0, E[1]], [x0, Y], m.person, -20)}</g>;
+    }
+    case 'building-pole': {
+      const a1 = v[0] ?? 30, a2 = v[1] ?? 60, X = 70, Y = 195, H = 160, d = H / Math.tan(rad(a2)), s = Math.min(1, 250 / d), A: P = [X, Y - H * s], px = X + d * s, ptop: P = [px, A[1] + d * s * Math.tan(rad(a1))], hz: P = [348, A[1]];
+      return <g>{ground(15, 350, Y)}<rect x={X - 20} y={A[1]} width="40" height={Y - A[1]} fill={pale} stroke={ink} strokeWidth="1.6" />{tower(px, ptop[1], Y, 8)}{L(A, hz, true, soft, 1.3)}{L(A, ptop, false, accent, 1.5)}{L(A, [px, Y], false, accent, 1.5)}{L(ptop, [X, ptop[1]], true, soft, 1.1)}{dot(A)}{dot(ptop)}{dot([px, Y])}
+        {name(A, n(0, 'A'), -2, -9)}{name([X, Y], n(1, 'B'), -26, 4)}{name(ptop, n(2, 'C'), 12, -4)}{name([px, Y], n(3, 'D'), 12, 16)}{angle(A, hz, ptop, m.a1, 86)}{angle(A, hz, [px, Y], m.a2, 40)}{dim([X - 20, A[1]], [X - 20, Y], m.building, -16)}{dim([px + 4, ptop[1]], [px + 4, Y], m.pole, 16)}{T((X + px) / 2, Y + 20, m.dist)}</g>;
+    }
+    case 'statue': {
+      const a1 = v[0] ?? 45, a2 = v[1] ?? 60, X = 245, Y = 195, d = 95, ped = d * Math.tan(rad(a1)), tot = Math.min(175, d * Math.tan(rad(a2))), O: P = [X - d, Y], P1: P = [X, Y - ped], P2: P = [X, Y - tot];
+      return <g>{ground(15, 350, Y)}<rect x={X - 16} y={P1[1]} width="32" height={ped} fill={pale} stroke={ink} strokeWidth="1.6" /><rect x={X - 6} y={P2[1]} width="12" height={P1[1] - P2[1]} fill="#dbe8f5" stroke={ink} strokeWidth="1.6" />{L(O, P1, false, accent, 1.5)}{L(O, P2, false, accent, 1.5)}{dot(O)}{dot(P1)}{dot(P2)}
+        {name(O, n(0, 'P'), 0, 18)}{name([X, Y], n(1, 'B'), 22, 14)}{name(P1, n(2, 'C'), 24, 4)}{name(P2, n(3, 'D'), 16, 0)}{angle(O, [X, Y], P1, m.a1, 30)}{angle(O, [X, Y], P2, m.a2, 52)}{dim([X + 16, P2[1]], [X + 16, P1[1]], m.statue, 16)}{dim([X + 16, P1[1]], [X + 16, Y], m.pedestal, 40)}{T((O[0] + X) / 2, Y + 20, m.dist)}</g>;
+    }
+    case 'cloud': {
+      const a1 = v[0] ?? 30, a2 = v[1] ?? 60, W = 110, x0 = 60, h = 40, A: P = [x0, W - h], X = x0 + h / Math.tan(rad(a1)) * 1, C: P = [X, A[1] - h], R: P = [X, W + 2 * h], M: P = [X, A[1]];
+      return <g><rect x="15" y={W} width="335" height="110" fill="#e7f1fb" />{L([15, W], [350, W], false, '#1f6fae', 1.6)}{L([x0, W], A, false, ink, 2.4)}{L(A, [348, A[1]], true, soft, 1.2)}{L(C, R, true, soft, 1.2)}{L(A, C, false, accent, 1.5)}{L(A, R, false, accent, 1.5)}
+        <ellipse cx={C[0]} cy={C[1] - 6} rx="22" ry="10" fill="white" stroke={ink} strokeWidth="1.3" /><ellipse cx={R[0]} cy={R[1] + 6} rx="22" ry="10" fill="white" stroke={soft} strokeWidth="1.3" strokeDasharray="4 3" />{dot(A)}{dot(M)}
+        {name(A, n(0, 'A'), -12, -2)}{name(C, n(1, 'C'), 30, -4)}{name(R, n(2, "C′"), 30, 8)}{name(M, n(3, 'M'), 14, -6)}{angle(A, [348, A[1]], C, m.a1, 44)}{angle(A, [348, A[1]], R, m.a2, 30)}{dim([x0, A[1]], [x0, W], m.h, -22)}{T(330, W + 16, 'lake', 'end', '#1f6fae', 11)}{dim([X + 34, C[1]], [X + 34, W], m.H, 0)}</g>;
+    }
     case 'altitude': {
       const B: P = [60, 190], A: P = [60, 35], C: P = [320, 190], t = ((B[0] - A[0]) * (C[0] - A[0]) + (B[1] - A[1]) * (C[1] - A[1])) / ((C[0] - A[0]) ** 2 + (C[1] - A[1]) ** 2), D = lerp(A, C, t), G: P = [120, 160];
       return <g>{poly([A, B, C])}{L(B, D, false, accent, 1.8)}{rightMark(B, A, C)}{rightMark(D, B, C)}{[A, B, C, D].map((p, i) => <g key={i}>{dot(p)}</g>)}{name(A, n(0, 'A'), -10, -2)}{name(B, n(1, 'B'), -10, 14)}{name(C, n(2, 'C'), 10, 14)}{name(D, n(3, 'D'), 8, -8)}{side(A, D, m.AD, G)}{side(D, C, m.DC, G)}</g>;

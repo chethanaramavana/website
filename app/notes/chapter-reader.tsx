@@ -1,14 +1,15 @@
 import Tex from './tex';
 import StoryPicture, {type StoryPictureSpec} from './story-picture';
 import InlineSims from './inline-sims';
+import PaperFigure, {type PaperFigureSpec} from '@/app/paper-figure';
 import {SessionProgress, SessionTick} from './integrals-ticks';
 import './integrals-online.css';
 import { g12PracticeReady, g12PracticePath, g11PracticeReady, g11PracticePath } from '@/lib/g12-practice-catalog';
 import { quizPath, quizPrice } from '@/lib/free-quizzes/catalog';
 import { worksheetLinks } from '@/lib/worksheets/links';
 
-type Worked = {question: string; use?: string[]; steps: string[]; reasoning?: string[]; result?: string; type?: string; picture?: StoryPictureSpec};
-export type ReaderLesson = {title: string; level: 'board' | 'challenge' | string; introduction?: string; formulas: string[]; examples: Worked[]; picture?: StoryPictureSpec; sims?: string[]};
+type Worked = {question: string; use?: string[]; steps: string[]; reasoning?: string[]; result?: string; type?: string; picture?: StoryPictureSpec; figure?: PaperFigureSpec};
+export type ReaderLesson = {title: string; level: 'board' | 'challenge' | string; introduction?: string; explain?: string[]; formulas: string[]; examples: Worked[]; picture?: StoryPictureSpec; sims?: string[]};
 export type ReaderChapter = {slug: string; number: number; grade?: number; board?: string; title: string; subtitle: string; sheet: {title: string; items: string[]}[]; lessons: ReaderLesson[]};
 
 
@@ -16,6 +17,7 @@ function Example({e, label}: {e: Worked; label: string}) {
   return <article className="ir-example">
     <p className="ir-kicker">{label}{e.type && <> · {e.type}</>}</p>
     <div className="ir-question"><Tex>{e.question}</Tex></div>
+    {e.figure && <PaperFigure spec={e.figure} label="Figure for this example" />}
     {e.picture && <StoryPicture spec={e.picture} />}
     {!e.reasoning && e.use && e.use.length > 0 && <div className="ir-use"><span className="ir-label">Formula used</span>{e.use.map((f, k) => <div key={k} className="ir-use-line"><Tex>{f}</Tex></div>)}</div>}
     <div className="ir-solution"><span className="ir-label">Solution</span>
@@ -53,6 +55,7 @@ export default function ChapterReader({data}: {data: ReaderChapter}) {
     {data.lessons.map((l, i) => <section className="ir-lesson" id={`session-${i + 1}`} key={l.title}>
       <div className="ir-number">SESSION {String(i + 1).padStart(2, '0')} <span className={`ir-tag ${l.level}`}>{levelName(l.level)}</span></div>
       <h2>{l.title}</h2>
+      {l.explain && <div className="ir-explain">{l.explain.map((p, k) => <p key={k} className="ir-reasoning"><Tex>{p}</Tex></p>)}</div>}
       {young ? <>
         {l.introduction && <p className="ir-reasoning"><Tex>{l.introduction}</Tex></p>}
         {l.picture && <StoryPicture spec={l.picture} />}
@@ -66,6 +69,6 @@ export default function ChapterReader({data}: {data: ReaderChapter}) {
       <SessionTick index={i} total={data.lessons.length} storeKey={storeKey} />
     </section>)}
     {storyFirst && <details className="ir-formulas" id="formulas"><summary>Chapter formula reference</summary>{reference}</details>}
-    <footer><h2>Put the ideas to work</h2>{grade === 11 && g11PracticeReady.has(data.number) && <p><a href={g11PracticePath(data.number)}>Choose a JEE Main or JEE Advanced practice paper →</a></p>}{grade === 10 && <p><a href={`/notes/${data.slug}/story`}>Read the story notes with pictures →</a></p>}{grade === 12 && g12PracticeReady.has(data.number) && <><p><a href={quizPath(data.number, 12)}>{quizPrice(data.number, 12) === 0 ? 'Take the free 30-question MCQ practice →' : `Take the 30-question MCQ practice (₹${quizPrice(data.number, 12) / 100}) →`}</a></p><p><a href={g12PracticePath(data.number)}>Choose a CBSE or JEE practice paper →</a></p></>}{worksheetLinks.filter((w) => w.notesSlug === data.slug).map((w) => <p key={w.id}><a href={w.path}>Practise with the chapter worksheet ({w.count} questions with answers, {w.amount === 0 ? 'free' : `₹${w.amount / 100}`}) →</a></p>)}{(grade === 6 || grade === 7) && <p><a href={quizPath(data.number, grade, data.board === 'ICSE' ? 'ICSE' : 'CBSE')}>Take the 30-question MCQ practice (₹30) →</a></p>}<p><a href={`${home}/ch-${data.number}`}>Practise with the {data.title} question papers →</a></p><small>Original explanations and examples · Ramavana Mathematical Center</small></footer>
+    <footer><h2>Put the ideas to work</h2>{grade === 11 && g11PracticeReady.has(data.number) && <p><a href={g11PracticePath(data.number)}>Choose a JEE Main or JEE Advanced practice paper →</a></p>}{grade === 10 && <p><a href={`/notes/${data.slug}/story`}>Read the story notes with pictures →</a></p>}{grade === 12 && g12PracticeReady.has(data.number) && <><p><a href={quizPath(data.number, 12)}>{quizPrice(data.number, 12) === 0 ? 'Take the free 30-question MCQ practice →' : `Take the 30-question MCQ practice (₹${quizPrice(data.number, 12) / 100}) →`}</a></p><p><a href={g12PracticePath(data.number)}>Choose a CBSE or JEE practice paper →</a></p></>}{worksheetLinks.filter((w) => w.notesSlug === data.slug).map((w) => <p key={w.id}><a href={w.path}>Practise with the chapter worksheet ({w.count} questions with answers, {w.amount === 0 ? 'free' : `₹${w.amount / 100}`}) →</a></p>)}{grade === 10 && data.board === 'ICSE' && <p><a href={quizPath(data.number, 10, 'ICSE')}>Take the 30-question MCQ practice (₹30) →</a></p>}{(grade === 6 || grade === 7) && <p><a href={quizPath(data.number, grade, data.board === 'ICSE' ? 'ICSE' : 'CBSE')}>Take the 30-question MCQ practice (₹30) →</a></p>}<p><a href={`${home}/ch-${data.number}`}>Practise with the {data.title} question papers →</a></p><small>Original explanations and examples · Ramavana Mathematical Center</small></footer>
   </main>;
 }

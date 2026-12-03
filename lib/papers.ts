@@ -8,7 +8,7 @@ import { grade11PaperDefinitions } from './grade11-papers';
 import { grade12PaperDefinitions } from './grade12-papers';
 import { relationsTestDefinition } from './relations-test-definition';
 import { fixPaperDefinition } from './paper-fixes';
-import { isFullPaper, isThirtyMarkPaper, writtenNumbers } from './paper-format';
+import { isFullPaper, isIcseFullPaper, isThirtyMarkPaper, writtenNumbers } from './paper-format';
 import cbse10SamplePapers from './cbse10-sample-papers.json';
 import cbse12SamplePapers from './cbse12-sample-papers.json';
 
@@ -142,6 +142,18 @@ const basePaperDefinitions: Record<string, PaperDefinition> = {
     },
     caseStudy: 'A surveyor observes the top of a tower at an angle of elevation of 45°. After walking 40 m directly towards the tower, the angle becomes 60°. The surveyor’s eye level is taken at ground level for this calculation.',
     questionVisuals: { 2: 'tower-angle' },
+    figures: {
+      4: { kind: 'elevation', values: [60], marks: { angle: '60°', hyp: '10 m (ladder)', height: 'h', sight: 'solid' } },
+      9: { kind: 'eye-level', values: [45], marks: { angle: '45°', person: '1.5 m', dist: '20 m', building: 'h' } },
+      10: { kind: 'elevation', values: [60], marks: { angle: '60°', hyp: '100 m (string)', height: 'h', sight: 'solid', object: 'line' }, names: ['K', 'B', 'O'] },
+      13: { kind: 'depression-one', values: [60], marks: { angle: '60°', height: '30 m', base: 'd' } },
+      17: { kind: 'elevation', values: [30], marks: { angle: '30°', height: 'h', base: '10√3 m (shadow)' } },
+      18: { kind: 'elevation', values: [67.4], marks: { hyp: '13 m (ladder)', height: '12 m', base: 'x', sight: 'solid' } },
+      19: { kind: 'elevation', values: [60], marks: { angle: '60°', hyp: '50 m (string)', height: 'h', sight: 'solid', object: 'line' }, names: ['K', 'B', 'O'], caption: 'O is the hand, 1.5 m above the ground.' },
+      21: { kind: 'building-and-tower', values: [45, 30], marks: { a1: '45°', a2: '30°', building: '20 m', tower: 'h' } },
+      22: { kind: 'observers-same', values: [30, 60], marks: { a1: '30°', a2: '60°', height: 'h', d2: 'x', d1: 'x + 20 m' } },
+      24: { kind: 'observers-same', values: [45, 60], marks: { a1: '45°', a2: '60°', height: 'h', d2: 'x', d1: 'x + 40 m' }, caption: 'The surveyor walks 40 m from D to C.' },
+    },
   },
 };
 
@@ -192,7 +204,7 @@ const questionVisualTypes = new Set<QuestionVisual>([
 export function isPaperDefinition(value: unknown): value is PaperDefinition {
   if (!value || typeof value !== 'object') return false;
   const paper = value as Partial<PaperDefinition>;
-  if (!paper.id || !paper.chapter || !Array.isArray(paper.mcqs) || paper.mcqs.length !== (isFullPaper(paper.id) ? 18 : isThirtyMarkPaper(paper.id) ? 4 : 14)) return false;
+  if (!paper.id || !paper.chapter || !Array.isArray(paper.mcqs) || paper.mcqs.length !== (isIcseFullPaper(paper.id) ? 13 : isFullPaper(paper.id) ? 18 : isThirtyMarkPaper(paper.id) ? 4 : 14)) return false;
   if (!Array.isArray(paper.assertions) || paper.assertions.length !== 2 || !paper.written) return false;
   if (paper.questionVisuals && (typeof paper.questionVisuals !== 'object' || Object.entries(paper.questionVisuals).some(([number, visual]) => !Number.isInteger(Number(number)) || !questionVisualTypes.has(visual as QuestionVisual)))) return false;
   if (paper.teachingDiagrams && (typeof paper.teachingDiagrams !== 'object' || Object.entries(paper.teachingDiagrams).some(([number, spec]) => !Number.isInteger(Number(number)) || Number(number) < 1 || Number(number) > 38 || !spec || typeof spec.kind !== 'string' || typeof spec.caption !== 'string' || spec.caption.length > 1500 || (spec.values !== undefined && (!Array.isArray(spec.values) || spec.values.length > 12 || spec.values.some(value => typeof value !== 'number' || !Number.isFinite(value)))) || (spec.labels !== undefined && (!Array.isArray(spec.labels) || spec.labels.length > 12 || spec.labels.some(value => typeof value !== 'string' || value.length > 200)))))) return false;

@@ -88,3 +88,7 @@
 .integrals-reader .ir-check { background: #f0f8f1; border-left: 4px solid #2b8a45; }
 .integrals-reader .ir-mistake { background: #fff1ee; border-left: 4px solid #c2432b; }
 .integrals-reader .ir-think .ir-label, .integrals-reader .ir-check .ir-label, .integrals-reader .ir-mistake .ir-label { display: block; margin-bottom: 2px; }
+
+/* Short explanation at the start of a session (ICSE Grade 10 notes). */
+.ir-explain{background:#f4f8fd;border-left:4px solid #1f6fae;border-radius:10px;padding:6px 16px;margin:10px 0 14px}
+.ir-explain .ir-reasoning{margin:8px 0}

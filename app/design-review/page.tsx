@@ -36,7 +36,7 @@ export default function DesignReview() {
       {
         quizId: 'cbse-10-ch-2-50',
         title: 'Polynomials',
-        path: '/cbse/grade-10/ch-2/free-mcq',
+        path: '/cbse/grade-10/ch-2/mcq',
         answered: 12,
         total: 50,
         updated: 0,
