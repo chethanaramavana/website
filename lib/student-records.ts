@@ -1,3 +1,5 @@
+import { ICSE10_PACKAGE } from './icse10-package';
+import { hasIcse10Package, isIcse10Paper } from './icse10-package-access';
 import { GRADE10_PACKAGE } from './grade10-package';
 import { hasGrade10Package, isGrade10Paper } from './grade10-package-access';
 import { GRADE12_PACKAGE } from './grade12-package';
@@ -69,6 +71,8 @@ export async function getStudentRecordsForUser(user: RequestUser): Promise<Stude
   if (Date.now() >= GRADE10_PACKAGE.expiresAt) access.delete(GRADE10_PACKAGE.id);
   if (await hasGrade12Package(user)) for (const id of Object.keys(paperDefinitionsById)) if(isGrade12Paper(id)) access.add(id);
   if (Date.now() >= GRADE12_PACKAGE.expiresAt) access.delete(GRADE12_PACKAGE.id);
+  if (await hasIcse10Package(user)) for (const id of Object.keys(paperDefinitionsById)) if(isIcse10Paper(id)) access.add(id);
+  if (Date.now() >= ICSE10_PACKAGE.expiresAt) access.delete(ICSE10_PACKAGE.id);
   if (Date.now() >= JEE_PACKAGE.expiresAt) access.delete(JEE_PACKAGE.id);
   const fallbackName = latestPayments.find((payment) => payment.student_name.trim())?.student_name.trim()
     || user.email.split('@')[0];

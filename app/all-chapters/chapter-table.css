@@ -1,0 +1,27 @@
+.ct-page{padding:24px 16px 48px}
+.ct-nav{font-size:.9rem;margin-bottom:10px}.ct-nav a{color:#1f6fae}
+.ct-page h1{margin:4px 0 8px;font-size:clamp(1.5rem,3vw,2.2rem)}
+.ct-lead{max-width:70ch;line-height:1.6}
+.ct-signin{background:#fff8e6;border-radius:10px;padding:10px 14px}
+.ct-package{display:flex;align-items:center;gap:12px;background:#011e47;color:#fff;border-radius:14px;padding:14px 18px;margin:16px 0;text-decoration:none}
+.ct-package strong{display:block;font-size:1.1rem}.ct-package svg{flex:none}
+.ct-wrap{overflow-x:auto;border:1px solid #dbe3ee;border-radius:14px;background:#fff}
+.ct-table{width:100%;border-collapse:collapse;min-width:760px}
+.ct-table th,.ct-table td{padding:10px 12px;border-bottom:1px solid #edf1f6;text-align:left;vertical-align:top}
+.ct-table thead th{background:#f4f8fd;font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;position:sticky;top:0}
+.ct-table tbody th a{display:flex;gap:10px;align-items:center;color:#011e47;font-weight:700;text-decoration:none}
+.ct-num{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:50%;background:#eef6fd;color:#1f6fae;font-size:.85rem}
+.ct-link{display:inline-flex;align-items:center;gap:6px;color:#011e47;text-decoration:none;border:1px solid #dbe3ee;border-radius:999px;padding:4px 10px;margin:2px 0;font-size:.92rem;white-space:nowrap}
+.ct-link:hover{border-color:#1f6fae;background:#f4f8fd}
+.ct-link svg{width:16px;height:16px}
+.ct-stack{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ct-free{color:#2b8a45;font-weight:700}
+.ct-owned{display:inline-flex;align-items:center;gap:3px;color:#2b8a45;font-weight:700}
+.ct-price{display:inline-flex;align-items:center;gap:3px;color:#b86e00;font-weight:700}
+.ct-none{color:#94a3b8}
+@media (max-width:760px){
+  .ct-table{min-width:0}.ct-table thead{display:none}
+  .ct-table tr{display:block;border-bottom:2px solid #dbe3ee;padding:6px 0}
+  .ct-table th,.ct-table td{display:block;border:0;padding:6px 12px}
+  .ct-table td::before{content:attr(data-label);display:block;font-size:.75rem;text-transform:uppercase;color:#64748b;margin-bottom:2px}
+}

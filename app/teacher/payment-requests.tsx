@@ -1,5 +1,6 @@
 'use client';
 import { GRADE10_PACKAGE } from '@/lib/grade10-package';
+import { ICSE10_PACKAGE } from '@/lib/icse10-package';
 import { GRADE12_PACKAGE } from '@/lib/grade12-package';
 import { JEE_PACKAGE } from '@/lib/jee-package';
 
@@ -41,7 +42,7 @@ export default function PaymentRequests({
   function card(payment: Payment) {
     const paper = paperDefinitionsById[payment.paper_id];
     const title =
-      (payment.paper_id === GRADE10_PACKAGE.id ? GRADE10_PACKAGE.title : payment.paper_id === GRADE12_PACKAGE.id ? GRADE12_PACKAGE.title : payment.paper_id === JEE_PACKAGE.id ? JEE_PACKAGE.title : null) ??
+      (payment.paper_id === GRADE10_PACKAGE.id ? GRADE10_PACKAGE.title : payment.paper_id === ICSE10_PACKAGE.id ? ICSE10_PACKAGE.title : payment.paper_id === GRADE12_PACKAGE.id ? GRADE12_PACKAGE.title : payment.paper_id === JEE_PACKAGE.id ? JEE_PACKAGE.title : null) ??
       getBasicsProduct(payment.paper_id)?.title ??
       (getWorksheetProduct(payment.paper_id) ? `Worksheet · Grade ${getWorksheetProduct(payment.paper_id)!.grade} · ${getWorksheetProduct(payment.paper_id)!.title}` : null) ??
       (paper

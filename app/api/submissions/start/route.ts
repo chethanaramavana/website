@@ -1,3 +1,5 @@
+import { ICSE10_PACKAGE } from '@/lib/icse10-package';
+import { hasIcse10Package, isIcse10Paper } from '@/lib/icse10-package-access';
 import { GRADE10_PACKAGE } from '@/lib/grade10-package';
 import { hasGrade10Package, isGrade10Paper } from '@/lib/grade10-package-access';
 import { GRADE12_PACKAGE } from '@/lib/grade12-package';
@@ -25,7 +27,7 @@ export async function POST(request: Request) {
       WHERE (user_id = ? OR lower(user_email) = ?) AND paper_id = ? AND status != 'draft' AND (package_access_until_ms IS NULL OR package_access_until_ms > ?)
       LIMIT 1
     `).bind(user.userId, paperId, user.userId, user.email.toLowerCase(), paperId, Date.now()).first<{ allowed: number; expires: number | null }>();
-    const packageUntil = access ? null : isGrade10Paper(paperId) && await hasGrade10Package(user) ? GRADE10_PACKAGE.expiresAt : isGrade12Paper(paperId) && await hasGrade12Package(user) ? GRADE12_PACKAGE.expiresAt : null;
+    const packageUntil = access ? null : isGrade10Paper(paperId) && await hasGrade10Package(user) ? GRADE10_PACKAGE.expiresAt : isGrade12Paper(paperId) && await hasGrade12Package(user) ? GRADE12_PACKAGE.expiresAt : isIcse10Paper(paperId) && await hasIcse10Package(user) ? ICSE10_PACKAGE.expiresAt : null;
     const packageAccess = packageUntil !== null;
     if (!access && !packageAccess && paperId !== RELATIONS_TEST_ID) return jsonError('Payment or prior chapter access is required before starting this test.', 403);
 

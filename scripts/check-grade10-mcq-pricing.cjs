@@ -15,7 +15,8 @@ const access=load('lib/mcq-access.ts', {
   '@/lib/free-quizzes/catalog':catalog,
   '@/lib/server':{isAdmin:u=>u.teacher,getDatabase:()=>({prepare:sql=>{assert(sql.includes('amount_paise > 0'));return{bind:()=>({first:async()=>paid&&(paidAmount===undefined||paidAmount>0)?{id:'paid'}:null})};}})},
   './grade10-package-access':{hasGrade10Package:async()=>bundle},
-  './grade12-package-access':{hasGrade12Package:async()=>false}
+  './grade12-package-access':{hasGrade12Package:async()=>false},
+  './icse10-package-access':{hasIcse10Package:async()=>false}
 });
 (async()=>{
   for(let n=1;n<=14;n++) {
