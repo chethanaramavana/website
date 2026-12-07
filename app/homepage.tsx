@@ -48,9 +48,6 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
           <HomepageConcepts />
         </section>
 
-        <HomepagePackages />
-        <ParentValueSection />
-
         <section id="syllabus" className="rmc-syllabus" aria-labelledby="syllabus-title">
           <div className="rmc-section-heading"><h2 id="syllabus-title">Choose your board</h2></div>
           <div id="study-library" className="rmc-board-grid">
@@ -59,6 +56,10 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
           </div>
           <p className="rmc-coming">IGCSE is on the way. CBSE and ICSE are ready to explore.</p>
         </section>
+
+        <HomepagePackages />
+        <ParentValueSection />
+
 
         <MathsBasicsFeature />
 
