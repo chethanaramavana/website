@@ -48,8 +48,14 @@ export function quizTitle(id:string) {
 
 /** CBSE Grade 10 chapter number of a quiz id (kept for older callers). */
 export function quizChapter(id:string) { const n=Number(/^cbse-10-ch-(\d+)-50$/.exec(id)?.[1]); return Number.isInteger(n)&&n>=1&&n<=14 ? n : null; }
-export function quizPrice(_chapter:number, grade=10, board: QuizBoard = 'CBSE') {
-  // All standalone chapter MCQs are paid; teacher and package access are separate.
+/** Owner decision (7 December 2026): one free sample MCQ test each for CBSE Class 10 and Class 12. All other chapter MCQs stay paid. */
+export const freeSampleQuizzes = [{ board: 'CBSE' as QuizBoard, grade: 10, chapter: 1 }, { board: 'CBSE' as QuizBoard, grade: 12, chapter: 1 }];
+export const isFreeSampleQuiz = (chapter:number, grade=10, board: QuizBoard = 'CBSE') => freeSampleQuizzes.some((q) => q.board === board && q.grade === grade && q.chapter === chapter);
+/** Price label for a quiz: "Free" or "₹20". */
+export const quizPriceLabel = (chapter:number, grade=10, board: QuizBoard = 'CBSE') => { const p = quizPrice(chapter, grade, board); return p === 0 ? 'Free' : `₹${p / 100}`; };
+export function quizPrice(chapter:number, grade=10, board: QuizBoard = 'CBSE') {
+  // Standalone chapter MCQs are paid, except the free sample tests above. Teacher and package access are separate.
+  if (isFreeSampleQuiz(chapter, grade, board)) return 0;
   return board === 'CBSE' && grade === 10 ? 2000 : 3000;
 }
 /** Price in paise of a quiz id, or null when the id is not a quiz. */

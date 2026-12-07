@@ -5,6 +5,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react';
 import WeeklyProblemBoard from './weekly-problem';
 import { MathsBasicsFeature, ParentValueSection } from './homepage-learning';
 import HomepageConcepts from './homepage-concepts';
+import HomepagePackages from './homepage-packages';
 import Brand, { SiteFooter } from './brand';
 import './maths-around-us/nature.css';
 import { natureStories } from '@/lib/nature-stories';
@@ -30,7 +31,7 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
         <Brand />
         <button className="rmc-menu-toggle" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="homepage-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav id="homepage-nav" className={`rmc-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation" onClick={() => setMenuOpen(false)}>
-          <a href="#syllabus">Syllabus</a><a href="/maths-basics">Maths Basics</a><a href="/previous-papers">Past papers</a><a href="/careers">Careers</a><a href="#contact">Contact</a>
+          <a href="#packages">Packages</a><a href="#syllabus">Syllabus</a><a href="/maths-basics">Maths Basics</a><a href="/previous-papers">Past papers</a><a href="/careers">Careers</a><a href="#contact">Contact</a>
           <a className="rmc-button rmc-button-outline rmc-login" href="/student">{signedIn ? 'My learning' : 'Log in'}<ArrowUpRight aria-hidden="true" /></a>
         </nav>
       </header>
@@ -39,17 +40,16 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
         <section className="rmc-hero" aria-labelledby="homepage-title">
           <div className="rmc-hero-copy">
             <p className="rmc-authority">Run by professional mathematicians.</p>
-            <h1 id="homepage-title">Understand the maths.<br />Prepare for the <span className="rmc-highlight">exam.</span></h1>
-            <p className="rmc-intro">Chapter notes explain the concepts. Worked examples show the steps. Exam-style papers give your child a chance to practise before the real test.</p>
-            <div className="rmc-actions"><a className="rmc-button" href="#syllabus">Choose your syllabus<ArrowDown aria-hidden="true" /></a><a className="rmc-text-link" href="/maths-basics/numbers">Try a free lesson<ArrowUpRight aria-hidden="true" /></a></div>
-            <p className="rmc-curriculum-note">For CBSE and ICSE students.</p>
+            <h1 id="homepage-title">Board exams are near.<br />Know where your child will lose <span className="rmc-highlight">marks.</span></h1>
+            <p className="rmc-intro">Your child writes exam-style papers for CBSE and ICSE. MCQ marks come at once, with worked solutions. A teacher marks the written answers and writes feedback.</p>
+            <div className="rmc-actions"><a className="rmc-button" href="#packages">See the exam packages<ArrowDown aria-hidden="true" /></a><a className="rmc-text-link" href="/cbse/grade-10/ch-1/mcq">Try a free MCQ test<ArrowUpRight aria-hidden="true" /></a></div>
+            <p className="rmc-curriculum-note">For CBSE and ICSE students, Classes 5 to 12.</p>
           </div>
           <HomepageConcepts />
         </section>
 
-        <WeeklyProblemBoard />
-
-        <a className="nature-home-card" href={latestNatureStory.href}><img src={latestNatureStory.poster} width="1080" height="1500" alt={latestNatureStory.title} loading="lazy"/><div><p className="rmc-eyebrow">Maths Around Us · No. {latestNatureStory.number}</p><h2>{latestNatureStory.title}</h2><p>{latestNatureStory.description}</p><strong>Discover the story →</strong></div></a>
+        <HomepagePackages />
+        <ParentValueSection />
 
         <section id="syllabus" className="rmc-syllabus" aria-labelledby="syllabus-title">
           <div className="rmc-section-heading"><h2 id="syllabus-title">Choose your board</h2></div>
@@ -61,7 +61,11 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
         </section>
 
         <MathsBasicsFeature />
-        <ParentValueSection />
+
+        <WeeklyProblemBoard />
+
+        <a className="nature-home-card" href={latestNatureStory.href}><img src={latestNatureStory.poster} width="1080" height="1500" alt={latestNatureStory.title} loading="lazy"/><div><p className="rmc-eyebrow">Maths Around Us · No. {latestNatureStory.number}</p><h2>{latestNatureStory.title}</h2><p>{latestNatureStory.description}</p><strong>Discover the story →</strong></div></a>
+
 
         <section id="contact" className="rmc-contact" aria-labelledby="contact-title"><div><p className="rmc-eyebrow">Online, and here in Bengaluru</p><h2 id="contact-title">A place for questions.</h2><p>Visit us near Sobha Daffodil, Haralur,<br />HSR Layout, Bengaluru 560102.</p><a className="rmc-text-link" href="https://www.google.com/maps/search/?api=1&query=Ramavana+Mathematical+Centre+Haralur+Bengaluru" target="_blank" rel="noopener noreferrer">Find us on the map<ArrowUpRight aria-hidden="true" /></a></div><div className="rmc-contact-details"><h3>Let’s talk maths.</h3><p>For classes, learning materials or help<br />with your account, get in touch.</p><a href="tel:+919353928169">+91 93539 28169</a><a href="mailto:chethanamanasa21@gmail.com">chethanamanasa21@gmail.com</a><div className="rmc-chat-actions"><a className="rmc-chat-button rmc-chat-group" href={whatsAppGroupUrl} target="_blank" rel="noopener noreferrer">Join our WhatsApp group</a><a className="rmc-chat-button rmc-chat-whatsapp" href={whatsAppUrl} target="_blank" rel="noopener noreferrer">Say hello on WhatsApp</a>{telegramChannelUrl && <a className="rmc-chat-button rmc-chat-telegram" href={telegramChannelUrl} target="_blank" rel="noopener noreferrer">Join the free Telegram channel</a>}</div>{telegramChannelUrl && <p className="rmc-chat-note">New question papers and weekly problems arrive first on Telegram.</p>}</div></section>
       </main>
