@@ -2,7 +2,8 @@
 export const JEE_PACKAGE = {
   id: 'jee-main-advanced-2026-27',
   title: 'JEE Main and Advanced Mathematics Package',
-  amount: 250000,
+  amount: 249900,
+  previousAmount: 250000,
   path: '/jee/package',
   expiresAt: Date.parse('2027-06-01T00:00:00+05:30'),
   expiryLabel: '31 May 2027',

@@ -13,7 +13,7 @@ import { integralsProducts, integralsPricePaise, integralsPath } from '@/lib/int
 import '@/app/cbse/grade-10/complete-package/package.css';
 
 export const dynamic = 'force-dynamic';
-export const metadata: Metadata = { title: 'JEE Main and Advanced Mathematics Package | Ramavana', description: 'Three JEE Main and three JEE Advanced papers for every Grade 11 and Grade 12 mathematics chapter, six JEE Main and six JEE Advanced full-syllabus entrance papers, and free chapter notes, in one ₹2,500 package.' };
+export const metadata: Metadata = { title: 'JEE Main and Advanced Mathematics Package | Ramavana', description: 'Three JEE Main and three JEE Advanced papers for every Grade 11 and Grade 12 mathematics chapter, six JEE Main and six JEE Advanced full-syllabus entrance papers, and free chapter notes, in one ₹2,499 package.' };
 
 const rupees = (paise: number) => `₹${(paise / 100).toLocaleString('en-IN')}`;
 type Chapter = { key: string; grade: 11 | 12; number: number; title: string; path: string; notes: string };

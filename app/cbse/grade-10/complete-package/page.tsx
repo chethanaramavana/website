@@ -13,7 +13,7 @@ import outline from '@/lib/math-basics-outline.json';
 import './package.css';
 
 export const dynamic = 'force-dynamic';
-export const metadata: Metadata = { title: 'CBSE Grade 10 Complete Practice Package | Ramavana', description: 'Written papers, chapter MCQs and interactive maths experiments in one ₹1,000 package. Access through 31 March 2027, including new Grade 10 additions during the access period.' };
+export const metadata: Metadata = { title: 'CBSE Grade 10 Complete Practice Package | Ramavana', description: 'Written papers, chapter MCQs and interactive maths experiments in one ₹999 package. Access through 31 March 2027, including new Grade 10 additions during the access period.' };
 
 const rupees = (paise: number) => `₹${(paise / 100).toLocaleString('en-IN')}`;
 
@@ -35,7 +35,7 @@ export default async function CompletePackage() {
     : owned ? <><p className="package-active"><CheckCircle2 aria-hidden="true"/> Your package is active</p><a className="rmc-button package-cta" href="#included">Open your learning materials <ArrowRight/></a></>
     : !onSale ? <p className="package-alert">This package has ended and is no longer on sale.</p>
     : user ? <Checkout id={pack.id} title={pack.title} amount={pack.amount} name={user.displayName} email={user.email} packagePurchase/>
-    : <a className="rmc-button package-cta" href={googleSignInPath(pack.path)}>Sign in to buy — ₹1,000 <ArrowRight/></a>;
+    : <a className="rmc-button package-cta" href={googleSignInPath(pack.path)}>Sign in to buy — ₹999 <ArrowRight/></a>;
 
   return <div className="identity-learning"><LearningHeader signedIn={!!user}/>
     <main className="grade10-package">
@@ -55,7 +55,7 @@ export default async function CompletePackage() {
         <aside className="package-purchase" aria-label="Buy the package">
           <p className="package-badge"><Sparkles aria-hidden="true"/> Best value for Grade 10</p>
           <h2>Complete Practice Package</h2>
-          <p className="package-price">₹1,000 <small>one payment · no automatic renewal</small></p>
+          <p className="package-price">₹999 <small>one payment · no automatic renewal</small></p>
           {saving > 0 && <p className="package-compare">Bought separately today: <s>{rupees(separate)}</s> <b>You save {rupees(saving)}</b></p>}
           <ul className="package-ticks">
             <li><CheckCircle2 aria-hidden="true"/>All {chapterPapers.length} chapter papers and {samplePapers.length} sample papers</li>
@@ -72,7 +72,7 @@ export default async function CompletePackage() {
         <section className="package-steps" aria-label="How it works">
           <h2>How it works</h2>
           <ol>
-            <li><LockOpen aria-hidden="true"/><b>Unlock once</b><span>Pay ₹1,000 with your signed-in account.</span></li>
+            <li><LockOpen aria-hidden="true"/><b>Unlock once</b><span>Pay ₹999 with your signed-in account.</span></li>
             <li><ListChecks aria-hidden="true"/><b>Practise</b><span>Answer MCQs and write each paper on paper.</span></li>
             <li><Upload aria-hidden="true"/><b>Upload</b><span>Scan your written answers and upload them.</span></li>
             <li><ClipboardCheck aria-hidden="true"/><b>Get marked</b><span>See marks, worked solutions and teacher feedback.</span></li>

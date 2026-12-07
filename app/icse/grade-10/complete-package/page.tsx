@@ -12,7 +12,7 @@ import { isIcseFullPaper } from '@/lib/paper-format';
 import '@/app/cbse/grade-10/complete-package/package.css';
 
 export const dynamic = 'force-dynamic';
-export const metadata: Metadata = { title: 'ICSE Grade 10 Complete Practice Package | Ramavana', description: 'All ICSE Grade 10 written papers, full ICSE sample papers and chapter MCQs in one ₹1,000 package. Access through 31 March 2027.' };
+export const metadata: Metadata = { title: 'ICSE Grade 10 Complete Practice Package | Ramavana', description: 'All ICSE Grade 10 written papers, full ICSE sample papers and chapter MCQs in one ₹999 package. Access through 31 March 2027.' };
 
 const rupees = (paise: number) => `₹${(paise / 100).toLocaleString('en-IN')}`;
 

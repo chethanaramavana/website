@@ -15,6 +15,6 @@ export function isIcse10PackageTest(id: string) {
 }
 export async function hasIcse10Package(user: RequestUser, now = Date.now()) {
   if (!icse10PackageOnSale(now)) return false;
-  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise=? LIMIT 1")
-    .bind(user.userId, ICSE10_PACKAGE.id, ICSE10_PACKAGE.amount).first();
+  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise IN (?, ?) LIMIT 1")
+    .bind(user.userId, ICSE10_PACKAGE.id, ICSE10_PACKAGE.amount, ICSE10_PACKAGE.previousAmount).first();
 }

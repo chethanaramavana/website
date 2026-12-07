@@ -15,9 +15,9 @@ import './chapter-table.css';
 
 type Board = 'CBSE' | 'ICSE';
 const packages: Record<string, { href: string; price: string; until: string; title: string }> = {
-  'CBSE-10': { href: '/cbse/grade-10/complete-package', price: '₹1,000', until: '31 March 2027', title: 'Complete Practice Package' },
-  'CBSE-12': { href: '/cbse/grade-12/board-package', price: '₹1,500', until: '31 May 2027', title: 'Board Exam Package' },
-  'ICSE-10': { href: '/icse/grade-10/complete-package', price: '₹1,000', until: '31 March 2027', title: 'Complete Practice Package' },
+  'CBSE-10': { href: '/cbse/grade-10/complete-package', price: '₹999', until: '31 March 2027', title: 'Complete Practice Package' },
+  'CBSE-12': { href: '/cbse/grade-12/board-package', price: '₹1,499', until: '31 May 2027', title: 'Board Exam Package' },
+  'ICSE-10': { href: '/icse/grade-10/complete-package', price: '₹999', until: '31 March 2027', title: 'Complete Practice Package' },
 };
 
 /** Every chapter of one grade in a single table, with direct links to notes, MCQs, papers and worksheets, and what the student already owns. */

@@ -26,6 +26,6 @@ export function isGrade12PackageTest(id: string) {
 }
 export async function hasGrade12Package(user: RequestUser, now = Date.now()) {
   if (!grade12PackageOnSale(now)) return false;
-  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise=? LIMIT 1")
-    .bind(user.userId, GRADE12_PACKAGE.id, GRADE12_PACKAGE.amount).first();
+  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise IN (?, ?) LIMIT 1")
+    .bind(user.userId, GRADE12_PACKAGE.id, GRADE12_PACKAGE.amount, GRADE12_PACKAGE.previousAmount).first();
 }

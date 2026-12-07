@@ -4,10 +4,10 @@ const whatsAppNumber = '919353928169';
 const askOnWhatsApp = (title: string) => `https://wa.me/${whatsAppNumber}?text=` + encodeURIComponent(`Hello Ramavana Mathematical Center, I have a question about the ${title}.`);
 
 const packages = [
-  { board: 'CBSE · Class 10', title: 'Complete Practice Package', price: '₹1,000', until: 'Access until 31 March 2027', href: '/cbse/grade-10/complete-package', points: ['Written papers for every chapter', 'Full sample papers', '30-question MCQ test for every chapter'] },
-  { board: 'CBSE · Class 12', title: 'Board Exam Package', price: '₹1,500', until: 'Access until 31 May 2027', href: '/cbse/grade-12/board-package', points: ['Six full 80-mark sample papers', 'Board practice papers for every chapter', 'MCQ test for every chapter'] },
-  { board: 'ICSE · Class 10', title: 'Complete Practice Package', price: '₹1,000', until: 'Access until 31 March 2027', href: '/icse/grade-10/complete-package', points: ['Written papers for every chapter', 'Full ICSE sample papers', 'MCQ test for every chapter'] },
-  { board: 'JEE · Class 11 and 12', title: 'JEE Package', price: '₹2,500', until: 'JEE Main and Advanced', href: '/jee/package', points: ['JEE papers for each chapter', '12 full entrance papers', 'Worked solutions'] },
+  { board: 'CBSE · Class 10', title: 'Complete Practice Package', price: '₹999', until: 'Access until 31 March 2027', href: '/cbse/grade-10/complete-package', points: ['Written papers for every chapter', 'Full sample papers', '30-question MCQ test for every chapter'] },
+  { board: 'CBSE · Class 12', title: 'Board Exam Package', price: '₹1,499', until: 'Access until 31 May 2027', href: '/cbse/grade-12/board-package', points: ['Six full 80-mark sample papers', 'Board practice papers for every chapter', 'MCQ test for every chapter'] },
+  { board: 'ICSE · Class 10', title: 'Complete Practice Package', price: '₹999', until: 'Access until 31 March 2027', href: '/icse/grade-10/complete-package', points: ['Written papers for every chapter', 'Full ICSE sample papers', 'MCQ test for every chapter'] },
+  { board: 'JEE · Class 11 and 12', title: 'JEE Package', price: '₹2,499', until: 'JEE Main and Advanced', href: '/jee/package', points: ['JEE papers for each chapter', '12 full entrance papers', 'Worked solutions'] },
 ];
 
 const freeTests = [

@@ -32,8 +32,8 @@ export default async function G12PracticeLibrary({ params }: { params: Promise<{
       <nav className="integrals-resources" aria-label={`${c.title} resources`}>
         <a className="integrals-notes-link" href={`/notes/${c.notes}`}><span><strong>Read the free chapter notes</strong><small>Formula sheet · Board and JEE sessions · Solved examples</small></span><span aria-hidden="true">→</span></a>
         <a href={quizPath(n, 12)}><span><strong>{`30 MCQ practice · ${quizPrice(n, 12) === 0 ? 'Free' : `₹${quizPrice(n, 12) / 100}`}`}</strong><small>30 questions with solutions</small></span><span aria-hidden="true">→</span></a>
-        <a href="/cbse/grade-12/board-package"><span><strong>Board Exam Package · ₹1,500</strong><small>All CBSE board papers and MCQs, 13 chapters · JEE not included</small></span><span aria-hidden="true">→</span></a>
-        <a href="/jee/package"><span><strong>JEE Package · ₹2,500</strong><small>Grade 11 and 12 JEE papers by chapter · 12 entrance papers</small></span><span aria-hidden="true">→</span></a>
+        <a href="/cbse/grade-12/board-package"><span><strong>Board Exam Package · ₹1,499</strong><small>All CBSE board papers and MCQs, 13 chapters · JEE not included</small></span><span aria-hidden="true">→</span></a>
+        <a href="/jee/package"><span><strong>JEE Package · ₹2,499</strong><small>Grade 11 and 12 JEE papers by chapter · 12 entrance papers</small></span><span aria-hidden="true">→</span></a>
         <a href="#paid-practice"><span><strong>Browse practice papers</strong><small>CBSE, JEE Main and Advanced</small></span><span aria-hidden="true">↓</span></a>
       </nav>
     </header>

@@ -19,6 +19,6 @@ export function isJeePackageTest(id: string) {
 }
 export async function hasJeePackage(user: RequestUser, now = Date.now()) {
   if (!jeePackageOnSale(now)) return false;
-  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise=? LIMIT 1")
-    .bind(user.userId, JEE_PACKAGE.id, JEE_PACKAGE.amount).first();
+  return !!await getDatabase().prepare("SELECT id FROM payment_requests WHERE user_id=? AND paper_id=? AND status='approved' AND amount_paise IN (?, ?) LIMIT 1")
+    .bind(user.userId, JEE_PACKAGE.id, JEE_PACKAGE.amount, JEE_PACKAGE.previousAmount).first();
 }

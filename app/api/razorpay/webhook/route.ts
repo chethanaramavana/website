@@ -20,7 +20,7 @@ export async function POST(request: Request) {
       payload?: { payment?: { entity?: { id?: string; order_id?: string; amount?: number; currency?: string; status?: string } } };
     };
     const payment = event.payload?.payment?.entity;
-    if ((event.event === 'payment.captured' || event.event === 'order.paid') && payment?.order_id && (payment.amount === 1500 || payment.amount === 3000 || payment.amount === 2000 || payment.amount === 15000 || payment.amount === 20000 || payment.amount === 35000 || payment.amount === GRADE10_PACKAGE.amount || payment.amount === ICSE10_PACKAGE.amount || payment.amount === GRADE12_PACKAGE.amount || payment.amount === JEE_PACKAGE.amount) && payment.currency === 'INR' && payment.status === 'captured') {
+    if ((event.event === 'payment.captured' || event.event === 'order.paid') && payment?.order_id && (payment.amount === 1500 || payment.amount === 3000 || payment.amount === 2000 || payment.amount === 15000 || payment.amount === 20000 || payment.amount === 35000 || payment.amount === GRADE10_PACKAGE.amount || payment.amount === GRADE10_PACKAGE.previousAmount || payment.amount === ICSE10_PACKAGE.amount || payment.amount === ICSE10_PACKAGE.previousAmount || payment.amount === GRADE12_PACKAGE.amount || payment.amount === GRADE12_PACKAGE.previousAmount || payment.amount === JEE_PACKAGE.amount || payment.amount === JEE_PACKAGE.previousAmount) && payment.currency === 'INR' && payment.status === 'captured') {
       await getDatabase().prepare(
         `UPDATE payment_requests
          SET status = 'approved', reviewed_at = CURRENT_TIMESTAMP

@@ -2,7 +2,8 @@
 export const ICSE10_PACKAGE = {
   id: 'icse-grade10-complete-2026-27',
   title: 'ICSE Grade 10 Complete Practice Package',
-  amount: 100000,
+  amount: 99900,
+  previousAmount: 100000,
   path: '/icse/grade-10/complete-package',
   expiresAt: Date.parse('2027-04-01T00:00:00+05:30'),
   expiryLabel: '31 March 2027',

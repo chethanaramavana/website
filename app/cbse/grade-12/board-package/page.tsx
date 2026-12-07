@@ -13,7 +13,7 @@ import { integralsProducts, integralsPricePaise, integralsPath } from '@/lib/int
 import '@/app/cbse/grade-10/complete-package/package.css';
 
 export const dynamic = 'force-dynamic';
-export const metadata: Metadata = { title: 'CBSE Grade 12 Board Exam Package | Ramavana', description: 'Six full 80-mark sample papers and every CBSE Grade 12 board practice paper, 20-mark MCQ test and chapter MCQ quiz in one ₹1,500 package. JEE papers are not included. Access through 31 May 2027.' };
+export const metadata: Metadata = { title: 'CBSE Grade 12 Board Exam Package | Ramavana', description: 'Six full 80-mark sample papers and every CBSE Grade 12 board practice paper, 20-mark MCQ test and chapter MCQ quiz in one ₹1,499 package. JEE papers are not included. Access through 31 May 2027.' };
 
 const rupees = (paise: number) => `₹${(paise / 100).toLocaleString('en-IN')}`;
 /** NCERT Grade 12 chapters (7 = Integrals). */
