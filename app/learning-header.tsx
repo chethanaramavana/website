@@ -28,6 +28,7 @@ export default function LearningHeader({
         onClick={() => setOpen(false)}
       >
         <a href="/#syllabus">Syllabus</a>
+        <a href="/sample-learning">Sample lessons</a>
         <a href="/maths-basics">Maths Basics</a>
         <a href="/previous-papers">Past papers</a>
         <a href="/careers">Careers</a>
