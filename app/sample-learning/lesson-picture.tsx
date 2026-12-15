@@ -1,4 +1,7 @@
+import LessonModel from './lesson-model';
+
 export default function LessonPicture({ slug }: { slug: string }) {
+  if (['ratios-in-a-recipe', 'area-and-perimeter', 'probability-in-a-bag'].includes(slug)) return <LessonModel slug={slug} />;
   if (slug === 'equivalent-fractions') {
     return (
       <figure className="sample-picture">

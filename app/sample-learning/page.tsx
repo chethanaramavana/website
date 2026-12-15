@@ -6,7 +6,7 @@ import './sample-learning.css';
 
 export const metadata: Metadata = {
   title: 'Free Sample Maths Lessons | Ramavana',
-  description: 'Read complete lessons on fractions, percentages and equations, with diagrams, worked examples and practice answers. No sign-in needed.',
+  description: 'Explore fractions, percentages, equations, ratios, area and probability through stories, diagrams, interactive models and worked examples. No sign-in needed.',
   alternates: { canonical: '/sample-learning' },
 };
 
@@ -17,7 +17,7 @@ export default function SampleLearning() {
       <main className="sample-main rmc-container">
         <header className="sample-intro">
           <h1>Try a maths lesson</h1>
-          <p>Choose a topic, study the example and try the questions. These sample lessons are free to read without signing in.</p>
+          <p>Start with a story, explore the picture and work through an example. Try changing a recipe, building a garden or drawing counters to see why the maths works. These sample lessons are free to read without signing in.</p>
         </header>
         <div className="sample-cards">
           {sampleLessons.map(lesson => (

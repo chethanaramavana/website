@@ -12,6 +12,90 @@ export type SampleLesson = {
 
 export const sampleLessons: SampleLesson[] = [
   {
+    slug: 'ratios-in-a-recipe',
+    title: 'Keep the same taste when the recipe grows',
+    level: 'Grades 6–8',
+    summary: 'Make a fruit mix, scale equal batches and see why a ratio compares parts rather than totals.',
+    introduction: 'Asha makes a fruit mix with two pieces of mango and three grapes. Her friend likes the balance of the two fruits. Now four friends arrive. Adding only mango would change the mix. How can Asha make more while keeping the same balance? Imagine making another identical little batch each time.',
+    explanation: [
+      { title: 'One batch is a picture of the ratio', paragraphs: [
+        'The ratio of mango pieces to grapes is 2:3. Read this as “two mango pieces for every three grapes”. The order matters: the ratio of grapes to mango pieces is 3:2. We are comparing counts of pieces, not their weights or sweetness.',
+        'There are five pieces altogether in one batch. Mango makes up 2/5 of the total, and grapes make up 3/5. The ratio 2:3 does not mean that mango is 2/3 of the whole. It means there are two mango pieces for every three grapes.',
+      ] },
+      { title: 'Repeat the whole batch', paragraphs: [
+        'Two identical batches contain four mango pieces and six grapes. Three batches contain six mango pieces and nine grapes. Each time, both counts are multiplied by the same number. That is why 2:3, 4:6 and 6:9 describe the same balance.',
+        'Adding the same number to both counts usually changes a ratio. If Asha adds two of each fruit to the original batch, she gets 4:5. There are now four mango pieces for five grapes, rather than two for three. Repeating batches works because it scales every part together.',
+      ] },
+      { title: 'Share a total in a given ratio', paragraphs: [
+        'Suppose Asha wants exactly twenty pieces in the ratio 2:3. One batch has 2 + 3 = 5 pieces. Twenty pieces therefore make four whole batches. Four batches need eight mango pieces and twelve grapes.',
+        'For a general ratio, first add the parts to find how many equal shares make the whole. Divide the total by that sum, then give each quantity its number of shares. Check both the total and the ratio. This method also works when the shares are lengths, money or masses, provided the quantities use compatible units.',
+      ] },
+    ],
+    example: { question: 'Asha prepares 35 pieces of fruit in the ratio 2 mango pieces to 3 grapes. How many of each does she need?', steps: ['Each batch has 2 + 3 = 5 pieces.', 'There are 35 ÷ 5 = 7 batches.', 'Mango: 7 × 2 = 14 pieces. Grapes: 7 × 3 = 21.'], answer: 'She needs 14 mango pieces and 21 grapes.', check: '14 + 21 = 35. Dividing both counts by 7 gives 2:3, so the total and the balance both work.' },
+    mistake: { title: 'Read the order and name the whole', text: 'Write what each number represents before calculating. A mango-to-grape ratio of 2:3 is different from a grape-to-mango ratio of 2:3. When finding a fraction of the whole, use all five parts as the denominator.' },
+    practice: [
+      { question: 'How many grapes go with 10 mango pieces in the same mix?', answer: '10 ÷ 2 = 5 batches. Each needs 3 grapes, so use 5 × 3 = 15 grapes.' },
+      { question: 'Share ₹60 between two people in the ratio 1:2.', answer: 'There are 3 equal shares. Each is ₹60 ÷ 3 = ₹20. The amounts are ₹20 and ₹40.' },
+      { question: 'Does a mix of 8 mango pieces and 10 grapes match 2:3?', answer: 'No. Eight mango pieces make four batches, which would need 12 grapes. The ratio 8:10 simplifies to 4:5.' },
+    ],
+  },
+  {
+    slug: 'area-and-perimeter',
+    title: 'The garden fence and the space inside',
+    level: 'Grades 5–8',
+    summary: 'Build a garden on a square grid and discover why equal areas can need different lengths of fence.',
+    introduction: 'Mina plans a rectangular vegetable garden. She needs fencing around the edge and soil covering the inside. These are two different jobs. A long, narrow garden and a compact garden can hold the same number of square planting patches while needing different amounts of fence. Try moving the sides in the picture.',
+    explanation: [
+      { title: 'Walk around the boundary', paragraphs: [
+        'Perimeter is the total length around a shape. For a rectangle 6 metres long and 4 metres wide, walk along all four sides: 6 + 4 + 6 + 4 = 20 metres. Opposite sides match, so you can also write 2 × (6 + 4).',
+        'Metres measure length. If Mina buys fencing, she needs a length, not a number of square metres. The calculation assumes a closed rectangular boundary. If a gate replaces part of the fence, subtract its width from the fence required.',
+      ] },
+      { title: 'Cover the surface with equal squares', paragraphs: [
+        'Area measures the surface inside the boundary. Imagine covering the garden with squares that are each one metre by one metre. A 6-by-4 rectangle has four rows of six squares, so it covers 24 square metres.',
+        'Length × width counts the squares because the rows are equal. Both measurements must use the same unit first. For example, 200 centimetres is 2 metres. A 200-centimetre by 3-metre rectangle has area 2 × 3 = 6 square metres.',
+      ] },
+      { title: 'The same space can have a different boundary', paragraphs: [
+        'A 6-by-4 garden and an 8-by-3 garden both cover 24 square metres. The first needs 20 metres around its edge, while the second needs 22 metres. The area stayed the same, but the shape changed.',
+        'Equal perimeters do not guarantee equal areas either. A 6-by-4 rectangle and a 7-by-3 rectangle both have perimeter 20 metres. Their areas are 24 and 21 square metres. Use the grid to count inside squares and boundary edges separately rather than guessing one measurement from the other.',
+      ] },
+    ],
+    example: { question: 'A rectangular garden is 8 m long and 3 m wide. Find its area and the fence length if a 1 m gate replaces part of the boundary.', steps: ['Count the surface: 8 × 3 = 24 square metres.', 'Add all four sides: 8 + 3 + 8 + 3 = 22 metres.', 'The gate occupies 1 metre of the boundary, so fencing is 22 − 1 = 21 metres.'], answer: 'The area is 24 m² and 21 m of fencing is needed.', check: 'The gate and fence together cover 1 + 21 = 22 metres of boundary. The gate changes the fence length, not the garden area.' },
+    mistake: { title: 'Let the units tell you what you measured', text: 'Use m for a boundary length and m² for a surface area. A formula is useful only after deciding what the question asks. Multiplying length and width will not tell you how much fence to buy.' },
+    practice: [
+      { question: 'Find the area and perimeter of a 5 m by 2 m rectangle.', answer: 'Area = 5 × 2 = 10 m². Perimeter = 5 + 2 + 5 + 2 = 14 m.' },
+      { question: 'A square has side 4 cm. What are its area and perimeter?', answer: 'Area = 4 × 4 = 16 cm². Perimeter = 4 + 4 + 4 + 4 = 16 cm. The numerical values match here, but the units and measurements are different.' },
+      { question: 'Which 12 m² garden needs less fencing: 6 m by 2 m or 4 m by 3 m?', answer: '6 by 2 needs 16 m. 4 by 3 needs 14 m. The 4-by-3 garden needs 2 m less fencing.' },
+    ],
+  },
+  {
+    slug: 'probability-in-a-bag',
+    title: 'What can a bag of counters tell us about chance?',
+    level: 'Grades 7–10',
+    summary: 'Predict a colour, draw with replacement and compare a calculated probability with what actually happens.',
+    introduction: 'A bag contains three gold counters and two blue counters. All five counters are the same size and shape. Riya mixes them and picks one without looking. Gold seems a better prediction, but does that mean it must be gold? Use the model to explore the difference between “more likely” and “certain”.',
+    explanation: [
+      { title: 'Count the equally likely outcomes', paragraphs: [
+        'Imagine labelling the counters G1, G2, G3, B1 and B2. In an ideal fair draw, each individual counter has the same chance of being picked. There are five equally likely outcomes and three give gold. The probability of gold is therefore 3/5, or 60%.',
+        'There are only two colours, but the colours are not equally likely: there are more gold counters. Counting colours and writing 1/2 would ignore the contents of the bag. The favourable-outcomes divided by total-outcomes rule requires equally likely outcomes.',
+      ] },
+      { title: 'Put the counter back before the next draw', paragraphs: [
+        'The model returns each counter to the bag and mixes again. This is drawing with replacement. Every draw starts with three gold and two blue counters, so the probability of gold stays 3/5.',
+        'Without replacement, the next draw would use a different bag. After removing one gold counter, two gold and two blue would remain, giving probability 2/4 for gold next. Always check whether the object is replaced before using the same probability repeatedly.',
+      ] },
+      { title: 'A probability is not a promise about a short run', paragraphs: [
+        'A 60% chance does not guarantee exactly six gold results in ten draws. You might see four, seven or another count. Even several blue results in a row do not make gold certain on the next independent draw: the bag still has the same five counters.',
+        'The experimental proportion is the number of gold results divided by the number of draws actually made. Over many independent fair draws it tends to settle near 3/5, but it can move away from 3/5 along the way. The picture uses computer-generated random choices to model the bag; it is a learning model, not a physical experiment.',
+      ] },
+    ],
+    example: { question: 'Riya draws 20 times with replacement and gets gold 11 times. Compare the observed result with the bag probability.', steps: ['The bag probability is 3 gold counters out of 5: 3/5 = 60%.', 'The observed gold proportion is 11/20 = 55%.', 'These describe different things: the model probability and this particular run of draws.'], answer: 'The theoretical probability is 60%; the observed proportion is 55%.', check: 'The other 9 draws were blue, so 11 + 9 = 20. A difference in a short run does not by itself prove that the draw is unfair.' },
+    mistake: { title: 'More likely does not mean guaranteed', text: 'Gold is more likely because three of the five equally likely counters are gold. Blue still has probability 2/5. Past results do not change the next draw when the counter is returned and the draws are independent.' },
+    practice: [
+      { question: 'What is the probability of blue in the original bag?', answer: 'There are 2 blue counters among 5 equally likely counters, so the probability is 2/5 = 40%.' },
+      { question: 'A fair six-sided die has faces 1 to 6. What is the probability of an even number?', answer: 'The favourable faces are 2, 4 and 6: 3 of 6 equally likely outcomes. The probability is 3/6 = 1/2.' },
+      { question: 'Three blue draws occur with replacement. Is gold certain next?', answer: 'No. Each draw starts with the original bag. Gold still has probability 3/5 and blue still has probability 2/5.' },
+    ],
+  },
+  {
     slug: 'equivalent-fractions',
     title: 'Why one half is the same as two quarters',
     level: 'Grades 5–7',
