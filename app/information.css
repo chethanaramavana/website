@@ -1,0 +1,17 @@
+.rmc-information { padding-block: 46px 70px; color: var(--rmc-ink); }
+.rmc-information article { max-width: 800px; margin-inline: auto; }
+.rmc-information h1 { font: 800 clamp(2rem, 4.5vw, 3.4rem)/1.15 var(--rmc-interface); margin: 0 0 24px; }
+.rmc-information h2 { font: 800 1.65rem/1.3 var(--rmc-interface); margin: 0 0 14px; }
+.rmc-information p, .rmc-information li, .rmc-information dd { font: 400 1.125rem/1.8 var(--rmc-reading); }
+.rmc-information .rmc-information-lead { font-size: 1.25rem; }
+.rmc-information section { margin-block: 36px; }
+.rmc-information ul { list-style: disc; padding-left: 24px; }
+.rmc-information li { margin-block: 10px; }
+.rmc-information a:not(.rmc-button) { color: var(--rmc-ink); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.rmc-information a:focus-visible { outline: 3px solid var(--rmc-gold); outline-offset: 4px; }
+.rmc-information .rmc-button { display: inline-flex; white-space: normal; text-align: center; font-size: 1.0625rem; }
+.rmc-contact-list { margin: 0; }
+.rmc-contact-list>div { padding-block: 20px; border-bottom: 1px solid var(--rmc-rule); }
+.rmc-contact-list dt { font: 700 1.125rem/1.5 var(--rmc-interface); margin-bottom: 6px; }
+.rmc-contact-list dd { margin: 0; }
+@media(max-width:600px) { .rmc-information { padding-block: 30px 50px; } .rmc-information .rmc-information-lead { font-size: 1.125rem; } }

@@ -10,11 +10,11 @@ export default async function TeacherLayout({ children }: { children: React.Reac
   const user = await requireGoogleUser('/teacher');
   if (!isTeacherEmail(user.email)) {
     return (
-      <main className="teacher-access-denied">
+      <div className="identity-learning"><LearningHeader signedIn /><main className="teacher-access-denied">
         <h1>Teacher access only</h1>
         <p>Please sign in using the teacher email address.</p>
         <a href="/api/auth/signout?return_to=%2Fteacher">Use a different Google account</a>
-      </main>
+      </main><SiteFooter /></div>
     );
   }
   return <div className="identity-learning"><LearningHeader signedIn />{children}<SiteFooter /></div>;

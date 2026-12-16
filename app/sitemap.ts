@@ -4,7 +4,7 @@ import { natureStories } from '@/lib/nature-stories';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    '/', '/sample-learning', '/maths-around-us', '/careers', '/terms', '/privacy-policy',
+    '/', '/about', '/contact', '/sample-learning', '/maths-around-us', '/careers', '/terms', '/privacy-policy',
     ...sampleLessons.map(lesson => `/sample-learning/${lesson.slug}`),
     ...natureStories.map(story => story.href),
   ];

@@ -10,13 +10,14 @@ import Brand, { SiteFooter } from './brand';
 import './maths-around-us/nature.css';
 import './sample-learning/sample-learning.css';
 import { natureStories } from '@/lib/nature-stories';
+import { siteContact } from '@/lib/site-contact';
 
 const latestNatureStory = natureStories[natureStories.length - 1];
 
 // Paste the public Telegram channel link here (for example 'https://t.me/ramavanamath'). The button stays hidden while this is empty.
 const telegramChannelUrl = '';
 // Public WhatsApp group for updates. It shows at the top of the home page and in the contact section.
-const whatsAppGroupUrl = 'https://chat.whatsapp.com/IMcqW8TeBDSEOlLlEwYmhU';
+const whatsAppGroupUrl = siteContact.group;
 const whatsAppUrl = 'https://wa.me/919353928169?text=' + encodeURIComponent('Hello Ramavana Mathematical Center, I would like to know more about maths practice for my child.');
 
 export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
@@ -32,7 +33,7 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
         <Brand />
         <button className="rmc-menu-toggle" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="homepage-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav id="homepage-nav" className={`rmc-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation" onClick={() => setMenuOpen(false)}>
-          <a href="/sample-learning">Sample lessons</a><a href="#packages">Packages</a><a href="#syllabus">Syllabus</a><a href="/maths-basics">Maths Basics</a><a href="/previous-papers">Past papers</a><a href="/careers">Careers</a><a href="#contact">Contact</a>
+          <a href="/sample-learning">Sample lessons</a><a href="#packages">Packages</a><a href="#syllabus">Syllabus</a><a href="/maths-basics">Maths Basics</a><a href="/previous-papers">Past papers</a><a href="/careers">Careers</a><a href="/about">About</a><a href="/contact">Contact</a>
           <a className="rmc-button rmc-button-outline rmc-login" href="/student">{signedIn ? 'My learning' : 'Log in'}<ArrowUpRight aria-hidden="true" /></a>
         </nav>
       </header>

@@ -32,6 +32,8 @@ export function SiteFooter() {
       <div className="rmc-footer-top">
         <p>Run by professional mathematicians · Bengaluru</p>
         <nav aria-label="Footer navigation">
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
           <a href="/sample-learning">Sample lessons</a>
           <a href="/careers">Careers</a>
           <a href="/teacher">Teacher log in</a>

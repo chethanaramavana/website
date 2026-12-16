@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import LearningHeader from '../learning-header';
+import { SiteFooter } from '../brand';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Ramavana Mathematical Center',
@@ -7,14 +9,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="legal-page-shell">
-      <header className="legal-page-header">
-        <a className="legal-page-brand" href="/" aria-label="Ramavana home">
-          <img src="/ramavana-mark.png" alt="" />
-          <span><strong>Ramavana</strong><small>Mathematical Center</small></span>
-        </a>
-        <a className="legal-page-home" href="/">Return to website</a>
-      </header>
+    <div className="identity-learning"><LearningHeader /><main className="legal-page-shell">
       <article className="legal-page-card">
         <p className="legal-page-kicker">Privacy and data protection</p>
         <h1>Privacy Policy</h1>
@@ -89,6 +84,6 @@ export default function PrivacyPolicyPage() {
           <a href="mailto:chethanamanasa21@gmail.com">Contact Ramavana</a>
         </footer>
       </article>
-    </main>
+    </main><SiteFooter /></div>
   );
 }
