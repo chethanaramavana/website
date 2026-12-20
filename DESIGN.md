@@ -18,6 +18,8 @@ Draw the identity from mathematics and everyday Indian school and craft traditio
 
 ## Homepage structure
 
+Latest owner direction: give the front page a more orderly, standard layout, bring Maths Basics up from the bottom, and highlight new resources. Place Maths Basics and School maths directly after the introduction. Keep the main navigation short, with secondary destinations under More. Use a compact package list and a small New badge for the existing sample lessons and two approved sample MCQ tests. Put the detailed explanation of teacher marking in an expandable section. Retain the weekly problem, Maths Around Us, contact details and full brand footer. On phones, prioritise the introduction and course choices over the large concept artwork.
+
 Use a compact header with Syllabus, Maths Basics, Past papers, Contact and Log in as the reference navigation, preserving practical access to the existing student and teacher areas.
 
 Keep the hero clear and spacious, with the parent-facing headline “Understand the maths. Prepare for the exam.” Explain the offering concretely: chapter notes explain concepts, worked examples show steps, and exam-style papers provide practice before the real test. Retain “Choose your syllabus” and “Try a free lesson” as the actions. Place “Run by professional mathematicians” prominently above the headline, replacing the previous vague eyebrow and small byline. Use organisation-level attribution throughout; do not name an individual teacher, use “[Name], PhD”, or add teacher biographies. Biodata may be added much later if the owner requests it.

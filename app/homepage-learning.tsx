@@ -3,14 +3,14 @@ import Tex from './notes/tex';
 
 export function MathsBasicsFeature() {
   return (
-    <section className="rmc-basics-feature" aria-labelledby="basics-title">
+    <section id="basics" className="rmc-basics-feature" aria-labelledby="basics-title">
       <div className="rmc-basics-feature-copy">
         <p className="rmc-eyebrow">Grades 5–10 · First lesson free</p>
         <h2 id="basics-title">Maths Basics</h2>
         <h3>Strengthen the skills your child needs.</h3>
         <p>Revisit numbers, fractions, calculation and algebra before moving on to harder chapters.</p>
-        <a className="rmc-button" href="/maths-basics">Explore Maths Basics<ArrowRight aria-hidden="true" /></a>
-        <a className="rmc-text-link" href="/maths-basics/numbers">Try the free number lesson<ArrowUpRight aria-hidden="true" /></a>
+        <a className="rmc-button" href="/maths-basics">Choose a Maths Basics course</a>
+        <a className="rmc-text-link" href="/maths-basics/numbers">Try the free number lesson</a>
       </div>
       <figure className="rmc-basics-visual">
         <div className="rmc-fraction-caption"><Tex>{'$\\frac{3}{4}$'}</Tex><span>Three of four equal parts.</span></div>
