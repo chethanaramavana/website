@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import LearningHeader from '../learning-header';
 import { SiteFooter } from '../brand';
 
@@ -13,7 +14,7 @@ export default function PrivacyPolicyPage() {
       <article className="legal-page-card">
         <p className="legal-page-kicker">Privacy and data protection</p>
         <h1>Privacy Policy</h1>
-        <p className="legal-page-updated">Last updated: 15 December 2026</p>
+        <p className="legal-page-updated">Last updated: 20 December 2026</p>
         <p className="legal-page-intro">This policy explains what information Ramavana Mathematical Center collects through ramavanamath.com, why we use it, which service providers help us operate the website, and the choices available to students and parents.</p>
 
         <section>
@@ -50,37 +51,45 @@ export default function PrivacyPolicyPage() {
         </section>
 
         <section>
-          <h2>5. Cookies, website analytics and advertising</h2>
+          <h2>5. Cookies and website analytics</h2>
           <p>We also collect first-party website statistics: page paths, visit times, referring website hostnames or simple campaign source labels, and broad device categories. Analytics do not store names, email addresses, IP addresses, test answers, URL parameters, fragments or full referring URLs. A random identifier in browser session storage is renewed daily and is separate from login and student records. It estimates browser-tab visitors, not identifiable people. No analytics cookies are used. We honour browser Do Not Track and Global Privacy Control signals. Analytics reports are restricted to authorised teachers. Events are kept for up to 90 days and older events are removed when new traffic is recorded.</p>
           <p>The website uses essential first-party cookies to complete Google Login, keep the account signed in and protect requests against forgery. These cookies are required for account, payment and test features.</p>
-          <p><strong>Current advertising status:</strong> Google AdSense ads are not enabled. The website contains an AdSense ownership-verification tag and an ads.txt publisher record; these do not themselves load advertisements. We do not currently load Google advertising scripts or use advertising cookies.</p>
-          <p><strong>If advertising is enabled:</strong> Google and its advertising partners may collect and use information to deliver ads, measure their performance and prevent fraud. Depending on the selected ad settings and your consent, this may involve cookies, web beacons, IP addresses, device information and other identifiers. Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a> and <a href="https://policies.google.com/technologies/ads">Google’s advertising privacy information</a>. Personalised-ad preferences can be managed in <a href="https://myadcenter.google.com/">Google My Ad Center</a>.</p>
-          <p>Before introducing ads, we will configure any required consent notices and choices and update this policy to describe the settings actually in use. Where consent is required, advertising technologies requiring it will remain off until consent is given. Planned advertising is limited to public teaching articles; sign-in pages, payment screens, student results, teacher areas and test-answer screens will remain free of third-party ads. We will not pass student names, email addresses, answers or marks to advertising services.</p>
         </section>
 
         <section>
-          <h2>6. Storage, security and retention</h2>
+          <h2>6. Advertising</h2>
+          <p>We use Google AdSense to show advertisements on some pages of this website. Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s earlier visits to this website or other websites.</p>
+          <p>Google&apos;s use of advertising cookies, including the DoubleClick cookie, lets Google and its partners serve ads to you based on your visits to this site and other sites on the internet.</p>
+          <p>You can turn off personalized advertising in Google Ads Settings: <a href="https://adssettings.google.com">https://adssettings.google.com</a></p>
+          <p>You can also turn off some third-party vendors&apos; cookies for personalized advertising at <a href="https://www.aboutads.info">https://www.aboutads.info</a></p>
+          <p>Many of our users are students. On pages for children, we ask Google to show only non-personalized ads.</p>
+          <p>For more information, read how Google uses data from sites that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+          <p>Where consent is required, advertising technologies requiring it will remain off until consent is given. Advertising is limited to public teaching articles; sign-in pages, payment screens, student results, teacher areas and test-answer screens will remain free of third-party ads. We will not pass student names, email addresses, answers or marks to advertising services.</p>
+        </section>
+
+        <section>
+          <h2>7. Storage, security and retention</h2>
           <p>We use access controls, HTTPS, signed login sessions and restricted storage to protect information. No internet service can guarantee absolute security. Account, payment and learning records are retained for as long as they are needed to provide continuing chapter access, results and support, and for legitimate accounting, dispute-resolution, security or legal requirements. Information that is no longer required may be deleted or anonymised.</p>
         </section>
 
         <section>
-          <h2>7. Students and parents</h2>
+          <h2>8. Students and parents</h2>
           <p>Students under 18 should use the service with the knowledge and supervision of a parent, guardian or school. A parent or guardian may contact us to review, correct or request deletion of a child’s information. Students below the applicable age of digital consent should not create an account or upload work without parent or guardian involvement.</p>
-          <p>Before showing ads on content directed to children, we will apply the relevant Google child-directed or age-restricted ad settings and disable personalised advertising for those requests. Student learning activity and educational records will not be used to build advertising profiles. Advertising remains off while this configuration and account approval are incomplete.</p>
+          <p>Student learning activity and educational records will not be used to build advertising profiles.</p>
         </section>
 
         <section>
-          <h2>8. Your choices and rights</h2>
+          <h2>9. Your choices and rights</h2>
           <p>You may sign out at any time and may ask us to provide, correct or delete personal information associated with your account. You may also withdraw consent where consent is the basis for processing. Some purchase or transaction records may need to be retained where law requires it. To make a request, email us from the Google address connected to the account so that we can verify ownership.</p>
         </section>
 
         <section>
-          <h2>9. Changes to this policy</h2>
+          <h2>10. Changes to this policy</h2>
           <p>We may update this policy when the website or legal requirements change. The revised date will be displayed at the top of this page. Material changes will be communicated through the website where appropriate.</p>
         </section>
 
         <footer className="legal-page-footer">
-          <a href="/terms">Read the Terms &amp; Conditions</a>
+          <Link href="/terms">Read the Terms &amp; Conditions</Link>
           <a href="mailto:chethanamanasa21@gmail.com">Contact Ramavana</a>
         </footer>
       </article>
