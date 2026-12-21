@@ -20,7 +20,7 @@ function Example({e, label}: {e: Worked; label: string}) {
   </article>;
 }
 
-export default function IntegralsOnline() {
+export default function IntegralsOnline({practiceHref}: {practiceHref?: string} = {}) {
   const board = lessons.filter((l) => l.level === 'board').length;
   return <main className="integrals-reader">
     <a className="ir-brand" href="/"><img src="/ramavana-mark.png" alt="Ramavana mathematical logo" /><span>Ramavana<br /><small>Mathematical Center</small></span></a>
@@ -45,6 +45,6 @@ export default function IntegralsOnline() {
 </div>
       <SessionTick index={i} total={lessons.length} />
     </section>)}
-    <footer><h2>Put the ideas to work</h2><p><a href="/cbse/grade-12/ch-7/mcq">Take the 30-question MCQ practice (₹30) →</a></p><p><a href="/cbse/grade-12/integrals">Choose a CBSE or JEE practice paper →</a></p><small>Original explanations and examples · Ramavana Mathematical Center</small></footer>
+    <footer><h2>Put the ideas to work</h2>{!practiceHref && <p><a href="/cbse/grade-12/ch-7/mcq">Take the 30-question MCQ practice (₹30) →</a></p>}<p><a href="/cbse/grade-12/integrals">Choose a CBSE or JEE practice paper →</a></p>{practiceHref && <p className="free-notes-practice"><a href={practiceHref}>Practise this chapter with our 30-question MCQ test</a></p>}<small>Original explanations and examples · Ramavana Mathematical Center</small></footer>
   </main>;
 }

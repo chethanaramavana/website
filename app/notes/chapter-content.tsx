@@ -28,11 +28,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-export default async function ChapterNotesPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ChapterNotesPage({ params, practiceHref }: { params: Promise<{ slug: string }>; practiceHref?: string }) {
   const { slug } = await params;
   const newNotes = (cbse89Notes as unknown as Record<string, FormulaNotesData>)[slug];
   if (newNotes) return <FormulaNotes data={newNotes} />;
-  if(slug === 'g12-integrals') return <IntegralsOnline/>;
+  if(slug === 'g12-integrals') return <IntegralsOnline practiceHref={practiceHref} />;
   const g6Reader = (g6ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g6Reader) return <><ChapterReader data={g6Reader} /><ExploreSims slug={slug} /></>;
   const icse6Reader = (icse6ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
@@ -42,7 +42,7 @@ export default async function ChapterNotesPage({ params }: { params: Promise<{ s
   const g12Reader = (g12ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g12Reader) return <ChapterReader data={g12Reader} />;
   const g11Reader = (g11ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
-  if (g11Reader) return <><ChapterReader data={g11Reader} /><ExploreSims slug={slug} /></>;
+  if (g11Reader) return <><ChapterReader data={g11Reader} practiceHref={practiceHref} /><ExploreSims slug={slug} /></>;
   const icse10Reader = (icse10ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (icse10Reader) return <ChapterReader data={icse10Reader} />;
   const g10Reader = (g10ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];

@@ -26,9 +26,10 @@ export default async function PublicNotesPage({ params }: Props) {
   const { board, grade, slug } = await params;
   const note = findPublicNote(board, grade, slug);
   if (!note) notFound();
+  const embeddedPractice = note.notesSlug === 'g11-relations-functions' || note.notesSlug === 'g12-integrals';
   return <>
     <nav className="rmc-container free-notes-breadcrumb" aria-label="Free notes navigation"><a href="/free-notes">Free Notes</a><span>CBSE Grade {note.grade} · No sign-in needed</span></nav>
-    <ChapterNotesContent params={Promise.resolve({ slug: note.notesSlug })} />
-    <aside className="rmc-container free-notes-practice"><a href={quizPath(note.chapter, note.grade)}>Practise this chapter with our 30-question MCQ test</a></aside>
+    <ChapterNotesContent params={Promise.resolve({ slug: note.notesSlug })} practiceHref={embeddedPractice ? quizPath(note.chapter, note.grade) : undefined} />
+    {!embeddedPractice && <aside className="rmc-container free-notes-practice"><a href={quizPath(note.chapter, note.grade)}>Practise this chapter with our 30-question MCQ test</a></aside>}
   </>;
 }
