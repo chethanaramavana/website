@@ -14,6 +14,7 @@ import { getGoogleUser, googleSignInPath } from '@/app/google-auth';
 import { freeQuizzes } from '@/lib/free-quizzes';
 import { hasMcqAccess } from '@/lib/mcq-access';
 import McqCheckout from '@/app/mcq-checkout';
+import { publicNotes, publicNotePath } from '@/lib/public-notes';
 export default async function FreeQuizPage({chapter,grade=10,board='CBSE'}:{chapter:number;grade?:number;board?:QuizBoard}) {
   const quiz = freeQuizzes.find(q=>q.chapter===chapter && q.grade===grade && q.board===board);
   const price = quizPrice(chapter,grade,board);
@@ -24,7 +25,8 @@ export default async function FreeQuizPage({chapter,grade=10,board='CBSE'}:{chap
   const g7Slug = board === 'CBSE' && grade === 7 ? icseUpperNotes.find((n) => n.board === 'CBSE' && n.grade === 7 && n.number === chapter)?.slug : undefined;
   const g8Slug = board === 'CBSE' && grade === 8 ? Object.keys(cbse89Notes).find((k) => (cbse89Notes as Record<string, {back: {href: string}}>)[k].back.href === `/cbse/grade-8/ch-${chapter}`) : undefined;
   const icse10Slug = board === 'ICSE' && grade === 10 ? icseUpperNotes.find((n) => n.board === 'ICSE' && n.grade === 10 && n.number === chapter)?.slug : undefined;
-  const notesHref = icse10Slug ? `/notes/${icse10Slug}` : g8Slug ? `/notes/${g8Slug}` : notesSlug ? `/notes/${notesSlug}` : g6Slug ? `/notes/${g6Slug}` : icse6Slug ? `/notes/${icse6Slug}` : g7Slug ? `/notes/${g7Slug}` : undefined;
+  const publicNote = board === 'CBSE' ? publicNotes.find(note => note.grade === grade && note.chapter === chapter) : undefined;
+  const notesHref = publicNote ? publicNotePath(publicNote) : icse10Slug ? `/notes/${icse10Slug}` : g8Slug ? `/notes/${g8Slug}` : notesSlug ? `/notes/${notesSlug}` : g6Slug ? `/notes/${g6Slug}` : icse6Slug ? `/notes/${icse6Slug}` : g7Slug ? `/notes/${g7Slug}` : undefined;
   const user = await getGoogleUser();
   let allowed=false,failed=false;
   if(user) {try {allowed=await hasMcqAccess(user,chapter,grade,board);}catch {failed=true;}}

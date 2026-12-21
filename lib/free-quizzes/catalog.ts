@@ -1,5 +1,12 @@
 import { g12PracticeChapter, g12PracticeChapters, g12PracticeReady } from '../g12-practice-catalog';
 export type QuizBoard = 'CBSE' | 'ICSE';
+/** Paid tests added with the public notes; existing sample-test exceptions are unchanged. */
+export const publicNotesQuizChapters = [
+  { grade: 8, chapter: 4, title: 'Quadrilaterals' },
+  { grade: 9, chapter: 2, title: 'Introduction to Polynomials' },
+  { grade: 9, chapter: 6, title: 'Coordinate Geometry' },
+  { grade: 11, chapter: 3, title: 'Trigonometric Functions' },
+];
 export const freeQuizChapters = ['Real Numbers', 'Polynomials', 'Pair of Linear Equations in Two Variables', 'Quadratic Equations', 'Arithmetic Progressions', 'Triangles', 'Coordinate Geometry', 'Introduction to Trigonometry', 'Some Applications of Trigonometry', 'Circles', 'Areas Related to Circles', 'Surface Areas and Volumes', 'Statistics', 'Probability'];
 /** ICSE Grade 7 (Selina Concise) chapters with 30-question MCQ sets. */
 export const icse7QuizChapters = ['Integers', 'Rational Numbers', 'Fractions', 'Decimals', 'Exponents', 'Set Concepts', 'Ratio and Proportion', 'Unitary Method', 'Percent and Percentage', 'Profit, Loss and Discount', 'Simple Interest', 'Speed, Distance and Time', 'Fundamental Concepts', 'Simple Linear Equations', 'Inequalities', 'Lines and Angles', 'Triangles', 'Pythagoras Theorem', 'Symmetry', 'Recognition of Solids', 'Congruency: Congruent Triangles', 'Constructions', 'Mensuration', 'Data Handling', 'Probability'];
@@ -22,6 +29,8 @@ export const quizCount = (_board: QuizBoard = 'CBSE') => 30;
 
 /** Board, grade and chapter of a quiz id, or null. */
 export function quizInfo(id: string): { board: QuizBoard; grade: number; chapter: number } | null {
+  const added = publicNotesQuizChapters.find(q => quizId(q.chapter, q.grade) === id);
+  if (added) return { board: 'CBSE', grade: added.grade, chapter: added.chapter };
   const icse = /^icse-(6|7|10)-ch-(\d+)-30$/.exec(id);
   if (icse) { const grade = Number(icse[1]), chapter = Number(icse[2]); const count = icseQuizChapters(grade).length; return chapter >= 1 && chapter <= count ? { board: 'ICSE', grade, chapter } : null; }
   const g6 = /^cbse-(6|7)-ch-(\d+)-50$/.exec(id);
@@ -37,6 +46,8 @@ export function quizInfo(id: string): { board: QuizBoard; grade: number; chapter
 }
 
 export function quizTitle(id:string) {
+  const added = publicNotesQuizChapters.find(q => quizId(q.chapter, q.grade) === id);
+  if (added) return `Class ${added.grade} — ${added.title}`;
   if(id===quizId(7,12)) return "Class 12 — Integrals"; const g12 = /^cbse-12-ch-(\d+)-50$/.exec(id); if (g12 && g12PracticeChapter(Number(g12[1]))) return `Class 12 — ${g12PracticeChapter(Number(g12[1]))!.title}`; if (id === quizId(2,11)) return "Class 11 — Relations and Functions";
   const info = quizInfo(id);
   if (info?.board === 'ICSE') return `ICSE Grade ${info.grade} — ${icseQuizChapters(info.grade)[info.chapter-1]}`;
@@ -63,6 +74,7 @@ export function quizPriceById(id: string) { const info = quizInfo(id); return in
 
 /** Navigation metadata without importing the complete question banks. */
 export const quizListings = [
+  ...publicNotesQuizChapters.map(q => ({ ...q, board: 'CBSE' as QuizBoard, id: quizId(q.chapter, q.grade), path: quizPath(q.chapter, q.grade), count: 30 })),
   ...freeQuizChapters.map((title,i) => ({board:'CBSE' as QuizBoard,grade:10,chapter:i+1,title,id:quizId(i+1),path:quizPath(i+1),count:30})),
   {board:'CBSE' as QuizBoard,grade:11,chapter:2,title:'Relations and Functions',id:quizId(2,11),path:quizPath(2,11),count:30},
   {board:'CBSE' as QuizBoard,grade:12,chapter:7,title:'Integrals',id:quizId(7,12),path:quizPath(7,12),count:30},

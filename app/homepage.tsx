@@ -32,7 +32,7 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
         <Brand />
         <button className="rmc-menu-toggle" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="homepage-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
         <nav id="homepage-nav" className={`rmc-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation" onClick={event => { if ((event.target as HTMLElement).closest('a')) setMenuOpen(false); }}>
-          <a href="#basics">Maths Basics</a><a href="#syllabus">School maths</a><a href="#packages">Exam packages</a>
+          <a href="#basics">Maths Basics</a><a href="#syllabus">School maths</a><a href="/free-notes">Free Notes</a><a href="#packages">Exam packages</a>
           <details className="rmc-more-nav" onKeyDown={event => { if (event.key === 'Escape') event.currentTarget.open = false; }}>
             <summary>More<ChevronDown aria-hidden="true" /></summary>
             <div><a href="/sample-learning">Sample lessons</a><a href="/previous-papers">Past papers</a><a href="/maths-around-us">Maths Around Us</a><a href="/about">About us</a><a href="/careers">Careers</a><a href="/contact">Contact</a></div>

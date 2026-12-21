@@ -32,6 +32,8 @@ Verify the push and report its result. If authentication, network access or perm
 
 All chapter notes require visitor sign-in. Preserve this owner requirement when configuring AdSense; do not make notes public as an approval workaround.
 
+Later explicit owner decision: publish the 14 selected existing CBSE chapter notes listed in `lib/public-notes.ts` at `/free-notes/cbse/grade-N/slug`, with a public `/free-notes` index and no sign-in. This exception applies only to these public notes copies. Existing `/notes` routes, other learning materials, MCQs, worksheets, papers and packages keep their existing access checks and prices.
+
 All standalone chapter MCQ quizzes require payment, except the free sample tests below: CBSE Grade 10 costs ₹20 per chapter; other supported grades and boards cost ₹30 per chapter. Exception (owner decision, 7 December 2026): CBSE Class 10 Chapter 1 and CBSE Class 12 Chapter 1 MCQ tests are free sample tests (see `freeSampleQuizzes` in `lib/free-quizzes/catalog.ts`). Do not introduce other free MCQ chapters or promotions. Written papers stay paid, because the teacher marks them. Preserve teacher access, approved purchases and applicable paid-package access. Notes remain free to read after sign-in.
 
 The owner explicitly requested mock Google login for local testing. In development on localhost, normal Google sign-in opens `/dev-login`, offering fixed student and teacher test accounts. `/api/dev/login` seeds clearly labelled local access fixtures for the student; it never contacts Razorpay or Google. The banner identifies mock sessions and allows switching or signing out. Production builds and non-loopback hosts reject the mock route and ignore the mock cookie. Preserve these guards.

@@ -1,0 +1,14 @@
+.free-notes-index { padding-block: 48px 60px; }
+.free-notes-index header { max-width: 760px; margin-bottom: 32px; }
+.free-notes-index h1 { font-size: clamp(34px, 5vw, 48px); font-weight: 800; line-height: 1.2; margin-block: 12px 18px; }
+.free-notes-index header>p { margin-top: 12px; }
+.free-notes-grades { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.free-notes-grades section { padding: 24px; border: 1px solid var(--rmc-rule); border-radius: 10px; }
+.free-notes-grades h2 { font-size: 26px; font-weight: 800; margin-bottom: 14px; }
+.free-notes-grades ul { list-style: none; margin: 0; padding: 0; }
+.free-notes-grades li+li { margin-top: 14px; }
+.free-notes-grades a, .free-notes-breadcrumb a, .free-notes-practice a { text-decoration: underline; text-underline-offset: 4px; }
+.free-notes-breadcrumb { display: flex; flex-wrap: wrap; gap: 12px 24px; padding-block: 24px; }
+.free-notes-breadcrumb span { color: var(--rmc-muted); }
+.free-notes-practice { padding: 24px; border-block: 1px solid var(--rmc-rule); margin-bottom: 36px; }
+@media(max-width:650px) { .free-notes-grades { grid-template-columns: 1fr; } .free-notes-index { padding-top: 32px; } }

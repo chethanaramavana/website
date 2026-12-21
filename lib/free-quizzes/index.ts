@@ -12,6 +12,8 @@ import icse6 from './icse6.json';
 import icse10 from './icse10.json';
 import cbse7 from './cbse7.json';
 import cbse8 from './cbse8.json';
+import { quadrilaterals8, polynomials9, coordinates9, trigonometricFunctions11 } from './public-notes-tests';
+import { publicNotesQuizChapters } from './catalog';
 import { g12FreeBanks } from './g12-free';
 import { g12PracticeChapters } from '../g12-practice-catalog';
 import { freeQuizChapters, quizId, quizPath, type QuizBoard } from './catalog';
@@ -55,4 +57,7 @@ export function trimQuiz(questions: Question[], n = QUIZ_LENGTH, assertions = QU
   list.forEach((g, k) => keep.push(...spread(g, quota[k])));
   return keep.sort((a, b) => a - b).map((i) => questions[i]);
 }
-export const freeQuizzes: FreeQuiz[] = fullQuizzes.map((quiz) => ({ ...quiz, questions: trimQuiz(quiz.questions) }));
+const publicNotesBanks = [quadrilaterals8, polynomials9, coordinates9, trigonometricFunctions11];
+export const freeQuizzes: FreeQuiz[] = [...fullQuizzes, ...publicNotesQuizChapters.map((quiz, i) => ({
+  ...quiz, board: 'CBSE' as QuizBoard, id: quizId(quiz.chapter, quiz.grade), path: quizPath(quiz.chapter, quiz.grade), questions: publicNotesBanks[i],
+}))].map((quiz) => ({ ...quiz, questions: trimQuiz(quiz.questions) }));
