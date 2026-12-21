@@ -6,7 +6,7 @@ const packages = [
 ];
 export default function HomepagePackages() {
   return <section id="packages" className="rmc-packages" aria-labelledby="packages-title">
-    <div className="rmc-section-heading"><h2 id="packages-title">Exam practice packages</h2><p>Choose your class. One payment, no renewal. Individual chapter tests are also available.</p></div>
+    <div className="rmc-section-heading"><h2 id="packages-title">Exam packages</h2></div>
     <ul className="rmc-package-list">{packages.map(p => <li key={p.href}><a href={p.href}>
       <div className="rmc-package-name"><span>{p.board}</span><h3>{p.title}</h3></div>
       <p>{p.description}<small>{p.until}</small></p>

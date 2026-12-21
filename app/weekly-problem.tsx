@@ -5,8 +5,10 @@ import { homepageProblem } from '@/lib/homepage-content';
 type Problem = { number: number; question: string; solution: string | null };
 export default function WeeklyProblemBoard({
   archive = false,
+  compact = false,
 }: {
   archive?: boolean;
+  compact?: boolean;
 }) {
   const [problems, setProblems] = useState<Problem[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -24,10 +26,20 @@ export default function WeeklyProblemBoard({
     solution: `${homepageProblem.solution}\n\n${homepageProblem.working}`,
   };
   const list = archive
-    ? (problems ?? [])
+    ? (problems?.length ? problems : problems || failed ? [sample] : [])
     : problems?.length
       ? problems.slice(0, 1)
       : [sample];
+  if (compact) {
+    const current = list[0];
+    return <section className="rmc-weekly-short" aria-labelledby="weekly-short-title">
+      <h2 id="weekly-short-title">This week’s problem</h2>
+      <div className="rmc-weekly-card">
+        <div>{!problems?.length && <small>{failed ? 'Preview · Published problem unavailable' : 'Preview problem'}</small>}<h3><Tex>{problems?.length ? current.question : 'Square and triangular numbers'}</Tex></h3></div>
+        <a className="rmc-text-link" href={`/problems#weekly-title-${current.number}`}>See the problem</a>
+      </div>
+    </section>;
+  }
   return (
     <>
       {archive && (
@@ -40,7 +52,7 @@ export default function WeeklyProblemBoard({
           ) : problems && !problems.length ? (
             <p>
               The first published problem will appear here. The homepage
-              currently shows a preview problem.
+              preview problem is shown below.
             </p>
           ) : (
             !problems && <p role="status">Loading problems…</p>
@@ -56,7 +68,7 @@ export default function WeeklyProblemBoard({
           <div className="rmc-problem-number">No. {problem.number}</div>
           <div className="rmc-problem-content">
             <h2 id={`weekly-title-${problem.number}`}>
-              {archive ? `Problem ${problem.number}` : 'This week’s problem'}
+              {archive ? problems?.length ? `Problem ${problem.number}` : 'Preview problem' : 'This week’s problem'}
             </h2>
             <p className="rmc-problem-question">
               <Tex>{problem.question}</Tex>

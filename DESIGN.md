@@ -1,5 +1,9 @@
 # Ramavana website design guide
 
+## Latest homepage owner decision — seven sections
+
+Keep the existing header, footer, crest, wordmark and colours. The homepage now contains only: the board-exam headline with one short supporting line and two actions; direct CBSE Classes 6–12 and ICSE Classes 6, 7, 10 choices; three Start free cards (public notes, the existing Class 10/Class 12 sample MCQs, Maths Basics); the four existing exam packages and prices; three brief study/attempt/upload steps; a compact weekly-problem card linking to the full problem; and WhatsApp/Contact help. Retain Free Notes navigation. Stack cards and steps on small screens, with large class buttons. Remove the concept carousel, sample paper extract, sample remark and nature-story card from the homepage composition only; their source components and routes remain available. This explicit decision supersedes earlier homepage composition guidance below.
+
 ## Maths Around Us — 10 November 2026
 
 The owner started a numbered picture-story series for WhatsApp and the public website. No. 1 is the honeycomb story, dated 10 November 2026; future stories are appended as No. 2, No. 3, and so on, with permanent links and no renumbering. Keep the original crest and wordmark intact on posters. Use generated artwork for nature scenes and exact code-authored diagrams for the mathematics. The public `/maths-around-us` archive and `/maths-around-us/1` story are available without sign-in and linked from the homepage. Do not imply that tomorrow's story has already been created or scheduled.
