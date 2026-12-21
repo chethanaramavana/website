@@ -2635,7 +2635,9 @@
        "$\\tan30^\\circ=\\frac1{\\sqrt3},\\quad \\tan45^\\circ=1,\\quad \\tan60^\\circ=\\sqrt3$"
       ],
       "steps": [
-       "$\\tan60^\\circ=\\frac h{15}$"
+       "The height is opposite the $60^\\circ$ angle; the horizontal distance, 15 m, is adjacent.",
+       "$\\tan60^\\circ=\\frac h{15}$, and $\\tan60^\\circ=\\sqrt3$.",
+       "Multiply both sides by 15: $h=15\\sqrt3$ m."
       ],
       "result": "$15\\sqrt3$ m",
       "figure": {
@@ -2824,6 +2826,9 @@
        "caption": "Measure the angle from the horizontal line EF at the boy’s eye."
       }
      }
+    ],
+    "explain": [
+     "For these models, the ground is level and towers and poles are vertical. Measure the height above the observer’s eye, not automatically from the ground. Assume ropes and strings are taut. Label the right triangle before choosing sine, cosine or tangent."
     ]
    },
    {
@@ -2890,7 +2895,7 @@
       }
      },
      {
-      "question": "From a $100$ m high point, the angles of depression of two cars on the same side are $30^\\circ$ and $45^\\circ$. Find the distance between the cars.",
+      "question": "From a $100$ m high point directly above a straight level road, the angles of depression of two cars on the same side of the foot are $30^\\circ$ and $45^\\circ$. Find the distance between them.",
       "use": [
        "Angle of depression: measured down from the horizontal; it equals the angle of elevation from the other point",
        "$\\tan\\theta=\\frac{\\text{height}}{\\text{horizontal distance}}$",
@@ -2946,6 +2951,9 @@
        "caption": "AB is the cliff and C is the boat."
       }
      }
+    ],
+    "explain": [
+     "Draw a horizontal line through the observer. It is parallel to the horizontal ground, so the angle of depression equals the corresponding angle of elevation by alternate interior angles. The equality comes from these parallel lines."
     ]
    },
    {
@@ -2965,6 +2973,7 @@
        "$\\tan30^\\circ=\\frac1{\\sqrt3},\\quad \\tan45^\\circ=1,\\quad \\tan60^\\circ=\\sqrt3$"
       ],
       "steps": [
+       "Let $x$ metres be the nearer distance. The farther distance is $x+20$ metres.",
        "$h=x\\sqrt3,\\quad h=\\frac{x+20}{\\sqrt3}$",
        "$3x=x+20\\Rightarrow x=10$"
       ],
@@ -3035,7 +3044,7 @@
       }
      },
      {
-      "question": "A $1.2$ m girl sees a balloon moving horizontally at $88.2$ m height. The angle of elevation changes from $60^\\circ$ to $30^\\circ$. Find the distance the balloon moved.",
+      "question": "A $1.2$ m tall girl watches a balloon at a constant height of $88.2$ m above level ground. It moves horizontally directly away from her on the same side. The angle of elevation falls from $60^\\circ$ to $30^\\circ$. Find the distance moved.",
       "use": [
        "$\\tan\\theta=\\frac{\\text{height}}{\\text{horizontal distance}}$",
        "$\\tan30^\\circ=\\frac1{\\sqrt3},\\quad \\tan45^\\circ=1,\\quad \\tan60^\\circ=\\sqrt3$"
@@ -3151,7 +3160,7 @@
       }
      },
      {
-      "question": "A car moves towards a tower. The angle of depression from the top changes from $30^\\circ$ to $60^\\circ$ in $6$ seconds. How much longer will it take to reach the tower?",
+      "question": "A car moves at constant speed along a straight level road towards a tower. The angle of depression from the top changes from $30^\\circ$ to $60^\\circ$ in $6$ seconds. How much longer will it take to reach the foot?",
       "use": [
        "$\\tan\\theta=\\frac{\\text{height}}{\\text{horizontal distance}}$",
        "$\\tan30^\\circ=\\frac1{\\sqrt3},\\quad \\tan45^\\circ=1,\\quad \\tan60^\\circ=\\sqrt3$"

@@ -26,15 +26,16 @@
    {
     "title": "Size of a product",
     "items": [
-     "$\\times$ a fraction $< 1$: the answer gets smaller",
-     "$\\times 1$: the answer stays the same",
-     "$\\times$ a fraction $> 1$: the answer gets bigger"
+     "For a positive starting quantity and a positive multiplier:",
+     "$0<f<1$: multiplying by $f$ makes the result smaller",
+     "$f=1$: the result stays the same",
+     "$f>1$: multiplying by $f$ makes the result bigger"
     ]
    },
    {
     "title": "Divide",
     "items": [
-     "Reciprocal of $\\frac{c}{d}$ is $\\frac{d}{c}$",
+     "The reciprocal of a non-zero fraction $\\frac cd$ is $\\frac dc$; zero has no reciprocal.",
      "$\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$",
      "$12 \\div \\frac{3}{4} = 12 \\times \\frac{4}{3} = 16$"
     ]
@@ -114,7 +115,7 @@
      "shadeRows": 2,
      "shadeCols": 3,
      "label": "2/3 × 3/5 = 6/15",
-     "caption": "The gold boxes show 2/3 of 3/5: 6 out of 15."
+     "caption": "The overlap is 3/5 of the 2/3 piece: 6 of the 15 equal boxes, or 2/5 of the whole bar."
     },
     "examples": [
      {
@@ -158,14 +159,22 @@
      "$14\\frac{1}{2} \\times 6\\frac{3}{4} = \\frac{29}{2} \\times \\frac{27}{4} = \\frac{783}{8}$"
     ],
     "picture": {
-     "kind": "flow",
-     "steps": [
-      "14 1/2 → 29/2",
-      "6 3/4 → 27/4",
-      "29 × 27 = 783; 2 × 4 = 8",
-      "783/8 = 97 7/8"
+     "kind": "table",
+     "rows": [
+      [
+       "14 1/2 = 29/2"
+      ],
+      [
+       "6 3/4 = 27/4"
+      ],
+      [
+       "29 × 27 = 783; 2 × 4 = 8"
+      ],
+      [
+       "783/8 = 97 7/8"
+      ]
      ],
-     "caption": "Mixed → improper → multiply → back to mixed."
+     "caption": "Convert both mixed numbers, multiply, then convert the result back."
     },
     "examples": [
      {
@@ -201,11 +210,11 @@
    {
     "title": "Does multiplying always make bigger?",
     "level": "board",
-    "introduction": "Ravi says, \"Multiplying always makes a number bigger.\" Anu works out $10 \\times \\frac{1}{2} = 5$ and says, \"It got smaller!\" Both children are partly right. When we multiply by a fraction less than $1$, we take only a part, so the answer is smaller. When we multiply by a fraction more than $1$, the answer is bigger.",
+    "introduction": "Ravi says, \"Multiplying always makes a number bigger.\" Anu tries $10\\times\\frac12=5$: she has taken only half of 10. For a positive starting quantity, a positive multiplier below 1 makes the result smaller, 1 leaves it unchanged, and a multiplier above 1 makes it bigger. Zero stays zero when multiplied.",
     "formulas": [
-     "$N \\times f < N$ when $f < 1$",
+     "$N\\times f<N$ when $N>0$ and $0<f<1$",
      "$N \\times 1 = N$",
-     "$N \\times f > N$ when $f > 1$",
+     "$N\\times f>N$ when $N>0$ and $f>1$",
      "$a \\times b = b \\times a$ and $(a \\times b) \\times c = a \\times (b \\times c)$ for fractions too"
     ],
     "picture": {
@@ -265,9 +274,10 @@
     "level": "board",
     "introduction": "Thatha has a rope of $12$ m. He cuts it into pieces of $\\frac{3}{4}$ m and asks, \"How many pieces will I get?\" Each metre has $4$ quarters, so $12$ m has $48$ quarters. Each piece uses $3$ quarters. So there are $48 \\div 3 = 16$ pieces. Division asks how many times one amount fits into another.",
     "formulas": [
-     "The reciprocal of $\\frac{c}{d}$ is $\\frac{d}{c}$, and $\\frac{c}{d} \\times \\frac{d}{c} = 1$",
+     "The reciprocal of a non-zero fraction $\\frac cd$ is $\\frac dc$: their product is $1$. Zero has no reciprocal.",
      "$\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$",
-     "Dividing by a fraction less than $1$ gives a bigger answer"
+     "For a positive starting quantity, dividing by $f$ with $0<f<1$ gives a larger result. Division by zero is undefined.",
+     "In $\\frac ab\\div\\frac cd$, the denominators $b,d$ and the divisor numerator $c$ must be non-zero."
     ],
     "picture": {
      "kind": "fraction",
@@ -326,21 +336,188 @@
      "Check the answer with the story"
     ],
     "picture": {
-     "kind": "fraction",
-     "rows": [
+     "kind": "draw",
+     "h": 250,
+     "items": [
       {
-       "parts": 3,
-       "shaded": 1,
-       "label": "books"
+       "t": "text",
+       "p": [
+        320,
+        25
+       ],
+       "v": "₹600: six equal parts of ₹100",
+       "size": "s"
       },
       {
-       "parts": 4,
-       "shaded": 1,
-       "label": "food (of rest)",
-       "gold": true
+       "t": "poly",
+       "pts": [
+        [
+         50,
+         60
+        ],
+        [
+         140,
+         60
+        ],
+        [
+         140,
+         130
+        ],
+        [
+         50,
+         130
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         140,
+         60
+        ],
+        [
+         230,
+         60
+        ],
+        [
+         230,
+         130
+        ],
+        [
+         140,
+         130
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         60
+        ],
+        [
+         320,
+         60
+        ],
+        [
+         320,
+         130
+        ],
+        [
+         230,
+         130
+        ]
+       ],
+       "fill": "gold"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         320,
+         60
+        ],
+        [
+         410,
+         60
+        ],
+        [
+         410,
+         130
+        ],
+        [
+         320,
+         130
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         410,
+         60
+        ],
+        [
+         500,
+         60
+        ],
+        [
+         500,
+         130
+        ],
+        [
+         410,
+         130
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         500,
+         60
+        ],
+        [
+         590,
+         60
+        ],
+        [
+         590,
+         130
+        ],
+        [
+         500,
+         130
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        140,
+        100
+       ],
+       "v": "books ₹200",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        275,
+        160
+       ],
+       "v": "food ₹100",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        455,
+        100
+       ],
+       "v": "left ₹300",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        410,
+        205
+       ],
+       "v": "₹400 after books; 1/4 of ₹400 = ₹100",
+       "size": "s"
       }
      ],
-     "caption": "Take 1/3 of the whole, then 1/4 of what remains."
+     "caption": "Books use 2 of 6 equal parts. Food uses 1 of the 4 remaining parts. Three parts, ₹300, are left."
     },
     "examples": [
      {
@@ -380,7 +557,8 @@
     "introduction": "Ravi’s height is $\\frac{4}{5}$ of Anu’s height, and Anu is $150$ cm tall. So Ravi is $\\frac{4}{5} \\times 150 = 120$ cm tall. Now turn the question around. Anu’s height is what fraction of Ravi’s? Anu is $5$ parts when Ravi is $4$ parts, so Anu is $\\frac{5}{4}$ of Ravi.",
     "formulas": [
      "If $A = \\frac{p}{q}$ of $B$, then $B = \\frac{q}{p}$ of $A$",
-     "If $\\frac{p}{q}$ of a number is $N$, the number is $N \\div \\frac{p}{q} = N \\times \\frac{q}{p}$"
+     "If $\\frac{p}{q}$ of a number is $N$, the number is $N \\div \\frac{p}{q} = N \\times \\frac{q}{p}$",
+     "To reverse $A=\\frac pq B$, the fraction $\\frac pq$ must be non-zero."
     ],
     "picture": {
      "kind": "fraction",

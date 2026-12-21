@@ -1363,8 +1363,8 @@
     "items": [
      "(10a+b)+(10b+a)=11(a+b)",
      "(10a+b)-(10b+a)=9(a-b)",
-     "abc-cba=99(a-c)",
-     "\\text{digital root}=\\text{remainder on } \\div9\\ (\\text{or } 9)"
+     "\\overline{abc}-\\overline{cba}=99(a-c)",
+     "\\operatorname{dr}(0)=0;\\quad\\operatorname{dr}(N)=1+((N-1)\\bmod9)\\quad(N>0)"
     ]
    }
   ],
@@ -1396,7 +1396,7 @@
       ],
       "result": "Always even",
       "type": "Solved example",
-      "think": "We cannot try all $8$ ways one by one and call it a proof. Look at what happens when one sign changes.",
+      "think": "Checking all eight cases would prove this finite claim. The sign-change argument also explains why every choice stays even.",
       "check": "Try $5-6-7+8=0$ and $5-6+7-8=-2$. Both are even.",
       "picture": {
        "kind": "draw",
@@ -2776,7 +2776,8 @@
     "ideas": [
      "A number that leaves remainder $r$ on division by $m$ has the form $mk+r$, with $0\\le r<m$.",
      "To find the remainder of a sum or a product, you can use the remainders of the parts.",
-     "Days of the week repeat every $7$ days, so they follow remainders on division by $7$."
+     "Days of the week repeat every $7$ days, so they follow remainders on division by $7$.",
+     "Here the divisor $m$ is a positive whole number, the quotient $k$ is a whole number, and $r$ is one of $0,1,\\ldots,m-1$."
     ],
     "formulas": [
      "N=mk+r,\\quad 0\\le r<m",
@@ -3324,9 +3325,9 @@
       "check": "$702, 732, 762, 792$ are all divisible by $3$."
      },
      {
-      "question": "Find the smallest multiple of $9$ that has no odd digit.",
+      "question": "Find the smallest positive multiple of $9$ that has no odd digit.",
       "steps": [
-       "An even multiple of $9$: the smallest is $18$ (because $9$ is odd).",
+       "All its digits are even, so their sum is even. A positive number cannot have digit sum 0. The smallest positive even multiple of 9 is 18, so the digit sum must be at least 18.",
        "With two digits, the biggest even digit sum is $8+8=16$. That is less than $18$, so we need three digits.",
        "To make the number small, make the first digit as small as possible. The first digit cannot be $0$.",
        "First digit $2$: the other two digits must add to $16$, so both are $8$. The number is $288$."
@@ -3360,7 +3361,7 @@
     "ideas": [
      "$10=11-1$, $100=99+1$, $1000=1001-1$: the place values are alternately $1$ less and $1$ more than multiples of $11$.",
      "Add the digits in the odd places from the right (units, hundreds, …) and subtract the sum of the digits in the even places.",
-     "The number is divisible by $11$ when this difference is $0$ or a multiple of $11$. The difference also gives the remainder."
+     "The number is divisible by $11$ when this difference is $0$ or a multiple of $11$. To find the remainder, reduce the difference to a number from $0$ to $10$: for example, a difference of $-1$ gives remainder $10$."
     ],
     "formulas": [
      "10=11-1,\\quad100=99+1,\\quad1000=1001-1",
@@ -3418,6 +3419,15 @@
       "type": "Higher-order",
       "think": "Write $abba$ in general form and look for the factor $11$.",
       "check": "$2552=11\\times232$ and $7337=11\\times667$."
+     },
+     {
+      "question": "Compare the remainders when $12$ and $21$ are divided by $11$.",
+      "steps": [
+       "For $12$, the alternating sum from the right is $2-1=1$. The remainder is $1$: $12=11\\times1+1$.",
+       "For $21$, the sum is $1-2=-1$. Add $11$ to get the standard remainder $10$: $21=11\\times1+10$."
+      ],
+      "result": "$12$ leaves $1$; $21$ leaves $10$",
+      "type": "Check the sign"
      }
     ]
    },
@@ -3425,9 +3435,9 @@
     "title": "Combining tests: 6, 12, 18, 24, 36 and 44",
     "level": "school",
     "ideas": [
-     "To test for $24$, use two factors with no common factor: $24=3\\times8$.",
+     "To test for $24$, use two factors with no common factor greater than 1: $24=3\\times8$.",
      "\"Divisible by $4$ and by $6$\" is not a test for $24$: $12$ passes both, but $12$ is not divisible by $24$.",
-     "Factors with no common factor are called co-prime."
+     "Factors with no common factor greater than 1 are called co-prime."
     ],
     "formulas": [
      "6=2\\times3,\\ 12=3\\times4,\\ 18=2\\times9,\\ 24=3\\times8,\\ 36=4\\times9,\\ 44=4\\times11"
@@ -3438,11 +3448,11 @@
       "steps": [
        "Test for $8$: last three digits $344=8\\times43$. Yes.",
        "Test for $3$: digit sum $7+3+4+4=18$, a multiple of $3$. Yes.",
-       "The number is divisible by $3$ and by $8$, which have no common factor. So it is divisible by $24$."
+       "The number is divisible by $3$ and by $8$, which have no common factor greater than 1. So it is divisible by $24$."
       ],
       "result": "Yes: $7344=24\\times306$",
       "type": "Solved example",
-      "think": "$24=3\\times8$, and $3$ and $8$ have no common factor. Check both.",
+      "think": "$24=3\\times8$, and $3$ and $8$ have no common factor greater than 1. Check both.",
       "check": "$7344\\div24=306$."
      },
      {
@@ -3454,7 +3464,7 @@
       ],
       "result": "$x=6$: $3564=18\\times198$",
       "type": "Solved example",
-      "think": "$18=2\\times9$, and $2$ and $9$ have no common factor.",
+      "think": "$18=2\\times9$, and $2$ and $9$ have no common factor greater than 1.",
       "check": "$3564\\div18=198$."
      },
      {
@@ -3466,7 +3476,7 @@
       ],
       "result": "Yes: $2376=36\\times66$",
       "type": "Solved example",
-      "think": "$36=4\\times9$, and $4$ and $9$ have no common factor.",
+      "think": "$36=4\\times9$, and $4$ and $9$ have no common factor greater than 1.",
       "check": "$2376\\div36=66$.",
       "mistake": "Using $6\\times6$: $6$ and $6$ share factors, so that test does not work."
      },
@@ -3479,7 +3489,7 @@
       ],
       "result": "Yes: $4356=44\\times99$",
       "type": "Solved example",
-      "think": "$44=4\\times11$, and $4$ and $11$ have no common factor.",
+      "think": "$44=4\\times11$, and $4$ and $11$ have no common factor greater than 1.",
       "check": "$4356\\div44=99$."
      }
     ],
@@ -3495,22 +3505,22 @@
       [
        "6",
        "2 and 3",
-       "no common factor"
+       "no common factor greater than 1"
       ],
       [
        "12",
        "3 and 4",
-       "no common factor"
+       "no common factor greater than 1"
       ],
       [
        "15",
        "3 and 5",
-       "no common factor"
+       "no common factor greater than 1"
       ],
       [
        "18",
        "2 and 9",
-       "no common factor"
+       "no common factor greater than 1"
       ],
       [
        "24",
@@ -3525,10 +3535,10 @@
       [
        "44",
        "4 and 11",
-       "no common factor"
+       "no common factor greater than 1"
       ]
      ],
-     "caption": "Use two factors with no common factor."
+     "caption": "Use two factors with no common factor greater than 1."
     }
    },
    {
@@ -3536,11 +3546,11 @@
     "level": "school",
     "ideas": [
      "Add the digits again and again until one digit is left. This digit is the digital root.",
-     "The digital root is the remainder on division by $9$, except that a multiple of $9$ has digital root $9$.",
-     "Digital roots give a quick check of addition and multiplication."
+     "For a positive number, the digital root is its remainder on division by $9$, except that a positive multiple of $9$ has digital root $9$. The digital root of $0$ is $0$.",
+     "Different digital roots show an error. Matching roots only mean the check passes: they do not prove that an answer is correct."
     ],
     "formulas": [
-     "\\text{digital root of } N = \\text{remainder of } N\\div9\\ (\\text{or } 9)",
+     "\\operatorname{dr}(0)=0;\\quad\\operatorname{dr}(N)=1+((N-1)\\bmod9)\\quad(N>0)",
      "\\text{digital root of } a\\times b = \\text{digital root of } (\\text{dr}(a)\\times\\text{dr}(b))"
     ],
     "examples": [
@@ -3575,7 +3585,7 @@
        "Multiply the roots: $5\\times8=40\\to4$.",
        "Digital root of the answer $9022$: $9+0+2+2=13\\to4$. The roots agree."
       ],
-      "result": "The answer is probably correct (and it is)",
+      "result": "The check passes, but does not prove the answer. Exact multiplication gives $347\\times26=9022$.",
       "type": "Solved example",
       "think": "If the multiplication is correct, the digital roots must agree.",
       "mistake": "If the roots agree, the answer is probably right, but this check cannot find every mistake (for example, swapped digits)."
@@ -3602,14 +3612,14 @@
     "level": "school",
     "ideas": [
      "A two-digit number with digits $a$ and $b$ is $10a+b$; a three-digit number is $100a+10b+c$.",
-     "A number and its reversal: the sum is a multiple of $11$, the difference a multiple of $9$.",
+     "For a two-digit number and its reversal, the sum is a multiple of $11$ and the difference is a multiple of $9$.",
      "In a letter puzzle (cryptarithm) each letter is a different digit. Start from the units column and think about carries."
     ],
     "formulas": [
      "(10a+b)+(10b+a)=11(a+b)",
      "(10a+b)-(10b+a)=9(a-b)",
      "(100a+10b+c)-(100c+10b+a)=99(a-c)",
-     "abc+bca+cab=111(a+b+c)=3\\times37\\times(a+b+c)"
+     "\\overline{abc}+\\overline{bca}+\\overline{cab}=111(a+b+c)=3\\times37\\times(a+b+c)"
     ],
     "examples": [
      {
@@ -3720,7 +3730,7 @@
       "steps": [
        "Among two consecutive numbers, one is even. So the product has a factor $2$.",
        "When you divide three consecutive numbers by $3$, the remainders are $0, 1, 2$ in some order. So one of them is a multiple of $3$.",
-       "$2$ and $3$ have no common factor, so the product is divisible by $2\\times3=6$."
+       "$2$ and $3$ have no common factor greater than 1, so the product is divisible by $2\\times3=6$."
       ],
       "result": "Always divisible by $6$",
       "type": "Solved example",
@@ -7098,7 +7108,7 @@
    {
     "title": "Terms, coefficients and degree",
     "items": [
-     "p(x)=a_nx^n+\\cdots+a_1x+a_0"
+     "p(x)=a_nx^n+\\cdots+a_1x+a_0,\\quad a_n\\ne0"
     ]
    },
    {
@@ -7129,10 +7139,11 @@
     "ideas": [
      "A term is a part separated by addition or subtraction.",
      "In a polynomial, variable exponents are non-negative integers.",
-     "The degree is the largest exponent with a non-zero coefficient after simplification."
+     "The degree is the largest exponent with a non-zero coefficient after simplification.",
+     "A non-zero constant polynomial has degree 0. The zero polynomial has no defined degree."
     ],
     "formulas": [
-     "p(x)=a_nx^n+\\cdots+a_1x+a_0"
+     "p(x)=a_nx^n+\\cdots+a_1x+a_0,\\quad a_n\\ne0"
     ],
     "examples": [
      {
@@ -7161,12 +7172,6 @@
       ],
       "result": "Linear binomial, quadratic binomial, cubic monomial",
       "type": "Solved example"
-     }
-    ],
-    "labs": [
-     {
-      "slug": "algebra",
-      "index": 0
      }
     ],
     "experiment": {
@@ -7212,7 +7217,9 @@
      {
       "question": "Find $k$ if $x=2$ is a zero of $x^2+kx-10$.",
       "steps": [
-       "$4+2k-10=0$."
+       "Substitute $x=2$: $2^2+2k-10=0$.",
+       "Simplify: $4+2k-10=0$, so $2k=6$.",
+       "Divide both sides by 2: $k=3$. Check: $4+6-10=0$."
       ],
       "result": "$k=3$",
       "type": "Solved example"
@@ -7220,8 +7227,8 @@
     ],
     "labs": [
      {
-      "slug": "algebra",
-      "index": 1
+      "slug": "polynomial-values",
+      "index": 0
      }
     ],
     "experiment": {
@@ -7360,6 +7367,7 @@
      {
       "question": "Find the remainder when $x^3-2x+1$ is divided by $x-1$, by evaluating $p(1)$.",
       "steps": [
+       "When dividing by $x-1$, the remainder theorem says that the remainder is $p(1)$. A zero remainder means $x-1$ is a factor.",
        "$p(1)=1-2+1$."
       ],
       "result": "$0$; so $x-1$ is a factor.",

@@ -884,7 +884,8 @@
     "items": [
      "$\\pi$ radians $=180^\\circ$",
      "$1^\\circ=\\frac{\\pi}{180}$ radian, $1$ radian $=\\frac{180^\\circ}{\\pi}$",
-     "$l=r\\theta\\quad(\\theta$ in radians)"
+     "$l=r\\theta\\quad(\\theta$ in radians)",
+     "An exact radian-to-degree conversion uses $\\pi$. If $\\pi\\approx\\frac{22}{7}$ is used, the resulting angle is approximate."
     ]
    },
    {
@@ -893,7 +894,8 @@
      "$\\sin^2x+\\cos^2x=1,\\quad 1+\\tan^2x=\\sec^2x,\\quad 1+\\cot^2x=\\csc^2x$",
      "$\\tan x=\\frac{\\sin x}{\\cos x},\\quad \\csc x=\\frac1{\\sin x},\\quad \\sec x=\\frac1{\\cos x}$",
      "Signs: I all $+$; II $\\sin,\\csc\\ +$; III $\\tan,\\cot\\ +$; IV $\\cos,\\sec\\ +$",
-     "$\\sin(2n\\pi+x)=\\sin x,\\quad \\cos(2n\\pi+x)=\\cos x,\\quad \\tan(n\\pi+x)=\\tan x$"
+     "$\\sin(2n\\pi+x)=\\sin x,\\quad \\cos(2n\\pi+x)=\\cos x,\\quad \\tan(n\\pi+x)=\\tan x$",
+     "Use ratios only where their denominators are non-zero. In periodicity and general solutions, $n\\in\\mathbb Z$."
     ]
    },
    {
@@ -998,17 +1000,21 @@
       "result": "$12\\pi$"
      },
      {
-      "question": "In a circle of radius $21$ cm, an arc is $22$ cm long. Find the angle it subtends at the centre, in degrees.",
+      "question": "In a circle of radius $21$ cm, an arc is $22$ cm long. Find its central angle in degrees, using $\\pi\\approx\\frac{22}{7}$.",
       "use": [
        "$l=r\\theta\\quad(\\theta$ in radians)",
        "$1^\\circ=\\frac{\\pi}{180}$ radian, $1$ radian $=\\frac{180^\\circ}{\\pi}$"
       ],
       "steps": [
-       "$\\theta=\\frac lr=\\frac{22}{21}$ radian",
-       "$\\frac{22}{21}\\times\\frac{180}{\\pi}=\\frac{22}{21}\\times\\frac{180\\times7}{22}$"
+       "$\\theta=\\frac lr=\\frac{22}{21}$ radians.",
+       "In degrees, the exact value is $\\frac{22}{21}\\times\\frac{180}{\\pi}=\\frac{1320}{7\\pi}$ degrees.",
+       "Using $\\pi\\approx\\frac{22}{7}$ gives approximately $60^\\circ$."
       ],
-      "result": "$60^\\circ$"
+      "result": "Approximately $60^\\circ$"
      }
+    ],
+    "explain": [
+     "A radian compares arc length with radius. An arc as long as the radius turns through one radian. The full circumference is $2\\pi r$, so a full turn is $2\\pi$ radians, the same as $360^\\circ$."
     ]
    },
    {
@@ -1078,6 +1084,9 @@
       ],
       "result": "$\\sqrt3$"
      }
+    ],
+    "explain": [
+     "On a unit circle, a point at angle $x$ has coordinates $(\\cos x,\\sin x)$. Its horizontal position gives cosine, and its vertical position gives sine. Their signs follow the quadrant; tangent is their ratio when cosine is non-zero."
     ]
    },
    {
@@ -1200,7 +1209,9 @@
        "$\\tan(x\\pm y)=\\frac{\\tan x\\pm\\tan y}{1\\mp\\tan x\\tan y}$"
       ],
       "steps": [
-       "$\\tan\\left(\\frac\\pi4+x\\right)=\\frac{1+\\tan x}{1-\\tan x},\\quad \\tan\\left(\\frac\\pi4-x\\right)=\\frac{1-\\tan x}{1+\\tan x}$"
+       "$\\tan\\left(\\frac\\pi4+x\\right)=\\frac{1+\\tan x}{1-\\tan x},\\quad \\tan\\left(\\frac\\pi4-x\\right)=\\frac{1-\\tan x}{1+\\tan x}$",
+       "Divide the two fractions: $\\frac{1+\\tan x}{1-\\tan x}\\div\\frac{1-\\tan x}{1+\\tan x}=\\left(\\frac{1+\\tan x}{1-\\tan x}\\right)^2$.",
+       "This equality is used only where both sides are defined."
       ],
       "result": "Proved"
      }
@@ -1351,7 +1362,8 @@
      "$\\cos x=\\cos y\\iff x=2n\\pi\\pm y;\\quad \\tan x=\\tan y\\iff x=n\\pi+y$",
      "$\\frac a{\\sin A}=\\frac b{\\sin B}=\\frac c{\\sin C}$",
      "$\\cos A=\\frac{b^2+c^2-a^2}{2bc}$",
-     "$-\\sqrt{a^2+b^2}\\le a\\sin x+b\\cos x\\le\\sqrt{a^2+b^2}$"
+     "$-\\sqrt{a^2+b^2}\\le a\\sin x+b\\cos x\\le\\sqrt{a^2+b^2}$",
+     "In all general solutions, $n\\in\\mathbb Z$. Triangle sides $a,b,c$ are opposite angles $A,B,C$."
     ],
     "examples": [
      {
@@ -1437,7 +1449,8 @@
      "If $A+B+C=\\pi$: $\\sin2A+\\sin2B+\\sin2C=4\\sin A\\sin B\\sin C$",
      "$\\sin x\\sin(60^\\circ-x)\\sin(60^\\circ+x)=\\frac14\\sin3x$; $\\cos x\\cos(60^\\circ-x)\\cos(60^\\circ+x)=\\frac14\\cos3x$",
      "$\\cos\\theta\\cos2\\theta\\cos4\\theta\\cdots\\cos2^{n-1}\\theta=\\frac{\\sin2^n\\theta}{2^n\\sin\\theta}$",
-     "$-\\sqrt{a^2+b^2}\\le a\\sin x+b\\cos x\\le\\sqrt{a^2+b^2}$"
+     "$-\\sqrt{a^2+b^2}\\le a\\sin x+b\\cos x\\le\\sqrt{a^2+b^2}$",
+     "Tangent identities require all the tangents involved to exist. The doubling-product quotient also requires $\\sin\\theta\\ne0$."
     ],
     "examples": [
      {

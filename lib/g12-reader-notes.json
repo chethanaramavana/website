@@ -1980,7 +1980,7 @@
     "title": "Differentiability",
     "items": [
      "$Lf^{\\prime}(a)=\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h},\\quad Rf^{\\prime}(a)=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}$",
-     "$f$ differentiable at $a\\iff Lf^{\\prime}(a)=Rf^{\\prime}(a)$",
+     "$f$ is differentiable at $a$ exactly when its left and right difference-quotient limits both exist as finite numbers and are equal.",
      "Differentiable $\\Rightarrow$ continuous; not continuous $\\Rightarrow$ not differentiable"
     ]
    },
@@ -1991,7 +1991,8 @@
      "$\\frac{d}{dx}\\log x=\\frac1x,\\quad \\frac{d}{dx}e^x=e^x,\\quad \\frac{d}{dx}a^x=a^x\\log a\\quad(\\log=\\log_e)$",
      "$\\frac{d}{dx}\\sin^{-1}x=\\frac{1}{\\sqrt{1-x^2}},\\quad \\frac{d}{dx}\\cos^{-1}x=-\\frac{1}{\\sqrt{1-x^2}}$",
      "$\\frac{d}{dx}\\tan^{-1}x=\\frac{1}{1+x^2},\\quad \\frac{d}{dx}\\cot^{-1}x=-\\frac{1}{1+x^2}$",
-     "$\\frac{d}{dx}\\sec^{-1}x=\\frac{1}{|x|\\sqrt{x^2-1}}$"
+     "$\\frac{d}{dx}\\sec^{-1}x=\\frac{1}{|x|\\sqrt{x^2-1}}$",
+     "Real domains: $\\log x$ needs $x>0$; derivatives of $\\sin^{-1}x,\\cos^{-1}x$ need $|x|<1$, and that of $\\sec^{-1}x$ needs $|x|>1$. Trigonometric differentiation uses radians."
     ]
    },
    {
@@ -2001,7 +2002,8 @@
      "$\\frac{d}{dx}(uv)=u^{\\prime}v+uv^{\\prime},\\quad \\frac{d}{dx}\\left(\\frac uv\\right)=\\frac{u^{\\prime}v-uv^{\\prime}}{v^2}$",
      "$y=u^v\\Rightarrow\\log y=v\\log u\\Rightarrow\\frac1y\\frac{dy}{dx}=v^{\\prime}\\log u+\\frac{vu^{\\prime}}{u}$",
      "$x=f(t),\\ y=g(t)\\Rightarrow\\frac{dy}{dx}=\\dfrac{dy}{dt}\\div\\dfrac{dx}{dt}$",
-     "$\\frac{d^2y}{dx^2}=\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)\\cdot\\frac{dt}{dx}$"
+     "$\\frac{d^2y}{dx^2}=\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)\\cdot\\frac{dt}{dx}$",
+     "Quotient rules require a non-zero denominator. Logarithmic differentiation of $u^v$ assumes $u>0$; parametric ratios require $\\frac{dx}{dt}\\ne0$."
     ]
    },
    {
@@ -2048,7 +2050,7 @@
       "result": "$k=3$"
      },
      {
-      "question": "$f(x)=\\dfrac{1-\\cos4x}{x^2}$ for $x\\ne0$ and $f(0)=k$. Find $k$.",
+      "question": "$f(x)=\\dfrac{1-\\cos4x}{x^2}$ for $x\\ne0$ and $f(0)=k$. Find $k$ for continuity at $0$.",
       "use": [
        "$\\lim_{x\\to0}\\frac{\\sin x}{x}=1,\\quad \\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12,\\quad \\lim_{x\\to0}\\frac{e^x-1}{x}=1$",
        "$1-\\cos2\\theta=2\\sin^2\\theta$"
@@ -2072,7 +2074,7 @@
       "result": "$a=2,\\ b=1$"
      },
      {
-      "question": "$f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$ and $f(3)=k$. Find $k$.",
+      "question": "$f(x)=\\dfrac{x^2-9}{x-3}$ for $x\\ne3$ and $f(3)=k$. Find $k$ for continuity at $3$.",
       "use": [
        "$f$ is continuous at $a\\iff\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)$"
       ],
@@ -2094,6 +2096,9 @@
       ],
       "result": "Yes, continuous everywhere"
      }
+    ],
+    "explain": [
+     "Continuity means that the value approached from either side agrees with the value at the point. For an interior point, check the left limit, right limit and the actual function value separately. At a domain endpoint, use the one-sided limit from inside the domain."
     ]
    },
    {
@@ -2101,7 +2106,7 @@
     "level": "board",
     "formulas": [
      "$Lf^{\\prime}(a)=\\lim_{h\\to0^-}\\frac{f(a+h)-f(a)}{h},\\quad Rf^{\\prime}(a)=\\lim_{h\\to0^+}\\frac{f(a+h)-f(a)}{h}$",
-     "$f$ differentiable at $a\\iff Lf^{\\prime}(a)=Rf^{\\prime}(a)$",
+     "$f$ is differentiable at $a$ exactly when its left and right difference-quotient limits both exist as finite numbers and are equal.",
      "Differentiable $\\Rightarrow$ continuous; not continuous $\\Rightarrow$ not differentiable",
      "$|x|$ is continuous but not differentiable at $0$"
     ],
@@ -2155,6 +2160,9 @@
       ],
       "result": "Not differentiable at $x=1$"
      }
+    ],
+    "explain": [
+     "A derivative is a finite limiting slope. Two sides approaching different slopes give a corner; two sides both tending to infinity do not give a finite derivative. Differentiability implies continuity, but a continuous graph can still have a corner."
     ]
    },
    {
@@ -2268,13 +2276,14 @@
       "result": "$\\frac{dy}{dx}=\\frac{ay-x^2}{y^2-ax}$"
      },
      {
-      "question": "Find $\\dfrac{dy}{dx}$ if $\\sin^2y+\\cos xy=\\pi$.",
+      "question": "Find $\\dfrac{dy}{dx}$ on the real curve $\\sin^2y+\\cos(xy)=1$, wherever the resulting denominator is non-zero.",
       "use": [
        "$\\frac{d}{dx}(y^n)=ny^{n-1}\\frac{dy}{dx}$",
        "$\\frac{d}{dx}(uv)=u^{\\prime}v+uv^{\\prime},\\quad \\frac{d}{dx}\\left(\\frac uv\\right)=\\frac{u^{\\prime}v-uv^{\\prime}}{v^2}$",
        "Differentiate both sides, then collect $\\frac{dy}{dx}$"
       ],
       "steps": [
+       "Treat $y$ as a function of $x$. Differentiate the constant 1 to get 0, and use the chain rule on both terms.",
        "$2\\sin y\\cos y\\frac{dy}{dx}-\\sin xy\\left(y+x\\frac{dy}{dx}\\right)=0$",
        "$(\\sin2y-x\\sin xy)\\frac{dy}{dx}=y\\sin xy$"
       ],
@@ -2305,7 +2314,7 @@
       "result": "$\\frac{dy}{dx}=x^x(1+\\log x)$"
      },
      {
-      "question": "Differentiate $y=(\\log x)^{\\cos x}$.",
+      "question": "Differentiate $y=(\\log x)^{\\cos x}$ for $x>1$.",
       "use": [
        "$\\frac{d}{dx}\\log x=\\frac1x,\\quad \\frac{d}{dx}e^x=e^x,\\quad \\frac{d}{dx}a^x=a^x\\log a\\quad(\\log=\\log_e)$",
        "$y=u^v\\Rightarrow\\log y=v\\log u\\Rightarrow\\frac1y\\frac{dy}{dx}=v^{\\prime}\\log u+\\frac{vu^{\\prime}}{u}$"
@@ -2317,7 +2326,7 @@
       "result": "$\\frac{dy}{dx}=(\\log x)^{\\cos x}\\left[\\frac{\\cos x}{x\\log x}-\\sin x\\log(\\log x)\\right]$"
      },
      {
-      "question": "Find $\\dfrac{dy}{dx}$ if $x^y=e^{x-y}$.",
+      "question": "Find $\\dfrac{dy}{dx}$ if $x^y=e^{x-y}$, with $x>0$ and $x\\ne e^{-1}$.",
       "use": [
        "$\\frac{d}{dx}\\log x=\\frac1x,\\quad \\frac{d}{dx}e^x=e^x,\\quad \\frac{d}{dx}a^x=a^x\\log a\\quad(\\log=\\log_e)$",
        "$y=u^v\\Rightarrow\\log y=v\\log u\\Rightarrow\\frac1y\\frac{dy}{dx}=v^{\\prime}\\log u+\\frac{vu^{\\prime}}{u}$"
@@ -2329,7 +2338,7 @@
       "result": "$\\frac{dy}{dx}=\\frac{\\log x}{(1+\\log x)^2}$"
      },
      {
-      "question": "Differentiate $y=x^x+(\\sin x)^x$.",
+      "question": "Differentiate $y=x^x+(\\sin x)^x$ on an interval where $x>0$ and $\\sin x>0$.",
       "use": [
        "$\\frac{d}{dx}\\log x=\\frac1x,\\quad \\frac{d}{dx}e^x=e^x,\\quad \\frac{d}{dx}a^x=a^x\\log a\\quad(\\log=\\log_e)$",
        "$y=u^v\\Rightarrow\\log y=v\\log u\\Rightarrow\\frac1y\\frac{dy}{dx}=v^{\\prime}\\log u+\\frac{vu^{\\prime}}{u}$",
@@ -2342,13 +2351,15 @@
       "result": "$\\frac{dy}{dx}=x^x(1+\\log x)+(\\sin x)^x(x\\cot x+\\log\\sin x)$"
      },
      {
-      "question": "Differentiate $y=\\sqrt{\\dfrac{(x-1)(x-2)}{(x-3)(x-4)(x-5)}}$.",
+      "question": "Differentiate $y=\\sqrt{\\dfrac{(x-1)(x-2)}{(x-3)(x-4)(x-5)}}$ on an open interval where the radicand is strictly positive.",
       "use": [
        "$\\frac{d}{dx}\\log x=\\frac1x,\\quad \\frac{d}{dx}e^x=e^x,\\quad \\frac{d}{dx}a^x=a^x\\log a\\quad(\\log=\\log_e)$",
        "$\\log\\frac{ab}{c}=\\log a+\\log b-\\log c,\\quad \\log a^n=n\\log a$"
       ],
       "steps": [
-       "$\\log y=\\tfrac12\\left[\\log(x-1)+\\log(x-2)-\\log(x-3)-\\log(x-4)-\\log(x-5)\\right]$"
+       "Use logarithms of absolute values, so negative individual factors are allowed when their quotient is positive.",
+       "$\\log y=\\tfrac12[\\log|x-1|+\\log|x-2|-\\log|x-3|-\\log|x-4|-\\log|x-5|]$.",
+       "Differentiate each term using $\\frac{d}{dx}\\log|x-a|=\\frac1{x-a}$."
       ],
       "result": "$\\frac{dy}{dx}=\\frac y2\\left[\\frac1{x-1}+\\frac1{x-2}-\\frac1{x-3}-\\frac1{x-4}-\\frac1{x-5}\\right]$"
      }
@@ -2398,14 +2409,15 @@
       "result": "$x^2y^{\\prime\\prime}+xy^{\\prime}+y=0$"
      },
      {
-      "question": "$y=e^{a\\cos^{-1}x}$. Show that $(1-x^2)y^{\\prime\\prime}-xy^{\\prime}-a^2y=0$.",
+      "question": "$y=e^{a\\cos^{-1}x}$, $-1<x<1$. Show that $(1-x^2)y^{\\prime\\prime}-xy^{\\prime}-a^2y=0$ for every real constant $a$.",
       "use": [
        "$\\frac{d^2y}{dx^2}=\\frac{d}{dt}\\left(\\frac{dy}{dx}\\right)\\cdot\\frac{dt}{dx}$"
       ],
       "steps": [
-       "$y^{\\prime}=-\\frac{ay}{\\sqrt{1-x^2}}\\Rightarrow(1-x^2)(y^{\\prime})^2=a^2y^2$",
-       "$-2x(y^{\\prime})^2+2(1-x^2)y^{\\prime}y^{\\prime\\prime}=2a^2yy^{\\prime}$",
-       "Divide by $2y^{\\prime}$"
+       "Write $s=\\sqrt{1-x^2}$ and differentiate: $y^{\\prime}=-\\frac{ay}{s}$.",
+       "Differentiate this expression directly: $y^{\\prime\\prime}=-\\frac{ay^{\\prime}}s-\\frac{axy}{s^3}=\\frac{a^2y}{s^2}-\\frac{axy}{s^3}$.",
+       "Therefore $s^2y^{\\prime\\prime}-xy^{\\prime}-a^2y=(a^2y-\\frac{axy}{s})+\\frac{axy}{s}-a^2y=0$.",
+       "No division by $a$ or $y^{\\prime}$ was needed, so the argument also covers $a=0$."
       ],
       "result": "$(1-x^2)y^{\\prime\\prime}-xy^{\\prime}-a^2y=0$"
      },
@@ -2438,6 +2450,7 @@
        "Rolle: $f$ continuous on $[a, b]$, differentiable on $(a, b),\\ f(a)=f(b)\\Rightarrow f^{\\prime}(c)=0$ for some $c\\in(a, b)$"
       ],
       "steps": [
+       "A polynomial is continuous on the closed interval and differentiable on the open interval.",
        "$f(-4)=16-8-8=0,\\quad f(2)=4+4-8=0$",
        "$f^{\\prime}(c)=2c+2=0\\Rightarrow c=-1\\in(-4,2)$"
       ],
@@ -2449,6 +2462,7 @@
        "MVT: $f$ continuous on $[a, b]$, differentiable on $(a, b)\\Rightarrow f^{\\prime}(c)=\\frac{f(b)-f(a)}{b-a}$ for some $c\\in(a, b)$"
       ],
       "steps": [
+       "This polynomial satisfies the continuity and differentiability hypotheses on the stated interval.",
        "$\\frac{f(4)-f(1)}{4-1}=\\frac{-3-(-6)}{3}=1$",
        "$2c-4=1$"
       ],
@@ -2460,6 +2474,7 @@
        "MVT: $f$ continuous on $[a, b]$, differentiable on $(a, b)\\Rightarrow f^{\\prime}(c)=\\frac{f(b)-f(a)}{b-a}$ for some $c\\in(a, b)$"
       ],
       "steps": [
+       "This polynomial is continuous on $[1,3]$ and differentiable on $(1,3)$.",
        "$\\frac{f(3)-f(1)}{2}=\\frac{-27-(-7)}{2}=-10$",
        "$3c^2-10c-3=-10\\Rightarrow3c^2-10c+7=0\\Rightarrow(c-1)(3c-7)=0$",
        "$c=1\\notin(1,3)$"
@@ -2568,7 +2583,7 @@
       "result": "$\\frac12$"
      },
      {
-      "question": "$\\sqrt{1-x^2}+\\sqrt{1-y^2}=a(x-y)$. Show that $\\dfrac{dy}{dx}=\\sqrt{\\dfrac{1-y^2}{1-x^2}}$.",
+      "question": "$\\sqrt{1-x^2}+\\sqrt{1-y^2}=a(x-y)$, where $a$ is constant and $|x|,|y|<1$. Show on a differentiable real branch that $\\dfrac{dy}{dx}=\\sqrt{\\dfrac{1-y^2}{1-x^2}}$.",
       "use": [
        "Substitute $x=\\sin\\theta,\\ \\tan\\theta,\\ \\cos\\theta$ to simplify inverse-trig expressions",
        "$\\cos A+\\cos B=2\\cos\\tfrac{A+B}2\\cos\\tfrac{A-B}2,\\quad \\sin A-\\sin B=2\\cos\\tfrac{A+B}2\\sin\\tfrac{A-B}2$"
@@ -2576,13 +2591,13 @@
       "steps": [
        "$x=\\sin A,\\ y=\\sin B:\\ \\cos A+\\cos B=a(\\sin A-\\sin B)$",
        "$2\\cos\\tfrac{A+B}2\\cos\\tfrac{A-B}2=2a\\cos\\tfrac{A+B}2\\sin\\tfrac{A-B}2\\Rightarrow\\cot\\tfrac{A-B}2=a$",
-       "$\\sin^{-1}x-\\sin^{-1}y=2\\cot^{-1}a$",
+       "The condition fixes $A-B$ locally. Thus $\\frac{d}{dx}(\\sin^{-1}x-\\sin^{-1}y)=0$. No choice of a principal $\\cot^{-1}$ value is needed.",
        "$\\frac{1}{\\sqrt{1-x^2}}-\\frac{1}{\\sqrt{1-y^2}}\\frac{dy}{dx}=0$"
       ],
       "result": "$\\frac{dy}{dx}=\\sqrt{\\frac{1-y^2}{1-x^2}}$"
      },
      {
-      "question": "$y=x^{x^{x^{\\cdots}}}$. Find $\\dfrac{dy}{dx}$.",
+      "question": "Assume the infinite power tower $y=x^{x^{x^{\\cdots}}}$ converges to a positive differentiable function on an open interval with $x>0$. Find its derivative where $1-y\\log x\\ne0$.",
       "use": [
        "$\\frac{du}{dv}=\\dfrac{du}{dx}\\div\\dfrac{dv}{dx}$"
       ],

@@ -1,4 +1,5 @@
 'use client';
+import { digitalRootInfo } from '@/lib/digital-root';
 import {useState, type ReactNode} from 'react';
 
 /* Grade 8 Number Play simulations: parity, signs, remainders, divisibility tests, missing digits, digital roots and reversal. */
@@ -122,15 +123,13 @@ export function MissingDigit() {
 
 /** Repeated digit sums. */
 export function DigitalRoot() {
-  const [raw, setRaw] = useState('98765'); let s = digitsOf(raw).slice(0, 18) || '0'; const chain = [s];
-  while (s.length > 1) { s = String(sumDigits(s)); chain.push(s); }
-  const r = Number(chain[0].length > 15 ? 0 : BigInt(chain[0]) % BigInt(9));
+  const [raw, setRaw] = useState('98765');
+  const digits = digitsOf(raw).slice(0, 18) || '0';
+  const {chain, root, remainder, zero} = digitalRootInfo(digits);
   return <Box title="Digital root">
-    <label className="explore-slider">Type a number: <input type="text" inputMode="numeric" value={raw} onChange={(e) => setRaw(e.target.value)} style={{fontSize: '1.2rem', padding: '6px 10px', border: '2px solid #011e47', borderRadius: 8}} /></label>
-    <svg className="explore-canvas" viewBox="0 0 600 110" role="img" aria-label="Chain of digit sums">
-      <text x="300" y="62" textAnchor="middle" fontSize="26" fontWeight="700" fill={ink}>{chain.map((c, i) => (i ? ' → ' : '') + c).join('')}</text>
-    </svg>
-    <Say><p>Digital root: <strong>{chain[chain.length - 1]}</strong>. Remainder on division by 9: {r}.{r === 0 ? ' A multiple of 9 has digital root 9.' : ' The digital root and the remainder are the same.'}</p></Say>
+    <label className="explore-slider">Type a non-negative whole number (up to 18 digits): <input type="text" inputMode="numeric" value={raw} onChange={(e) => setRaw(digitsOf(e.target.value).slice(0, 18))} style={{fontSize: '1.2rem', padding: '6px 10px', border: '2px solid #011e47', borderRadius: 8, maxWidth: '100%'}} /></label>
+    <div aria-label="Chain of digit sums" style={{display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, padding: '24px 0', fontSize: '1.4rem', fontWeight: 700}}>{chain.map((term,i) => <span key={i} style={{overflowWrap: 'anywhere'}}>{i > 0 && <span aria-hidden="true">→ </span>}{term}</span>)}</div>
+    <Say><p>Digital root: <strong>{root}</strong>. Remainder on division by 9: {remainder}. {zero ? 'Zero has digital root 0.' : remainder === 0 ? 'A positive multiple of 9 has digital root 9.' : 'The digital root and the remainder are the same.'}</p><p>Matching digital roots do not prove a calculation is correct. Different roots show that something is wrong.</p></Say>
   </Box>;
 }
 
