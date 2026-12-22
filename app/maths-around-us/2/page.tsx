@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { SiteFooter } from '../../brand';
 import LearningHeader from '../../learning-header';
 import { natureStories } from '@/lib/nature-stories';
+import StoryReading from '../story-reading';
 import '../nature.css';
 
 const story = natureStories[1];
@@ -52,6 +53,7 @@ export default function BridgesStory() {
             <a href="https://old.maa.org/press/periodicals/convergence/leonard-eulers-solution-to-the-konigsberg-bridge-problem">See Euler’s original bridge sketch ↗</a>
           </div>
         </div>
+        <StoryReading number={2}/>
         <p><a className="nature-back" href="/maths-around-us/1">← No. 1 · The honeycomb story</a></p>
       </main>
       <SiteFooter />

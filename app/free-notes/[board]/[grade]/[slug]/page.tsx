@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import ChapterNotesContent from '@/app/notes/chapter-content';
 import { findPublicNote, publicNotes, publicNotePath } from '@/lib/public-notes';
 import { quizPath } from '@/lib/free-quizzes/catalog';
+import { publicNotesExamTips } from '@/lib/public-notes-exam-tips';
 
 type Params = { board: string; grade: string; slug: string };
 type Props = { params: Promise<Params> };
@@ -30,6 +31,7 @@ export default async function PublicNotesPage({ params }: Props) {
   return <>
     <nav className="rmc-container free-notes-breadcrumb" aria-label="Free notes navigation"><a href="/free-notes">Free Notes</a><span>CBSE Grade {note.grade} · No sign-in needed</span></nav>
     <ChapterNotesContent params={Promise.resolve({ slug: note.notesSlug })} practiceHref={embeddedPractice ? quizPath(note.chapter, note.grade) : undefined} />
+    <section className="rmc-container free-notes-exam-tips" aria-labelledby="exam-tips-title"><h2 id="exam-tips-title">Exam tips</h2><ul>{publicNotesExamTips[note.notesSlug].map(tip=><li key={tip}>{tip}</li>)}</ul></section>
     {!embeddedPractice && <aside className="rmc-container free-notes-practice"><a href={quizPath(note.chapter, note.grade)}>Practise this chapter with our 30-question MCQ test</a></aside>}
   </>;
 }

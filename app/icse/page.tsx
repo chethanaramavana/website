@@ -1,5 +1,5 @@
-import HomePage from '@/app/page';
+import BoardDirectory from '@/app/board-directory';
 
 export default function IcsePage() {
-  return <HomePage initialBoard="ICSE" />;
+  return <BoardDirectory board="ICSE" />;
 }

@@ -280,6 +280,9 @@ button.chapter-resource { cursor:pointer; }
 .rmc-weekly { grid-template-columns:130px 1fr; }
 .problem-archive { padding-block:48px; min-height:60vh; }
 .problem-archive h1 { font:800 42px var(--rmc-interface); }
+.free-notes-exam-tips { max-width:900px; margin:32px auto; padding:24px; border-left:4px solid var(--rmc-gold); background:#f4f7fa; }
+.free-notes-exam-tips h2 { font-size:28px; margin-bottom:14px; }
+.free-notes-exam-tips li { font-size:18px; line-height:1.65; margin-block:12px; }
 .problem-archive .rmc-weekly { margin-top:28px; }
 .teacher-shell { background:#fff; color:#011e47; font-family:var(--rmc-interface); }
 .teacher-shell h1,.teacher-shell h2,.teacher-shell h3 { font-family:var(--rmc-interface); color:#011e47; font-weight:800; }

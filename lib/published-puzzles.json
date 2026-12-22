@@ -1,0 +1,17 @@
+[
+  {
+    "number": 1,
+    "question": "1 and 36 are both square and triangular numbers. What is the next number that is both?",
+    "solution": "The next is $1225$: it is $35^2$, and also the sum of the first 49 positive integers.\n\nA triangular number has the form $n(n+1)/2$. For $n=49$, $49\\times50/2=1225$. Checking the triangular numbers after 36 up to this point gives no earlier square."
+  },
+  {
+    "number": 2,
+    "question": "When a number is divided by 2, 3, 4, 5 or 6, the remainder is always 1. The number is also exactly divisible by 7. Find the smallest such number.",
+    "solution": "Let the required positive integer be $N$.\n\nSince division by each of $2,3,4,5,6$ leaves remainder $1$, the number $N-1$ must be divisible by all five numbers.\n\n$\\operatorname{LCM}(2,3,4,5,6)=2^2\\times3\\times5=60$.\n\nTherefore $N=60k+1$, where $k=0,1,2,\\ldots$.\n\nThe candidates in increasing order are $1,61,121,181,241,301,\\ldots$. Their remainders on division by $7$ are $1,5,2,6,3,0$, respectively. Thus the first candidate divisible by $7$ is $301=7\\times43$.\n\nCheck:\n\n$301=2\\times150+1$\n\n$301=3\\times100+1$\n\n$301=4\\times75+1$\n\n$301=5\\times60+1$\n\n$301=6\\times50+1$\n\n$301=7\\times43$.\n\nHence the smallest required positive integer is $\\boxed{301}$."
+  },
+  {
+    "number": 3,
+    "question": "Find all pairs of positive integers $a$ and $b$ with $a<b$ such that $\\frac{1}{a}+\\frac{1}{b}=\\frac{1}{6}$. Explain why your list is complete.",
+    "solution": "Since both fractions are positive, $\\frac{1}{a}<\\frac{1}{6}$ and $\\frac{1}{b}<\\frac{1}{6}$, so $a>6$ and $b>6$.\n\nMultiply the equation by $6ab$:\n$6(a+b)=ab$.\n\nRearrange and add $36$ to both sides:\n$ab-6a-6b+36=36$.\n\nFactorise:\n$(a-6)(b-6)=36$.\n\nAs $a<b$, we need positive factor pairs of $36$ with the smaller factor first and unequal factors:\n$(1,36),\\ (2,18),\\ (3,12),\\ (4,9)$.\n\nThe pair $(6,6)$ is excluded because it gives $a=b$. These are all the possible pairs because the smaller factor must be less than $\\sqrt{36}=6$, and the divisors of $36$ below $6$ are exactly $1,2,3,4$.\n\nAdding $6$ to each factor gives:\n$\\boxed{(a,b)=(7,42),\\ (8,24),\\ (9,18),\\ (10,15)}$.\n\nCheck:\n$\\frac{1}{7}+\\frac{1}{42}=\\frac{7}{42}=\\frac{1}{6}$\n$\\frac{1}{8}+\\frac{1}{24}=\\frac{4}{24}=\\frac{1}{6}$\n$\\frac{1}{9}+\\frac{1}{18}=\\frac{3}{18}=\\frac{1}{6}$\n$\\frac{1}{10}+\\frac{1}{15}=\\frac{5}{30}=\\frac{1}{6}$."
+  }
+]

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import LearningHeader from '../learning-header';
 import { SiteFooter } from '../brand';
-import WeeklyProblemBoard from '../weekly-problem';
+import Tex from '../notes/tex';
 import { natureStories } from '@/lib/nature-stories';
-import { getPublicWeeklyProblems, type PublicWeeklyProblem } from '@/lib/public-weekly-problems';
+import { getPublishedPuzzles } from '@/lib/public-weekly-problems';
 import './puzzles.css';
 
 export const metadata: Metadata = {
@@ -15,14 +15,16 @@ export const metadata: Metadata = {
 export const dynamic = 'force-dynamic';
 
 export default async function PuzzlesAndFactsPage() {
-  let problems: PublicWeeklyProblem[] = [];
-  let problemsUnavailable = false;
-  try { problems = await getPublicWeeklyProblems(); }
-  catch { problemsUnavailable = true; }
+  const problems = await getPublishedPuzzles();
+  const current = problems[0];
   return <div className="identity-learning"><LearningHeader />
     <main className="rmc-container puzzles-page">
       <header><h1>Puzzles and Facts</h1><p>A problem to explore. A pattern to notice.</p></header>
-      <WeeklyProblemBoard hub initialProblems={problems} initialFailed={problemsUnavailable} />
+      <section aria-labelledby="puzzle-weekly-title" className="puzzle-weekly">
+        <h2 id="puzzle-weekly-title">This week’s problem</h2>
+        {current ? <article className="puzzle-problem"><h3>Problem {current.number}</h3><p><Tex>{current.question}</Tex></p><a href={`/puzzles-and-facts/${current.number}`}>Read the full solution</a></article> : <p>No problems have been published yet.</p>}
+        <h3>Earlier problems</h3><ul>{problems.slice(1).map(problem=><li key={problem.number}><a href={`/puzzles-and-facts/${problem.number}`}>Problem {problem.number}: <Tex>{problem.question}</Tex></a></li>)}</ul>
+      </section>
       <section aria-labelledby="puzzle-facts-title">
         <h2 id="puzzle-facts-title">Maths Around Us</h2>
         <div className="puzzle-facts-grid">{[...natureStories].reverse().map(story => <a className="puzzle-fact" href={story.href} key={story.number}>

@@ -4,6 +4,7 @@ import LearningHeader from '../../learning-header';
 import { SiteFooter } from '../../brand';
 import MathText from '../../notes/math-text';
 import { sampleLessons } from '@/lib/sample-lessons';
+import { sampleLessonAdditions } from '@/lib/sample-lesson-additions';
 import LessonPicture from '../lesson-picture';
 import '../sample-learning.css';
 
@@ -24,6 +25,7 @@ export default async function SampleLessonPage({ params }: Props) {
   const { slug } = await params;
   const lesson = sampleLessons.find(item => item.slug === slug);
   if (!lesson) notFound();
+  const extra = sampleLessonAdditions[lesson.slug];
 
   return (
     <div className="identity-learning">
@@ -51,8 +53,13 @@ export default async function SampleLessonPage({ params }: Props) {
             <p><MathText>{lesson.example.check}</MathText></p>
           </section>
           <section>
-            <h2>{lesson.mistake.title}</h2>
+            <h2>{extra.title}</h2>{extra.paragraphs.map(paragraph=><p key={paragraph}><MathText>{paragraph}</MathText></p>)}
+          </section>
+          {extra.examples.map((example,i)=><section className="sample-example" key={example.question}><h2>Worked example {i+2}</h2><p><MathText>{example.question}</MathText></p><ol>{example.steps.map(step=><li key={step}><MathText>{step}</MathText></li>)}</ol><p><strong><MathText>{example.answer}</MathText></strong></p><p><MathText>{example.check}</MathText></p></section>)}
+          <section>
+            <h2>Common mistakes</h2><h3>{lesson.mistake.title}</h3>
             <p><MathText>{lesson.mistake.text}</MathText></p>
+            <ul>{extra.mistakes.map(mistake=><li key={mistake}>{mistake}</li>)}</ul>
           </section>
           <section>
             <h2>Try it yourself</h2>

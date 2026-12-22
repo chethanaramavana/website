@@ -4,6 +4,7 @@ import LearningHeader from '@/app/learning-header';
 import { SiteFooter } from '@/app/brand';
 import { getDatabase } from '@/lib/server';
 import { chaptersByBoard } from '@/lib/chapter-lists';
+import { publicNotes, publicNotePath } from '@/lib/public-notes';
 import { getPaperDefinition, getAdditionalChapterPapers } from '@/lib/papers';
 import { quizListings, quizPrice } from '@/lib/free-quizzes/catalog';
 import { worksheetLinks } from '@/lib/worksheets/links';
@@ -43,7 +44,8 @@ export default async function ChapterTable({ board, grade }: { board: Board; gra
     const n = i + 1, chapterPath = `${base}/ch-${n}`;
     const main = getPaperDefinition(grade, title, board), papers = main ? [main, ...getAdditionalChapterPapers(grade, title, board)].sort((a, b) => a.paperNumber.localeCompare(b.paperNumber)) : [];
     const sample = title === 'Sample Papers';
-    const notes = board === 'CBSE' && grade === 12 && title === 'Integrals' ? '/cbse/grade-12/integrals' : main && !sample ? `/notes/${main.id.replace(/-0[1-9]$/, '')}` : null;
+    const publicNote = board === 'CBSE' ? publicNotes.find(note => note.grade === grade && note.chapter === n) : undefined;
+    const notes = publicNote ? publicNotePath(publicNote) : user && main && !sample ? `/notes/${main.id.replace(/-0[1-9]$/, '')}` : null;
     const quiz = quizListings.find((q) => q.board === board && q.grade === grade && q.title === title);
     const sheets = worksheetLinks.filter((w) => w.chapterPath === chapterPath);
     const g11 = board === 'CBSE' && grade === 11 ? g11PracticeChapters.find((c) => c.title === title && g11PracticeReady.has(c.number)) : undefined;
@@ -65,7 +67,6 @@ export default async function ChapterTable({ board, grade }: { board: Board; gra
       <nav className="ct-nav"><a href="/">Ramavana Mathematical Center</a> / <a href={`/${board.toLowerCase()}`}>{board}</a> / <a href={base}>Grade {grade}</a> / All chapters</nav>
       <h1>{board} Grade {grade}: all chapters in one place</h1>
       <p className="ct-lead">Open any notes, MCQ set or written paper straight from this table. Items you have bought show <span className="ct-owned"><CheckCircle2 aria-hidden="true" /> Bought</span>. Locked items show their price; click one to buy it.</p>
-      {!user && <p className="ct-signin"><a href={googleSignInPath(`${base}/all-chapters`)}>Sign in with Google</a> to see what you have already bought.</p>}
       {pack && <a className="ct-package" href={pack.href}><Sparkles aria-hidden="true" /><span><strong>{pack.title} · {pack.price}</strong> Everything in this table that has a price, in one payment. Access until {pack.until}.</span><ArrowRight aria-hidden="true" /></a>}
       {chapters.length ? <div className="ct-wrap"><table className="ct-table">
         <thead><tr><th scope="col">Chapter</th><th scope="col">Notes</th><th scope="col">MCQs</th><th scope="col">Written papers</th>{hasMore && <th scope="col">More practice</th>}</tr></thead>

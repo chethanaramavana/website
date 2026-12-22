@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { SiteFooter } from '../../brand';
 import LearningHeader from '../../learning-header';
 import { natureStories } from '@/lib/nature-stories';
+import StoryReading from '../story-reading';
 import '../nature.css';
 
 const story = natureStories[2];
@@ -54,6 +55,7 @@ export default function CicadaStory() {
           <p>Researchers have used models like this to explore whether rarer overlaps could have helped shape cicada cycles. Predator timing is one hypothesis. <a href="https://www.aimsciences.org/article/doi/10.3934/dcdsb.2001.1.387">Read the mathematical research ↗</a></p>
           <p><a href="https://naturalhistory.si.edu/education/teaching-resources/life-science/periodical-cicadas">Explore periodical cicadas at the Smithsonian ↗</a></p>
         </section>
+        <StoryReading number={3}/>
         <a className="nature-back" href="/maths-around-us/2">← No. 2 · The seven bridges</a>
       </main>
       <SiteFooter />

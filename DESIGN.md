@@ -1,5 +1,9 @@
 # Ramavana website design guide
 
+## Public learning directory — latest owner decision
+
+Board and class directories and the Maths Basics index are public, with public-note links where available. Paid product opening actions keep sign-in and payment checks. The two approved free sample MCQs support anonymous browser-local attempts. Public puzzle pages include complete solutions by the owner's request; unpublished drafts stay private. Six sample lessons and three nature stories have substantial explanations, additional worked examples and Common mistakes; every selected public notes copy has three chapter-specific Exam tips.
+
 ## Latest homepage owner decision — six sections and a public puzzle hub
 
 The homepage has only the hero, class choices, Start free, four unchanged packages, How it works and contact help, in that order. All weekly problems and facts belong on the public `/puzzles-and-facts` page, with earlier-problem links and all existing Maths Around Us stories. Link the hub in More and the shared footer. Keep existing archive and story pages intact. This later owner decision supersedes the seven-section composition below.

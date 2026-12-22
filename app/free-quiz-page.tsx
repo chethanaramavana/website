@@ -15,6 +15,7 @@ import { freeQuizzes } from '@/lib/free-quizzes';
 import { hasMcqAccess } from '@/lib/mcq-access';
 import McqCheckout from '@/app/mcq-checkout';
 import { publicNotes, publicNotePath } from '@/lib/public-notes';
+import AnonymousSampleQuiz from './anonymous-sample-quiz';
 export default async function FreeQuizPage({chapter,grade=10,board='CBSE'}:{chapter:number;grade?:number;board?:QuizBoard}) {
   const quiz = freeQuizzes.find(q=>q.chapter===chapter && q.grade===grade && q.board===board);
   const price = quizPrice(chapter,grade,board);
@@ -28,6 +29,7 @@ export default async function FreeQuizPage({chapter,grade=10,board='CBSE'}:{chap
   const publicNote = board === 'CBSE' ? publicNotes.find(note => note.grade === grade && note.chapter === chapter) : undefined;
   const notesHref = publicNote ? publicNotePath(publicNote) : icse10Slug ? `/notes/${icse10Slug}` : g8Slug ? `/notes/${g8Slug}` : notesSlug ? `/notes/${notesSlug}` : g6Slug ? `/notes/${g6Slug}` : icse6Slug ? `/notes/${icse6Slug}` : g7Slug ? `/notes/${g7Slug}` : undefined;
   const user = await getGoogleUser();
+  if (price === 0 && !user) return <AnonymousSampleQuiz title={quiz.title} questions={quiz.questions} notesHref={notesHref} grade={grade} />;
   let allowed=false,failed=false;
   if(user) {try {allowed=await hasMcqAccess(user,chapter,grade,board);}catch {failed=true;}}
   if(allowed && user) return <Quiz notesHref={notesHref} email={user.email} userId={user.userId} displayName={user.displayName} questions={quiz.questions} chapter={chapter} grade={grade} board={board} title={quiz.title}/>;

@@ -40,7 +40,7 @@ async function get(path, options = {}) {
   for (const path of ['/free-notes/cbse/grade-10/not-a-chapter', '/free-notes/icse/grade-6/fractions', '/free-notes/cbse/grade-5/fractions']) {
     assert.equal((await get(path)).status, 404, path);
   }
-  for (const path of [...publicNotes.map(note => `/cbse/grade-${note.grade}/ch-${note.chapter}/mcq`), '/notes/polynomials', '/cbse/grade-10/ch-9', '/worksheets', '/cbse/grade-10/complete-package', '/cbse/grade-12/board-package']) {
+  for (const path of [...publicNotes.map(note => `/cbse/grade-${note.grade}/ch-${note.chapter}/mcq`), '/notes/polynomials', '/cbse/grade-10/ch-9?paper=01', '/worksheets', '/cbse/grade-10/complete-package', '/cbse/grade-12/board-package']) {
     const res = await get(path);
     assert.ok([302, 303, 307, 308].includes(res.status), `Requires sign-in: ${path} (${res.status})`);
     assert.ok(res.headers.get('location')?.includes('/login'), `Login destination: ${path}`);

@@ -1,5 +1,5 @@
-import HomePage from '@/app/page';
+import BoardDirectory from '@/app/board-directory';
 
 export default function CbsePage() {
-  return <HomePage initialBoard="CBSE" />;
+  return <BoardDirectory board="CBSE" />;
 }
