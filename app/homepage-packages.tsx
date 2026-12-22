@@ -5,12 +5,13 @@ const packages = [
   { board: 'JEE · Classes 11 and 12', title: 'JEE Package', price: '₹2,499', until: 'JEE Main and Advanced', href: '/jee/package', description: 'Chapter practice, 12 full entrance papers and worked solutions.' },
 ];
 export default function HomepagePackages() {
-  return <section id="packages" className="rmc-packages" aria-labelledby="packages-title">
-    <div className="rmc-section-heading"><h2 id="packages-title">Exam packages</h2></div>
-    <ul className="rmc-package-list">{packages.map(p => <li key={p.href}><a href={p.href}>
-      <div className="rmc-package-name"><span>{p.board}</span><h3>{p.title}</h3></div>
-      <p>{p.description}<small>{p.until}</small></p>
-      <div className="rmc-package-cost"><strong>{p.price}</strong><span>View package</span></div>
-    </a></li>)}</ul>
+  return <section id="packages" className="home-section home-container" aria-labelledby="packages-title">
+    <h2 id="packages-title">Exam packages</h2>
+    <ul className="home-package-list">{packages.map(p => <li key={p.href}>
+      <p className="home-package-board">{p.board}</p><h3>{p.title}</h3>
+      <strong className="home-package-price">{p.price}</strong>
+      <p className="home-package-offer">{p.until}</p><p className="home-package-description">{p.description}</p>
+      <a className="home-button" href={p.href} aria-label={`View ${p.board} ${p.title}`}>View package</a>
+    </li>)}</ul>
   </section>;
 }

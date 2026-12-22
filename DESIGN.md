@@ -1,5 +1,11 @@
 # Ramavana website design guide
 
+## Homepage only — latest owner design, 22 December 2026
+
+The homepage uses Baloo 2 headings (800), Inter body text, dark blue #0B2559, secondary #2B3F66 and one orange accent #F5A524. Bands are #EEF3FB; ICSE tiles are #FFF4DB; borders are #E3E9F4. Cards have 20px corners and buttons 12px, except the round login button. Preserve the crest and wordmark. Keep these styles scoped to the homepage; other pages retain their current design.
+
+Order: white header with Classes, Free Notes, Packages, How it works, Contact, existing More links and Log in; pale blue photo hero with the approved board-exam headline, two actions, three ticks and clearly labelled example 24/30 result; two board/class tile boxes; dark blue Start free band; four unchanged package destinations/prices; pale blue three-step cards; dark blue help box; compact text footer. Keep all existing link destinations, both sample tests, WhatsApp community and Privacy choices accessible. Use the existing students-studying.webp photograph, 4:3 crop, with alt text “Student studying mathematics”. Stack sections and wrap tiles on phones. This supersedes earlier homepage aesthetics and composition only.
+
 ## Public learning directory — latest owner decision
 
 Board and class directories and the Maths Basics index are public, with public-note links where available. Paid product opening actions keep sign-in and payment checks. The two approved free sample MCQs support anonymous browser-local attempts. Public puzzle pages include complete solutions by the owner's request; unpublished drafts stay private. Six sample lessons and three nature stories have substantial explanations, additional worked examples and Common mistakes; every selected public notes copy has three chapter-specific Exam tips.
