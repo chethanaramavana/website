@@ -35,14 +35,14 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
               <p className="home-label">CBSE and ICSE · Classes 6 to 12</p>
               <h1 id="homepage-title">Board exams are near. Know where your child will lose marks.</h1>
               <p className="home-intro">Exam-style papers, instant MCQ marks, and written answers checked by professional mathematicians in Bengaluru.</p>
-              <div className="home-actions"><a className="home-button" href="#syllabus">Choose your class</a><a className="home-button home-button-orange" href="/cbse/grade-10/ch-1/mcq">Try a free test</a></div>
+              <div className="home-actions"><a className="home-button" href="#syllabus">Choose your class</a><a className="home-button home-button-orange" href="/cbse/grade-10/ch-1/mcq">Try a free test</a><a className="home-button home-button-basics" href="/maths-basics">Maths Basics</a></div>
               <ul className="home-checks"><li><Check aria-hidden="true" />Notes for every chapter</li><li><Check aria-hidden="true" />30-question MCQ tests</li><li><Check aria-hidden="true" />Teacher-marked papers</li></ul>
             </div>
             <figure className="home-student-photo">
-              <img src="/students-studying.webp" alt="Student studying mathematics" width="1200" height="900" fetchPriority="high" />
+              <img src="/students-studying.webp" alt="Student studying mathematics" width="1200" height="600" fetchPriority="high" />
               <figcaption className="home-result-card">
                 <span className="home-score" aria-hidden="true">24</span>
-                <span><small>Example result</small><strong>Marks: 24 / 30</strong><span>MCQ result in seconds</span></span>
+                <span className="home-result-text"><small>Example result</small><span><strong>Marks: 24 / 30</strong> — MCQ result in seconds</span></span>
               </figcaption>
             </figure>
           </div>

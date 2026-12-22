@@ -20,6 +20,7 @@
 .rmc-homepage .home-button { min-height:50px; display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border:1px solid var(--rmc-ink); border-radius:12px; background:var(--rmc-ink); color:#fff; font:600 15px/1.4 'Inter',sans-serif; text-decoration:none; text-align:center; transition:transform .15s,box-shadow .15s; }
 .rmc-homepage .home-button:hover { transform:translateY(-2px); box-shadow:0 5px 12px #0b255917; }
 .rmc-homepage .home-button-orange { background:var(--home-orange); color:var(--rmc-ink); border-color:var(--home-orange); }
+.rmc-homepage .home-button-basics { background:#fff; color:#0b2559; border:2px solid #0b2559; padding:12px 21px; }
 .rmc-homepage .home-button-outline { background:transparent; color:#fff; border-color:#fff; }
 .rmc-homepage .home-login { border-radius:999px; min-height:44px; padding:10px 24px; }
 .rmc-homepage .home-menu-toggle { display:none; align-items:center; justify-content:center; min-height:44px; min-width:44px; border:1px solid var(--rmc-rule); border-radius:12px; background:#fff; color:var(--rmc-ink); }
@@ -32,7 +33,9 @@
 .rmc-homepage .home-more a { display:block; font-size:14px; text-decoration:none; padding:10px 12px; border-radius:12px; }
 .rmc-homepage .home-more a:hover { background:var(--home-blue); }
 .rmc-homepage .home-hero-band,.rmc-homepage .home-how-band { background:var(--home-blue); }
-.rmc-homepage .home-hero { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:52px; padding-block:62px 68px; }
+.rmc-homepage .home-container.home-hero { width:100%; max-width:1200px; margin-inline:auto; padding-inline:24px; box-sizing:border-box; }
+.rmc-homepage .home-hero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; gap:40px; padding-block:62px 68px; }
+.rmc-homepage .home-hero>* { min-width:0; }
 .rmc-homepage .home-label { display:inline-block; background:var(--home-yellow); border-radius:8px; padding:7px 12px; font-size:14px; font-weight:600; }
 .rmc-homepage .home-hero h1 { font-size:clamp(39px,3.8vw,52px); line-height:1.08; margin:18px 0; }
 .rmc-homepage .home-intro { font-size:17px; line-height:1.7; color:var(--rmc-muted); max-width:550px; }
@@ -40,11 +43,12 @@
 .rmc-homepage .home-checks { display:flex; flex-wrap:wrap; gap:10px 19px; list-style:none; margin:22px 0 0; padding:0; }
 .rmc-homepage .home-checks li { display:flex; align-items:center; gap:6px; font-size:14px; color:var(--rmc-muted); }
 .rmc-homepage .home-checks svg { width:16px; height:16px; stroke-width:2.5; color:var(--rmc-ink); flex-shrink:0; }
-.rmc-homepage .home-student-photo { position:relative; margin:0 0 14px; min-width:0; }
-.rmc-homepage .home-student-photo>img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:center; border-radius:20px; }
-.rmc-homepage .home-result-card { position:absolute; left:18px; bottom:-22px; max-width:calc(100% - 36px); display:flex; align-items:center; gap:13px; border-radius:20px; background:white; padding:14px 18px 14px 14px; box-shadow:0 9px 30px #0b255921; }
+.rmc-homepage .home-student-photo { position:relative; margin:0; min-width:0; width:100%; max-width:100%; padding-bottom:50px; }
+.rmc-homepage .home-student-photo>img { display:block; width:100%; max-width:100%; height:auto; aspect-ratio:auto; object-fit:contain; border-radius:20px; }
+.rmc-homepage .home-result-card { position:absolute; left:16px; bottom:0; max-width:calc(100% - 32px); display:flex; align-items:center; gap:13px; border-radius:20px; background:white; padding:14px 18px 14px 14px; box-shadow:0 9px 30px #0b255921; }
+.rmc-homepage .home-result-text { min-width:0; overflow-wrap:anywhere; }
 .rmc-homepage .home-score { width:54px; height:58px; display:grid; place-items:center; flex-shrink:0; border-radius:10px; background:var(--rmc-ink); color:var(--home-orange); font:800 33px/1 'Baloo 2',sans-serif; }
-.rmc-homepage .home-result-card strong,.rmc-homepage .home-result-card small,.rmc-homepage .home-result-card>span>span { display:block; }
+.rmc-homepage .home-result-card small,.rmc-homepage .home-result-card>span>span { display:block; }
 .rmc-homepage .home-result-card strong { font-size:16px; line-height:1.5; }
 .rmc-homepage .home-result-card small,.rmc-homepage .home-result-card>span>span { font-size:14px; line-height:1.5; color:var(--rmc-muted); }
 .rmc-homepage .home-class-boards { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:26px; }
