@@ -3715,6 +3715,97 @@
     "examples": [
      {
       "question": "Draw a Venn diagram for the multiples of $4$, $8$ and $32$.",
+      "picture": {
+       "kind": "draw",
+       "h": 340,
+       "items": [
+        {
+         "t": "ellipse",
+         "c": [
+          320,
+          170
+         ],
+         "rx": 300,
+         "ry": 155,
+         "fill": "none"
+        },
+        {
+         "t": "ellipse",
+         "c": [
+          375,
+          190
+         ],
+         "rx": 225,
+         "ry": 110,
+         "fill": "blue"
+        },
+        {
+         "t": "ellipse",
+         "c": [
+          440,
+          210
+         ],
+         "rx": 130,
+         "ry": 65,
+         "fill": "gold"
+        },
+        {
+         "t": "text",
+         "p": [
+          210,
+          58
+         ],
+         "v": "Multiples of 4",
+         "size": "m"
+        },
+        {
+         "t": "text",
+         "p": [
+          340,
+          122
+         ],
+         "v": "Multiples of 8",
+         "size": "m"
+        },
+        {
+         "t": "text",
+         "p": [
+          440,
+          198
+         ],
+         "v": "Multiples of 32",
+         "size": "m"
+        },
+        {
+         "t": "text",
+         "p": [
+          92,
+          178
+         ],
+         "v": "12",
+         "size": "l"
+        },
+        {
+         "t": "text",
+         "p": [
+          235,
+          220
+         ],
+         "v": "24",
+         "size": "l"
+        },
+        {
+         "t": "text",
+         "p": [
+          440,
+          240
+         ],
+         "v": "64",
+         "size": "l"
+        }
+       ],
+       "caption": "Multiples of 32 are inside multiples of 8, which are inside multiples of 4. For example, 12 belongs only to the outer set, 24 to the outer two, and 64 to all three."
+      },
       "steps": [
        "Every multiple of $32$ is $32k=8(4k)$, so it is a multiple of $8$.",
        "Every multiple of $8$ is $8k=4(2k)$, so it is a multiple of $4$.",

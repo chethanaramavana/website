@@ -7,21 +7,26 @@ export default function WeeklyProblemBoard({
   archive = false,
   compact = false,
   hub = false,
+  initialProblems,
+  initialFailed = false,
 }: {
   archive?: boolean;
   compact?: boolean;
   hub?: boolean;
+  initialProblems?: Problem[];
+  initialFailed?: boolean;
 }) {
-  const [problems, setProblems] = useState<Problem[] | null>(null);
-  const [failed, setFailed] = useState(false);
+  const [problems, setProblems] = useState<Problem[] | null>(initialProblems ?? null);
+  const [failed, setFailed] = useState(initialFailed);
   useEffect(() => {
-    void fetch('/api/weekly-problems', { cache: 'no-store' })
+    if (initialProblems !== undefined) return;
+    void fetch('/api/weekly-problems', { cache: 'no-store', signal: AbortSignal.timeout(10000) })
       .then(async (r) => {
         if (!r.ok) throw new Error();
         setProblems(((await r.json()) as { problems: Problem[] }).problems);
       })
       .catch(() => setFailed(true));
-  }, []);
+  }, [initialProblems]);
   const sample: Problem = {
     number: homepageProblem.number,
     question: homepageProblem.question,

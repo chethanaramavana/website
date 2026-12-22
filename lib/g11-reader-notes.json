@@ -1458,7 +1458,8 @@
       "steps": [
        "$A+B=\\pi-C$, so $\\tan(A+B)=-\\tan C$",
        "$\\frac{\\tan A+\\tan B}{1-\\tan A\\tan B}=-\\tan C$",
-       "$\\tan A+\\tan B=-\\tan C+\\tan A\\tan B\\tan C$, then move $\\tan C$ to the left"
+       "$\\tan A+\\tan B=-\\tan C+\\tan A\\tan B\\tan C$, then move $\\tan C$ to the left",
+       "$\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C$"
       ],
       "result": "Proved",
       "type": "Basic · use A + B = π − C",

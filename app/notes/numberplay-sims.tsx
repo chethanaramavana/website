@@ -118,6 +118,14 @@ export function MissingDigit() {
       <text x="300" y="110" textAnchor="middle" fontSize="16" fill={ok ? green : red}>{s} ÷ {T.d} {ok ? `= ${n / T.d} exactly` : `leaves remainder ${n % T.d}`}</text>
     </svg>
     <Say><p>{T.d === 9 || T.d === 3 ? `Digit sum = ${sumDigits(s)}.` : T.d === 11 ? 'Use (odd places) − (even places).' : T.d === 8 ? `Last three digits: ${s.slice(-3)}.` : T.d === 18 ? `18 = 2 × 9: even, and digit sum ${sumDigits(s)}.` : `44 = 4 × 11: last two digits ${s.slice(-2)}, and the test for 11.`} {ok ? 'This digit works.' : 'Try another digit.'}</p><p>Digits that work: {all.length ? all.join(', ') : 'none'}.</p></Say>
+    <div style={{overflowX: 'auto'}}><table className="missing-digit-answers" style={{width: '100%', borderCollapse: 'collapse'}}>
+      <caption style={{textAlign: 'left', fontWeight: 700, paddingBlock: 12}}>Correct digits for every row</caption>
+      <thead><tr><th scope="col">Number ÷ divisor</th><th scope="col">Digit(s) that work</th><th scope="col">Completed numbers</th></tr></thead>
+      <tbody>{TEMPLATES.map(template => {
+        const digits = Array.from({length: 10}, (_, digit) => digit).filter(digit => Number(template.t.replace('?', String(digit))) % template.d === 0);
+        return <tr key={template.t}><th scope="row" style={{padding: '10px 8px', borderTop: '1px solid #dbe3ee'}}>{template.t} ÷ {template.d}</th><td style={{padding: '10px 8px', borderTop: '1px solid #dbe3ee'}}>{digits.join(', ') || 'none'}</td><td style={{padding: '10px 8px', borderTop: '1px solid #dbe3ee'}}>{digits.map(digit => template.t.replace('?', String(digit))).join(', ') || 'none'}</td></tr>;
+      })}</tbody>
+    </table></div>
   </Box>;
 }
 
