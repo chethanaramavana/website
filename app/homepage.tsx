@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
-import WeeklyProblemBoard from './weekly-problem';
 import HomepagePackages from './homepage-packages';
 import Brand, { SiteFooter } from './brand';
 import './homepage.css';
@@ -29,7 +28,7 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
           <a href="#basics">Maths Basics</a><a href="#syllabus">School maths</a><a href="/free-notes">Free Notes</a><a href="#packages">Exam packages</a>
           <details className="rmc-more-nav" onKeyDown={event => { if (event.key === 'Escape') event.currentTarget.open = false; }}>
             <summary>More<ChevronDown aria-hidden="true" /></summary>
-            <div><a href="/sample-learning">Sample lessons</a><a href="/previous-papers">Past papers</a><a href="/maths-around-us">Maths Around Us</a><a href="/about">About us</a><a href="/careers">Careers</a><a href="/contact">Contact</a></div>
+            <div><a href="/sample-learning">Sample lessons</a><a href="/previous-papers">Past papers</a><a href="/puzzles-and-facts">Puzzles and Facts</a><a href="/maths-around-us">Maths Around Us</a><a href="/about">About us</a><a href="/careers">Careers</a><a href="/contact">Contact</a></div>
           </details>
           <a className="rmc-button rmc-button-outline rmc-login" href="/student">{signedIn ? 'My learning' : 'Log in'}</a>
         </nav>
@@ -66,8 +65,6 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
           <h2 id="how-title">How it works</h2>
           <ol><li>Study the notes.</li><li>Attempt the paper.</li><li>Upload your answers and get them marked.</li></ol>
         </section>
-
-        <WeeklyProblemBoard compact />
 
         <section id="contact" className="rmc-help-strip" aria-labelledby="contact-title">
           <div><h2 id="contact-title">Need help choosing?</h2><p>Tell us your child’s class.</p></div>

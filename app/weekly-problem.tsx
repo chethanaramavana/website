@@ -6,9 +6,11 @@ type Problem = { number: number; question: string; solution: string | null };
 export default function WeeklyProblemBoard({
   archive = false,
   compact = false,
+  hub = false,
 }: {
   archive?: boolean;
   compact?: boolean;
+  hub?: boolean;
 }) {
   const [problems, setProblems] = useState<Problem[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -30,6 +32,20 @@ export default function WeeklyProblemBoard({
     : problems?.length
       ? problems.slice(0, 1)
       : [sample];
+  if (hub) {
+    const entries = problems?.length ? problems : problems || failed ? [sample] : [];
+    return <section aria-labelledby="puzzle-weekly-title" className="puzzle-weekly">
+      <h2 id="puzzle-weekly-title">This week’s problem</h2>
+      {!problems && !failed && <p role="status">Loading problems…</p>}
+      {failed && <p role="alert">Published problems are temporarily unavailable. A preview is shown below.</p>}
+      {entries.map((problem, index) => <article id={`problem-${problem.number}`} key={problem.number} className="puzzle-problem">
+        <h3>{problems?.length ? `${index === 0 ? 'Latest · ' : ''}Problem ${problem.number}` : 'Preview problem'}</h3>
+        <p><Tex>{problem.question}</Tex></p>
+        {problem.solution ? <details className="rmc-solution"><summary>See the solution</summary><div><Tex>{problem.solution}</Tex></div></details> : <p>The solution has not been released yet.</p>}
+        {index === 0 && <nav aria-label="Earlier problems"><h3>Earlier problems</h3>{entries.length > 1 ? <ul>{entries.slice(1).map(earlier => <li key={earlier.number}><a href={`#problem-${earlier.number}`}>Problem {earlier.number}</a></li>)}</ul> : <p>Earlier published problems will appear here.</p>}</nav>}
+      </article>)}
+    </section>;
+  }
   if (compact) {
     const current = list[0];
     return <section className="rmc-weekly-short" aria-labelledby="weekly-short-title">

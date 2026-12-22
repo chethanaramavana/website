@@ -35,6 +35,7 @@ export function SiteFooter() {
           <a href="/about">About</a>
           <a href="/contact">Contact</a>
           <a href="/sample-learning">Sample lessons</a>
+          <a href="/puzzles-and-facts">Puzzles and Facts</a>
           <a href="/careers">Careers</a>
           <a href="/teacher">Teacher log in</a>
           <a href="/terms">Terms</a>

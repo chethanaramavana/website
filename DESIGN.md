@@ -1,6 +1,10 @@
 # Ramavana website design guide
 
-## Latest homepage owner decision — seven sections
+## Latest homepage owner decision — six sections and a public puzzle hub
+
+The homepage has only the hero, class choices, Start free, four unchanged packages, How it works and contact help, in that order. All weekly problems and facts belong on the public `/puzzles-and-facts` page, with earlier-problem links and all existing Maths Around Us stories. Link the hub in More and the shared footer. Keep existing archive and story pages intact. This later owner decision supersedes the seven-section composition below.
+
+## Previous homepage owner decision — seven sections
 
 Keep the existing header, footer, crest, wordmark and colours. The homepage now contains only: the board-exam headline with one short supporting line and two actions; direct CBSE Classes 6–12 and ICSE Classes 6, 7, 10 choices; three Start free cards (public notes, the existing Class 10/Class 12 sample MCQs, Maths Basics); the four existing exam packages and prices; three brief study/attempt/upload steps; a compact weekly-problem card linking to the full problem; and WhatsApp/Contact help. Retain Free Notes navigation. Stack cards and steps on small screens, with large class buttons. Remove the concept carousel, sample paper extract, sample remark and nature-story card from the homepage composition only; their source components and routes remain available. This explicit decision supersedes earlier homepage composition guidance below.
 

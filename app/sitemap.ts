@@ -5,7 +5,7 @@ import { publicNotes, publicNotePath } from '@/lib/public-notes';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    '/', '/about', '/contact', '/sample-learning', '/maths-around-us', '/careers', '/terms', '/privacy-policy',
+    '/', '/about', '/contact', '/sample-learning', '/puzzles-and-facts', '/maths-around-us', '/careers', '/terms', '/privacy-policy',
     ...sampleLessons.map(lesson => `/sample-learning/${lesson.slug}`),
     ...natureStories.map(story => story.href),
     '/free-notes', ...publicNotes.map(publicNotePath),
