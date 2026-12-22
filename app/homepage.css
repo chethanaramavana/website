@@ -20,7 +20,7 @@
 .rmc-homepage .home-button { min-height:50px; display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border:1px solid var(--rmc-ink); border-radius:12px; background:var(--rmc-ink); color:#fff; font:600 15px/1.4 'Inter',sans-serif; text-decoration:none; text-align:center; transition:transform .15s,box-shadow .15s; }
 .rmc-homepage .home-button:hover { transform:translateY(-2px); box-shadow:0 5px 12px #0b255917; }
 .rmc-homepage .home-button-orange { background:var(--home-orange); color:var(--rmc-ink); border-color:var(--home-orange); }
-.rmc-homepage .home-button-basics { background:#fff; color:#0b2559; border:2px solid #0b2559; padding:12px 21px; }
+.rmc-homepage .home-button-basics { background:var(--home-yellow); color:#0b2559; border:2px solid #0b2559; padding:12px 21px; }
 .rmc-homepage .home-button-outline { background:transparent; color:#fff; border-color:#fff; }
 .rmc-homepage .home-login { border-radius:999px; min-height:44px; padding:10px 24px; }
 .rmc-homepage .home-menu-toggle { display:none; align-items:center; justify-content:center; min-height:44px; min-width:44px; border:1px solid var(--rmc-rule); border-radius:12px; background:#fff; color:var(--rmc-ink); }

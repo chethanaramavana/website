@@ -2,6 +2,8 @@
 
 ## Homepage only — latest owner design, 22 December 2026
 
+Latest button colour choice, delegated by the owner: Maths Basics uses the existing light yellow #FFF4DB fill with dark blue text and its 2px dark blue border.
+
 Later hero correction: keep three actions in order (Choose your class, Try a free test, Maths Basics linking to /maths-basics). The third is white with a 2px #0B2559 border. The hero has a centred 1200px maximum outer width and 24px horizontal padding, shrinkable grid columns and no horizontal overflow. Show the whole source photo without a crop, all four rounded corners and the complete example marks card at the bottom left. This updates the earlier two-action/4:3 crop direction below.
 
 The homepage uses Baloo 2 headings (800), Inter body text, dark blue #0B2559, secondary #2B3F66 and one orange accent #F5A524. Bands are #EEF3FB; ICSE tiles are #FFF4DB; borders are #E3E9F4. Cards have 20px corners and buttons 12px, except the round login button. Preserve the crest and wordmark. Keep these styles scoped to the homepage; other pages retain their current design.
