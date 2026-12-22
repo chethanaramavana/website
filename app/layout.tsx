@@ -8,6 +8,7 @@ import SessionRenewal from './session-renewal';
 import StudentPresence from './student-activity';
 import WebsiteAnalytics from './website-analytics';
 import LocalPreviewBanner from './local-preview-banner';
+import { advertisingHoldCsp } from '@/lib/advertising-policy';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -63,6 +64,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta httpEquiv="Content-Security-Policy" content={advertisingHoldCsp} />
         <meta name="google-adsense-account" content="ca-pub-6936397659082527" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

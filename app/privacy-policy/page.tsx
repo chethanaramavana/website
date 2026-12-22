@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import LearningHeader from '../learning-header';
 import { SiteFooter } from '../brand';
+import PrivacyPreferences from '../privacy-preferences';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Ramavana Mathematical Center',
@@ -14,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <article className="legal-page-card">
         <p className="legal-page-kicker">Privacy and data protection</p>
         <h1>Privacy Policy</h1>
-        <p className="legal-page-updated">Last updated: 20 December 2026</p>
+        <p className="legal-page-updated">Last updated: 22 December 2026</p>
         <p className="legal-page-intro">This policy explains what information Ramavana Mathematical Center collects through ramavanamath.com, why we use it, which service providers help us operate the website, and the choices available to students and parents.</p>
 
         <section>
@@ -52,20 +53,23 @@ export default function PrivacyPolicyPage() {
 
         <section>
           <h2>5. Cookies and website analytics</h2>
-          <p>We also collect first-party website statistics: page paths, visit times, referring website hostnames or simple campaign source labels, and broad device categories. Analytics do not store names, email addresses, IP addresses, test answers, URL parameters, fragments or full referring URLs. A random identifier in browser session storage is renewed daily and is separate from login and student records. It estimates browser-tab visitors, not identifiable people. No analytics cookies are used. We honour browser Do Not Track and Global Privacy Control signals. Analytics reports are restricted to authorised teachers. Events are kept for up to 90 days and older events are removed when new traffic is recorded.</p>
+          <p>With your optional permission, we collect first-party website statistics: page paths, visit times, referring website hostnames or simple campaign source labels, and broad device categories. Analytics do not store names, email addresses, IP addresses, test answers, URL parameters, fragments or full referring URLs. A random identifier in browser session storage is renewed daily and is separate from login and student records. It estimates browser-tab visitors, not identifiable people. These statistics are off by default and can be refused or withdrawn using Privacy choices below. No analytics cookies are used. We honour browser Do Not Track and Global Privacy Control signals. Analytics reports are restricted to authorised teachers. Events are kept for up to 90 days and older events are removed when new traffic is recorded.</p>
           <p>The website uses essential first-party cookies to complete Google Login, keep the account signed in and protect requests against forgery. These cookies are required for account, payment and test features.</p>
         </section>
 
         <section>
           <h2>6. Advertising</h2>
-          <p>We use Google AdSense to show advertisements on some pages of this website. Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s earlier visits to this website or other websites.</p>
+          <p>Advertising is currently off while we await AdSense approval and completion of the required consent setup. No Google ad-serving scripts, advertising cookies or ad requests are enabled on this website. The AdSense ownership-verification tag does not serve advertisements.</p>
+          <p>If advertising is introduced later, third-party vendors, including Google, may use cookies to serve ads. We will use child age treatment on educational articles for our school-age audience, disable personalized advertising and remarketing, and keep Auto ads off. We do not ask students to disclose their age to receive these protections.</p>
           <p>Google&apos;s use of advertising cookies, including the DoubleClick cookie, lets Google and its partners serve ads to you based on your visits to this site and other sites on the internet.</p>
           <p>You can turn off personalized advertising in Google Ads Settings: <a href="https://adssettings.google.com">https://adssettings.google.com</a></p>
           <p>You can also turn off some third-party vendors&apos; cookies for personalized advertising at <a href="https://www.aboutads.info">https://www.aboutads.info</a></p>
-          <p>Many of our users are students. On pages for children, we ask Google to show only non-personalized ads.</p>
+          <p>Before any advertisements can load, a Google-certified consent management platform must be configured and tested. Non-personalized ads can still use cookies. We will require the relevant consent before loading advertising technologies, honour withdrawal and browser privacy signals, and keep ads off if consent is absent or the consent platform fails. A student clicking an optional statistics choice below cannot enable ads.</p>
           <p>For more information, read how Google uses data from sites that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
           <p>Where consent is required, advertising technologies requiring it will remain off until consent is given. Advertising is limited to public teaching articles; sign-in pages, payment screens, student results, teacher areas and test-answer screens will remain free of third-party ads. We will not pass student names, email addresses, answers or marks to advertising services.</p>
         </section>
+
+        <PrivacyPreferences />
 
         <section>
           <h2>7. Storage, security and retention</h2>

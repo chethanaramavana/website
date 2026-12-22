@@ -40,6 +40,7 @@ export function SiteFooter() {
           <a href="/teacher">Teacher log in</a>
           <a href="/terms">Terms</a>
           <a href="/privacy-policy">Privacy</a>
+          <a href="/privacy-policy#privacy-choices">Privacy choices</a>
         </nav>
       </div>
       <a

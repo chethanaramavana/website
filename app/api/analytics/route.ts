@@ -8,6 +8,8 @@ let cleanedDay = '';
 export async function POST(request: Request) {
   const url = new URL(request.url);
   if (request.headers.get('origin') !== url.origin || request.headers.get('sec-fetch-site') === 'cross-site') return jsonError('Same-origin requests only.', 403);
+  // Default off, including older clients that have no recorded permission.
+  if (request.headers.get('x-rmc-analytics-consent') !== '1') return new Response(null, { status: 204 });
   if (request.headers.get('dnt') === '1' || request.headers.get('sec-gpc') === '1'
     || /bot|crawler|spider|headless/i.test(request.headers.get('user-agent') ?? '')) return new Response(null, { status: 204 });
   if (!request.headers.get('content-type')?.startsWith('application/json')) return jsonError('JSON required.', 415);
