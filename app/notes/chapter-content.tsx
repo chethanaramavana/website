@@ -14,6 +14,7 @@ import icse10ReaderNotes from '@/lib/icse10-reader-notes.json';
 import g6ReaderNotes from '@/lib/g6-reader-notes.json';
 import icse6ReaderNotes from '@/lib/icse6-reader-notes.json';
 import cbse7ReaderNotes from '@/lib/cbse7-reader-notes.json';
+import icse7ReaderNotes from '@/lib/icse7-reader-notes.json';
 import ChapterReader, {type ReaderChapter} from './chapter-reader';
 
 const icse7 = icse7Notes as unknown as Record<string, FormulaNotesData>;
@@ -48,6 +49,8 @@ export default async function ChapterNotesPage({ params, practiceHref }: { param
   const g10Reader = (g10ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g10Reader) return <><ChapterReader data={g10Reader} /><ExploreSims slug={slug} /></>;
   if(slug === 'g11-straight-lines') return <><FormulaNotes data={straightLines as FormulaNotesData} /><ExploreSims slug={slug} /></>;
+  const icse7Reader = (icse7ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
+  if (icse7Reader) return <><ChapterReader data={icse7Reader} /><ExploreSims slug={slug} /></>;
   if (icse7[slug]) return <><FormulaNotes data={icse7[slug]} /><ExploreSims slug={slug} /></>;
   const notes = getChapterNotes(slug);
   if (!notes) return <main className="notes-missing"><h1>Notes are being prepared.</h1><a href="/">Back to chapters</a></main>;

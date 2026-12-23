@@ -1,5 +1,5 @@
 'use client';
-import {useEffect, useState} from 'react';
+import {useEffect, useState, type ReactNode} from 'react';
 
 const DEFAULT_KEY = 'ramavana-integrals-ticks';
 function read(KEY: string): number[] { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v.filter((n) => Number.isInteger(n)) : []; } catch { return []; } }
@@ -16,7 +16,7 @@ function useTicks(KEY: string) {
 }
 
 /** A large tick box at the end of each session. The student ticks it after understanding the session. */
-export function SessionTick({index, total, storeKey = DEFAULT_KEY}: {index: number; total: number; storeKey?: string}) {
+export function SessionTick({index, total, storeKey = DEFAULT_KEY, next = false, finalHref, finalLabel}: {index: number; total: number; storeKey?: string; next?: boolean; finalHref?: string; finalLabel?: string}) {
   const ticks = useTicks(storeKey), done = ticks.includes(index);
   const toggle = () => write(storeKey, done ? ticks.filter((t) => t !== index) : [...ticks, index].sort((a, b) => a - b));
   const left = total - ticks.filter((t) => t < total).length - (done ? 0 : 1);
@@ -26,6 +26,20 @@ export function SessionTick({index, total, storeKey = DEFAULT_KEY}: {index: numb
       <span><strong>{done ? `Session ${index + 1} complete!` : `I understand session ${index + 1}`}</strong>
         <small>{done ? (left <= 0 ? 'You have completed every session. Brilliant work!' : `Great work. ${left} session${left === 1 ? '' : 's'} to go.`) : 'Tick this box when you can solve the examples without looking.'}</small></span>
     </button>
+    {next && done && (index + 1 < total
+      ? <a className="ir-next" href={`#session-${index + 2}`}>Go to session {index + 2} →</a>
+      : finalHref && <a className="ir-next is-final" href={finalHref}>{finalLabel ?? 'Go to the next level →'}</a>)}
+  </div>;
+}
+
+/** Keeps a session closed until the student ticks the session before it. A student can still peek. */
+export function SessionGate({index, storeKey = DEFAULT_KEY, children}: {index: number; storeKey?: string; children: ReactNode}) {
+  const ticks = useTicks(storeKey), [peek, setPeek] = useState(false);
+  if (index === 0 || ticks.includes(index - 1) || peek) return <>{children}</>;
+  return <div className="ir-locked">
+    <span className="ir-lock" aria-hidden="true">🔒</span>
+    <p><strong>This session opens when you finish session {index}.</strong><br />Tick “I understand session {index}” above, and this session opens.</p>
+    <button type="button" onClick={() => setPeek(true)}>Peek at this session</button>
   </div>;
 }
 

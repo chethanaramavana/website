@@ -340,6 +340,78 @@ function InequalitySim(){
  </Box>;
 }
 
-const SIMS:Record<string,()=>ReactNode>={'g6-patterns':()=><OddSquare/>,'g6-lines-angles':()=><AngleMaker/>,'g6-number-play':()=><Kaprekar/>,'g6-data':()=><BarBuilder/>,'g6-prime-time':()=><Sieve/>,'g6-perimeter-area':()=><RectSim/>,'g6-fractions':()=><FractionCompare/>,'g6-constructions':()=><Bisector/>,'g6-integers':()=><IntegerWalk/>,'g11-limits-derivatives':()=><SecantTangent/>,'g11-conic-sections':()=><Conics/>,'g11-binomial-theorem':()=><Pascal/>,'g12-vector-algebra':()=><Vectors/>,'icse7-sets':()=><VennSim/>,'icse7-speed-distance-time':()=><MeetSim/>,'icse7-inequalities':()=><InequalitySim/>,'icse7-constructions':()=><Bisector/>};
+/** CBSE 7 Large numbers: the same number with Indian and international commas, and in words. */
+const ONES=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'],TENS=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+function upto99(n:number){return n<20?ONES[n]:TENS[Math.floor(n/10)]+(n%10?'-'+ONES[n%10]:'');}
+function upto999(n:number){const h=Math.floor(n/100),r=n%100;return [h?ONES[h]+' hundred':'',r?upto99(r):''].filter(Boolean).join(' ');}
+function indianWords(n:number){if(n===0)return 'zero';const cr=Math.floor(n/1e7),l=Math.floor(n/1e5)%100,t=Math.floor(n/1e3)%100,r=n%1000;return [cr?upto999(cr)+' crore':'',l?upto99(l)+' lakh':'',t?upto99(t)+' thousand':'',r?upto999(r):''].filter(Boolean).join(' ');}
+function indianCommas(n:number){const s=String(n);if(s.length<=3)return s;let head=s.slice(0,-3);const parts:string[]=[];while(head.length>2){parts.unshift(head.slice(-2));head=head.slice(0,-2);}if(head)parts.unshift(head);return [...parts,s.slice(-3)].join(',');}
+function PlaceValueBuilder(){
+ const places=[['Crore',1e7],['Ten lakh',1e6],['Lakh',1e5],['Ten thousand',1e4],['Thousand',1e3],['Hundred',100],['Ten',10],['One',1]] as const;
+ const [d,setD]=useState<number[]>([0,6,5,2,0,7,0,4]);const n=d.reduce((s,x,i)=>s+x*places[i][1],0);
+ const set=(i:number,v:number)=>setD(d.map((x,k)=>k===i?v:x));
+ return <Box title="Build a big number">
+  <svg className="explore-canvas" viewBox="0 0 640 210" role="img" aria-label={`${indianCommas(n)}: ${indianWords(n)}`}>
+   {places.map(([name],i)=><g key={name}><rect x={10+i*78} y="20" width="70" height="110" rx="10" fill={d[i]?BRIGHT6[i%8]:'#f3f5f8'} stroke={d[i]?EDGE6[i%8]:'#c9d1db'} strokeWidth="2"/><text x={45+i*78} y="44" textAnchor="middle" fontSize="11" fill={ink}>{name}</text><text x={45+i*78} y="100" textAnchor="middle" fontSize="38" fontWeight="700" fill={ink}>{d[i]}</text></g>)}
+   <text x="320" y="170" textAnchor="middle" fontSize="22" fontWeight="700" fill={ink}>Indian: {indianCommas(n)}   ·   International: {n.toLocaleString('en-US')}</text>
+  </svg>
+  <div className="explore-grid">{places.map(([name],i)=><Slide key={name} label={name} value={d[i]} min={0} max={9} onChange={(v)=>set(i,v)}/>)}</div>
+  <Say><p><strong>In words:</strong> {indianWords(n)}.</p><p>{n>=1e6?`That is ${(n/1e6).toLocaleString('en-US',{maximumFractionDigits:3})} million.`:'Make the number bigger than 10 lakh to see it in millions.'} Remember: 10 lakh = 1 million and 1 crore = 10 million.</p></Say>
+ </Box>;
+}
+
+/** CBSE 7 Arithmetic expressions: where the brackets go changes the value. */
+function BracketChoice(){
+ const opts=[{e:'30 + 5 × 4 − 2',s:['5 × 4 = 20','30 + 20 = 50','50 − 2 = 48'],v:48},{e:'(30 + 5) × 4 − 2',s:['30 + 5 = 35','35 × 4 = 140','140 − 2 = 138'],v:138},{e:'30 + 5 × (4 − 2)',s:['4 − 2 = 2','5 × 2 = 10','30 + 10 = 40'],v:40},{e:'(30 + 5) × (4 − 2)',s:['30 + 5 = 35','4 − 2 = 2','35 × 2 = 70'],v:70}];
+ const [i,setI]=useState(0),[k,setK]=useState(0);const o=opts[i];
+ return <Box title="Where do the brackets go?">
+  <Pick labels={['No brackets','(30 + 5) × 4 − 2','30 + 5 × (4 − 2)','(30 + 5) × (4 − 2)']} value={i} onChange={(n)=>{setI(n);setK(0);}}/>
+  <svg className="explore-canvas" viewBox="0 0 640 220" role="img" aria-label={`${o.e} = ${o.v}`}>
+   <text x="320" y="50" textAnchor="middle" fontSize="30" fontWeight="700" fill={ink}>{o.e}</text>
+   {o.s.map((t,j)=><g key={j} opacity={j<=k?1:0.15}><rect x={30+j*200} y="90" width="180" height="60" rx="12" fill={BRIGHT6[j+1]} stroke={EDGE6[j+1]} strokeWidth="2"/><text x={120+j*200} y="128" textAnchor="middle" fontSize="20" fontWeight="700" fill={ink}>{t}</text></g>)}
+   {k===2&&<text x="320" y="200" textAnchor="middle" fontSize="24" fontWeight="700" fill={EDGE6[3]}>Value = {o.v}</text>}
+  </svg>
+  <div className="explore-buttons"><button type="button" onClick={()=>setK(Math.min(2,k+1))} disabled={k===2}>Next step</button><button type="button" onClick={()=>setK(0)}>Start again</button></div>
+  <Say><p>Brackets first, then × and ÷, then + and −. The same numbers give 48, 138, 40 or 70: the brackets decide.</p></Say>
+ </Box>;
+}
+
+/** CBSE 7 Decimals: zoom into the number line between two whole numbers. */
+function DecimalZoom(){
+ const [t,setT]=useState(4),[h,setH]=useState(5);const v=2+t/10+h/100,X=(x:number)=>40+x*560;
+ return <Box title="Zoom into tenths and hundredths">
+  <div className="explore-grid"><Slide label="Tenths" value={t} min={0} max={9} onChange={setT}/><Slide label="Hundredths" value={h} min={0} max={9} onChange={setH}/></div>
+  <svg className="explore-canvas" viewBox="0 0 640 260" role="img" aria-label={`2 + ${t} tenths + ${h} hundredths = ${v.toFixed(2)}`}>
+   <path d={`M${X(0)} 70H${X(1)}`} stroke={ink} strokeWidth="2"/>
+   {Array.from({length:11},(_,k)=><g key={k}><path d={`M${X(k/10)} 62V78`} stroke={ink}/><text x={X(k/10)} y="98" textAnchor="middle" fontSize="12" fill={ink}>{(2+k/10).toFixed(1)}</text></g>)}
+   <rect x={X(t/10)} y="58" width={56} height="24" fill={BRIGHT6[1]} opacity="0.5"/>
+   <path d={`M${X(t/10)} 82L${X(0)} 160M${X((t+1)/10)} 82L${X(1)} 160`} stroke="#9aa6b5" strokeDasharray="4 4"/>
+   <path d={`M${X(0)} 170H${X(1)}`} stroke={ink} strokeWidth="2"/>
+   {Array.from({length:11},(_,k)=><g key={k}><path d={`M${X(k/10)} 162V178`} stroke={ink}/><text x={X(k/10)} y="198" textAnchor="middle" fontSize="12" fill={ink}>{(2+t/10+k/100).toFixed(2)}</text></g>)}
+   <circle cx={X(h/10)} cy="170" r="9" fill={BRIGHT6[0]} stroke={EDGE6[0]} strokeWidth="2"/>
+   <text x="320" y="240" textAnchor="middle" fontSize="22" fontWeight="700" fill={ink}>2 + {t} tenths + {h} hundredths = {v.toFixed(2)}</text>
+  </svg>
+  <Say><p>The top line goes from 2 to 3 in tenths. The blue tenth is cut into 10 hundredths on the bottom line.</p><p>{v.toFixed(2)} is between {(2+t/10).toFixed(1)} and {(2+(t+1)/10).toFixed(1)}{h===5?', exactly halfway':h>5?`, nearer to ${(2+(t+1)/10).toFixed(1)}`:`, nearer to ${(2+t/10).toFixed(1)}`}.</p></Say>
+ </Box>;
+}
+
+/** CBSE 7 Finding the unknown: keep the balance level while you solve 3x + b = c. */
+function BalanceSolve(){
+ const [a,setA]=useState(3),[x,setX]=useState(4),[b,setB]=useState(5),[step,setStep]=useState(0);const c=a*x+b;
+ const left=step===0?`${a}x + ${b}`:step===1?`${a}x`:'x',right=step===0?`${c}`:step===1?`${c} − ${b} = ${c-b}`:`${c-b} ÷ ${a} = ${x}`;
+ return <Box title="Keep the balance level">
+  <div className="explore-grid"><Slide label="Number of bags (a)" value={a} min={2} max={6} onChange={(n)=>{setA(n);setStep(0);}}/><Slide label="Loose marbles (b)" value={b} min={1} max={9} onChange={(n)=>{setB(n);setStep(0);}}/><Slide label="Hidden x" value={x} min={1} max={9} onChange={(n)=>{setX(n);setStep(0);}} show="?"/></div>
+  <svg className="explore-canvas" viewBox="0 0 640 230" role="img" aria-label={`${left} = ${right}`}>
+   <path d="M320 40V200M240 200H400M120 70H520" stroke={ink} strokeWidth="4"/><circle cx="320" cy="40" r="9" fill={gold}/>
+   <rect x="60" y="100" width="200" height="70" rx="14" fill={BRIGHT6[1]} stroke={EDGE6[1]} strokeWidth="2"/><text x="160" y="143" textAnchor="middle" fontSize="24" fontWeight="700" fill={ink}>{left}</text>
+   <rect x="380" y="100" width="200" height="70" rx="14" fill={BRIGHT6[4]} stroke={EDGE6[4]} strokeWidth="2"/><text x="480" y="143" textAnchor="middle" fontSize={step===0?24:18} fontWeight="700" fill={ink}>{right}</text>
+   <path d="M160 70V100M480 70V100" stroke="#9aa6b5" strokeDasharray="4 4"/>
+  </svg>
+  <div className="explore-buttons"><button type="button" disabled={step>0} onClick={()=>setStep(1)}>Take {b} off both sides</button><button type="button" disabled={step!==1} onClick={()=>setStep(2)}>Share both sides into {a}</button><button type="button" onClick={()=>setStep(0)}>Start again</button></div>
+  <Say><p>{step===0?`The equation is ${a}x + ${b} = ${c}. Keep the balance level: do the same to both sides.`:step===1?`Now ${a}x = ${c-b}. Next, share both sides equally into ${a} parts.`:`x = ${x}. Check: ${a} × ${x} + ${b} = ${c}.`}</p></Say>
+ </Box>;
+}
+
+const SIMS:Record<string,()=>ReactNode>={'g7-large-numbers':()=><PlaceValueBuilder/>,'g7-arithmetic-expressions':()=><BracketChoice/>,'g7-decimals-intro':()=><DecimalZoom/>,'g7-decimals-operations':()=><DecimalZoom/>,'g7-finding-the-unknown':()=><BalanceSolve/>,'g7-number-play':()=><OddSquare/>,'g7-parallel-lines':()=><AngleMaker/>,'g7-data':()=><BarBuilder/>,'g7-hcf-lcm':()=><Sieve/>,'g7-constructions-tilings':()=><Bisector/>,'g7-integers':()=><IntegerWalk/>,'g6-patterns':()=><OddSquare/>,'g6-lines-angles':()=><AngleMaker/>,'g6-number-play':()=><Kaprekar/>,'g6-data':()=><BarBuilder/>,'g6-prime-time':()=><Sieve/>,'g6-perimeter-area':()=><RectSim/>,'g6-fractions':()=><FractionCompare/>,'g6-constructions':()=><Bisector/>,'g6-integers':()=><IntegerWalk/>,'g11-limits-derivatives':()=><SecantTangent/>,'g11-conic-sections':()=><Conics/>,'g11-binomial-theorem':()=><Pascal/>,'g12-vector-algebra':()=><Vectors/>,'icse7-sets':()=><VennSim/>,'icse7-speed-distance-time':()=><MeetSim/>,'icse7-inequalities':()=><InequalitySim/>,'icse7-constructions':()=><Bisector/>};
 export const hasExplore=(slug:string)=>slug in SIMS;
 export default function ExploreSims({slug}:{slug:string}){const S=SIMS[slug];if(!S)return null;return <div className="notes-explore"><h2>Explore with a simulation</h2><p>Move the sliders and watch the picture change.</p>{S()}</div>;}

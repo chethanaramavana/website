@@ -92,3 +92,6 @@
 /* Short explanation at the start of a session (ICSE Grade 10 notes). */
 .ir-explain{background:#f4f8fd;border-left:4px solid #1f6fae;border-radius:10px;padding:6px 16px;margin:10px 0 14px}
 .ir-explain .ir-reasoning{margin:8px 0}
+.ir-next{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:999px;background:#2f7a4a;color:#fff!important;font:700 16px system-ui;text-decoration:none;box-shadow:0 4px 0 #1f5a35;transition:transform .15s}.ir-next:hover{transform:translateY(-2px)}.ir-next.is-final{background:#a94432;box-shadow:0 4px 0 #7a2e21}
+.ir-locked{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;align-items:center;margin:22px 0;padding:22px 24px;border:2px dashed #c9bcd8;border-radius:18px;background:repeating-linear-gradient(135deg,#faf7fd,#faf7fd 12px,#f3eef9 12px,#f3eef9 24px);font:16px/1.5 system-ui;color:#4b4158}.ir-lock{font-size:34px;grid-row:span 2}.ir-locked p{margin:0}.ir-locked button{justify-self:start;border:1px solid #b9a9cf;background:#fff;border-radius:999px;padding:6px 16px;font:600 14px system-ui;color:#61408e}
+@media print{.ir-next,.ir-locked button{display:none}}

@@ -1,4 +1,4436 @@
 {
+ "g7-large-numbers": {
+  "slug": "g7-large-numbers",
+  "number": 1,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Large Numbers Around Us",
+  "subtitle": "Lakhs and crores, millions, comparing, rounding and estimating",
+  "sheet": [
+   {
+    "title": "Indian system",
+    "items": [
+     "$1$ lakh $= 1{,}00{,}000$",
+     "$1$ crore $= 1{,}00{,}00{,}000$",
+     "Commas: $3$, then $2, 2, 2$ …"
+    ]
+   },
+   {
+    "title": "International system",
+    "items": [
+     "$1$ million $= 1{,}000{,}000 = 10$ lakh",
+     "$1$ crore $= 10$ million",
+     "Commas: every $3$ digits"
+    ]
+   },
+   {
+    "title": "Estimating",
+    "items": [
+     "Round each number first",
+     "$5$ or more: round up"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "How big is one lakh?",
+    "level": "board",
+    "introduction": "Anu’s school wants to collect one lakh bottle caps. Thatha asks, “If you count one cap every second, day and night, how long will it take?” One day has $24 \\times 60 \\times 60 = 86{,}400$ seconds. So one lakh seconds is more than one whole day of counting without a break!",
+    "formulas": [
+     "Each place is $10$ times the place on its right.",
+     "$1$ lakh $= 100$ thousand $= 1{,}00{,}000$",
+     "$1$ crore $= 100$ lakh $= 1{,}00{,}00{,}000$"
+    ],
+    "picture": {
+     "kind": "placevalue",
+     "heads": [
+      "Crore",
+      "Ten lakh",
+      "Lakh",
+      "Ten thousand",
+      "Thousand",
+      "Hundred",
+      "Ten",
+      "One"
+     ],
+     "digits": [
+      "",
+      "",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     "gold": [
+      2
+     ],
+     "caption": "One lakh: a 1 in the lakh place and five zeros after it."
+    },
+    "examples": [
+     {
+      "question": "How many thousands make one lakh?",
+      "steps": [
+       "$1$ lakh $= 1{,}00{,}000$",
+       "$1{,}00{,}000 \\div 1000 = 100$"
+      ],
+      "result": "$100$ thousands"
+     },
+     {
+      "question": "How many lakhs make one crore?",
+      "steps": [
+       "$1$ crore $= 1{,}00{,}00{,}000$",
+       "$1{,}00{,}00{,}000 \\div 1{,}00{,}000 = 100$"
+      ],
+      "result": "$100$ lakh"
+     },
+     {
+      "question": "A cap weighs $2$ g. How many kilograms do one lakh caps weigh?",
+      "steps": [
+       "Total $= 1{,}00{,}000 \\times 2 = 2{,}00{,}000$ g",
+       "$1$ kg $= 1000$ g, so $2{,}00{,}000 \\div 1000 = 200$"
+      ],
+      "result": "$200$ kg"
+     }
+    ]
+   },
+   {
+    "title": "Reading a big number in the Indian way",
+    "level": "board",
+    "introduction": "The newspaper says that a city has 6,52,07,040 people. Anu reads it slowly. Thatha shows her the trick: in India, commas come after the first $3$ digits from the right, and then after every $2$ digits. Each comma group has a name: crore, lakh, thousand.",
+    "formulas": [
+     "Indian commas: $3$ digits, then $2$, $2$, $2$ … from the right.",
+     "Read each group with its name: crore, lakh, thousand, then the last three digits.",
+     "Zeros in a group are not read aloud."
+    ],
+    "picture": {
+     "kind": "placevalue",
+     "heads": [
+      "Ten crore",
+      "Crore",
+      "Ten lakh",
+      "Lakh",
+      "Ten thousand",
+      "Thousand",
+      "Hundred",
+      "Ten",
+      "One"
+     ],
+     "digits": [
+      "",
+      "6",
+      "5",
+      "2",
+      "0",
+      "7",
+      "0",
+      "4",
+      "0"
+     ],
+     "gold": [
+      1,
+      3,
+      5
+     ],
+     "caption": "6 crore 52 lakh 7 thousand 40."
+    },
+    "examples": [
+     {
+      "question": "Read $6{,}52{,}07{,}040$ in words.",
+      "steps": [
+       "Groups: $6$ | $52$ | $07$ | $040$",
+       "$6$ crore, $52$ lakh, $7$ thousand, $40$"
+      ],
+      "result": "Six crore fifty-two lakh seven thousand forty"
+     },
+     {
+      "question": "Write “two crore five lakh six hundred” in figures.",
+      "steps": [
+       "Crore group: $2$. Lakh group: $05$. Thousand group: $00$. Last group: $600$."
+      ],
+      "result": "$2{,}05{,}00{,}600$"
+     },
+     {
+      "question": "Put commas in $830460125$ and read it.",
+      "steps": [
+       "From the right: $125$, then $60$, $04$, $83$",
+       "$83{,}04{,}60{,}125$"
+      ],
+      "result": "Eighty-three crore four lakh sixty thousand one hundred twenty-five"
+     }
+    ]
+   },
+   {
+    "title": "Anu’s cousin says “million”",
+    "level": "board",
+    "introduction": "Anu’s cousin Meera lives in Dubai. She says, “Our city has three million people.” Anu is puzzled: is a million bigger than a lakh? In the international system, commas come after every $3$ digits: thousand, million, billion.",
+    "formulas": [
+     "$10$ lakh $= 1$ million",
+     "$1$ crore $= 10$ million",
+     "$100$ crore $= 1$ billion",
+     "International commas: every $3$ digits from the right."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Indian system",
+      "lines": [
+       "1,00,000 = 1 lakh",
+       "10,00,000 = 10 lakh",
+       "1,00,00,000 = 1 crore"
+      ]
+     },
+     "right": {
+      "title": "International system",
+      "lines": [
+       "100,000 = 100 thousand",
+       "1,000,000 = 1 million",
+       "10,000,000 = 10 million"
+      ]
+     },
+     "caption": "The same numbers with two kinds of commas."
+    },
+    "examples": [
+     {
+      "question": "Write $3$ million in the Indian system.",
+      "steps": [
+       "$1$ million $= 10$ lakh",
+       "$3$ million $= 30$ lakh"
+      ],
+      "result": "$30{,}00{,}000$"
+     },
+     {
+      "question": "Write $45{,}600{,}000$ in the Indian system and in words.",
+      "steps": [
+       "Indian commas: $4{,}56{,}00{,}000$"
+      ],
+      "result": "Four crore fifty-six lakh"
+     },
+     {
+      "question": "How many millions make $5$ crore?",
+      "steps": [
+       "$1$ crore $= 10$ million",
+       "$5 \\times 10 = 50$"
+      ],
+      "result": "$50$ million"
+     }
+    ]
+   },
+   {
+    "title": "Which number is bigger?",
+    "level": "board",
+    "introduction": "Two villages report their populations: 3,45,780 and 2,98,450. Which is bigger? A number with more digits is bigger. When the digits are equal in number, compare from the left. The first place where the digits differ decides the answer.",
+    "formulas": [
+     "More digits means a bigger number.",
+     "Same number of digits: compare from the left.",
+     "The smallest number with given digits: smallest non-zero digit first, then the others in increasing order."
+    ],
+    "picture": {
+     "kind": "placevalue",
+     "heads": [
+      "Lakh",
+      "Ten thousand",
+      "Thousand",
+      "Hundred",
+      "Ten",
+      "One"
+     ],
+     "digits": [
+      "3",
+      "4",
+      "5",
+      "7",
+      "8",
+      "0"
+     ],
+     "gold": [
+      0
+     ],
+     "caption": "Compare the lakh digits first: 3 is greater than 2."
+    },
+    "examples": [
+     {
+      "question": "Which is bigger: $3{,}45{,}780$ or $2{,}98{,}450$? Find their total also.",
+      "steps": [
+       "Lakh digit: $3 > 2$",
+       "Total: $3{,}45{,}780 + 2{,}98{,}450 = 6{,}44{,}230$"
+      ],
+      "result": "$3{,}45{,}780$ is bigger. Total $6{,}44{,}230$"
+     },
+     {
+      "question": "Make the smallest $6$-digit number with the digits $4, 0, 2, 8, 6, 1$.",
+      "steps": [
+       "The first digit cannot be $0$: start with $1$.",
+       "Then $0, 2, 4, 6, 8$ in increasing order."
+      ],
+      "result": "$1{,}02{,}468$"
+     },
+     {
+      "question": "Make the largest $6$-digit number with the same digits.",
+      "steps": [
+       "Digits in decreasing order: $8, 6, 4, 2, 1, 0$"
+      ],
+      "result": "$8{,}64{,}210$"
+     }
+    ]
+   },
+   {
+    "title": "Quick guesses: rounding and estimating",
+    "level": "board",
+    "introduction": "A shop sells about $3{,}912$ pens a week at about ₹$198$ each. The owner wants a quick idea of the money. Thatha says, “Round first, then multiply.” $4000 \\times 200 = 8{,}00{,}000$, so the money is about eight lakh rupees.",
+    "formulas": [
+     "To round, look at the digit just to the right of the rounding place.",
+     "$5$ or more: round up. Less than $5$: round down.",
+     "Estimate first, then check your exact answer with the estimate."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 54000,
+     "to": 56000,
+     "step": 500,
+     "points": [
+      {
+       "value": 54678,
+       "label": "54,678",
+       "gold": true
+      },
+      {
+       "value": 55000,
+       "label": "55,000"
+      }
+     ],
+     "caption": "54,678 is nearer to 55,000 than to 54,000."
+    },
+    "examples": [
+     {
+      "question": "Round $54{,}678$ to the nearest thousand.",
+      "steps": [
+       "Thousands digit $4$, next digit $6 \\ge 5$: round up."
+      ],
+      "result": "$55{,}000$"
+     },
+     {
+      "question": "Estimate $3912 \\times 198$. Then find the exact product.",
+      "steps": [
+       "Estimate: $4000 \\times 200 = 8{,}00{,}000$",
+       "Exact: $3912 \\times 198 = 7{,}74{,}576$"
+      ],
+      "result": "About $8{,}00{,}000$; exactly $7{,}74{,}576$"
+     },
+     {
+      "question": "A shop sells $2450$ items a day for $365$ days. How many items is that?",
+      "steps": [
+       "Estimate: $2500 \\times 400 = 10{,}00{,}000$",
+       "Exact: $2450 \\times 365 = 8{,}94{,}250$"
+      ],
+      "result": "$8{,}94{,}250$"
+     }
+    ]
+   },
+   {
+    "title": "Patterns in big products",
+    "level": "challenge",
+    "introduction": "Thatha writes $1 \\times 9 + 2 = 11$, $12 \\times 9 + 3 = 111$, $123 \\times 9 + 4 = 1111$ and asks Anu to guess the next line. Patterns like this help you to check very big calculations without a calculator.",
+    "formulas": [
+     "A pattern rule can predict the next line.",
+     "Check a few lines by calculation before you trust a pattern.",
+     "$1$ more than the largest $8$-digit number is $10$ crore $= 10{,}00{,}00{,}000$"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Line",
+       "Value"
+      ],
+      [
+       "1 × 9 + 2",
+       "11"
+      ],
+      [
+       "12 × 9 + 3",
+       "111"
+      ],
+      [
+       "123 × 9 + 4",
+       "1111"
+      ],
+      [
+       "1234 × 9 + 5",
+       "11111"
+      ]
+     ],
+     "gold": [
+      [
+       4,
+       1
+      ]
+     ],
+     "caption": "Each line adds one more 1."
+    },
+    "examples": [
+     {
+      "question": "Find $1234 \\times 9 + 5$ from the pattern. Check by calculation.",
+      "steps": [
+       "Pattern: the answer has five $1$s.",
+       "$1234 \\times 9 = 11{,}106$ and $11{,}106 + 5 = 11{,}111$"
+      ],
+      "result": "$11{,}111$"
+     },
+     {
+      "question": "What is $1$ more than the largest $8$-digit number?",
+      "steps": [
+       "Largest $8$-digit number: $9{,}99{,}99{,}999$",
+       "$9{,}99{,}99{,}999 + 1 = 10{,}00{,}00{,}000$"
+      ],
+      "result": "$10$ crore"
+     },
+     {
+      "question": "How many seconds are there in one year of $365$ days? Is it more than $3$ crore?",
+      "steps": [
+       "$365 \\times 86{,}400 = 3{,}15{,}36{,}000$",
+       "It is more than $3{,}00{,}00{,}000$."
+      ],
+      "result": "$3{,}15{,}36{,}000$ seconds; yes"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-arithmetic-expressions": {
+  "slug": "g7-arithmetic-expressions",
+  "number": 2,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Arithmetic Expressions",
+  "subtitle": "Writing expressions, order of operations, terms, brackets and the distributive property",
+  "sheet": [
+   {
+    "title": "Order of operations",
+    "items": [
+     "Brackets first",
+     "$\\times$ and $\\div$ from left to right",
+     "$+$ and $-$ from left to right"
+    ]
+   },
+   {
+    "title": "Brackets",
+    "items": [
+     "$a - (b + c) = a - b - c$",
+     "$a - (b - c) = a - b + c$"
+    ]
+   },
+   {
+    "title": "Distributive property",
+    "items": [
+     "$a \\times (b + c) = a \\times b + a \\times c$",
+     "$a \\times (b - c) = a \\times b - a \\times c$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "A story in one line",
+    "level": "board",
+    "introduction": "Anu buys $3$ notebooks at ₹$40$ each and $2$ pens at ₹$25$ each. She pays with a ₹$500$ note. Instead of writing many lines, she writes one arithmetic expression: $500 - (3 \\times 40 + 2 \\times 25)$. An expression is a short way to tell the whole story.",
+    "formulas": [
+     "An expression uses numbers and $+,\\ -,\\ \\times,\\ \\div$.",
+     "Its value is the number that you get when you work it out.",
+     "Brackets show what to do as one group."
+    ],
+    "picture": {
+     "kind": "flow",
+     "steps": [
+      "3 × 40 = 120",
+      "2 × 25 = 50",
+      "120 + 50 = 170",
+      "500 − 170 = 330"
+     ],
+     "caption": "Anu gets ₹330 back."
+    },
+    "examples": [
+     {
+      "question": "Write an expression for Anu’s change and find its value.",
+      "steps": [
+       "Cost $= 3 \\times 40 + 2 \\times 25 = 120 + 50 = 170$",
+       "Change $= 500 - 170$"
+      ],
+      "result": "₹$330$"
+     },
+     {
+      "question": "A box has $12$ rows of $8$ laddus. $15$ laddus are eaten. Write an expression for the laddus left and find its value.",
+      "steps": [
+       "Expression: $12 \\times 8 - 15$",
+       "$96 - 15 = 81$"
+      ],
+      "result": "$81$ laddus"
+     },
+     {
+      "question": "Which story fits $5 \\times 20 + 10$?",
+      "steps": [
+       "$5$ things at ₹$20$ each, and one more thing for ₹$10$"
+      ],
+      "result": "For example: $5$ pencils at ₹$20$ each and an eraser for ₹$10$: ₹$110$"
+     }
+    ]
+   },
+   {
+    "title": "Who goes first?",
+    "level": "board",
+    "introduction": "Anu and Ravi both find $30 + 5 \\times 4$. Anu gets $140$ and Ravi gets $50$. Who is right? Everyone must follow the same order, so that one expression has one value: brackets first, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right.",
+    "formulas": [
+     "Order: Brackets → $\\times$ and $\\div$ (left to right) → $+$ and $-$ (left to right).",
+     "Multiplication does not always come before division: go from left to right."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Ravi (correct)",
+      "lines": [
+       "30 + 5 × 4",
+       "= 30 + 20",
+       "= 50"
+      ]
+     },
+     "right": {
+      "title": "Anu (wrong order)",
+      "lines": [
+       "30 + 5 × 4",
+       "= 35 × 4",
+       "= 140"
+      ]
+     },
+     "caption": "Multiply before you add, unless brackets say otherwise."
+    },
+    "examples": [
+     {
+      "question": "Find $30 + 5 \\times 4$ and $(30 + 5) \\times 4$.",
+      "steps": [
+       "$30 + 5 \\times 4 = 30 + 20 = 50$",
+       "$(30 + 5) \\times 4 = 35 \\times 4 = 140$"
+      ],
+      "result": "$50$ and $140$"
+     },
+     {
+      "question": "Find $100 - 20 \\div 4 \\times 3$.",
+      "steps": [
+       "Left to right for $\\div$ and $\\times$: $20 \\div 4 = 5$, then $5 \\times 3 = 15$",
+       "$100 - 15 = 85$"
+      ],
+      "result": "$85$"
+     },
+     {
+      "question": "Put brackets in $6 + 4 \\times 5 - 2$ to make the value $48$.",
+      "steps": [
+       "Try $(6 + 4) \\times (5 - 2) = 10 \\times 3 = 30$: no.",
+       "Try $(6 + 4) \\times 5 - 2 = 50 - 2 = 48$: yes."
+      ],
+      "result": "$(6 + 4) \\times 5 - 2 = 48$"
+     }
+    ]
+   },
+   {
+    "title": "Comparing without calculating",
+    "level": "board",
+    "introduction": "Which is bigger: $47 + 28 - 28$ or $47$? You do not need to calculate. Adding $28$ and then taking away $28$ brings you back to $47$. Good mathematicians look at the shape of an expression before they calculate.",
+    "formulas": [
+     "Adding a number and subtracting the same number changes nothing.",
+     "If one part grows and nothing else changes, the sum grows.",
+     "In $a - b$, a bigger $b$ makes the value smaller."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 40,
+     "to": 80,
+     "step": 5,
+     "jumps": [
+      {
+       "from": 47,
+       "to": 75,
+       "label": "+28"
+      },
+      {
+       "from": 75,
+       "to": 47,
+       "label": "−28"
+      }
+     ],
+     "points": [
+      {
+       "value": 47,
+       "label": "47",
+       "gold": true
+      }
+     ],
+     "caption": "Up 28 and down 28: back where you started."
+    },
+    "examples": [
+     {
+      "question": "Without calculating, compare $83 - 37 + 37$ and $83$.",
+      "steps": [
+       "Subtract $37$ and add $37$: no change."
+      ],
+      "result": "They are equal"
+     },
+     {
+      "question": "Fill in $>$, $<$ or $=$: $256 + 189 \\ \\square\\ 256 + 198$.",
+      "steps": [
+       "Both start with $256$. Compare $189$ and $198$.",
+       "$189 < 198$"
+      ],
+      "result": "$256 + 189 < 256 + 198$"
+     },
+     {
+      "question": "Fill in $>$, $<$ or $=$: $500 - 147 \\ \\square\\ 500 - 174$.",
+      "steps": [
+       "Taking away more leaves less.",
+       "$147 < 174$, so $500 - 147$ is bigger."
+      ],
+      "result": "$500 - 147 > 500 - 174$"
+     }
+    ]
+   },
+   {
+    "title": "Terms: the pieces you can move",
+    "level": "board",
+    "introduction": "In $45 - 12 + 30 - 8$, Anu sees four terms: $45$, $-12$, $+30$ and $-8$. Each term carries its sign with it. If the signs travel with the numbers, you can add the terms in any order and the value stays the same.",
+    "formulas": [
+     "Terms are the parts joined by $+$ and $-$.",
+     "A term keeps the sign in front of it.",
+     "Add the terms in any order: $45 - 12 + 30 - 8 = 45 + 30 - 12 - 8$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         70.0,
+         30
+        ],
+        [
+         180.0,
+         30
+        ],
+        [
+         180.0,
+         90
+        ],
+        [
+         70.0,
+         90
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        125.0,
+        68.0
+       ],
+       "v": "45"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200.0,
+         30
+        ],
+        [
+         310.0,
+         30
+        ],
+        [
+         310.0,
+         90
+        ],
+        [
+         200.0,
+         90
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        255.0,
+        68.0
+       ],
+       "v": "− 12"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         330.0,
+         30
+        ],
+        [
+         440.0,
+         30
+        ],
+        [
+         440.0,
+         90
+        ],
+        [
+         330.0,
+         90
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        385.0,
+        68.0
+       ],
+       "v": "+ 30"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         460.0,
+         30
+        ],
+        [
+         570.0,
+         30
+        ],
+        [
+         570.0,
+         90
+        ],
+        [
+         460.0,
+         90
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        515.0,
+        68.0
+       ],
+       "v": "− 8"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         150
+        ],
+        [
+         290,
+         150
+        ],
+        [
+         290,
+         210
+        ],
+        [
+         60,
+         210
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        175.0,
+        188.0
+       ],
+       "v": "45 + 30 = 75"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         350,
+         150
+        ],
+        [
+         580,
+         150
+        ],
+        [
+         580,
+         210
+        ],
+        [
+         350,
+         210
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        465.0,
+        188.0
+       ],
+       "v": "12 + 8 = 20"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        260
+       ],
+       "v": "75 − 20 = 55",
+       "color": "purple",
+       "size": "l"
+      }
+     ],
+     "caption": "Each term keeps its sign. Group the plus terms and the minus terms."
+    },
+    "examples": [
+     {
+      "question": "Find $45 - 12 + 30 - 8$ by grouping the terms.",
+      "steps": [
+       "Plus terms: $45 + 30 = 75$",
+       "Minus terms: $12 + 8 = 20$",
+       "$75 - 20$"
+      ],
+      "result": "$55$"
+     },
+     {
+      "question": "Find $198 + 365 + 2$ quickly.",
+      "steps": [
+       "Move the terms: $198 + 2 + 365$",
+       "$200 + 365$"
+      ],
+      "result": "$565$"
+     },
+     {
+      "question": "Write the terms of $7 \\times 5 - 12 \\div 3 + 9$ and find the value.",
+      "steps": [
+       "Terms: $7 \\times 5 = 35$, $-(12 \\div 3) = -4$ and $+9$",
+       "$35 - 4 + 9$"
+      ],
+      "result": "$40$"
+     }
+    ]
+   },
+   {
+    "title": "Opening brackets",
+    "level": "board",
+    "introduction": "Ravi has ₹$25$. He must pay ₹$8$, but he gets ₹$3$ back as a discount. So he really pays $8 - 3 = 5$ rupees: $25 - (8 - 3) = 20$. Without brackets, the same story is $25 - 8 + 3 = 20$. A minus sign in front of brackets changes the sign of every term inside.",
+    "formulas": [
+     "$a - (b + c) = a - b - c$",
+     "$a - (b - c) = a - b + c$",
+     "$a + (b - c) = a + b - c$: a plus sign changes nothing."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "With brackets",
+      "lines": [
+       "25 − (8 − 3)",
+       "= 25 − 5",
+       "= 20"
+      ]
+     },
+     "right": {
+      "title": "Brackets opened",
+      "lines": [
+       "25 − 8 + 3",
+       "= 17 + 3",
+       "= 20"
+      ]
+     },
+     "caption": "The minus sign in front turns − 3 into + 3."
+    },
+    "examples": [
+     {
+      "question": "Open the brackets and find $40 - (12 + 9)$.",
+      "steps": [
+       "$40 - 12 - 9$",
+       "$28 - 9$"
+      ],
+      "result": "$19$"
+     },
+     {
+      "question": "Open the brackets and find $60 - (25 - 7)$.",
+      "steps": [
+       "$60 - 25 + 7$",
+       "$35 + 7$"
+      ],
+      "result": "$42$"
+     },
+     {
+      "question": "Is $100 - (30 - 10) = 100 - 30 - 10$? Explain.",
+      "steps": [
+       "Left side: $100 - 20 = 80$",
+       "Right side: $100 - 30 - 10 = 60$",
+       "The correct opening is $100 - 30 + 10 = 80$."
+      ],
+      "result": "No: the sign of $10$ must change"
+     }
+    ]
+   },
+   {
+    "title": "The distributive trick",
+    "level": "challenge",
+    "introduction": "A shop sells $23$ chairs at ₹$99$ each. Thatha does it in his head: “$99$ is $100 - 1$. So $23 \\times 99 = 23 \\times 100 - 23 = 2300 - 23 = 2277$.” Splitting a number into an easy part and a small part makes hard products easy.",
+    "formulas": [
+     "$a \\times (b + c) = a \\times b + a \\times c$",
+     "$a \\times (b - c) = a \\times b - a \\times c$",
+     "Split into tens and hundreds to calculate quickly."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         60
+        ],
+        [
+         530,
+         60
+        ],
+        [
+         530,
+         200
+        ],
+        [
+         60,
+         200
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         530,
+         60
+        ],
+        [
+         580,
+         60
+        ],
+        [
+         580,
+         200
+        ],
+        [
+         530,
+         200
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        295,
+        140
+       ],
+       "v": "23 × 99 = 2277",
+       "size": "l"
+      },
+      {
+       "t": "text",
+       "p": [
+        555,
+        140
+       ],
+       "v": "23"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        40
+       ],
+       "v": "100"
+      },
+      {
+       "t": "text",
+       "p": [
+        45,
+        135
+       ],
+       "v": "23",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        295,
+        235
+       ],
+       "v": "99",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        555,
+        235
+       ],
+       "v": "1",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        275
+       ],
+       "v": "23 × 100 − 23 × 1 = 2300 − 23 = 2277",
+       "color": "purple"
+      }
+     ],
+     "caption": "Take a 23 by 100 rectangle and remove one strip of 23."
+    },
+    "examples": [
+     {
+      "question": "Find $23 \\times 99$ quickly.",
+      "steps": [
+       "$23 \\times (100 - 1) = 2300 - 23$"
+      ],
+      "result": "$2277$"
+     },
+     {
+      "question": "Find $47 \\times 102$ quickly.",
+      "steps": [
+       "$47 \\times (100 + 2) = 4700 + 94$"
+      ],
+      "result": "$4794$"
+     },
+     {
+      "question": "Find $36 \\times 25$ in two different ways.",
+      "steps": [
+       "Way 1: $36 \\times 25 = 9 \\times 4 \\times 25 = 9 \\times 100$",
+       "Way 2: $(30 + 6) \\times 25 = 750 + 150$"
+      ],
+      "result": "$900$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-decimals-intro": {
+  "slug": "g7-decimals-intro",
+  "number": 3,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "A Peek Beyond the Point",
+  "subtitle": "Tenths and hundredths, decimal place value, fractions as decimals, comparing, adding and subtracting decimals",
+  "sheet": [
+   {
+    "title": "Place value",
+    "items": [
+     "$0.1 = \\frac{1}{10}$",
+     "$0.01 = \\frac{1}{100}$",
+     "$0.001 = \\frac{1}{1000}$"
+    ]
+   },
+   {
+    "title": "Comparing",
+    "items": [
+     "Compare place by place from the left",
+     "$0.3 = 0.30$: zeros at the end do not change the value"
+    ]
+   },
+   {
+    "title": "Units",
+    "items": [
+     "$1$ cm $= 0.01$ m",
+     "$1$ g $= 0.001$ kg",
+     "$1$ paisa $=$ ₹$0.01$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Living between whole numbers",
+    "level": "board",
+    "introduction": "Anu measures a pencil with a ruler. It is longer than $12$ cm but shorter than $13$ cm. Each centimetre on the ruler has $10$ small parts. The pencil ends at the $4$th small mark. So it is $12$ cm and $4$ tenths, written $12.4$ cm. The dot is the decimal point.",
+    "formulas": [
+     "$1$ tenth $= \\frac{1}{10} = 0.1$",
+     "The decimal point separates the whole part from the parts of one.",
+     "$12.4$ means $12 + \\frac{4}{10}$."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 12,
+     "to": 13,
+     "step": 0.1,
+     "points": [
+      {
+       "value": 12.4,
+       "label": "12.4",
+       "gold": true
+      }
+     ],
+     "caption": "Between 12 and 13 there are ten equal steps of 0.1."
+    },
+    "examples": [
+     {
+      "question": "Write $7$ and $3$ tenths as a decimal.",
+      "steps": [
+       "$7 + \\frac{3}{10} = 7.3$"
+      ],
+      "result": "$7.3$"
+     },
+     {
+      "question": "Which decimal is halfway between $4$ and $5$?",
+      "steps": [
+       "Half of $1$ is $\\frac{5}{10} = 0.5$"
+      ],
+      "result": "$4.5$"
+     },
+     {
+      "question": "A ribbon is $3$ m and $6$ tenths of a metre long. Write the length as a decimal. Is it closer to $3$ m or $4$ m?",
+      "steps": [
+       "$3 + 0.6 = 3.6$ m",
+       "$0.6$ is more than half, so it is closer to $4$ m."
+      ],
+      "result": "$3.6$ m, closer to $4$ m"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "decimals",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Tenths, hundredths, thousandths",
+    "level": "board",
+    "introduction": "Thatha cuts one tenth into $10$ smaller equal parts. Each tiny part is one hundredth, $\\frac{1}{100} = 0.01$. Cut a hundredth into $10$ parts and you get a thousandth, $0.001$. Each place to the right is one tenth of the place before it.",
+    "formulas": [
+     "$0.1 = \\frac{1}{10}$, $0.01 = \\frac{1}{100}$, $0.001 = \\frac{1}{1000}$",
+     "$10$ hundredths $= 1$ tenth",
+     "Places after the point: tenths, hundredths, thousandths."
+    ],
+    "picture": {
+     "kind": "placevalue",
+     "heads": [
+      "Tens",
+      "Ones",
+      "•",
+      "Tenths",
+      "Hundredths",
+      "Thousandths"
+     ],
+     "digits": [
+      "2",
+      "3",
+      ".",
+      "4",
+      "5",
+      "6"
+     ],
+     "gold": [
+      3,
+      4,
+      5
+     ],
+     "caption": "23.456 = 2 tens + 3 ones + 4 tenths + 5 hundredths + 6 thousandths."
+    },
+    "examples": [
+     {
+      "question": "Write $23.456$ in expanded form.",
+      "steps": [
+       "$20 + 3 + \\frac{4}{10} + \\frac{5}{100} + \\frac{6}{1000}$"
+      ],
+      "result": "$20 + 3 + 0.4 + 0.05 + 0.006$"
+     },
+     {
+      "question": "What is the place value of $7$ in $5.072$?",
+      "steps": [
+       "$7$ is in the hundredths place."
+      ],
+      "result": "$\\frac{7}{100} = 0.07$"
+     },
+     {
+      "question": "Write $\\frac{3}{10} + \\frac{7}{100}$ as a decimal.",
+      "steps": [
+       "$3$ tenths and $7$ hundredths"
+      ],
+      "result": "$0.37$"
+     }
+    ]
+   },
+   {
+    "title": "Fractions that become decimals",
+    "level": "board",
+    "introduction": "Ravi eats $\\frac{1}{4}$ of a pizza. Anu asks, “What is that as a decimal?” If the bottom of a fraction can become $10$, $100$ or $1000$, the fraction is easy to write as a decimal: $\\frac{1}{4} = \\frac{25}{100} = 0.25$.",
+    "formulas": [
+     "Make the denominator $10$, $100$ or $1000$.",
+     "$\\frac{1}{2} = 0.5$, $\\frac{1}{4} = 0.25$, $\\frac{3}{4} = 0.75$, $\\frac{1}{5} = 0.2$",
+     "$\\frac{1}{8} = 0.125$"
+    ],
+    "picture": {
+     "kind": "fraction",
+     "rows": [
+      {
+       "parts": 4,
+       "shaded": 1,
+       "label": "1/4"
+      },
+      {
+       "parts": 20,
+       "shaded": 5,
+       "label": "5/20 = 25/100 = 0.25",
+       "gold": true
+      }
+     ],
+     "caption": "One quarter covers the same length as 25 hundredths."
+    },
+    "examples": [
+     {
+      "question": "Write $\\frac{3}{5}$ as a decimal.",
+      "steps": [
+       "$\\frac{3}{5} = \\frac{3 \\times 2}{5 \\times 2} = \\frac{6}{10}$"
+      ],
+      "result": "$0.6$"
+     },
+     {
+      "question": "Write $\\frac{3}{8}$ as a decimal.",
+      "steps": [
+       "$8 \\times 125 = 1000$",
+       "$\\frac{3}{8} = \\frac{375}{1000}$"
+      ],
+      "result": "$0.375$"
+     },
+     {
+      "question": "Write $0.45$ as a fraction in its lowest terms.",
+      "steps": [
+       "$0.45 = \\frac{45}{100}$",
+       "Divide top and bottom by $5$"
+      ],
+      "result": "$\\frac{9}{20}$"
+     }
+    ]
+   },
+   {
+    "title": "Is 0.25 bigger than 0.3?",
+    "level": "board",
+    "introduction": "Ravi says, “$0.25$ is bigger than $0.3$ because $25$ is bigger than $3$.” Anu draws both on a number line, and $0.3$ is to the right! Compare decimals place by place from the left: $3$ tenths is more than $2$ tenths.",
+    "formulas": [
+     "Compare the whole parts first, then tenths, then hundredths.",
+     "Write zeros at the end to make the same number of places: $0.3 = 0.30$.",
+     "More digits does not mean bigger."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 0,
+     "to": 0.5,
+     "step": 0.05,
+     "points": [
+      {
+       "value": 0.25,
+       "label": "0.25"
+      },
+      {
+       "value": 0.3,
+       "label": "0.3",
+       "gold": true
+      }
+     ],
+     "caption": "0.3 = 0.30 lies to the right of 0.25."
+    },
+    "examples": [
+     {
+      "question": "Which is bigger: $0.25$ or $0.3$?",
+      "steps": [
+       "$0.3 = 0.30$",
+       "$30$ hundredths $> 25$ hundredths"
+      ],
+      "result": "$0.3$"
+     },
+     {
+      "question": "Arrange in increasing order: $1.05,\\ 1.5,\\ 1.005,\\ 1.55$",
+      "steps": [
+       "Write with three places: $1.050,\\ 1.500,\\ 1.005,\\ 1.550$"
+      ],
+      "result": "$1.005 < 1.05 < 1.5 < 1.55$"
+     },
+     {
+      "question": "Find a decimal between $2.4$ and $2.5$.",
+      "steps": [
+       "$2.4 = 2.40$ and $2.5 = 2.50$",
+       "Any of $2.41, 2.42, \\dots, 2.49$ works."
+      ],
+      "result": "For example $2.45$"
+     }
+    ]
+   },
+   {
+    "title": "Adding and subtracting decimals",
+    "level": "board",
+    "introduction": "Anu buys a book for ₹$65.50$ and a pen for ₹$12.75$. How much does she pay? Line up the decimal points, so that tenths are under tenths and hundredths are under hundredths. Then add as with whole numbers.",
+    "formulas": [
+     "Line up the decimal points.",
+     "Fill empty places with zeros: $8 = 8.00$.",
+     "Add or subtract from the right, and carry or borrow as usual."
+    ],
+    "picture": {
+     "kind": "table",
+     "rows": [
+      [
+       "",
+       "6",
+       "5",
+       ".",
+       "5",
+       "0"
+      ],
+      [
+       "+",
+       "1",
+       "2",
+       ".",
+       "7",
+       "5"
+      ],
+      [
+       "",
+       "7",
+       "8",
+       ".",
+       "2",
+       "5"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "caption": "Points in one column: 65.50 + 12.75 = 78.25."
+    },
+    "examples": [
+     {
+      "question": "Find $65.50 + 12.75$.",
+      "steps": [
+       "Line up the points and add."
+      ],
+      "result": "$78.25$"
+     },
+     {
+      "question": "Find $2.5 + 1.75 + 0.8$.",
+      "steps": [
+       "$2.50 + 1.75 + 0.80$"
+      ],
+      "result": "$5.05$"
+     },
+     {
+      "question": "Anu pays ₹$10$ for a snack of ₹$3.65$. How much change does she get?",
+      "steps": [
+       "$10.00 - 3.65$"
+      ],
+      "result": "₹$6.35$"
+     }
+    ]
+   },
+   {
+    "title": "Decimals in measurement",
+    "level": "board",
+    "introduction": "Anu’s height is $1.45$ m. Her ruler shows centimetres. Since $1$ m $= 100$ cm, one hundredth of a metre is $1$ cm. So $1.45$ m $= 145$ cm. Decimals let us write mixed units as one number.",
+    "formulas": [
+     "$1$ m $= 100$ cm, so $1$ cm $= 0.01$ m",
+     "$1$ kg $= 1000$ g, so $1$ g $= 0.001$ kg",
+     "₹$1 = 100$ paise, so $1$ paisa $=$ ₹$0.01$"
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Mixed units",
+      "lines": [
+       "1 m 45 cm",
+       "2 kg 350 g",
+       "₹7 and 5 paise"
+      ]
+     },
+     "right": {
+      "title": "Decimal form",
+      "lines": [
+       "1.45 m",
+       "2.350 kg",
+       "₹7.05"
+      ]
+     },
+     "caption": "One decimal number replaces two units."
+    },
+    "examples": [
+     {
+      "question": "Write $2$ kg $350$ g in kilograms.",
+      "steps": [
+       "$350$ g $= \\frac{350}{1000}$ kg $= 0.350$ kg"
+      ],
+      "result": "$2.35$ kg"
+     },
+     {
+      "question": "Write $3.08$ m in centimetres.",
+      "steps": [
+       "$3.08 \\times 100 = 308$"
+      ],
+      "result": "$308$ cm"
+     },
+     {
+      "question": "A cloth of $12.4$ m is cut. A piece of $8.75$ m is used. How much is left?",
+      "steps": [
+       "$12.40 - 8.75$"
+      ],
+      "result": "$3.65$ m"
+     }
+    ]
+   },
+   {
+    "title": "Decimal patterns and closest decimals",
+    "level": "challenge",
+    "introduction": "Thatha writes $0.2, 0.4, 0.6, \\dots$ and asks, “What comes after $0.8$?” Ravi says $0.10$, but Anu says $1.0$. Anu is right: $0.8 + 0.2 = 1.0$. Careful thinking about place value solves such puzzles.",
+    "formulas": [
+     "In a sequence, find the step between terms first.",
+     "Ten tenths make one whole: $0.8 + 0.2 = 1$.",
+     "To find the closest decimal, find the distance to each choice."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 0,
+     "to": 1.4,
+     "step": 0.2,
+     "jumps": [
+      {
+       "from": 0.2,
+       "to": 0.4,
+       "label": "+0.2"
+      },
+      {
+       "from": 0.4,
+       "to": 0.6,
+       "label": "+0.2"
+      },
+      {
+       "from": 0.6,
+       "to": 0.8,
+       "label": "+0.2"
+      },
+      {
+       "from": 0.8,
+       "to": 1.0,
+       "label": "+0.2"
+      }
+     ],
+     "points": [
+      {
+       "value": 1.0,
+       "label": "1.0",
+       "gold": true
+      }
+     ],
+     "caption": "Steps of 0.2: after 0.8 comes 1.0, not 0.10."
+    },
+    "examples": [
+     {
+      "question": "Find the next two terms: $1.25,\\ 1.5,\\ 1.75,\\ \\dots$",
+      "steps": [
+       "Step $= 0.25$",
+       "$1.75 + 0.25 = 2$, $2 + 0.25 = 2.25$"
+      ],
+      "result": "$2,\\ 2.25$"
+     },
+     {
+      "question": "Which of $0.9,\\ 1.08,\\ 1.2$ is closest to $1$?",
+      "steps": [
+       "Distances: $0.1$, $0.08$, $0.2$"
+      ],
+      "result": "$1.08$"
+     },
+     {
+      "question": "How many hundredths are there in $3.2$?",
+      "steps": [
+       "$3.2 = 3.20 = \\frac{320}{100}$"
+      ],
+      "result": "$320$ hundredths"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-letter-numbers": {
+  "slug": "g7-letter-numbers",
+  "number": 4,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Expressions using Letter-Numbers",
+  "subtitle": "Variables, writing expressions from words, substitution, like terms and brackets",
+  "sheet": [
+   {
+    "title": "Writing",
+    "items": [
+     "$3n$ means $3 \\times n$",
+     "$ab$ means $a \\times b$",
+     "$a^2$ means $a \\times a$"
+    ]
+   },
+   {
+    "title": "Simplifying",
+    "items": [
+     "Combine like terms only: $3a + 5a = 8a$",
+     "$k(a + b) = ka + kb$",
+     "$-(a - b) = -a + b$"
+    ]
+   },
+   {
+    "title": "Patterns",
+    "items": [
+     "Even: $2n$",
+     "Odd: $2n + 1$",
+     "Numbers in a row: $n,\\ n + 1,\\ n + 2$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "A letter that stands for a number",
+    "level": "board",
+    "introduction": "Anu makes squares in a row with matchsticks. One square needs $4$ sticks, two squares need $7$, three need $10$. Each new square adds $3$ sticks. Instead of a table for every size, she writes one rule: for $n$ squares, she needs $3n + 1$ sticks. The letter $n$ can be any counting number.",
+    "formulas": [
+     "A letter-number (variable) stands for a number that can change.",
+     "A formula with a letter works for every value of the letter.",
+     "$3n$ means $3 \\times n$."
+    ],
+    "picture": {
+     "kind": "sticks",
+     "squares": 4,
+     "caption": "4 squares in a row: 3 × 4 + 1 = 13 sticks."
+    },
+    "examples": [
+     {
+      "question": "How many sticks make $20$ squares in a row?",
+      "steps": [
+       "Rule: $3n + 1$",
+       "$3 \\times 20 + 1 = 61$"
+      ],
+      "result": "$61$ sticks"
+     },
+     {
+      "question": "With $31$ sticks, how many squares can Anu make in a row?",
+      "steps": [
+       "$3n + 1 = 31$, so $3n = 30$"
+      ],
+      "result": "$n = 10$ squares"
+     },
+     {
+      "question": "Each pencil costs ₹$p$. Write the cost of $6$ pencils.",
+      "steps": [
+       "$6$ pencils cost $6 \\times p$"
+      ],
+      "result": "₹$6p$"
+     }
+    ]
+   },
+   {
+    "title": "Turning words into expressions",
+    "level": "board",
+    "introduction": "Ravi is $x$ years old. His sister is $3$ years older. His father is $4$ times as old as Ravi. In letter-number language: sister $= x + 3$, father $= 4x$. Short expressions say long sentences.",
+    "formulas": [
+     "“more than” → add, “less than” → subtract",
+     "“times” → multiply, “shared equally” → divide",
+     "“$5$ less than $y$” is $y - 5$, not $5 - y$."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "In words",
+       "Expression"
+      ],
+      [
+       "5 more than y",
+       "y + 5"
+      ],
+      [
+       "5 less than y",
+       "y − 5"
+      ],
+      [
+       "twice y",
+       "2y"
+      ],
+      [
+       "y shared by 4",
+       "y ÷ 4"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       1
+      ]
+     ],
+     "caption": "Read the words carefully: “less than” turns the order round."
+    },
+    "examples": [
+     {
+      "question": "Write: $7$ less than three times $m$.",
+      "steps": [
+       "Three times $m$: $3m$",
+       "Then take away $7$"
+      ],
+      "result": "$3m - 7$"
+     },
+     {
+      "question": "A box holds $k$ mangoes. Write the number of mangoes in $5$ boxes with $2$ extra mangoes.",
+      "steps": [
+       "$5$ boxes: $5k$",
+       "Add $2$"
+      ],
+      "result": "$5k + 2$"
+     },
+     {
+      "question": "Ravi is $x$ years old. Write his age $6$ years ago and after $4$ years.",
+      "steps": [
+       "$6$ years ago: $x - 6$",
+       "After $4$ years: $x + 4$"
+      ],
+      "result": "$x - 6$ and $x + 4$"
+     }
+    ]
+   },
+   {
+    "title": "Finding the value",
+    "level": "board",
+    "introduction": "The rule for sticks is $3n + 1$. To find the sticks for $8$ squares, put $8$ in place of $n$: $3 \\times 8 + 1 = 25$. Putting a number in place of a letter is called substituting.",
+    "formulas": [
+     "To find the value, replace each letter by its number.",
+     "Then follow the order of operations.",
+     "$a^2 = a \\times a$, and $ab = a \\times b$."
+    ],
+    "picture": {
+     "kind": "flow",
+     "steps": [
+      "3a + 2b",
+      "a = 4, b = 3",
+      "3 × 4 + 2 × 3",
+      "12 + 6 = 18"
+     ],
+     "caption": "Substitute, then calculate."
+    },
+    "examples": [
+     {
+      "question": "Find $3a + 2b$ when $a = 4$ and $b = 3$.",
+      "steps": [
+       "$3 \\times 4 + 2 \\times 3 = 12 + 6$"
+      ],
+      "result": "$18$"
+     },
+     {
+      "question": "Find $a^2 - 2b$ when $a = 4$ and $b = 3$.",
+      "steps": [
+       "$4 \\times 4 - 2 \\times 3 = 16 - 6$"
+      ],
+      "result": "$10$"
+     },
+     {
+      "question": "Find $5ab - a$ when $a = 4$ and $b = 3$.",
+      "steps": [
+       "$5 \\times 4 \\times 3 - 4 = 60 - 4$"
+      ],
+      "result": "$56$"
+     }
+    ]
+   },
+   {
+    "title": "Like terms: apples with apples",
+    "level": "board",
+    "introduction": "Anu has $3$ bags of apples and Ravi has $5$ bags of apples. Together they have $8$ bags: $3a + 5a = 8a$. But $3$ bags of apples and $2$ boxes of mangoes do not make $5$ of anything: $3a + 2m$ stays as it is. Only like terms can be combined.",
+    "formulas": [
+     "Like terms have the same letters with the same powers.",
+     "Add or subtract like terms by their numbers: $7x - 2x = 5x$.",
+     "Unlike terms stay separate: $3a + 2m$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         70.0,
+         30
+        ],
+        [
+         180.0,
+         30
+        ],
+        [
+         180.0,
+         90
+        ],
+        [
+         70.0,
+         90
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        125.0,
+        68.0
+       ],
+       "v": "3a"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200.0,
+         30
+        ],
+        [
+         310.0,
+         30
+        ],
+        [
+         310.0,
+         90
+        ],
+        [
+         200.0,
+         90
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        255.0,
+        68.0
+       ],
+       "v": "+ 5a"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         330.0,
+         30
+        ],
+        [
+         440.0,
+         30
+        ],
+        [
+         440.0,
+         90
+        ],
+        [
+         330.0,
+         90
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        385.0,
+        68.0
+       ],
+       "v": "+ 2m"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         460.0,
+         30
+        ],
+        [
+         570.0,
+         30
+        ],
+        [
+         570.0,
+         90
+        ],
+        [
+         460.0,
+         90
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        515.0,
+        68.0
+       ],
+       "v": "− m"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        100,
+        200,
+        150
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        194.8,
+        139.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        205.2,
+        139.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        440,
+        100,
+        440,
+        150
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        440,
+        150,
+        434.8,
+        139.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        440,
+        150,
+        445.2,
+        139.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         110,
+         160
+        ],
+        [
+         290,
+         160
+        ],
+        [
+         290,
+         220
+        ],
+        [
+         110,
+         220
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        200.0,
+        198.0
+       ],
+       "v": "8a"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         350,
+         160
+        ],
+        [
+         530,
+         160
+        ],
+        [
+         530,
+         220
+        ],
+        [
+         350,
+         220
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        440.0,
+        198.0
+       ],
+       "v": "m"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        268
+       ],
+       "v": "3a + 5a + 2m − m = 8a + m",
+       "color": "purple",
+       "size": "l"
+      }
+     ],
+     "caption": "Apples go with apples, mangoes with mangoes."
+    },
+    "examples": [
+     {
+      "question": "Simplify $3a + 5a + 2m - m$.",
+      "steps": [
+       "Like terms: $3a + 5a = 8a$ and $2m - m = m$"
+      ],
+      "result": "$8a + m$"
+     },
+     {
+      "question": "Simplify $7x + 4y - 2x + y$.",
+      "steps": [
+       "$7x - 2x = 5x$, $4y + y = 5y$"
+      ],
+      "result": "$5x + 5y$"
+     },
+     {
+      "question": "Simplify $6p - 3q + 2 - 4p + 5q - 7$.",
+      "steps": [
+       "$6p - 4p = 2p$",
+       "$-3q + 5q = 2q$",
+       "$2 - 7 = -5$"
+      ],
+      "result": "$2p + 2q - 5$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "algebra",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Opening brackets with letters",
+    "level": "board",
+    "introduction": "A notebook costs ₹$n$ and a pen costs ₹$5$. One set costs $n + 5$. Four sets cost $4(n + 5)$. Thatha opens the bracket: $4 \\times n + 4 \\times 5 = 4n + 20$. The number outside multiplies every term inside.",
+    "formulas": [
+     "$k(a + b) = ka + kb$",
+     "$-(a - b) = -a + b$",
+     "Open the brackets, then combine like terms."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         70
+        ],
+        [
+         360,
+         70
+        ],
+        [
+         360,
+         200
+        ],
+        [
+         80,
+         200
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         360,
+         70
+        ],
+        [
+         520,
+         70
+        ],
+        [
+         520,
+         200
+        ],
+        [
+         360,
+         200
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        220,
+        145
+       ],
+       "v": "4 × n = 4n",
+       "size": "l"
+      },
+      {
+       "t": "text",
+       "p": [
+        440,
+        145
+       ],
+       "v": "4 × 5 = 20"
+      },
+      {
+       "t": "text",
+       "p": [
+        220,
+        55
+       ],
+       "v": "n"
+      },
+      {
+       "t": "text",
+       "p": [
+        440,
+        55
+       ],
+       "v": "5"
+      },
+      {
+       "t": "text",
+       "p": [
+        65,
+        140
+       ],
+       "v": "4",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        300,
+        250
+       ],
+       "v": "4(n + 5) = 4n + 20",
+       "color": "purple",
+       "size": "l"
+      }
+     ],
+     "caption": "The rectangle 4 by (n + 5) splits into 4n and 20."
+    },
+    "examples": [
+     {
+      "question": "Open the brackets: $4(n + 5)$.",
+      "steps": [
+       "$4 \\times n + 4 \\times 5$"
+      ],
+      "result": "$4n + 20$"
+     },
+     {
+      "question": "Simplify $3(2x - 1) + 2(x + 4)$.",
+      "steps": [
+       "$6x - 3 + 2x + 8$",
+       "$8x + 5$"
+      ],
+      "result": "$8x + 5$"
+     },
+     {
+      "question": "Simplify $10 - (3y - 4)$.",
+      "steps": [
+       "$10 - 3y + 4$"
+      ],
+      "result": "$14 - 3y$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "identities",
+      "index": 1
+     }
+    ]
+   },
+   {
+    "title": "Patterns that algebra explains",
+    "level": "challenge",
+    "introduction": "Ravi notices: $3 + 4 = 7$, $10 + 11 = 21$, $25 + 26 = 51$. The sum of two numbers next to each other is always odd. Why? Call the first number $n$. The next is $n + 1$. Their sum is $2n + 1$, which is always one more than an even number. Algebra explains why a pattern always works.",
+    "formulas": [
+     "Two numbers next to each other: $n$ and $n + 1$.",
+     "An even number is $2n$. An odd number is $2n + 1$.",
+     "Three numbers in a row: $n,\\ n + 1,\\ n + 2$. Their sum is $3n + 3 = 3(n + 1)$."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "n",
+       "n + 1",
+       "Sum 2n + 1"
+      ],
+      [
+       "3",
+       "4",
+       "7"
+      ],
+      [
+       "10",
+       "11",
+       "21"
+      ],
+      [
+       "25",
+       "26",
+       "51"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "caption": "Every sum has the form 2n + 1: it is odd."
+    },
+    "examples": [
+     {
+      "question": "Show that the sum of three numbers in a row is always a multiple of $3$.",
+      "steps": [
+       "$n + (n + 1) + (n + 2) = 3n + 3$",
+       "$3n + 3 = 3(n + 1)$"
+      ],
+      "result": "It is $3$ times the middle number"
+     },
+     {
+      "question": "Think of a number. Double it, add $10$, halve the result and take away the number. Show that you always get $5$.",
+      "steps": [
+       "Number $x$: $2x$, then $2x + 10$",
+       "Half: $x + 5$",
+       "Take away $x$: $5$"
+      ],
+      "result": "$5$, for every number"
+     },
+     {
+      "question": "The sum of three numbers in a row is $72$. Find the numbers.",
+      "steps": [
+       "$3(n + 1) = 72$, so $n + 1 = 24$"
+      ],
+      "result": "$23,\\ 24,\\ 25$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-parallel-lines": {
+  "slug": "g7-parallel-lines",
+  "number": 5,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Parallel and Intersecting Lines",
+  "subtitle": "Linear pairs, vertically opposite angles, parallel and perpendicular lines, transversals and angle rules",
+  "sheet": [
+   {
+    "title": "Crossing lines",
+    "items": [
+     "Linear pair: $a + b = 180^\\circ$",
+     "Vertically opposite angles are equal"
+    ]
+   },
+   {
+    "title": "Parallel lines and a transversal",
+    "items": [
+     "Corresponding angles are equal (F)",
+     "Alternate angles are equal (Z)",
+     "Co-interior angles add to $180^\\circ$ (C)"
+    ]
+   },
+   {
+    "title": "Triangle",
+    "items": [
+     "$a + b + c = 180^\\circ$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "When two roads cross",
+    "level": "board",
+    "introduction": "Two straight roads cross at a junction and make four angles. Anu measures one of them: $50^\\circ$. Without measuring, she finds all the others. Angles next to each other on a straight line add to $180^\\circ$, and opposite angles are equal.",
+    "formulas": [
+     "Linear pair: two angles next to each other on a line add up to $180^\\circ$.",
+     "Vertically opposite angles are equal.",
+     "The four angles at a crossing add up to $360^\\circ$."
+    ],
+    "picture": {
+     "kind": "crossing",
+     "labels": [
+      "130°",
+      "50°",
+      "130°",
+      "50°"
+     ],
+     "caption": "Opposite angles are equal: 50° and 50°, 130° and 130°."
+    },
+    "examples": [
+     {
+      "question": "Two lines cross. One angle is $50^\\circ$. Find the other three angles.",
+      "steps": [
+       "Next angle: $180^\\circ - 50^\\circ = 130^\\circ$",
+       "Opposite angles: $50^\\circ$ and $130^\\circ$"
+      ],
+      "result": "$130^\\circ,\\ 50^\\circ,\\ 130^\\circ$"
+     },
+     {
+      "question": "Two angles of a linear pair are $x$ and $2x$. Find them.",
+      "steps": [
+       "$x + 2x = 180^\\circ$",
+       "$3x = 180^\\circ$, $x = 60^\\circ$"
+      ],
+      "result": "$60^\\circ$ and $120^\\circ$"
+     },
+     {
+      "question": "Two lines cross. One angle is $4$ times its neighbour. Find all four angles.",
+      "steps": [
+       "$x + 4x = 180^\\circ$, so $x = 36^\\circ$"
+      ],
+      "result": "$36^\\circ,\\ 144^\\circ,\\ 36^\\circ,\\ 144^\\circ$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "angles",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Lines that never meet",
+    "level": "board",
+    "introduction": "Look at the rails of a train track, the edges of your ruler or the lines in your notebook. They go on side by side and never meet. Such lines are parallel. Lines that cross at $90^\\circ$, like the corner of a page, are perpendicular.",
+    "formulas": [
+     "Parallel lines never meet. We write $l \\parallel m$.",
+     "Perpendicular lines meet at $90^\\circ$. We write $l \\perp m$.",
+     "Parallel lines stay the same distance apart."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 310,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        60,
+        70,
+        580,
+        70
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        130,
+        580,
+        130
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        600,
+        105
+       ],
+       "v": "l ∥ m",
+       "color": "sky",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        160,
+        190,
+        160,
+        290
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        80,
+        270,
+        300,
+        270
+       ]
+      },
+      {
+       "t": "right",
+       "p": [
+        160,
+        270
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        230,
+        220
+       ],
+       "v": "p ⟂ q",
+       "color": "coral",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        380,
+        290,
+        600,
+        180
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        380,
+        180,
+        600,
+        290
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        490,
+        305
+       ],
+       "v": "crossing lines, not at 90°",
+       "size": "s"
+      }
+     ],
+     "caption": "Parallel lines, perpendicular lines and crossing lines."
+    },
+    "examples": [
+     {
+      "question": "Name three things at home that show parallel lines.",
+      "steps": [
+       "Look for edges that never meet."
+      ],
+      "result": "For example: opposite edges of a door, the steps of a ladder, the strings of a guitar"
+     },
+     {
+      "question": "Lines $l$ and $m$ are both perpendicular to line $n$. How are $l$ and $m$ related?",
+      "steps": [
+       "Both make $90^\\circ$ with $n$.",
+       "They go in the same direction and never meet."
+      ],
+      "result": "$l \\parallel m$"
+     },
+     {
+      "question": "In the letter H, which segments are parallel and which are perpendicular?",
+      "steps": [
+       "The two upright strokes are parallel.",
+       "The middle bar makes $90^\\circ$ with each of them."
+      ],
+      "result": "Uprights: parallel. Bar: perpendicular to both"
+     }
+    ]
+   },
+   {
+    "title": "A transversal and three angle rules",
+    "level": "board",
+    "introduction": "A road cuts across two parallel railway lines. It makes $8$ angles. Thatha shows Anu three shapes to spot equal angles: an F-shape (corresponding angles are equal), a Z-shape (alternate angles are equal) and a C-shape (co-interior angles add to $180^\\circ$).",
+    "formulas": [
+     "A transversal is a line that cuts two or more lines.",
+     "If $l \\parallel m$: corresponding angles are equal (F).",
+     "Alternate angles are equal (Z).",
+     "Co-interior angles add up to $180^\\circ$ (C)."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        60,
+        90,
+        580,
+        90
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        210,
+        580,
+        210
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        596,
+        96
+       ],
+       "v": "l",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        596,
+        216
+       ],
+       "v": "m",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        365.0,
+        29.4,
+        225.7,
+        270.6
+       ]
+      },
+      {
+       "t": "sector",
+       "c": [
+        330,
+        90
+       ],
+       "r": 28,
+       "a1": 0,
+       "a2": 60,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        373.3,
+        70.0
+       ],
+       "v": "60°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        330,
+        90
+       ],
+       "r": 28,
+       "a1": 60,
+       "a2": 180,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        305.0,
+        51.7
+       ],
+       "v": "120°",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        330,
+        90
+       ],
+       "r": 28,
+       "a1": 180,
+       "a2": 240,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        286.7,
+        120.0
+       ],
+       "v": "60°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        330,
+        90
+       ],
+       "r": 28,
+       "a1": 240,
+       "a2": 360,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        355.0,
+        138.3
+       ],
+       "v": "120°",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        260.7,
+        210
+       ],
+       "r": 28,
+       "a1": 0,
+       "a2": 60,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        304.0,
+        190.0
+       ],
+       "v": "60°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        260.7,
+        210
+       ],
+       "r": 28,
+       "a1": 60,
+       "a2": 180,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        235.7,
+        171.7
+       ],
+       "v": "120°",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        260.7,
+        210
+       ],
+       "r": 28,
+       "a1": 180,
+       "a2": 240,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        217.4,
+        240.0
+       ],
+       "v": "60°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        260.7,
+        210
+       ],
+       "r": 28,
+       "a1": 240,
+       "a2": 360,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        285.7,
+        258.3
+       ],
+       "v": "120°",
+       "color": "sky",
+       "size": "s"
+      }
+     ],
+     "caption": "l ∥ m: every coral angle is 60° and every sky angle is 120°."
+    },
+    "examples": [
+     {
+      "question": "$l \\parallel m$ and a transversal makes $60^\\circ$ with $l$. Find the corresponding angle at $m$ and the co-interior angle.",
+      "steps": [
+       "Corresponding (F): $60^\\circ$",
+       "Co-interior (C): $180^\\circ - 60^\\circ = 120^\\circ$"
+      ],
+      "result": "$60^\\circ$ and $120^\\circ$"
+     },
+     {
+      "question": "Alternate angles are $3x + 10$ and $70^\\circ$. Find $x$.",
+      "steps": [
+       "Alternate angles are equal: $3x + 10 = 70$",
+       "$3x = 60$"
+      ],
+      "result": "$x = 20$"
+     },
+     {
+      "question": "Co-interior angles are $(2y + 20)^\\circ$ and $(y + 10)^\\circ$. Find both angles.",
+      "steps": [
+       "$2y + 20 + y + 10 = 180$",
+       "$3y = 150$, $y = 50$"
+      ],
+      "result": "$120^\\circ$ and $60^\\circ$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "angles",
+      "index": 1
+     }
+    ]
+   },
+   {
+    "title": "Are these lines parallel?",
+    "level": "board",
+    "introduction": "A carpenter wants to check that two shelves are parallel. He puts a slanting stick across them and measures the angles. If corresponding angles are equal, the shelves are parallel. The angle rules also work backwards.",
+    "formulas": [
+     "If corresponding angles are equal, the lines are parallel.",
+     "If alternate angles are equal, the lines are parallel.",
+     "If co-interior angles add to $180^\\circ$, the lines are parallel."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        60,
+        90,
+        580,
+        90
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        210,
+        580,
+        210
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        596,
+        96
+       ],
+       "v": "l",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        596,
+        216
+       ],
+       "v": "m",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        353.9,
+        24.2,
+        262.4,
+        275.8
+       ]
+      },
+      {
+       "t": "sector",
+       "c": [
+        330,
+        90
+       ],
+       "r": 28,
+       "a1": 180,
+       "a2": 250,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        289.0,
+        123.7
+       ],
+       "v": "70°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        286.3,
+        210
+       ],
+       "r": 28,
+       "a1": 70,
+       "a2": 180,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        257.6,
+        174.0
+       ],
+       "v": "110°",
+       "color": "sky",
+       "size": "s"
+      }
+     ],
+     "caption": "Co-interior angles 70° and 110° add to 180°: the lines are parallel."
+    },
+    "examples": [
+     {
+      "question": "A transversal makes co-interior angles of $70^\\circ$ and $110^\\circ$. Are the lines parallel?",
+      "steps": [
+       "$70^\\circ + 110^\\circ = 180^\\circ$"
+      ],
+      "result": "Yes"
+     },
+     {
+      "question": "Alternate angles are $48^\\circ$ and $52^\\circ$. Are the lines parallel?",
+      "steps": [
+       "Alternate angles are not equal."
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Corresponding angles are $(5x - 15)^\\circ$ and $(3x + 25)^\\circ$. For which $x$ are the lines parallel?",
+      "steps": [
+       "$5x - 15 = 3x + 25$",
+       "$2x = 40$"
+      ],
+      "result": "$x = 20$"
+     }
+    ]
+   },
+   {
+    "title": "Why a triangle’s angles make 180°",
+    "level": "challenge",
+    "introduction": "Anu draws a triangle and a line through the top corner, parallel to the base. The two alternate-angle (Z) pairs move the two bottom angles up to the top. Now all three angles sit together on a straight line. So they add up to $180^\\circ$!",
+    "formulas": [
+     "Draw a line through one vertex parallel to the opposite side.",
+     "Alternate angles move the base angles to the top.",
+     "The angles of every triangle add up to $180^\\circ$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 310,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         250
+        ],
+        [
+         520,
+         250
+        ],
+        [
+         300,
+         90
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        90,
+        580,
+        90
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "sector",
+       "c": [
+        120,
+        250
+       ],
+       "r": 34,
+       "a1": 0,
+       "a2": 41.6,
+       "fill": "coral"
+      },
+      {
+       "t": "sector",
+       "c": [
+        520,
+        250
+       ],
+       "r": 34,
+       "a1": 144,
+       "a2": 180,
+       "fill": "green"
+      },
+      {
+       "t": "sector",
+       "c": [
+        300,
+        90
+       ],
+       "r": 30,
+       "a1": 221.6,
+       "a2": 324,
+       "fill": "yellow"
+      },
+      {
+       "t": "sector",
+       "c": [
+        300,
+        90
+       ],
+       "r": 30,
+       "a1": 180,
+       "a2": 221.6,
+       "fill": "coral"
+      },
+      {
+       "t": "sector",
+       "c": [
+        300,
+        90
+       ],
+       "r": 30,
+       "a1": 324,
+       "a2": 360,
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        175,
+        240
+       ],
+       "v": "a",
+       "color": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        240
+       ],
+       "v": "b",
+       "color": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        302.7,
+        147.9
+       ],
+       "v": "c",
+       "color": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        247.4,
+        115.2
+       ],
+       "v": "a",
+       "color": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        353.3,
+        113.3
+       ],
+       "v": "b",
+       "color": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        290
+       ],
+       "v": "a + b + c = 180°",
+       "color": "purple"
+      }
+     ],
+     "caption": "The line through the top is parallel to the base. Alternate angles copy a and b to the top."
+    },
+    "examples": [
+     {
+      "question": "Two angles of a triangle are $45^\\circ$ and $75^\\circ$. Find the third.",
+      "steps": [
+       "$180^\\circ - 45^\\circ - 75^\\circ$"
+      ],
+      "result": "$60^\\circ$"
+     },
+     {
+      "question": "$l \\parallel m$. A zigzag line makes $35^\\circ$ with $l$ and $40^\\circ$ with $m$. Find the angle at the bend.",
+      "steps": [
+       "Draw a line through the bend parallel to $l$.",
+       "Alternate angles: $35^\\circ + 40^\\circ$"
+      ],
+      "result": "$75^\\circ$"
+     },
+     {
+      "question": "The angles of a triangle are $x$, $2x$ and $3x$. Find them.",
+      "steps": [
+       "$6x = 180^\\circ$, $x = 30^\\circ$"
+      ],
+      "result": "$30^\\circ,\\ 60^\\circ,\\ 90^\\circ$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-number-play": {
+  "slug": "g7-number-play",
+  "number": 6,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Number Play",
+  "subtitle": "Parity, proofs of impossibility, sums of odd numbers, magic squares and Virahānka numbers",
+  "sheet": [
+   {
+    "title": "Parity",
+    "items": [
+     "Even $+$ even $=$ even",
+     "Odd $+$ odd $=$ even",
+     "Even $+$ odd $=$ odd"
+    ]
+   },
+   {
+    "title": "Patterns",
+    "items": [
+     "$1 + 3 + \\dots + (2n - 1) = n^2$",
+     "Virahānka: $1, 2, 3, 5, 8, 13, \\dots$"
+    ]
+   },
+   {
+    "title": "Magic squares",
+    "items": [
+     "Magic sum $=$ total $\\div$ rows",
+     "$1$ to $9$: magic sum $15$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Odd and even: the pairing test",
+    "level": "board",
+    "introduction": "Anu’s class goes on a trip. The teacher says, “Find a partner.” If everyone gets a partner, the number of children is even. If one child is left alone, the number is odd. Parity means whether a number is even or odd.",
+    "formulas": [
+     "Even numbers can be put in pairs: $2, 4, 6, \\dots$",
+     "Odd numbers leave one alone: $1, 3, 5, \\dots$",
+     "Even $+$ even $=$ even, odd $+$ odd $=$ even, even $+$ odd $=$ odd."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 210,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        80,
+        70
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        80,
+        120
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        140,
+        70
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        140,
+        120
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        200,
+        70
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        200,
+        120
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        260,
+        70
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        260,
+        120
+       ],
+       "r": 18,
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        170,
+        175
+       ],
+       "v": "8: all in pairs → even",
+       "color": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        380,
+        70
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        380,
+        120
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        440,
+        70
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        440,
+        120
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        500,
+        70
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        500,
+        120
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "circle",
+       "c": [
+        560,
+        70
+       ],
+       "r": 18,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        500,
+        175
+       ],
+       "v": "7: one alone → odd",
+       "color": "coral"
+      }
+     ],
+     "caption": "Pair them up: even numbers leave nobody alone."
+    },
+    "examples": [
+     {
+      "question": "Is the sum of $5$ odd numbers even or odd?",
+      "steps": [
+       "Two odd numbers make an even sum.",
+       "$4$ odd numbers make even, and one more odd number makes the sum odd."
+      ],
+      "result": "Odd"
+     },
+     {
+      "question": "Without adding, say whether $137 + 254 + 389$ is even or odd.",
+      "steps": [
+       "Odd $+$ even $+$ odd",
+       "Odd $+$ odd $=$ even, and even $+$ even $=$ even"
+      ],
+      "result": "Even"
+     },
+     {
+      "question": "Is the product of an even number and any whole number even or odd?",
+      "steps": [
+       "$2k \\times n = 2(kn)$: it has a factor $2$."
+      ],
+      "result": "Always even"
+     }
+    ],
+    "sims": [
+     "parity-dots"
+    ]
+   },
+   {
+    "title": "Proving “impossible” with parity",
+    "level": "board",
+    "introduction": "Ravi says, “I added five odd numbers and got $20$.” Anu says, “Impossible!” She does not need to check his numbers. The sum of five odd numbers is always odd, and $20$ is even. Parity can prove that something can never happen.",
+    "formulas": [
+     "If the parity of the answer is wrong, the answer is impossible.",
+     "Odd numbers of odd terms give an odd sum.",
+     "Parity does not change when you add an even number."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "+",
+       "even",
+       "odd"
+      ],
+      [
+       "even",
+       "even",
+       "odd"
+      ],
+      [
+       "odd",
+       "odd",
+       "even"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       2
+      ]
+     ],
+     "caption": "The parity table for addition."
+    },
+    "examples": [
+     {
+      "question": "Can $5$ odd numbers add up to $20$?",
+      "steps": [
+       "The sum of $5$ odd numbers is odd.",
+       "$20$ is even."
+      ],
+      "result": "No, it is impossible"
+     },
+     {
+      "question": "Can you make ₹$25$ using only ₹$2$ coins and exactly $10$ ₹$5$ coins?",
+      "steps": [
+       "$10$ coins of ₹$5$ make ₹$50$, which is already more than ₹$25$."
+      ],
+      "result": "No"
+     },
+     {
+      "question": "A frog jumps $3$ steps forward or back each time on a number line, starting at $0$. Can it be at $0$ after $7$ jumps?",
+      "steps": [
+       "Each jump changes the position by an odd number.",
+       "After $7$ jumps the position is odd: $7$ odd numbers add up to an odd number.",
+       "$0$ is even."
+      ],
+      "result": "No"
+     }
+    ],
+    "sims": [
+     "plus-minus"
+    ]
+   },
+   {
+    "title": "Adding odd numbers makes squares",
+    "level": "board",
+    "introduction": "Thatha arranges dots: $1$ dot, then $3$ more around it to make a $2 \\times 2$ square, then $5$ more to make a $3 \\times 3$ square. So $1 + 3 + 5 = 9 = 3^2$. The sum of the first $n$ odd numbers is $n^2$.",
+    "formulas": [
+     "$1 + 3 + 5 + \\dots + (2n - 1) = n^2$",
+     "Each new odd number adds an L-shaped layer to the square.",
+     "The $n$th odd number is $2n - 1$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 240,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         40
+        ],
+        [
+         260,
+         40
+        ],
+        [
+         260,
+         80
+        ],
+        [
+         220,
+         80
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         40
+        ],
+        [
+         300,
+         40
+        ],
+        [
+         300,
+         80
+        ],
+        [
+         260,
+         80
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         40
+        ],
+        [
+         340,
+         40
+        ],
+        [
+         340,
+         80
+        ],
+        [
+         300,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         340,
+         40
+        ],
+        [
+         380,
+         40
+        ],
+        [
+         380,
+         80
+        ],
+        [
+         340,
+         80
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         80
+        ],
+        [
+         260,
+         80
+        ],
+        [
+         260,
+         120
+        ],
+        [
+         220,
+         120
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         80
+        ],
+        [
+         300,
+         80
+        ],
+        [
+         300,
+         120
+        ],
+        [
+         260,
+         120
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         80
+        ],
+        [
+         340,
+         80
+        ],
+        [
+         340,
+         120
+        ],
+        [
+         300,
+         120
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         340,
+         80
+        ],
+        [
+         380,
+         80
+        ],
+        [
+         380,
+         120
+        ],
+        [
+         340,
+         120
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         120
+        ],
+        [
+         260,
+         120
+        ],
+        [
+         260,
+         160
+        ],
+        [
+         220,
+         160
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         120
+        ],
+        [
+         300,
+         120
+        ],
+        [
+         300,
+         160
+        ],
+        [
+         260,
+         160
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         120
+        ],
+        [
+         340,
+         120
+        ],
+        [
+         340,
+         160
+        ],
+        [
+         300,
+         160
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         340,
+         120
+        ],
+        [
+         380,
+         120
+        ],
+        [
+         380,
+         160
+        ],
+        [
+         340,
+         160
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         160
+        ],
+        [
+         260,
+         160
+        ],
+        [
+         260,
+         200
+        ],
+        [
+         220,
+         200
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         160
+        ],
+        [
+         300,
+         160
+        ],
+        [
+         300,
+         200
+        ],
+        [
+         260,
+         200
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         160
+        ],
+        [
+         340,
+         160
+        ],
+        [
+         340,
+         200
+        ],
+        [
+         300,
+         200
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         340,
+         160
+        ],
+        [
+         380,
+         160
+        ],
+        [
+         380,
+         200
+        ],
+        [
+         340,
+         200
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        70
+       ],
+       "v": "1",
+       "color": "coral",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        110
+       ],
+       "v": "+ 3",
+       "color": "green",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        150
+       ],
+       "v": "+ 5",
+       "color": "sky",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        190
+       ],
+       "v": "+ 7 = 16",
+       "color": "orange",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Each L-shaped layer is the next odd number: 1 + 3 + 5 + 7 = 4²."
+    },
+    "examples": [
+     {
+      "question": "Find $1 + 3 + 5 + \\dots + 19$.",
+      "steps": [
+       "$19 = 2n - 1$ gives $n = 10$",
+       "Sum $= 10^2$"
+      ],
+      "result": "$100$"
+     },
+     {
+      "question": "Find the sum of the first $25$ odd numbers.",
+      "steps": [
+       "$25^2$"
+      ],
+      "result": "$625$"
+     },
+     {
+      "question": "Which odd number must you add to $1 + 3 + \\dots + 13$ to get $64$?",
+      "steps": [
+       "$1 + \\dots + 13 = 7^2 = 49$",
+       "$64 - 49 = 15$"
+      ],
+      "result": "$15$"
+     }
+    ]
+   },
+   {
+    "title": "Magic squares",
+    "level": "board",
+    "introduction": "In a magic square, every row, every column and both diagonals have the same sum, the magic sum. Anu tries to fill the numbers $1$ to $9$ in a $3 \\times 3$ grid. The total of $1$ to $9$ is $45$, so each of the $3$ rows must add up to $45 \\div 3 = 15$.",
+    "formulas": [
+     "Magic sum $=$ total of all numbers $\\div$ number of rows.",
+     "For $1$ to $9$, the magic sum is $15$ and $5$ is in the centre.",
+     "Adding the same number to every cell keeps the square magic."
+    ],
+    "picture": {
+     "kind": "table",
+     "rows": [
+      [
+       "2",
+       "7",
+       "6"
+      ],
+      [
+       "9",
+       "5",
+       "1"
+      ],
+      [
+       "4",
+       "3",
+       "8"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       1
+      ]
+     ],
+     "caption": "Every row, column and diagonal adds up to 15."
+    },
+    "examples": [
+     {
+      "question": "Check that the middle row and the two diagonals of the square above add up to $15$.",
+      "steps": [
+       "$9 + 5 + 1 = 15$",
+       "$2 + 5 + 8 = 15$ and $6 + 5 + 4 = 15$"
+      ],
+      "result": "Yes, all are $15$"
+     },
+     {
+      "question": "Add $10$ to every number in the square. What is the new magic sum?",
+      "steps": [
+       "Each row gets $3 \\times 10 = 30$ more.",
+       "$15 + 30$"
+      ],
+      "result": "$45$"
+     },
+     {
+      "question": "A magic square uses $3, 4, \\dots, 11$. Find its magic sum.",
+      "steps": [
+       "Total $= 3 + 4 + \\dots + 11 = 63$",
+       "$63 \\div 3$"
+      ],
+      "result": "$21$"
+     }
+    ],
+    "sims": [
+     "missing-digit"
+    ]
+   },
+   {
+    "title": "Virahānka’s rhythm numbers",
+    "level": "challenge",
+    "introduction": "Long ago, the poet-mathematician Virahānka counted rhythms made of short beats ($1$ count) and long beats ($2$ counts). A rhythm of $1$ count can be made $1$ way, $2$ counts in $2$ ways, $3$ counts in $3$ ways, $4$ counts in $5$ ways. Each number is the sum of the two before it.",
+    "formulas": [
+     "Virahānka numbers: $1, 2, 3, 5, 8, 13, 21, \\dots$",
+     "Rule: each number $=$ the sum of the two numbers before it.",
+     "Rhythms of $n$ counts: end with a short beat or a long beat."
+    ],
+    "picture": {
+     "kind": "flow",
+     "steps": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "8",
+      "13",
+      "21"
+     ],
+     "caption": "Add the last two numbers to get the next one."
+    },
+    "examples": [
+     {
+      "question": "List the rhythms of $4$ counts. (S = short, L = long)",
+      "steps": [
+       "SSSS, SSL, SLS, LSS, LL"
+      ],
+      "result": "$5$ rhythms"
+     },
+     {
+      "question": "How many rhythms have $8$ counts?",
+      "steps": [
+       "$1, 2, 3, 5, 8, 13, 21, 34$"
+      ],
+      "result": "$34$"
+     },
+     {
+      "question": "Find the $10$th Virahānka number.",
+      "steps": [
+       "$\\dots, 21, 34, 55, 89$"
+      ],
+      "result": "$89$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-triangles": {
+  "slug": "g7-triangles",
+  "number": 7,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "A Tale of Three Intersecting Lines",
+  "subtitle": "When a triangle exists, drawing triangles (SSS, SAS, ASA), the angle sum and altitudes",
+  "sheet": [
+   {
+    "title": "Sides",
+    "items": [
+     "Sum of any two sides $>$ third side",
+     "$a - b <$ third side $< a + b$"
+    ]
+   },
+   {
+    "title": "Angles",
+    "items": [
+     "$\\angle A + \\angle B + \\angle C = 180^\\circ$",
+     "Exterior angle $=$ sum of the opposite interior angles"
+    ]
+   },
+   {
+    "title": "Drawing",
+    "items": [
+     "SSS: three sides",
+     "SAS: two sides and the angle between",
+     "ASA: two angles and the side between"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Will the sticks meet?",
+    "level": "board",
+    "introduction": "Anu has three sticks of $3$ cm, $4$ cm and $8$ cm. She tries to make a triangle, but the two short sticks never meet. Their total, $7$ cm, is less than $8$ cm. In every triangle, any two sides together are longer than the third side.",
+    "formulas": [
+     "Triangle inequality: the sum of any two sides is greater than the third side.",
+     "Quick check: the two shorter sides together must be longer than the longest side."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        80,
+        230,
+        560,
+        230
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        80,
+        230,
+        170,
+        140
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        560,
+        230,
+        420,
+        120
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        258
+       ],
+       "v": "8 cm",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        110,
+        175
+       ],
+       "v": "3 cm",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        510,
+        165
+       ],
+       "v": "4 cm",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        90
+       ],
+       "v": "3 + 4 = 7, less than 8: the sticks cannot meet",
+       "color": "coral",
+       "size": "s"
+      }
+     ],
+     "caption": "If the two short sides are too short, there is no triangle."
+    },
+    "examples": [
+     {
+      "question": "Can $3$ cm, $4$ cm and $8$ cm make a triangle?",
+      "steps": [
+       "$3 + 4 = 7 < 8$"
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Can $5$ cm, $6$ cm and $10$ cm make a triangle?",
+      "steps": [
+       "$5 + 6 = 11 > 10$"
+      ],
+      "result": "Yes"
+     },
+     {
+      "question": "Can $4$ cm, $5$ cm and $9$ cm make a triangle?",
+      "steps": [
+       "$4 + 5 = 9$, which is not greater than $9$: the sides lie flat on one line."
+      ],
+      "result": "No"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "shapes",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "How long can the third side be?",
+    "level": "board",
+    "introduction": "Two sides of a triangle are $5$ cm and $9$ cm. Ravi wonders about the third side. It must be shorter than $5 + 9 = 14$ cm. It must also be longer than $9 - 5 = 4$ cm, or the short sides cannot reach.",
+    "formulas": [
+     "Third side $<$ sum of the other two.",
+     "Third side $>$ difference of the other two.",
+     "For sides $a$ and $b$ with $a > b$: $a - b <$ third side $< a + b$."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 2,
+     "points": [
+      {
+       "value": 4,
+       "label": "4 (too short)"
+      },
+      {
+       "value": 14,
+       "label": "14 (too long)"
+      }
+     ],
+     "jumps": [
+      {
+       "from": 4,
+       "to": 14,
+       "label": "possible third side"
+      }
+     ],
+     "caption": "With sides 5 cm and 9 cm, the third side is between 4 cm and 14 cm."
+    },
+    "examples": [
+     {
+      "question": "Two sides are $5$ cm and $9$ cm. Between which lengths is the third side?",
+      "steps": [
+       "$9 - 5 = 4$ and $9 + 5 = 14$"
+      ],
+      "result": "Between $4$ cm and $14$ cm"
+     },
+     {
+      "question": "Two sides are $6$ cm and $10$ cm. How many whole-number lengths can the third side have?",
+      "steps": [
+       "$4 <$ third side $< 16$",
+       "$5, 6, \\dots, 15$"
+      ],
+      "result": "$11$ lengths"
+     },
+     {
+      "question": "An isosceles triangle has two sides of $4$ cm. Can its third side be $9$ cm?",
+      "steps": [
+       "$4 + 4 = 8 < 9$"
+      ],
+      "result": "No"
+     }
+    ]
+   },
+   {
+    "title": "Drawing a triangle exactly (SSS)",
+    "level": "board",
+    "introduction": "Anu wants to draw a triangle with sides $6$ cm, $5$ cm and $4$ cm. She draws the base of $6$ cm. Every point at $5$ cm from one end lies on a circle, and every point at $4$ cm from the other end lies on another circle. Where two arcs cross, she finds the third corner.",
+    "formulas": [
+     "Draw the longest side as the base.",
+     "Draw an arc of the second length from one end and an arc of the third length from the other end.",
+     "Join the crossing point to both ends."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         170,
+         240
+        ],
+        [
+         470,
+         240
+        ],
+        [
+         357.5,
+         74.6
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "arc",
+       "c": [
+        170,
+        240
+       ],
+       "r": 250,
+       "a1": 28,
+       "a2": 55,
+       "s": "gold"
+      },
+      {
+       "t": "arc",
+       "c": [
+        470,
+        240
+       ],
+       "r": 200,
+       "a1": 110,
+       "a2": 140,
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        266
+       ],
+       "v": "BC = 6 cm",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        250,
+        150
+       ],
+       "v": "AB = 5 cm",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        430,
+        160
+       ],
+       "v": "AC = 4 cm",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        357.5,
+        62
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        156,
+        248
+       ],
+       "v": "B",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        484,
+        248
+       ],
+       "v": "C",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Arcs of 5 cm from B and 4 cm from C cross at A."
+    },
+    "examples": [
+     {
+      "question": "List the steps to draw a triangle with sides $6$ cm, $5$ cm and $4$ cm.",
+      "steps": [
+       "Draw $BC = 6$ cm.",
+       "Arc of radius $5$ cm with centre $B$.",
+       "Arc of radius $4$ cm with centre $C$.",
+       "The arcs cross at $A$. Join $AB$ and $AC$."
+      ],
+      "result": "Triangle $ABC$"
+     },
+     {
+      "question": "Why do the two arcs cross at two points?",
+      "steps": [
+       "One point is above $BC$ and one is below it.",
+       "Both give the same triangle, flipped over."
+      ],
+      "result": "Either point gives the triangle"
+     },
+     {
+      "question": "Can you draw a triangle with sides $3$ cm, $3$ cm and $7$ cm?",
+      "steps": [
+       "$3 + 3 = 6 < 7$: the arcs do not meet."
+      ],
+      "result": "No"
+     }
+    ]
+   },
+   {
+    "title": "Two sides and an angle, or two angles and a side",
+    "level": "board",
+    "introduction": "A triangle can also be drawn from two sides and the angle between them (SAS), or from two angles and the side between them (ASA). Ravi draws $AB = 5$ cm, makes $60^\\circ$ at $A$ and marks $AC = 4$ cm on the new arm. Joining $B$ and $C$ completes the triangle.",
+    "formulas": [
+     "SAS: two sides and the angle between them fix a triangle.",
+     "ASA: two angles and the side between them fix a triangle.",
+     "Use a protractor or the compass angles $60^\\circ$, $90^\\circ$, $30^\\circ$."
+    ],
+    "picture": {
+     "kind": "triangle",
+     "vertices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "sides": [
+      "5 cm",
+      "",
+      "4 cm"
+     ],
+     "angles": [
+      "60°",
+      "",
+      ""
+     ],
+     "caption": "SAS: AB = 5 cm, angle A = 60°, AC = 4 cm."
+    },
+    "examples": [
+     {
+      "question": "Write the steps to draw $\\triangle ABC$ with $AB = 5$ cm, $\\angle A = 60^\\circ$, $AC = 4$ cm.",
+      "steps": [
+       "Draw $AB = 5$ cm.",
+       "Make $60^\\circ$ at $A$.",
+       "Mark $C$ on the arm with $AC = 4$ cm. Join $BC$."
+      ],
+      "result": "SAS triangle"
+     },
+     {
+      "question": "Draw $\\triangle PQR$ with $QR = 6$ cm, $\\angle Q = 45^\\circ$, $\\angle R = 75^\\circ$. What is $\\angle P$?",
+      "steps": [
+       "$180^\\circ - 45^\\circ - 75^\\circ$"
+      ],
+      "result": "$60^\\circ$"
+     },
+     {
+      "question": "Can you draw a triangle with $\\angle A = 100^\\circ$ and $\\angle B = 90^\\circ$?",
+      "steps": [
+       "$100^\\circ + 90^\\circ = 190^\\circ > 180^\\circ$"
+      ],
+      "result": "No"
+     }
+    ]
+   },
+   {
+    "title": "The 180° secret and the outside angle",
+    "level": "board",
+    "introduction": "Tear the three corners off a paper triangle and put them side by side. They make a straight line, $180^\\circ$. Now stretch one side outside the triangle. The outside angle (exterior angle) equals the two inside angles that are far from it.",
+    "formulas": [
+     "$\\angle A + \\angle B + \\angle C = 180^\\circ$",
+     "Exterior angle $=$ sum of the two opposite interior angles.",
+     "Equilateral: each angle $60^\\circ$. Isosceles: the base angles are equal."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 310,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         260
+        ],
+        [
+         520,
+         260
+        ],
+        [
+         382.9,
+         22.6
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        520,
+        260,
+        620,
+        260
+       ]
+      },
+      {
+       "t": "sector",
+       "c": [
+        100,
+        260
+       ],
+       "r": 40,
+       "a1": 0,
+       "a2": 40,
+       "fill": "coral"
+      },
+      {
+       "t": "sector",
+       "c": [
+        382.9,
+        22.6
+       ],
+       "r": 30,
+       "a1": 220,
+       "a2": 300,
+       "fill": "green"
+      },
+      {
+       "t": "sector",
+       "c": [
+        520,
+        260
+       ],
+       "r": 36,
+       "a1": 0,
+       "a2": 120,
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        160,
+        250
+       ],
+       "v": "40°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        382.9,
+        80.6
+       ],
+       "v": "80°",
+       "color": "green",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        250
+       ],
+       "v": "60°",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        560,
+        228
+       ],
+       "v": "120°",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        300,
+        292
+       ],
+       "v": "outside angle 120° = 40° + 80°",
+       "color": "purple"
+      }
+     ],
+     "caption": "The orange outside angle equals the coral and green angles together."
+    },
+    "examples": [
+     {
+      "question": "Two angles of a triangle are $48^\\circ$ and $67^\\circ$. Find the third angle.",
+      "steps": [
+       "$180^\\circ - 48^\\circ - 67^\\circ$"
+      ],
+      "result": "$65^\\circ$"
+     },
+     {
+      "question": "An exterior angle is $120^\\circ$. One opposite interior angle is $50^\\circ$. Find the other.",
+      "steps": [
+       "$120^\\circ - 50^\\circ$"
+      ],
+      "result": "$70^\\circ$"
+     },
+     {
+      "question": "In an isosceles triangle, the angle between the equal sides is $40^\\circ$. Find the base angles.",
+      "steps": [
+       "$180^\\circ - 40^\\circ = 140^\\circ$",
+       "$140^\\circ \\div 2$"
+      ],
+      "result": "$70^\\circ$ each"
+     }
+    ]
+   },
+   {
+    "title": "Altitudes and tricky triangle problems",
+    "level": "challenge",
+    "introduction": "The altitude of a triangle is the straight-down height from a corner to the opposite side. It meets that side at $90^\\circ$. Every triangle has three altitudes. In this session you join all the ideas to solve longer problems.",
+    "formulas": [
+     "An altitude is perpendicular to the opposite side.",
+     "In a right triangle, two altitudes are the two shorter sides.",
+     "Use the angle sum and the exterior angle together."
+    ],
+    "picture": {
+     "kind": "triangle",
+     "vertices": [
+      "A",
+      "B",
+      "C"
+     ],
+     "altitude": true,
+     "caption": "The altitude from A meets BC at 90°."
+    },
+    "examples": [
+     {
+      "question": "In $\\triangle ABC$, $\\angle A : \\angle B : \\angle C = 2 : 3 : 4$. Find the angles.",
+      "steps": [
+       "$2x + 3x + 4x = 180^\\circ$",
+       "$x = 20^\\circ$"
+      ],
+      "result": "$40^\\circ,\\ 60^\\circ,\\ 80^\\circ$"
+     },
+     {
+      "question": "Each base angle of an isosceles triangle is $15^\\circ$ more than the top angle. Find all angles.",
+      "steps": [
+       "$x + 2(x + 15) = 180$",
+       "$3x = 150$, $x = 50$"
+      ],
+      "result": "$50^\\circ,\\ 65^\\circ,\\ 65^\\circ$"
+     },
+     {
+      "question": "The sides of a triangle are whole numbers. Two sides are $3$ cm and $7$ cm, and the perimeter is odd. Find the third side.",
+      "steps": [
+       "$4 <$ third side $< 10$: $5, 6, 7, 8, 9$",
+       "Perimeter $= 10 +$ third side must be odd: third side odd."
+      ],
+      "result": "$5$, $7$ or $9$ cm"
+     }
+    ]
+   }
+  ]
+ },
  "g7-working-with-fractions": {
   "slug": "g7-working-with-fractions",
   "number": 8,
@@ -606,6 +5038,3342 @@
       ],
       "result": "$120$ pages",
       "type": "Work backwards"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-geometric-twins": {
+  "slug": "g7-geometric-twins",
+  "number": 9,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Geometric Twins",
+  "subtitle": "Congruent figures, the SSS, SAS, ASA and RHS rules, traps, isosceles triangles and simple proofs",
+  "sheet": [
+   {
+    "title": "Congruence",
+    "items": [
+     "Same shape and same size: $\\cong$",
+     "Order of letters gives matching parts"
+    ]
+   },
+   {
+    "title": "Rules",
+    "items": [
+     "SSS, SAS, ASA, AAS, RHS prove congruence",
+     "AAA and SSA do not"
+    ]
+   },
+   {
+    "title": "After congruence",
+    "items": [
+     "CPCT: matching parts are equal",
+     "Isosceles: base angles are equal"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "What congruent means",
+    "level": "board",
+    "introduction": "Anu cuts two triangles from one folded sheet of paper. When she puts one on top of the other, they match exactly. Figures with the same shape and the same size are congruent. We write $\\triangle ABC \\cong \\triangle PQR$.",
+    "formulas": [
+     "Congruent figures match exactly when one is placed on the other.",
+     "You may turn or flip a figure to make it fit.",
+     "The order of letters tells which corners match: $A \\leftrightarrow P$, $B \\leftrightarrow Q$, $C \\leftrightarrow R$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         230
+        ],
+        [
+         250,
+         230
+        ],
+        [
+         130,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        46,
+        250
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        264,
+        250
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        130,
+        70
+       ],
+       "v": "C"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         380,
+         230
+        ],
+        [
+         570,
+         230
+        ],
+        [
+         450,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        366,
+        250
+       ],
+       "v": "P"
+      },
+      {
+       "t": "text",
+       "p": [
+        584,
+        250
+       ],
+       "v": "Q"
+      },
+      {
+       "t": "text",
+       "p": [
+        450,
+        70
+       ],
+       "v": "R"
+      },
+      {
+       "t": "text",
+       "p": [
+        155,
+        252
+       ],
+       "v": "‖",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        475,
+        252
+       ],
+       "v": "‖",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        86,
+        150
+       ],
+       "v": "|",
+       "color": "green",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        406,
+        150
+       ],
+       "v": "|",
+       "color": "green",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        200,
+        150
+       ],
+       "v": "|||",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        520,
+        150
+       ],
+       "v": "|||",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        40
+       ],
+       "v": "△ABC ≅ △PQR",
+       "color": "purple"
+      }
+     ],
+     "caption": "Matching marks show matching sides."
+    },
+    "examples": [
+     {
+      "question": "$\\triangle ABC \\cong \\triangle PQR$. Which side matches $BC$?",
+      "steps": [
+       "$B \\leftrightarrow Q$ and $C \\leftrightarrow R$"
+      ],
+      "result": "$QR$"
+     },
+     {
+      "question": "$\\triangle ABC \\cong \\triangle PQR$ with $\\angle A = 50^\\circ$ and $\\angle B = 70^\\circ$. Find $\\angle R$.",
+      "steps": [
+       "$\\angle R = \\angle C = 180^\\circ - 50^\\circ - 70^\\circ$"
+      ],
+      "result": "$60^\\circ$"
+     },
+     {
+      "question": "Are two squares of side $4$ cm congruent? Are two squares of sides $4$ cm and $5$ cm congruent?",
+      "steps": [
+       "Same side: same shape and size.",
+       "Different sides: different sizes."
+      ],
+      "result": "Yes; no"
+     }
+    ]
+   },
+   {
+    "title": "Do we need all six measurements?",
+    "level": "board",
+    "introduction": "A triangle has $6$ measurements: $3$ sides and $3$ angles. To check that two triangles are twins, do we need all six? No! Three well-chosen measurements are enough: SSS, SAS, ASA or AAS, and RHS for right triangles.",
+    "formulas": [
+     "SSS: three sides equal.",
+     "SAS: two sides and the angle between them equal.",
+     "ASA or AAS: two angles and one matching side equal.",
+     "RHS: right angle, hypotenuse and one side equal."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Rule",
+       "What is equal"
+      ],
+      [
+       "SSS",
+       "3 sides"
+      ],
+      [
+       "SAS",
+       "2 sides + angle between"
+      ],
+      [
+       "ASA / AAS",
+       "2 angles + 1 side"
+      ],
+      [
+       "RHS",
+       "right angle, hypotenuse, side"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       0
+      ]
+     ],
+     "caption": "Any one of these rules is enough to prove two triangles congruent."
+    },
+    "examples": [
+     {
+      "question": "$AB = PQ$, $BC = QR$ and $CA = RP$. Which rule shows the triangles are congruent?",
+      "steps": [
+       "Three pairs of sides are equal."
+      ],
+      "result": "SSS"
+     },
+     {
+      "question": "$AB = PQ$, $\\angle B = \\angle Q$ and $BC = QR$. Which rule?",
+      "steps": [
+       "The angle is between the two sides."
+      ],
+      "result": "SAS"
+     },
+     {
+      "question": "Two right triangles have hypotenuse $13$ cm and one side $5$ cm. Are they congruent?",
+      "steps": [
+       "Right angle, hypotenuse and a side: RHS"
+      ],
+      "result": "Yes, by RHS"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "shapes",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Two traps: AAA and SSA",
+    "level": "board",
+    "introduction": "Ravi draws a small triangle and a big triangle with the same three angles. They have the same shape but not the same size, so three equal angles (AAA) do not prove congruence. Two sides and an angle that is not between them (SSA) can also give two different triangles.",
+    "formulas": [
+     "AAA gives the same shape, but the size can differ.",
+     "SSA can give two different triangles.",
+     "In SAS, the angle must be between the two sides."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         230
+        ],
+        [
+         250,
+         230
+        ],
+        [
+         130,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        46,
+        250
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        264,
+        250
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        130,
+        70
+       ],
+       "v": "C"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         330,
+         230
+        ],
+        [
+         590,
+         230
+        ],
+        [
+         426,
+         25
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        316,
+        250
+       ],
+       "v": "P"
+      },
+      {
+       "t": "text",
+       "p": [
+        604,
+        250
+       ],
+       "v": "Q"
+      },
+      {
+       "t": "text",
+       "p": [
+        426,
+        15
+       ],
+       "v": "R"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        285
+       ],
+       "v": "same angles, different sizes",
+       "color": "coral"
+      }
+     ],
+     "caption": "AAA is not enough: the orange triangle is bigger."
+    },
+    "examples": [
+     {
+      "question": "Two triangles have angles $40^\\circ$, $60^\\circ$, $80^\\circ$. Must they be congruent?",
+      "steps": [
+       "They can have different sizes."
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Which of SSS, SAS, AAA, SSA, RHS prove congruence?",
+      "steps": [
+       "AAA and SSA do not."
+      ],
+      "result": "SSS, SAS and RHS"
+     },
+     {
+      "question": "Two triangles have $AB = PQ = 6$ cm, $AC = PR = 5$ cm and $\\angle B = \\angle Q = 40^\\circ$. Is that enough?",
+      "steps": [
+       "The angle $B$ is not between $AB$ and $AC$: this is SSA."
+      ],
+      "result": "No"
+     }
+    ]
+   },
+   {
+    "title": "Isosceles triangles and twin proofs",
+    "level": "board",
+    "introduction": "Fold an isosceles triangle along the line from the top to the middle of the base. The two halves match! The fold makes two congruent triangles. So the base angles are equal, and the fold line meets the base at $90^\\circ$.",
+    "formulas": [
+     "In an isosceles triangle, the angles opposite the equal sides are equal.",
+     "Write a proof in three steps: equal parts, the rule, the result.",
+     "CPCT: corresponding parts of congruent triangles are equal."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         320,
+         50
+        ],
+        [
+         140,
+         250
+        ],
+        [
+         500,
+         250
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        320,
+        50,
+        320,
+        250
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "right",
+       "p": [
+        320,
+        250
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        38
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        126,
+        258
+       ],
+       "v": "B",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        514,
+        258
+       ],
+       "v": "C",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        280
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        220,
+        140
+       ],
+       "v": "|",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        140
+       ],
+       "v": "|",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        230,
+        270
+       ],
+       "v": "‖",
+       "color": "green",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        410,
+        270
+       ],
+       "v": "‖",
+       "color": "green",
+       "size": "s"
+      }
+     ],
+     "caption": "AB = AC and BD = DC: the two halves are congruent by SSS."
+    },
+    "examples": [
+     {
+      "question": "$AB = AC$ and $D$ is the midpoint of $BC$. Prove that $\\triangle ABD \\cong \\triangle ACD$.",
+      "steps": [
+       "$AB = AC$ (given), $BD = DC$ ($D$ is the midpoint), $AD = AD$ (common)",
+       "So $\\triangle ABD \\cong \\triangle ACD$ by SSS."
+      ],
+      "result": "Congruent by SSS"
+     },
+     {
+      "question": "In the same figure, show that $\\angle B = \\angle C$.",
+      "steps": [
+       "The triangles are congruent, so by CPCT $\\angle B = \\angle C$."
+      ],
+      "result": "$\\angle B = \\angle C$"
+     },
+     {
+      "question": "An isosceles triangle has a top angle of $70^\\circ$. Find each base angle.",
+      "steps": [
+       "$(180^\\circ - 70^\\circ) \\div 2$"
+      ],
+      "result": "$55^\\circ$"
+     }
+    ]
+   },
+   {
+    "title": "Why triangles are strong",
+    "level": "challenge",
+    "introduction": "A square frame made of four sticks can be pushed into a slanting shape. A triangle frame cannot change its shape: three sides fix it (SSS). That is why bridges, roofs and electric towers are built from triangles.",
+    "formulas": [
+     "SSS means that three sides fix the shape of a triangle.",
+     "A diagonal brace turns a wobbly square into two rigid triangles.",
+     "Use congruence to show that two lengths or angles are equal."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         230
+        ],
+        [
+         220,
+         230
+        ],
+        [
+         220,
+         90
+        ],
+        [
+         60,
+         90
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         270,
+         230
+        ],
+        [
+         430,
+         230
+        ],
+        [
+         480,
+         100
+        ],
+        [
+         320,
+         100
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        140,
+        265
+       ],
+       "v": "square",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        375,
+        265
+       ],
+       "v": "pushed: it bends",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         520,
+         230
+        ],
+        [
+         620,
+         230
+        ],
+        [
+         570,
+         100
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        570,
+        265
+       ],
+       "v": "triangle: rigid",
+       "size": "s"
+      }
+     ],
+     "caption": "Squares bend under a push. Triangles keep their shape."
+    },
+    "examples": [
+     {
+      "question": "$ABCD$ is a square with diagonal $AC$. Show that $\\triangle ABC \\cong \\triangle CDA$.",
+      "steps": [
+       "$AB = CD$ and $BC = DA$ (sides of a square), $AC = CA$ (common)",
+       "SSS"
+      ],
+      "result": "Congruent by SSS"
+     },
+     {
+      "question": "In the same square, find $\\angle BAC$.",
+      "steps": [
+       "$\\triangle ABC$ is a right isosceles triangle.",
+       "$(180^\\circ - 90^\\circ) \\div 2$"
+      ],
+      "result": "$45^\\circ$"
+     },
+     {
+      "question": "$O$ is the midpoint of $AB$ and of $CD$. Show that $AC = BD$.",
+      "steps": [
+       "$OA = OB$, $OC = OD$, and $\\angle AOC = \\angle BOD$ (vertically opposite)",
+       "$\\triangle AOC \\cong \\triangle BOD$ by SAS, so $AC = BD$ by CPCT."
+      ],
+      "result": "$AC = BD$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-integers": {
+  "slug": "g7-integers",
+  "number": 10,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Operations with Integers",
+  "subtitle": "Negative numbers, adding and subtracting with tokens, multiplying and dividing integers, and their properties",
+  "sheet": [
+   {
+    "title": "Adding and subtracting",
+    "items": [
+     "$a - b = a + (-b)$",
+     "$a - (-b) = a + b$"
+    ]
+   },
+   {
+    "title": "Signs",
+    "items": [
+     "$(+)(+) = +$, $(-)(-) = +$",
+     "$(+)(-) = -$, $(-)(+) = -$",
+     "Same rules for division"
+    ]
+   },
+   {
+    "title": "Properties",
+    "items": [
+     "$a \\times b = b \\times a$",
+     "$a \\times (b + c) = ab + ac$",
+     "Division by $0$ is not defined"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Numbers below zero",
+    "level": "board",
+    "introduction": "In Leh in winter, the temperature at night is $8$ degrees below zero, written $-8^\\circ$C. In the day it rises to $5^\\circ$C. Numbers less than zero are negative. Together with $0$ and the counting numbers, they make the integers.",
+    "formulas": [
+     "Integers: $\\dots, -3, -2, -1, 0, 1, 2, 3, \\dots$",
+     "On a number line, numbers on the right are bigger.",
+     "Every integer $a$ has an opposite $-a$, and $a + (-a) = 0$."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": -10,
+     "to": 10,
+     "step": 2,
+     "points": [
+      {
+       "value": -8,
+       "label": "−8 night"
+      },
+      {
+       "value": 5,
+       "label": "5 day",
+       "gold": true
+      }
+     ],
+     "jumps": [
+      {
+       "from": -8,
+       "to": 5,
+       "label": "rise of 13"
+      }
+     ],
+     "caption": "From −8 to 5 the temperature rises by 13 degrees."
+    },
+    "examples": [
+     {
+      "question": "The temperature rises from $-8^\\circ$C to $5^\\circ$C. By how much does it rise?",
+      "steps": [
+       "$5 - (-8) = 5 + 8$"
+      ],
+      "result": "$13$ degrees"
+     },
+     {
+      "question": "Which is bigger: $-7$ or $-3$?",
+      "steps": [
+       "$-3$ is to the right of $-7$."
+      ],
+      "result": "$-3$"
+     },
+     {
+      "question": "Arrange in increasing order: $4, -6, 0, -1, 3$.",
+      "steps": [
+       "Leftmost first."
+      ],
+      "result": "$-6 < -1 < 0 < 3 < 4$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "integers",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Tokens: plus and minus cancel",
+    "level": "board",
+    "introduction": "Thatha gives Anu red tokens for $+1$ and blue tokens for $-1$. One red and one blue together make $0$: a zero pair. To find $5 + (-3)$, put $5$ red and $3$ blue tokens, and take away $3$ zero pairs. $2$ red tokens are left.",
+    "formulas": [
+     "A zero pair: $(+1) + (-1) = 0$.",
+     "Subtracting an integer is the same as adding its opposite: $a - b = a + (-b)$.",
+     "$a - (-b) = a + b$"
+    ],
+    "picture": {
+     "kind": "tokens",
+     "positive": 5,
+     "negative": 3,
+     "caption": "5 + (−3): three zero pairs cancel, 2 is left."
+    },
+    "examples": [
+     {
+      "question": "Find $5 + (-3)$ with tokens.",
+      "steps": [
+       "$3$ zero pairs cancel.",
+       "$2$ positive tokens are left."
+      ],
+      "result": "$2$"
+     },
+     {
+      "question": "Find $-4 - (-6)$.",
+      "steps": [
+       "$-4 + 6$"
+      ],
+      "result": "$2$"
+     },
+     {
+      "question": "Find $-7 + 12 - 9 + 3$.",
+      "steps": [
+       "Positives: $12 + 3 = 15$",
+       "Negatives: $-7 - 9 = -16$",
+       "$15 - 16$"
+      ],
+      "result": "$-1$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "integers",
+      "index": 1
+     }
+    ]
+   },
+   {
+    "title": "Multiplying with a negative",
+    "level": "board",
+    "introduction": "Ravi loses ₹$20$ every day in a game for $3$ days. His total change is $3 \\times (-20) = -60$, a loss of ₹$60$. Multiplying a positive number by a negative number is repeated adding of the negative number.",
+    "formulas": [
+     "positive $\\times$ negative $=$ negative",
+     "negative $\\times$ positive $=$ negative",
+     "Multiply the sizes, then decide the sign."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": -70,
+     "to": 10,
+     "step": 10,
+     "jumps": [
+      {
+       "from": 0,
+       "to": -20,
+       "label": "−20"
+      },
+      {
+       "from": -20,
+       "to": -40,
+       "label": "−20"
+      },
+      {
+       "from": -40,
+       "to": -60,
+       "label": "−20"
+      }
+     ],
+     "points": [
+      {
+       "value": -60,
+       "label": "−60",
+       "gold": true
+      }
+     ],
+     "caption": "3 × (−20): three jumps of −20 end at −60."
+    },
+    "examples": [
+     {
+      "question": "Find $3 \\times (-20)$.",
+      "steps": [
+       "$3$ jumps of $-20$"
+      ],
+      "result": "$-60$"
+     },
+     {
+      "question": "Find $(-8) \\times 7$.",
+      "steps": [
+       "Sizes: $8 \\times 7 = 56$",
+       "Signs differ: negative"
+      ],
+      "result": "$-56$"
+     },
+     {
+      "question": "A submarine dives $45$ m every minute. Where is it after $6$ minutes, starting at sea level?",
+      "steps": [
+       "$6 \\times (-45)$"
+      ],
+      "result": "$-270$ m, that is $270$ m below sea level"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "integers",
+      "index": 3
+     }
+    ]
+   },
+   {
+    "title": "Why negative × negative is positive",
+    "level": "board",
+    "introduction": "Anu writes a pattern: $3 \\times (-2) = -6$, $2 \\times (-2) = -4$, $1 \\times (-2) = -2$, $0 \\times (-2) = 0$. Each answer goes up by $2$. So the next lines must be $(-1) \\times (-2) = 2$ and $(-2) \\times (-2) = 4$. The pattern shows why negative times negative is positive.",
+    "formulas": [
+     "negative $\\times$ negative $=$ positive",
+     "An even number of negative factors: positive product.",
+     "An odd number of negative factors: negative product."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "product",
+       "value"
+      ],
+      [
+       "3 × (−2)",
+       "−6"
+      ],
+      [
+       "2 × (−2)",
+       "−4"
+      ],
+      [
+       "1 × (−2)",
+       "−2"
+      ],
+      [
+       "0 × (−2)",
+       "0"
+      ],
+      [
+       "(−1) × (−2)",
+       "2"
+      ],
+      [
+       "(−2) × (−2)",
+       "4"
+      ]
+     ],
+     "gold": [
+      [
+       5,
+       1
+      ],
+      [
+       6,
+       1
+      ]
+     ],
+     "caption": "Each answer goes up by 2: the pattern continues into positive numbers."
+    },
+    "examples": [
+     {
+      "question": "Find $(-6) \\times (-9)$.",
+      "steps": [
+       "Two negatives: positive",
+       "$6 \\times 9 = 54$"
+      ],
+      "result": "$54$"
+     },
+     {
+      "question": "Find $(-2) \\times (-3) \\times (-5)$.",
+      "steps": [
+       "Three negative factors: negative",
+       "$2 \\times 3 \\times 5 = 30$"
+      ],
+      "result": "$-30$"
+     },
+     {
+      "question": "Find $(-1)^{10}$ and $(-1)^{7}$.",
+      "steps": [
+       "$10$ negative factors: positive",
+       "$7$ negative factors: negative"
+      ],
+      "result": "$1$ and $-1$"
+     }
+    ]
+   },
+   {
+    "title": "Division is multiplication backwards",
+    "level": "board",
+    "introduction": "Since $4 \\times (-5) = -20$, we know $(-20) \\div 4 = -5$ and $(-20) \\div (-5) = 4$. Division of integers follows the same sign rules as multiplication. Brahmagupta wrote these rules about $1400$ years ago, using “fortune” for positive and “debt” for negative.",
+    "formulas": [
+     "Same signs: positive quotient. Different signs: negative quotient.",
+     "Division by $0$ is not defined.",
+     "$0 \\div a = 0$ for $a \\ne 0$."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Same signs → +",
+      "lines": [
+       "(+) ÷ (+) = +",
+       "(−) ÷ (−) = +",
+       "(−20) ÷ (−5) = 4"
+      ]
+     },
+     "right": {
+      "title": "Different signs → −",
+      "lines": [
+       "(+) ÷ (−) = −",
+       "(−) ÷ (+) = −",
+       "(−20) ÷ 4 = −5"
+      ]
+     },
+     "caption": "The sign rules for division are the same as for multiplication."
+    },
+    "examples": [
+     {
+      "question": "Find $(-72) \\div 8$.",
+      "steps": [
+       "Different signs: negative",
+       "$72 \\div 8 = 9$"
+      ],
+      "result": "$-9$"
+     },
+     {
+      "question": "Find $(-63) \\div (-7)$.",
+      "steps": [
+       "Same signs: positive"
+      ],
+      "result": "$9$"
+     },
+     {
+      "question": "The temperature fell by $18$ degrees in $6$ hours, evenly. Find the change per hour.",
+      "steps": [
+       "$(-18) \\div 6$"
+      ],
+      "result": "$-3$ degrees per hour"
+     }
+    ]
+   },
+   {
+    "title": "Rules that never change and a magic grid",
+    "level": "challenge",
+    "introduction": "Thatha shows that $(-3) \\times 4 = 4 \\times (-3)$ and $(-2) \\times (5 + (-3)) = (-2) \\times 5 + (-2) \\times (-3)$. The commutative, associative and distributive rules work for all integers. These rules make long calculations short.",
+    "formulas": [
+     "$a \\times b = b \\times a$ and $(a \\times b) \\times c = a \\times (b \\times c)$",
+     "$a \\times (b + c) = a \\times b + a \\times c$",
+     "$a \\times 1 = a$ and $a \\times 0 = 0$"
+    ],
+    "picture": {
+     "kind": "table",
+     "rows": [
+      [
+       "−1",
+       "−6",
+       "1"
+      ],
+      [
+       "0",
+       "−2",
+       "−4"
+      ],
+      [
+       "−5",
+       "2",
+       "−3"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       1
+      ]
+     ],
+     "caption": "An integer magic square: every row, column and diagonal adds up to −6."
+    },
+    "examples": [
+     {
+      "question": "Find $(-25) \\times 37 \\times 4$ quickly.",
+      "steps": [
+       "Rearrange: $(-25) \\times 4 \\times 37$",
+       "$-100 \\times 37$"
+      ],
+      "result": "$-3700$"
+     },
+     {
+      "question": "Find $(-15) \\times 98$ quickly.",
+      "steps": [
+       "$(-15) \\times (100 - 2) = -1500 + 30$"
+      ],
+      "result": "$-1470$"
+     },
+     {
+      "question": "Check that the magic square above has magic sum $-6$ in every row.",
+      "steps": [
+       "$-1 - 6 + 1 = -6$",
+       "$0 - 2 - 4 = -6$",
+       "$-5 + 2 - 3 = -6$"
+      ],
+      "result": "Yes"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-hcf-lcm": {
+  "slug": "g7-hcf-lcm",
+  "number": 11,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Finding Common Ground",
+  "subtitle": "Factors and multiples, HCF and LCM by lists and by prime factors, and word problems",
+  "sheet": [
+   {
+    "title": "HCF",
+    "items": [
+     "Highest common factor",
+     "Prime factors: common primes, smaller powers"
+    ]
+   },
+   {
+    "title": "LCM",
+    "items": [
+     "Lowest common multiple",
+     "Prime factors: all primes, bigger powers"
+    ]
+   },
+   {
+    "title": "Link",
+    "items": [
+     "HCF $\\times$ LCM $=$ product of two numbers"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Factors and multiples",
+    "level": "board",
+    "introduction": "Anu has $12$ sweets. She can put them in $1$, $2$, $3$, $4$, $6$ or $12$ equal rows. These numbers are the factors of $12$. The numbers $12, 24, 36, \\dots$ are the multiples of $12$: you get them when you count in twelves.",
+    "formulas": [
+     "$a$ is a factor of $b$ if $a$ divides $b$ with no remainder.",
+     "Multiples of $a$: $a, 2a, 3a, \\dots$",
+     "A prime number has exactly two factors: $1$ and itself."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 250,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        80,
+        60
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        130,
+        60
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        180,
+        60
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        230,
+        60
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        80,
+        110
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        130,
+        110
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        180,
+        110
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        230,
+        110
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        80,
+        160
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        130,
+        160
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        180,
+        160
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "circle",
+       "c": [
+        230,
+        160
+       ],
+       "r": 16,
+       "fill": "pink"
+      },
+      {
+       "t": "text",
+       "p": [
+        155,
+        225
+       ],
+       "v": "3 rows of 4"
+      },
+      {
+       "t": "circle",
+       "c": [
+        390,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        430,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        470,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        510,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        550,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        590,
+        80
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        390,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        430,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        470,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        510,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        550,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "circle",
+       "c": [
+        590,
+        130
+       ],
+       "r": 14,
+       "fill": "teal"
+      },
+      {
+       "t": "text",
+       "p": [
+        490,
+        225
+       ],
+       "v": "2 rows of 6"
+      }
+     ],
+     "caption": "12 sweets in equal rows: 3 × 4 and 2 × 6. So 2, 3, 4 and 6 are factors of 12."
+    },
+    "examples": [
+     {
+      "question": "List all the factors of $36$.",
+      "steps": [
+       "Pairs: $1 \\times 36$, $2 \\times 18$, $3 \\times 12$, $4 \\times 9$, $6 \\times 6$"
+      ],
+      "result": "$1, 2, 3, 4, 6, 9, 12, 18, 36$"
+     },
+     {
+      "question": "Write the first five multiples of $7$.",
+      "steps": [
+       "$7 \\times 1, 7 \\times 2, \\dots, 7 \\times 5$"
+      ],
+      "result": "$7, 14, 21, 28, 35$"
+     },
+     {
+      "question": "Is $91$ a prime number?",
+      "steps": [
+       "$91 = 7 \\times 13$"
+      ],
+      "result": "No"
+     }
+    ]
+   },
+   {
+    "title": "HCF: the biggest equal group",
+    "level": "board",
+    "introduction": "A teacher has $24$ pencils and $36$ erasers. She wants to make gift packs with the same number of pencils and the same number of erasers in each, with nothing left over. The largest number of packs is the highest common factor of $24$ and $36$, which is $12$.",
+    "formulas": [
+     "Common factors divide both numbers.",
+     "HCF $=$ the highest common factor.",
+     "Use HCF for “largest equal groups”, “greatest length that measures exactly”."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Number",
+       "Factors"
+      ],
+      [
+       "24",
+       "1, 2, 3, 4, 6, 8, 12, 24"
+      ],
+      [
+       "36",
+       "1, 2, 3, 4, 6, 9, 12, 18, 36"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "caption": "The common factors are 1, 2, 3, 4, 6 and 12. The highest is 12."
+    },
+    "examples": [
+     {
+      "question": "Find the HCF of $24$ and $36$.",
+      "steps": [
+       "Common factors: $1, 2, 3, 4, 6, 12$"
+      ],
+      "result": "$12$"
+     },
+     {
+      "question": "How many pencils and erasers are in each pack if there are $12$ packs?",
+      "steps": [
+       "$24 \\div 12 = 2$ pencils, $36 \\div 12 = 3$ erasers"
+      ],
+      "result": "$2$ pencils and $3$ erasers"
+     },
+     {
+      "question": "Two ribbons are $48$ cm and $72$ cm long. Find the longest piece that cuts both exactly.",
+      "steps": [
+       "HCF of $48$ and $72$"
+      ],
+      "result": "$24$ cm"
+     }
+    ]
+   },
+   {
+    "title": "LCM: when do they meet again?",
+    "level": "board",
+    "introduction": "Anu goes to the library every $6$ days and Ravi every $8$ days. They meet there today. When will they meet again? List the multiples: $6, 12, 18, 24$ and $8, 16, 24$. The first common one is $24$: the lowest common multiple.",
+    "formulas": [
+     "Common multiples appear in both lists.",
+     "LCM $=$ the lowest common multiple.",
+     "Use LCM for “meet again”, “smallest number that both divide”."
+    ],
+    "picture": {
+     "kind": "numberline",
+     "from": 0,
+     "to": 26,
+     "step": 2,
+     "jumps": [
+      {
+       "from": 0,
+       "to": 6,
+       "label": "6"
+      },
+      {
+       "from": 6,
+       "to": 12,
+       "label": "6"
+      },
+      {
+       "from": 12,
+       "to": 18,
+       "label": "6"
+      },
+      {
+       "from": 18,
+       "to": 24,
+       "label": "6"
+      }
+     ],
+     "points": [
+      {
+       "value": 8,
+       "label": "8"
+      },
+      {
+       "value": 16,
+       "label": "16"
+      },
+      {
+       "value": 24,
+       "label": "24 meet!",
+       "gold": true
+      }
+     ],
+     "caption": "Jumps of 6 and points every 8 days meet first at 24."
+    },
+    "examples": [
+     {
+      "question": "Find the LCM of $6$ and $8$.",
+      "steps": [
+       "Multiples of $8$: $8, 16, 24$",
+       "$24$ is the first that $6$ divides."
+      ],
+      "result": "$24$"
+     },
+     {
+      "question": "Three bells ring every $4$, $6$ and $10$ minutes. They ring together at $9$ am. When do they next ring together?",
+      "steps": [
+       "LCM of $4, 6, 10$ is $60$ minutes."
+      ],
+      "result": "At $10$ am"
+     },
+     {
+      "question": "Find the smallest number that leaves remainder $1$ when divided by $4$, $6$ or $10$.",
+      "steps": [
+       "LCM $= 60$",
+       "$60 + 1$"
+      ],
+      "result": "$61$"
+     }
+    ]
+   },
+   {
+    "title": "The prime-factor shortcut",
+    "level": "board",
+    "introduction": "For big numbers, lists are slow. Thatha breaks numbers into primes: $72 = 2^3 \\times 3^2$ and $120 = 2^3 \\times 3 \\times 5$. For the HCF, take each common prime with the smaller power. For the LCM, take every prime with the bigger power.",
+    "formulas": [
+     "HCF: common primes, smaller powers.",
+     "LCM: all primes, bigger powers.",
+     "For two numbers: HCF $\\times$ LCM $=$ product of the numbers."
+    ],
+    "picture": {
+     "kind": "tree",
+     "root": "72",
+     "children": [
+      {
+       "label": "8",
+       "children": [
+        "2",
+        "2",
+        "2"
+       ]
+      },
+      {
+       "label": "9",
+       "children": [
+        "3",
+        "3"
+       ]
+      }
+     ],
+     "caption": "72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3²."
+    },
+    "examples": [
+     {
+      "question": "Find the HCF and LCM of $72$ and $120$.",
+      "steps": [
+       "$72 = 2^3 \\times 3^2$, $120 = 2^3 \\times 3 \\times 5$",
+       "HCF $= 2^3 \\times 3 = 24$",
+       "LCM $= 2^3 \\times 3^2 \\times 5 = 360$"
+      ],
+      "result": "HCF $24$, LCM $360$"
+     },
+     {
+      "question": "Check that HCF $\\times$ LCM $=$ product for $72$ and $120$.",
+      "steps": [
+       "$24 \\times 360 = 8640$",
+       "$72 \\times 120 = 8640$"
+      ],
+      "result": "Both are $8640$"
+     },
+     {
+      "question": "The HCF of two numbers is $6$ and their LCM is $180$. One number is $36$. Find the other.",
+      "steps": [
+       "$6 \\times 180 = 36 \\times n$",
+       "$n = 1080 \\div 36$"
+      ],
+      "result": "$30$"
+     }
+    ]
+   },
+   {
+    "title": "HCF or LCM? Reading the question",
+    "level": "challenge",
+    "introduction": "The hardest part is often to decide: HCF or LCM? Ask yourself: am I cutting things into equal pieces (HCF, smaller than the numbers), or waiting for things to happen together (LCM, bigger than the numbers)?",
+    "formulas": [
+     "Splitting into the largest equal parts → HCF.",
+     "Meeting again, smallest common amount → LCM.",
+     "The HCF is never more than the smaller number. The LCM is never less than the bigger number."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "HCF questions",
+      "lines": [
+       "largest tile for a floor",
+       "longest rope piece",
+       "most equal packs"
+      ]
+     },
+     "right": {
+      "title": "LCM questions",
+      "lines": [
+       "lights blink together",
+       "buses leave together",
+       "smallest number of sweets"
+      ]
+     },
+     "caption": "Cut into equal parts: HCF. Happen together: LCM."
+    },
+    "examples": [
+     {
+      "question": "A floor is $360$ cm by $240$ cm. Find the largest square tile that covers it exactly, and the number of tiles.",
+      "steps": [
+       "HCF of $360$ and $240$ is $120$ cm.",
+       "$3 \\times 2 = 6$ tiles"
+      ],
+      "result": "$120$ cm tiles, $6$ tiles"
+     },
+     {
+      "question": "Find the smallest number of sweets that can be shared equally among $8$, $12$ or $15$ children.",
+      "steps": [
+       "LCM of $8, 12, 15$"
+      ],
+      "result": "$120$"
+     },
+     {
+      "question": "Find the HCF of $48$, $72$ and $120$.",
+      "steps": [
+       "$48 = 2^4 \\times 3$, $72 = 2^3 \\times 3^2$, $120 = 2^3 \\times 3 \\times 5$",
+       "$2^3 \\times 3$"
+      ],
+      "result": "$24$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-decimals-operations": {
+  "slug": "g7-decimals-operations",
+  "number": 12,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Another Peek Beyond the Point",
+  "subtitle": "Multiplying and dividing decimals, powers of 10, terminating and repeating decimals, and word problems",
+  "sheet": [
+   {
+    "title": "Powers of 10",
+    "items": [
+     "$\\times 10^n$: point moves $n$ places right",
+     "$\\div 10^n$: point moves $n$ places left"
+    ]
+   },
+   {
+    "title": "Multiply",
+    "items": [
+     "Multiply as whole numbers",
+     "Count decimal places in both numbers"
+    ]
+   },
+   {
+    "title": "Divide",
+    "items": [
+     "Make the divisor a whole number",
+     "$7.2 \\div 0.9 = 72 \\div 9$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Sliding the point",
+    "level": "board",
+    "introduction": "Anu multiplies $3.456$ by $10$, $100$ and $1000$ on a calculator: $34.56$, $345.6$, $3456$. The digits stay the same, but the point slides right by $1$, $2$ and $3$ places. Dividing by $10$, $100$ or $1000$ slides the point to the left.",
+    "formulas": [
+     "$\\times 10, \\times 100, \\times 1000$: move the point $1, 2, 3$ places right.",
+     "$\\div 10, \\div 100, \\div 1000$: move the point $1, 2, 3$ places left.",
+     "Add zeros when you run out of digits: $52.7 \\div 1000 = 0.0527$."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "",
+       "value"
+      ],
+      [
+       "3.456 × 10",
+       "34.56"
+      ],
+      [
+       "3.456 × 100",
+       "345.6"
+      ],
+      [
+       "3.456 × 1000",
+       "3456"
+      ],
+      [
+       "3.456 ÷ 10",
+       "0.3456"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       1
+      ]
+     ],
+     "caption": "The digits stay; the point moves."
+    },
+    "examples": [
+     {
+      "question": "Find $3.456 \\times 100$.",
+      "steps": [
+       "Move the point $2$ places right."
+      ],
+      "result": "$345.6$"
+     },
+     {
+      "question": "Find $52.7 \\div 1000$.",
+      "steps": [
+       "Move the point $3$ places left: $0.0527$"
+      ],
+      "result": "$0.0527$"
+     },
+     {
+      "question": "Change $4.5$ kg into grams.",
+      "steps": [
+       "$1$ kg $= 1000$ g",
+       "$4.5 \\times 1000$"
+      ],
+      "result": "$4500$ g"
+     }
+    ]
+   },
+   {
+    "title": "Multiplying decimals",
+    "level": "board",
+    "introduction": "A rectangle of $0.6$ m by $0.4$ m is drawn on a $1$ m square cut into $100$ small squares. It covers $6 \\times 4 = 24$ small squares, that is $0.24$ m². To multiply decimals, multiply as whole numbers. Then count the decimal places in both numbers.",
+    "formulas": [
+     "Multiply the numbers without the points.",
+     "Places in the answer $=$ places in the first number $+$ places in the second number.",
+     "$0.6 \\times 0.4 = 0.24$: $1 + 1 = 2$ places."
+    ],
+    "picture": {
+     "kind": "area",
+     "rows": 10,
+     "cols": 10,
+     "shadeRows": 4,
+     "shadeCols": 6,
+     "label": "0.6 × 0.4 = 0.24",
+     "caption": "24 of the 100 small squares: 0.24 of the big square."
+    },
+    "examples": [
+     {
+      "question": "Find $0.6 \\times 0.4$.",
+      "steps": [
+       "$6 \\times 4 = 24$",
+       "$2$ decimal places"
+      ],
+      "result": "$0.24$"
+     },
+     {
+      "question": "Find $2.35 \\times 1.2$.",
+      "steps": [
+       "$235 \\times 12 = 2820$",
+       "$2 + 1 = 3$ places: $2.820$"
+      ],
+      "result": "$2.82$"
+     },
+     {
+      "question": "Petrol costs ₹$104.5$ per litre. Find the cost of $12.5$ litres.",
+      "steps": [
+       "$1045 \\times 125 = 130625$",
+       "$1 + 1 = 2$ places"
+      ],
+      "result": "₹$1306.25$"
+     }
+    ]
+   },
+   {
+    "title": "Can multiplying make a number smaller?",
+    "level": "board",
+    "introduction": "Ravi thinks that multiplying always makes a number bigger. Anu shows him $12.5 \\times 0.8 = 10$. Multiplying by a number less than $1$ takes only a part of the number, so the answer is smaller.",
+    "formulas": [
+     "Multiplying by a number greater than $1$: the answer is bigger.",
+     "Multiplying by a number between $0$ and $1$: the answer is smaller.",
+     "$\\times 0.5$ is the same as taking half."
+    ],
+    "picture": {
+     "kind": "bars",
+     "labels": [
+      "start",
+      "× 1.2",
+      "× 0.8",
+      "× 0.5"
+     ],
+     "values": [
+      12.5,
+      15,
+      10,
+      6.25
+     ],
+     "gold": 2,
+     "caption": "Multiplying by less than 1 makes the number smaller."
+    },
+    "examples": [
+     {
+      "question": "Without calculating, is $45 \\times 0.5$ more or less than $45$? Then calculate.",
+      "steps": [
+       "$0.5 < 1$: less",
+       "Half of $45$"
+      ],
+      "result": "Less; $22.5$"
+     },
+     {
+      "question": "Find $12.5 \\times 0.8$.",
+      "steps": [
+       "$125 \\times 8 = 1000$",
+       "$2$ places: $10.00$"
+      ],
+      "result": "$10$"
+     },
+     {
+      "question": "Which is bigger: $36 \\times 0.99$ or $36 \\times 1.01$?",
+      "steps": [
+       "$0.99 < 1 < 1.01$"
+      ],
+      "result": "$36 \\times 1.01$"
+     }
+    ]
+   },
+   {
+    "title": "Dividing decimals",
+    "level": "board",
+    "introduction": "How many $0.9$ m pieces can be cut from a $7.2$ m rope? Anu makes the divisor a whole number: multiply both numbers by $10$. Now $72 \\div 9 = 8$. Multiplying both numbers by the same amount does not change the answer.",
+    "formulas": [
+     "Multiply both numbers by $10$, $100$, … until the divisor is a whole number.",
+     "$7.2 \\div 0.9 = 72 \\div 9$",
+     "Then divide as usual and put the point in the answer above the point."
+    ],
+    "picture": {
+     "kind": "flow",
+     "steps": [
+      "7.2 ÷ 0.9",
+      "× 10 both",
+      "72 ÷ 9",
+      "8 pieces"
+     ],
+     "caption": "Make the divisor a whole number first."
+    },
+    "examples": [
+     {
+      "question": "Find $7.2 \\div 0.9$.",
+      "steps": [
+       "$72 \\div 9$"
+      ],
+      "result": "$8$"
+     },
+     {
+      "question": "Find $4.35 \\div 0.05$.",
+      "steps": [
+       "Multiply both by $100$: $435 \\div 5$"
+      ],
+      "result": "$87$"
+     },
+     {
+      "question": "Find $1.44 \\div 1.2$.",
+      "steps": [
+       "Multiply both by $10$: $14.4 \\div 12 = 1.2$"
+      ],
+      "result": "$1.2$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "decimals",
+      "index": 1
+     }
+    ]
+   },
+   {
+    "title": "Fractions that stop and fractions that repeat",
+    "level": "board",
+    "introduction": "Anu divides $1$ by $4$ and gets $0.25$: the division stops. Then she divides $1$ by $3$: $0.333\\dots$, and it never stops. If the bottom of a fraction in lowest terms has only the primes $2$ and $5$, its decimal stops. Otherwise, the digits repeat forever.",
+    "formulas": [
+     "$\\frac{1}{4} = 0.25$ stops: $4 = 2 \\times 2$.",
+     "$\\frac{1}{3} = 0.333\\dots$ repeats.",
+     "Only $2$s and $5$s in the denominator: the decimal stops."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Stops",
+      "lines": [
+       "1/2 = 0.5",
+       "3/8 = 0.375",
+       "7/20 = 0.35"
+      ]
+     },
+     "right": {
+      "title": "Repeats",
+      "lines": [
+       "1/3 = 0.333…",
+       "2/9 = 0.222…",
+       "1/6 = 0.1666…"
+      ]
+     },
+     "caption": "Look at the primes in the denominator."
+    },
+    "examples": [
+     {
+      "question": "Write $\\frac{7}{20}$ as a decimal.",
+      "steps": [
+       "$20 = 2^2 \\times 5$: it stops.",
+       "$\\frac{7}{20} = \\frac{35}{100}$"
+      ],
+      "result": "$0.35$"
+     },
+     {
+      "question": "Does $\\frac{5}{12}$ stop or repeat?",
+      "steps": [
+       "$12 = 2^2 \\times 3$: there is a $3$."
+      ],
+      "result": "It repeats: $0.41666\\dots$"
+     },
+     {
+      "question": "Write $\\frac{2}{9}$ as a decimal.",
+      "steps": [
+       "$2 \\div 9 = 0.222\\dots$"
+      ],
+      "result": "$0.222\\dots$"
+     }
+    ]
+   },
+   {
+    "title": "Money and measurement problems",
+    "level": "challenge",
+    "introduction": "Decimals are everywhere: shop bills, petrol, cloth and medicine. In this session you use multiplication and division of decimals to solve two-step problems. Always estimate first, so you can see if your answer makes sense.",
+    "formulas": [
+     "Estimate first with whole numbers.",
+     "Change units before you calculate.",
+     "Round money to two decimal places (paise)."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Problem",
+       "Estimate",
+       "Exact"
+      ],
+      [
+       "85.50 × 3.2",
+       "90 × 3 = 270",
+       "273.60"
+      ],
+      [
+       "56.25 ÷ 1.25",
+       "56 ÷ 1 = 56",
+       "45"
+      ],
+      [
+       "363 ÷ 16.5",
+       "360 ÷ 18 = 20",
+       "22"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "caption": "A quick estimate shows whether the exact answer makes sense."
+    },
+    "examples": [
+     {
+      "question": "$1$ m of cloth costs ₹$85.50$. Find the cost of $3.2$ m.",
+      "steps": [
+       "Estimate: $90 \\times 3 = 270$",
+       "$85.5 \\times 3.2 = 273.6$"
+      ],
+      "result": "₹$273.60$"
+     },
+     {
+      "question": "A tank holds $56.25$ litres. How many $1.25$-litre bottles fill it?",
+      "steps": [
+       "$5625 \\div 125$"
+      ],
+      "result": "$45$ bottles"
+     },
+     {
+      "question": "A car runs $16.5$ km on $1$ litre. How many litres does it need for $363$ km?",
+      "steps": [
+       "$363 \\div 16.5 = 3630 \\div 165$"
+      ],
+      "result": "$22$ litres"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-data": {
+  "slug": "g7-data",
+  "number": 13,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Connecting the Dots…",
+  "subtitle": "Statistical questions, mean, median, range and choosing the right average",
+  "sheet": [
+   {
+    "title": "Averages",
+    "items": [
+     "Mean $=$ sum $\\div$ count",
+     "Median $=$ middle value in order"
+    ]
+   },
+   {
+    "title": "Spread",
+    "items": [
+     "Range $=$ highest $-$ lowest"
+    ]
+   },
+   {
+    "title": "Choosing",
+    "items": [
+     "Extreme values pull the mean",
+     "Then the median is better"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Questions with many answers",
+    "level": "board",
+    "introduction": "“How tall am I?” has one answer. “How tall are the students in my class?” has many answers, because heights vary. A question whose answers vary is a statistical question. To answer it, we collect data.",
+    "formulas": [
+     "A statistical question expects answers that vary.",
+     "Data is a collection of answers or measurements.",
+     "Organise data in a table or a dot plot."
+    ],
+    "picture": {
+     "kind": "dotplot",
+     "values": [
+      7,
+      9,
+      5,
+      8,
+      6,
+      7,
+      8,
+      7,
+      6,
+      9,
+      7
+     ],
+     "min": 4,
+     "max": 10,
+     "caption": "Hours of sleep of 11 students: the answers vary."
+    },
+    "examples": [
+     {
+      "question": "Is “How many pets does each student in our class have?” a statistical question?",
+      "steps": [
+       "The answers vary from student to student."
+      ],
+      "result": "Yes"
+     },
+     {
+      "question": "Is “How many days are there in March?” a statistical question?",
+      "steps": [
+       "There is only one answer: $31$."
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Write one statistical question about your school.",
+      "steps": [
+       "It must have answers that vary."
+      ],
+      "result": "For example: How long do students take to reach school?"
+     }
+    ]
+   },
+   {
+    "title": "The mean: sharing equally",
+    "level": "board",
+    "introduction": "Five friends have $7, 9, 5, 8$ and $6$ marbles. If they share all the marbles equally, each gets $35 \\div 5 = 7$. This fair share is the mean (average): the total divided by the number of values.",
+    "formulas": [
+     "Mean $=$ sum of all values $\\div$ number of values.",
+     "Total $=$ mean $\\times$ number of values.",
+     "The mean need not be one of the values."
+    ],
+    "picture": {
+     "kind": "bars",
+     "labels": [
+      "7",
+      "9",
+      "5",
+      "8",
+      "6",
+      "mean 7"
+     ],
+     "values": [
+      7,
+      9,
+      5,
+      8,
+      6,
+      7
+     ],
+     "gold": 5,
+     "caption": "Level the bars: each friend gets 7 marbles."
+    },
+    "examples": [
+     {
+      "question": "Find the mean of $7, 9, 5, 8, 6$.",
+      "steps": [
+       "Sum $= 35$",
+       "$35 \\div 5$"
+      ],
+      "result": "$7$"
+     },
+     {
+      "question": "Runs in $6$ matches: $12, 15, 11, 18, 14, 20$. Find the mean.",
+      "steps": [
+       "Sum $= 90$",
+       "$90 \\div 6$"
+      ],
+      "result": "$15$ runs"
+     },
+     {
+      "question": "The mean of $4$ numbers is $12$. Three of them are $10, 15, 9$. Find the fourth.",
+      "steps": [
+       "Total $= 4 \\times 12 = 48$",
+       "$48 - 34$"
+      ],
+      "result": "$14$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "data-chance",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "The median: the middle one",
+    "level": "board",
+    "introduction": "Arrange $5$ children by height. The child in the middle is the median height. Half the children are shorter and half are taller. For an even number of values, the median is halfway between the two middle values.",
+    "formulas": [
+     "Arrange the values in order first.",
+     "Odd number of values: the median is the middle value.",
+     "Even number of values: the median is the mean of the two middle values."
+    ],
+    "picture": {
+     "kind": "table",
+     "rows": [
+      [
+       "11",
+       "12",
+       "14",
+       "15",
+       "18",
+       "20"
+      ]
+     ],
+     "gold": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "caption": "In order: the middle two are 14 and 15, so the median is 14.5."
+    },
+    "examples": [
+     {
+      "question": "Find the median of $7, 9, 5, 8, 6$.",
+      "steps": [
+       "In order: $5, 6, 7, 8, 9$",
+       "Middle value"
+      ],
+      "result": "$7$"
+     },
+     {
+      "question": "Find the median of $12, 15, 11, 18, 14, 20$.",
+      "steps": [
+       "In order: $11, 12, 14, 15, 18, 20$",
+       "$(14 + 15) \\div 2$"
+      ],
+      "result": "$14.5$"
+     },
+     {
+      "question": "Find the median of $3, 1, 4, 1, 5, 9, 2$.",
+      "steps": [
+       "In order: $1, 1, 2, 3, 4, 5, 9$"
+      ],
+      "result": "$3$"
+     }
+    ]
+   },
+   {
+    "title": "Mean or median: which to use?",
+    "level": "board",
+    "introduction": "Five friends weigh $20, 22, 21, 23$ kg, and a grown-up who joins them weighs $85$ kg. The mean is $34.2$ kg, which describes nobody! The median, $22$ kg, still describes the group well. An extreme value pulls the mean but hardly moves the median.",
+    "formulas": [
+     "An extreme value pulls the mean towards it.",
+     "The median is not affected much by an extreme value.",
+     "Use the median when there are extreme values."
+    ],
+    "picture": {
+     "kind": "dotplot",
+     "values": [
+      20,
+      22,
+      21,
+      23,
+      85
+     ],
+     "min": 15,
+     "max": 90,
+     "mark": {
+      "value": 34.2,
+      "label": "mean 34.2"
+     },
+     "caption": "One big value drags the mean away from the group."
+    },
+    "examples": [
+     {
+      "question": "Find the mean and the median of $20, 22, 21, 23, 85$.",
+      "steps": [
+       "Mean $= 171 \\div 5 = 34.2$",
+       "In order: $20, 21, 22, 23, 85$; median $= 22$"
+      ],
+      "result": "Mean $34.2$ kg, median $22$ kg"
+     },
+     {
+      "question": "Which describes the group better here: mean or median?",
+      "steps": [
+       "The mean is bigger than four of the five values."
+      ],
+      "result": "The median"
+     },
+     {
+      "question": "Monthly salaries in a shop: ₹$12{,}000$, ₹$13{,}000$, ₹$12{,}500$, ₹$1{,}00{,}000$. Which average describes a typical worker?",
+      "steps": [
+       "The owner’s large salary pulls the mean up."
+      ],
+      "result": "The median, ₹$12{,}750$"
+     }
+    ]
+   },
+   {
+    "title": "Range and the story of data",
+    "level": "challenge",
+    "introduction": "Two classes have the same mean mark, $15$. In one class, the marks go from $13$ to $17$. In the other, from $5$ to $25$. The range, highest minus lowest, shows how spread out the data is. Mean, median and range together tell the story of the data.",
+    "formulas": [
+     "Range $=$ highest value $-$ lowest value.",
+     "A small range: the values are close together.",
+     "Use an average and the range together to compare groups."
+    ],
+    "picture": {
+     "kind": "compare",
+     "left": {
+      "title": "Class A",
+      "lines": [
+       "13, 14, 15, 16, 17",
+       "mean 15",
+       "range 4"
+      ]
+     },
+     "right": {
+      "title": "Class B",
+      "lines": [
+       "5, 10, 15, 20, 25",
+       "mean 15",
+       "range 20"
+      ]
+     },
+     "caption": "Same mean, very different spread."
+    },
+    "examples": [
+     {
+      "question": "Find the range of $12, 15, 11, 18, 14, 20$.",
+      "steps": [
+       "$20 - 11$"
+      ],
+      "result": "$9$"
+     },
+     {
+      "question": "The mean of $5$ numbers is $20$. When one number is removed, the mean becomes $18$. Find the removed number.",
+      "steps": [
+       "Total before $= 100$",
+       "Total after $= 4 \\times 18 = 72$",
+       "$100 - 72$"
+      ],
+      "result": "$28$"
+     },
+     {
+      "question": "A data set has mean $10$, median $10$ and range $0$. What can you say about it?",
+      "steps": [
+       "Range $0$: all values are equal."
+      ],
+      "result": "Every value is $10$"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-constructions-tilings": {
+  "slug": "g7-constructions-tilings",
+  "number": 14,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Constructions and Tilings",
+  "subtitle": "Circles and arcs, perpendicular bisectors, right angles, special angles with compasses and tessellations",
+  "sheet": [
+   {
+    "title": "Compass tools",
+    "items": [
+     "Points on a circle are equally far from the centre",
+     "Perpendicular bisector: arcs from both ends"
+    ]
+   },
+   {
+    "title": "Special angles",
+    "items": [
+     "$60^\\circ$: one radius step",
+     "$30^\\circ$, $45^\\circ$, $75^\\circ$: by bisecting"
+    ]
+   },
+   {
+    "title": "Tilings",
+    "items": [
+     "Angles at a corner add to $360^\\circ$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Drawing an eye with arcs",
+    "level": "board",
+    "introduction": "Anu draws two arcs with her compass, each passing through the centre of the other. They make a shape like an eye. Every point on a circle is the same distance from the centre. This idea is behind every compass construction.",
+    "formulas": [
+     "A circle is the set of points at a fixed distance (radius) from the centre.",
+     "An arc is a part of a circle.",
+     "Two arcs of the same radius cross at points that are equally far from both centres."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        260,
+        150
+       ],
+       "r": 110,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        370,
+        150
+       ],
+       "r": 110,
+       "fill": "yellow"
+      },
+      {
+       "t": "dot",
+       "p": [
+        260,
+        150
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        370,
+        150
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        250,
+        160
+       ],
+       "v": "P",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        380,
+        160
+       ],
+       "v": "Q",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        315,
+        55
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        315,
+        245
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        315,
+        40
+       ],
+       "v": "X"
+      },
+      {
+       "t": "text",
+       "p": [
+        315,
+        272
+       ],
+       "v": "Y"
+      }
+     ],
+     "caption": "X and Y are equally far from P and Q."
+    },
+    "examples": [
+     {
+      "question": "Two circles of radius $5$ cm have centres $4$ cm apart. How far is each crossing point from each centre?",
+      "steps": [
+       "Each crossing point is on both circles."
+      ],
+      "result": "$5$ cm from each centre"
+     },
+     {
+      "question": "Can two circles of radius $3$ cm with centres $8$ cm apart meet?",
+      "steps": [
+       "$3 + 3 = 6 < 8$"
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Draw a circle of radius $4$ cm. Mark a point $P$ on it. With the same radius and centre $P$, cut the circle. What is the triangle formed by the centre and the two points?",
+      "steps": [
+       "All three sides are $4$ cm."
+      ],
+      "result": "An equilateral triangle"
+     }
+    ]
+   },
+   {
+    "title": "Cutting a line exactly in half",
+    "level": "board",
+    "introduction": "Ravi must find the middle of a $7$ cm strip without measuring. He opens the compass to more than half of the strip and draws arcs above and below from both ends. The line through the two crossing points cuts the strip in half at $90^\\circ$: it is the perpendicular bisector.",
+    "formulas": [
+     "Use a radius more than half of $AB$.",
+     "Arcs from $A$ and $B$ cross above and below the line.",
+     "The line through the crossing points bisects $AB$ at $90^\\circ$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 380,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        180,
+        200,
+        460,
+        200
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        180,
+        200
+       ],
+       "r": 190,
+       "a1": 25,
+       "a2": 80,
+       "s": "gold"
+      },
+      {
+       "t": "arc",
+       "c": [
+        180,
+        200
+       ],
+       "r": 190,
+       "a1": -80,
+       "a2": -25,
+       "s": "gold"
+      },
+      {
+       "t": "arc",
+       "c": [
+        460,
+        200
+       ],
+       "r": 190,
+       "a1": 100,
+       "a2": 155,
+       "s": "gold"
+      },
+      {
+       "t": "arc",
+       "c": [
+        460,
+        200
+       ],
+       "r": 190,
+       "a1": 205,
+       "a2": 260,
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        320.0,
+        61.5,
+        320.0,
+        338.5
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "dot",
+       "p": [
+        180,
+        200
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        460,
+        200
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        320.0,
+        200
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        166,
+        206
+       ],
+       "v": "A",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        474,
+        206
+       ],
+       "v": "B",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        330.0,
+        222
+       ],
+       "v": "M",
+       "anchor": "start"
+      },
+      {
+       "t": "right",
+       "p": [
+        320.0,
+        200
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      }
+     ],
+     "caption": "Arcs of the same radius from A and B. The line through the crossings meets AB at its midpoint M."
+    },
+    "examples": [
+     {
+      "question": "$AB = 7$ cm. After drawing its perpendicular bisector, find $AM$.",
+      "steps": [
+       "$M$ is the midpoint.",
+       "$7 \\div 2$"
+      ],
+      "result": "$3.5$ cm"
+     },
+     {
+      "question": "Why must the radius be more than half of $AB$?",
+      "steps": [
+       "If it is less, the arcs from $A$ and $B$ do not meet."
+      ],
+      "result": "Otherwise the arcs do not cross"
+     },
+     {
+      "question": "$P$ is on the perpendicular bisector of $AB$ and $PA = 6$ cm. Find $PB$.",
+      "steps": [
+       "Every point on it is equally far from $A$ and $B$."
+      ],
+      "result": "$6$ cm"
+     }
+    ]
+   },
+   {
+    "title": "A right angle, the Śulba-sūtra way",
+    "level": "board",
+    "introduction": "Ancient Indian builders made altars with ropes. The Śulba-sūtras describe a rope with knots at $3$, $4$ and $5$ units. When it is stretched into a triangle, the angle between the $3$ and $4$ parts is a right angle. Today we also use compasses to make $90^\\circ$.",
+    "formulas": [
+     "A $3$–$4$–$5$ triangle has a right angle.",
+     "With compasses, $90^\\circ$ is the perpendicular from a point on a line.",
+     "$3^2 + 4^2 = 5^2$, that is $9 + 16 = 25$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         250
+        ],
+        [
+         440,
+         250
+        ],
+        [
+         200,
+         70
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "right",
+       "p": [
+        200,
+        250
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        278
+       ],
+       "v": "4 units",
+       "color": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        185,
+        160
+       ],
+       "v": "3 units",
+       "color": "coral",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        150
+       ],
+       "v": "5 units",
+       "color": "purple",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        260,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        320,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        380,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        440,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        190
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        130
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        70
+       ]
+      }
+     ],
+     "caption": "A knotted rope with sides 3, 4 and 5 makes a right angle."
+    },
+    "examples": [
+     {
+      "question": "A rope has $12$ equal parts. How do you make a right angle with it?",
+      "steps": [
+       "Make a triangle with sides $3$, $4$ and $5$ parts.",
+       "$3 + 4 + 5 = 12$"
+      ],
+      "result": "Sides $3$, $4$, $5$"
+     },
+     {
+      "question": "Do sides $6$ m, $8$ m and $10$ m make a right angle?",
+      "steps": [
+       "$36 + 64 = 100 = 10^2$"
+      ],
+      "result": "Yes"
+     },
+     {
+      "question": "Write the steps to draw a perpendicular to line $l$ at point $P$ on it.",
+      "steps": [
+       "Arc from $P$ cutting $l$ at $A$ and $B$.",
+       "Bigger arcs from $A$ and $B$ cross at $Q$.",
+       "Join $PQ$."
+      ],
+      "result": "$PQ \\perp l$"
+     }
+    ]
+   },
+   {
+    "title": "Angles without a protractor",
+    "level": "board",
+    "introduction": "Thatha draws an arc from $O$ and, without changing the compass, steps once along it. The angle at $O$ is $60^\\circ$, because the three points make an equilateral triangle. Bisecting $60^\\circ$ gives $30^\\circ$, and two steps give $120^\\circ$.",
+    "formulas": [
+     "One step of the radius along the arc: $60^\\circ$.",
+     "Two steps: $120^\\circ$. Bisect: $30^\\circ$.",
+     "$90^\\circ$ bisected: $45^\\circ$. $60^\\circ + 15^\\circ = 75^\\circ$."
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        160,
+        240,
+        580,
+        240
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        160,
+        240
+       ],
+       "r": 170,
+       "a1": -5,
+       "a2": 75,
+       "s": "gold"
+      },
+      {
+       "t": "arc",
+       "c": [
+        330,
+        240
+       ],
+       "r": 170,
+       "a1": 100,
+       "a2": 140,
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        160,
+        240,
+        340.0,
+        -71.8
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "dot",
+       "p": [
+        245.0,
+        92.8
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        330,
+        240
+       ]
+      },
+      {
+       "t": "sector",
+       "c": [
+        160,
+        240
+       ],
+       "r": 40,
+       "a1": 0,
+       "a2": 60,
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        220.6,
+        205.0
+       ],
+       "v": "60°",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        160,
+        240,
+        471.8,
+        60.0
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        276.4,
+        211.0
+       ],
+       "v": "30°",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        150,
+        260
+       ],
+       "v": "O",
+       "anchor": "end"
+      }
+     ],
+     "caption": "One step of the radius makes 60°. Bisect it to get 30°."
+    },
+    "examples": [
+     {
+      "question": "How do you make an angle of $30^\\circ$?",
+      "steps": [
+       "Make $60^\\circ$, then bisect it."
+      ],
+      "result": "Bisect $60^\\circ$"
+     },
+     {
+      "question": "How do you make $45^\\circ$?",
+      "steps": [
+       "Make $90^\\circ$, then bisect it."
+      ],
+      "result": "Bisect $90^\\circ$"
+     },
+     {
+      "question": "How do you make $75^\\circ$?",
+      "steps": [
+       "Make $60^\\circ$ and $90^\\circ$ at the same point.",
+       "Bisect the $30^\\circ$ between them: $60^\\circ + 15^\\circ$"
+      ],
+      "result": "Bisect between $60^\\circ$ and $90^\\circ$"
+     }
+    ]
+   },
+   {
+    "title": "Tiles that fit: tessellations",
+    "level": "challenge",
+    "introduction": "Anu’s kitchen floor has square tiles. The bathroom has hexagons. Can you tile a floor with regular pentagons? At each corner, the angles must add up to exactly $360^\\circ$. Squares: $4 \\times 90^\\circ$. Hexagons: $3 \\times 120^\\circ$. Pentagons: $108^\\circ$ does not divide $360^\\circ$.",
+    "formulas": [
+     "A tessellation covers a surface with no gaps and no overlaps.",
+     "At each corner, the angles add up to $360^\\circ$.",
+     "Regular tilings: triangles ($6 \\times 60^\\circ$), squares ($4 \\times 90^\\circ$), hexagons ($3 \\times 120^\\circ$)."
+    ],
+    "picture": {
+     "kind": "tiles",
+     "shape": "hexagon",
+     "caption": "Three hexagons meet at each corner: 3 × 120° = 360°."
+    },
+    "examples": [
+     {
+      "question": "How many equilateral triangles meet at a corner of a triangle tiling?",
+      "steps": [
+       "$360^\\circ \\div 60^\\circ$"
+      ],
+      "result": "$6$"
+     },
+     {
+      "question": "Can regular pentagons tile a floor?",
+      "steps": [
+       "Each angle of a regular pentagon is $108^\\circ$.",
+       "$360 \\div 108$ is not a whole number."
+      ],
+      "result": "No"
+     },
+     {
+      "question": "Squares and regular octagons tile a floor together. Check one corner: one square and two octagons.",
+      "steps": [
+       "Octagon angle $= 135^\\circ$",
+       "$90^\\circ + 135^\\circ + 135^\\circ = 360^\\circ$"
+      ],
+      "result": "They fit exactly"
+     }
+    ]
+   }
+  ]
+ },
+ "g7-finding-the-unknown": {
+  "slug": "g7-finding-the-unknown",
+  "number": 15,
+  "grade": 7,
+  "board": "CBSE",
+  "title": "Finding the Unknown",
+  "subtitle": "Equations as balances, solving step by step, letters on both sides and word problems",
+  "sheet": [
+   {
+    "title": "Balance rule",
+    "items": [
+     "Do the same to both sides",
+     "Undo the last operation first"
+    ]
+   },
+   {
+    "title": "Moving terms",
+    "items": [
+     "A term that crosses the $=$ sign changes sign",
+     "Collect letters on one side"
+    ]
+   },
+   {
+    "title": "Word problems",
+    "items": [
+     "Choose a letter",
+     "Write the equation",
+     "Solve and check"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "An equation is a balance",
+    "level": "board",
+    "introduction": "Anu puts a bag with an unknown number of marbles and $3$ loose marbles on one side of a balance. On the other side she puts $11$ marbles. The balance is level. So $x + 3 = 11$. Take $3$ marbles off both sides, and the balance stays level: $x = 8$.",
+    "formulas": [
+     "An equation says that two sides are equal.",
+     "Do the same thing to both sides, and the balance stays level.",
+     "The value that makes both sides equal is the solution."
+    ],
+    "picture": {
+     "kind": "balance",
+     "left": "x + 3",
+     "right": "11",
+     "caption": "Remove 3 from both sides: x = 8."
+    },
+    "examples": [
+     {
+      "question": "Solve $x + 3 = 11$.",
+      "steps": [
+       "Subtract $3$ from both sides: $x = 11 - 3$"
+      ],
+      "result": "$x = 8$"
+     },
+     {
+      "question": "Solve $y - 7 = 5$.",
+      "steps": [
+       "Add $7$ to both sides: $y = 5 + 7$"
+      ],
+      "result": "$y = 12$"
+     },
+     {
+      "question": "Check whether $x = 4$ is a solution of $3x + 2 = 14$.",
+      "steps": [
+       "$3 \\times 4 + 2 = 14$"
+      ],
+      "result": "Yes"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "equations",
+      "index": 0
+     }
+    ]
+   },
+   {
+    "title": "Solving step by step",
+    "level": "board",
+    "introduction": "Ravi thinks of a number, multiplies it by $4$ and adds $5$. He gets $33$. To find his number, undo the steps in reverse order: first take away $5$, then divide by $4$. Solving an equation means undoing the operations.",
+    "formulas": [
+     "Undo $+$ with $-$, and $\\times$ with $\\div$.",
+     "Undo the last operation first.",
+     "Always check the answer in the original equation."
+    ],
+    "picture": {
+     "kind": "flow",
+     "steps": [
+      "4n + 5 = 33",
+      "4n = 28",
+      "n = 7",
+      "check: 28 + 5 = 33"
+     ],
+     "caption": "Undo + 5, then undo × 4."
+    },
+    "examples": [
+     {
+      "question": "Solve $4n + 5 = 33$.",
+      "steps": [
+       "$4n = 28$",
+       "$n = 7$"
+      ],
+      "result": "$n = 7$"
+     },
+     {
+      "question": "Solve $\\frac{x}{3} - 2 = 4$.",
+      "steps": [
+       "$\\frac{x}{3} = 6$",
+       "$x = 18$"
+      ],
+      "result": "$x = 18$"
+     },
+     {
+      "question": "Solve $5(m - 2) = 35$.",
+      "steps": [
+       "Divide by $5$: $m - 2 = 7$",
+       "$m = 9$"
+      ],
+      "result": "$m = 9$"
+     }
+    ],
+    "labs": [
+     {
+      "slug": "equations",
+      "index": 1
+     }
+    ]
+   },
+   {
+    "title": "Letters on both sides",
+    "level": "board",
+    "introduction": "Two shops sell the same pens. Shop A charges ₹$3$ per pen plus ₹$20$ for the bag. Shop B charges ₹$5$ per pen. For how many pens is the cost the same? $3p + 20 = 5p$. Collect the letters on one side and the numbers on the other.",
+    "formulas": [
+     "Move letter terms to one side: subtract the same term from both sides.",
+     "A term that moves across the equals sign changes its sign.",
+     "$3p + 20 = 5p$ gives $20 = 2p$."
+    ],
+    "picture": {
+     "kind": "balance",
+     "left": "3p + 20",
+     "right": "5p",
+     "caption": "Take 3p off both sides: 20 = 2p, so p = 10."
+    },
+    "examples": [
+     {
+      "question": "Solve $3p + 20 = 5p$.",
+      "steps": [
+       "$20 = 2p$"
+      ],
+      "result": "$p = 10$"
+     },
+     {
+      "question": "Solve $7x - 4 = 3x + 12$.",
+      "steps": [
+       "$7x - 3x = 12 + 4$",
+       "$4x = 16$"
+      ],
+      "result": "$x = 4$"
+     },
+     {
+      "question": "Solve $2(y + 3) = y + 10$.",
+      "steps": [
+       "$2y + 6 = y + 10$",
+       "$y = 4$"
+      ],
+      "result": "$y = 4$"
+     }
+    ]
+   },
+   {
+    "title": "From story to equation",
+    "level": "board",
+    "introduction": "Anu’s mother is $3$ times as old as Anu. In $12$ years, she will be twice as old as Anu. How old is Anu? Let Anu be $a$ years old. Mother is $3a$. In $12$ years: $3a + 12 = 2(a + 12)$. Turning words into an equation is the key step.",
+    "formulas": [
+     "Choose a letter for the unknown and say what it means.",
+     "Write the equation from the sentence.",
+     "Solve, and check the answer in the story."
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "",
+       "Now",
+       "In 12 years"
+      ],
+      [
+       "Anu",
+       "a",
+       "a + 12"
+      ],
+      [
+       "Mother",
+       "3a",
+       "3a + 12"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       2
+      ]
+     ],
+     "caption": "Mother in 12 years = 2 × (Anu in 12 years)."
+    },
+    "examples": [
+     {
+      "question": "Solve the age problem above.",
+      "steps": [
+       "$3a + 12 = 2a + 24$",
+       "$a = 12$"
+      ],
+      "result": "Anu is $12$, her mother is $36$"
+     },
+     {
+      "question": "The sum of two numbers is $50$. One is $8$ more than the other. Find them.",
+      "steps": [
+       "$n + (n + 8) = 50$",
+       "$2n = 42$, $n = 21$"
+      ],
+      "result": "$21$ and $29$"
+     },
+     {
+      "question": "A rectangle is $5$ cm longer than it is wide. Its perimeter is $38$ cm. Find its sides.",
+      "steps": [
+       "$2(w + w + 5) = 38$",
+       "$4w + 10 = 38$, $w = 7$"
+      ],
+      "result": "$7$ cm and $12$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Mind the mistake, and a matchstick puzzle",
+    "level": "challenge",
+    "introduction": "Ravi solves $5 - 2x = 11$ and writes $-2x = 6$, then $x = 3$. Anu checks: $5 - 2 \\times 3 = -1$, not $11$. The mistake: $-2x = 6$ gives $x = -3$. Always check by putting the answer back into the equation.",
+    "formulas": [
+     "Watch the sign when you divide by a negative number.",
+     "Check: put the solution back into the equation.",
+     "Matchstick patterns give equations: $3n + 1 = $ number of sticks."
+    ],
+    "picture": {
+     "kind": "sticks",
+     "squares": 5,
+     "caption": "A row of n squares uses 3n + 1 sticks."
+    },
+    "examples": [
+     {
+      "question": "Solve $5 - 2x = 11$ correctly.",
+      "steps": [
+       "$-2x = 6$",
+       "$x = -3$",
+       "Check: $5 + 6 = 11$"
+      ],
+      "result": "$x = -3$"
+     },
+     {
+      "question": "A row of squares uses $49$ matchsticks. How many squares are there?",
+      "steps": [
+       "$3n + 1 = 49$",
+       "$3n = 48$"
+      ],
+      "result": "$16$ squares"
+     },
+     {
+      "question": "Show that the sum of any three numbers in a row is $3$ more than $3$ times the first number.",
+      "steps": [
+       "$n + (n + 1) + (n + 2) = 3n + 3$",
+       "Both sides are equal for every $n$."
+      ],
+      "result": "It is true for every first number $n$"
      }
     ]
    }
