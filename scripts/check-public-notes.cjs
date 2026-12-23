@@ -40,16 +40,19 @@ async function get(path, options = {}) {
   for (const path of ['/free-notes/cbse/grade-10/not-a-chapter', '/free-notes/icse/grade-6/fractions', '/free-notes/cbse/grade-5/fractions']) {
     assert.equal((await get(path)).status, 404, path);
   }
-  for (const path of [...publicNotes.map(note => `/cbse/grade-${note.grade}/ch-${note.chapter}/mcq`), '/notes/polynomials', '/cbse/grade-10/ch-9?paper=01', '/worksheets', '/cbse/grade-10/complete-package', '/cbse/grade-12/board-package']) {
+  for (const path of ['/cbse/grade-10/ch-9?paper=01']) {
     const res = await get(path);
     assert.ok([302, 303, 307, 308].includes(res.status), `Requires sign-in: ${path} (${res.status})`);
     assert.ok(res.headers.get('location')?.includes('/login'), `Login destination: ${path}`);
   }
+  for (const path of ['/notes/polynomials','/notes/g12-integrals','/previous-papers','/cbse/grade-10/complete-package','/cbse/grade-12/board-package']) assert.equal((await get(path)).status,200,path);
   if (production) {
     assert.equal((await get('/dev-login')).status, 404);
     assert.equal((await get('/api/dev/login', { method: 'POST' })).status, 404);
     const mocked = await get('/cbse/grade-10/ch-2/mcq', { headers: { cookie: 'rmc_local_preview=teacher' } });
-    assert.ok(mocked.headers.get('location')?.includes('/login'), 'Production ignores mock cookie');
+    assert.equal(mocked.status,200);
+    const mockHtml=await mocked.text();
+    assert.ok(mockHtml.includes('Sign in with Google to purchase')&&!mockHtml.includes('class="fq-question"'), 'Production ignores mock cookie and exposes only product information');
     assert.ok([401, 403].includes((await get('/api/teacher/analytics')).status));
   }
   console.log(`Public notes checks passed: 14 full notes, index, sitemap, invalid URLs and protected products${production ? ', production mock guards' : ''}.`);

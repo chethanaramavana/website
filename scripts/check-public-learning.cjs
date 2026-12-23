@@ -26,8 +26,12 @@ const visible=source=>source.replace(/<(script|style|svg|math)\b[^>]*>[\s\S]*?<\
   for(const path of ['/cbse/grade-10/ch-1/mcq','/cbse/grade-12/ch-1/mcq']){
     const page=await html(path);assert.ok(page.includes('No sign-in'));assert.ok(page.includes('Submit and see results'));assert.ok(!page.includes('Sign in with Google to start'));
   }
-  for(const path of ['/cbse/grade-10/ch-2/mcq','/icse/grade-6/ch-1/mcq','/cbse/grade-10/ch-9?paper=01','/cbse/grade-10/ch-15?paper=1','/cbse/grade-10/complete-package','/cbse/grade-8/ch-5/worksheet']){
+  for(const path of ['/cbse/grade-10/ch-9?paper=01','/cbse/grade-10/ch-15?paper=1']){
     const res=await response(path);assert.ok([302,303,307,308].includes(res.status),`Protected: ${path}`);assert.ok(res.headers.get('location')?.includes('/login'));
+  }
+  for(const path of ['/cbse/grade-10/mcq','/cbse/grade-10/ch-2/mcq','/icse/grade-6/ch-1/mcq','/cbse/grade-10/complete-package','/cbse/grade-8/ch-5/worksheet','/cbse/grade-12/integrals','/cbse/grade-11/practice/ch-9','/jee/package','/previous-papers','/notes/polynomials','/notes/g12-integrals','/cbse/grade-11/straight-lines-worksheet','/cbse/grade-11/ch-2/free-paper']) await html(path);
+  for(const path of ['/cbse/grade-10/ch-2/mcq','/icse/grade-6/ch-1/mcq']){
+    const page=await html(path);assert.ok(page.includes('Sign in with Google to purchase'));assert.ok(!page.includes('Submit and see results'));assert.ok(!page.includes('class="fq-question"'),'Paid questions must not be public');
   }
   const hub=await html('/puzzles-and-facts');assert.ok(!hub.includes('Loading problems'));
   const links=[...new Set([...hub.matchAll(/href="(\/puzzles-and-facts\/\d+)"/g)].map(m=>m[1]))];

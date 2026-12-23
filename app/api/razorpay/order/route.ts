@@ -52,7 +52,7 @@ export async function POST(request: Request) {
     const recovered = await recoverPurchase(user.userId, paperId, config);
     if (recovered.approved) return Response.json({ alreadyPaid: true, paperId });
 
-    if(getBasicsProduct(paperId)){if(await hasBasicsPackage(user,paperId==='maths-basics-5-8'?'base':'extension'))return Response.json({alreadyPaid:true,paperId});if(!await canBuyBasics(user,paperId))return jsonError('Complete the free first level in this folder before unlocking the package. Refresh this page to see your current price.',403);}
+    if(getBasicsProduct(paperId)){if(await hasBasicsPackage(user,paperId==='maths-basics-5-8'?'base':'extension'))return Response.json({alreadyPaid:true,paperId});if(!await canBuyBasics(user,paperId))return jsonError('Refresh this page to see the package available for your account and its current price.',403);}
     const AMOUNT_PAISE = paperId === GRADE10_PACKAGE.id ? GRADE10_PACKAGE.amount : paperId === ICSE10_PACKAGE.id ? ICSE10_PACKAGE.amount : paperId === GRADE12_PACKAGE.id ? GRADE12_PACKAGE.amount : paperId === JEE_PACKAGE.id ? JEE_PACKAGE.amount : getBasicsProduct(paperId)?getBasicsProduct(paperId)!.amount:getWorksheetProduct(paperId)?getWorksheetProduct(paperId)!.amount:quizAmount ? quizAmount : getIntegralsProduct(paperId) ? integralsPricePaise(paperId) : getG12PracticeProduct(paperId) ? g12PracticePricePaise(paperId) : 3000;
     const database = getDatabase();
     const pendingOrder = await database.prepare(

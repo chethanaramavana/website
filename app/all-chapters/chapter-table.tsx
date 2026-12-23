@@ -45,7 +45,7 @@ export default async function ChapterTable({ board, grade }: { board: Board; gra
     const main = getPaperDefinition(grade, title, board), papers = main ? [main, ...getAdditionalChapterPapers(grade, title, board)].sort((a, b) => a.paperNumber.localeCompare(b.paperNumber)) : [];
     const sample = title === 'Sample Papers';
     const publicNote = board === 'CBSE' ? publicNotes.find(note => note.grade === grade && note.chapter === n) : undefined;
-    const notes = publicNote ? publicNotePath(publicNote) : user && main && !sample ? `/notes/${main.id.replace(/-0[1-9]$/, '')}` : null;
+    const notes = publicNote ? publicNotePath(publicNote) : main && !sample ? `/notes/${main.id.replace(/-0[1-9]$/, '')}` : null;
     const quiz = quizListings.find((q) => q.board === board && q.grade === grade && q.title === title);
     const sheets = worksheetLinks.filter((w) => w.chapterPath === chapterPath);
     const g11 = board === 'CBSE' && grade === 11 ? g11PracticeChapters.find((c) => c.title === title && g11PracticeReady.has(c.number)) : undefined;

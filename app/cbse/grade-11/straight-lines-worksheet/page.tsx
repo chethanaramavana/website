@@ -8,7 +8,7 @@ import './worksheet.css';
 
 export const metadata: Metadata = {
   title: 'Free Straight Lines worksheet · Grade 11 | Ramavana',
-  description: 'A free CBSE Grade 11 Straight Lines practice worksheet: 30 questions in five sections, with a key-formula table. Free with a Google sign-in.',
+  description: 'A free CBSE Grade 11 Straight Lines practice worksheet: 30 questions in five sections, with a key-formula table.',
 };
 
 type Part = { label: string; text: string };

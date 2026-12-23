@@ -1,5 +1,9 @@
 # Ramavana website design guide
 
+## Public browsing — latest owner decision, 22 December 2026
+
+All board, class, chapter, practice and package folders, all free chapter notes, official past-paper links, free worksheets and existing free learning samples are public. Show descriptions, prices and free previews before sign-in; ask for sign-in at purchase or when opening a purchased test. Existing paid prices and account ownership checks remain. All chapter notes are now public, superseding the earlier sign-in rule and its 14-copy-only exception. Free Maths Basics levels run without an account using in-memory progress; paid levels retain package access. Free Relations practice is readable with worked solutions without an account; submitting identifiable work for private teacher marking remains an optional account feature. Student records, uploads, teacher administration and payment APIs stay protected.
+
 ## Homepage only — latest owner design, 22 December 2026
 
 Latest button colour choice, delegated by the owner: Maths Basics uses the existing light yellow #FFF4DB fill with dark blue text and its 2px dark blue border.
