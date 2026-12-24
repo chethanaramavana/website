@@ -25,7 +25,7 @@ export default async function FreeQuizPage({chapter,grade=10,board='CBSE'}:{chap
   const icse6Slug = board === 'ICSE' && grade === 6 ? icse6Notes.find((n) => n.number === chapter)?.slug : undefined;
   const g7Slug = board === 'CBSE' && grade === 7 ? icseUpperNotes.find((n) => n.board === 'CBSE' && n.grade === 7 && n.number === chapter)?.slug : undefined;
   const g8Slug = board === 'CBSE' && grade === 8 ? Object.keys(cbse89Notes).find((k) => (cbse89Notes as Record<string, {back: {href: string}}>)[k].back.href === `/cbse/grade-8/ch-${chapter}`) : undefined;
-  const icse10Slug = board === 'ICSE' && (grade === 10 || grade === 9) ? icseUpperNotes.find((n) => n.board === 'ICSE' && n.grade === grade && n.number === chapter)?.slug : undefined;
+  const icse10Slug = board === 'ICSE' && (grade === 10 || grade === 9 || grade === 8) ? icseUpperNotes.find((n) => n.board === 'ICSE' && n.grade === grade && n.number === chapter)?.slug : undefined;
   const publicNote = board === 'CBSE' ? publicNotes.find(note => note.grade === grade && note.chapter === chapter) : undefined;
   const notesHref = publicNote ? publicNotePath(publicNote) : icse10Slug ? `/notes/${icse10Slug}` : g8Slug ? `/notes/${g8Slug}` : notesSlug ? `/notes/${notesSlug}` : g6Slug ? `/notes/${g6Slug}` : icse6Slug ? `/notes/${icse6Slug}` : g7Slug ? `/notes/${g7Slug}` : undefined;
   const user = await getGoogleUser();

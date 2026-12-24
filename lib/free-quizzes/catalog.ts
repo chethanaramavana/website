@@ -21,10 +21,12 @@ export const icse6QuizChapters = ['Knowing Our Numbers', 'Whole Numbers', 'Playi
 /** ICSE Grade 10 (Selina Concise) chapters with 30-question MCQ sets, ₹30 each. */
 export const icse10QuizChapters = ['GST (Goods and Services Tax)', 'Banking (Recurring Deposit Accounts)', 'Shares and Dividend', 'Linear Inequations (in one variable)', 'Quadratic Equations', 'Solving (Simple) Problems (Based on Quadratic Equations)', 'Ratio and Proportion (Including Properties and Uses)', 'Remainder and Factor Theorems', 'Matrices', 'Arithmetic Progression', 'Geometric Progression', 'Reflection', 'Section and Mid-Point Formula', 'Equation of a Line', 'Similarity', 'Loci (Locus and Its Constructions)', 'Circles', 'Tangents and Intersecting Chords', 'Constructions (Circles)', 'Cylinder, Cone and Sphere', 'Trigonometrical Identities', 'Heights and Distances', 'Graphical Representation (Histograms and Ogives)', 'Measures of Central Tendency', 'Probability'];
 /** ICSE Grade 9 (Selina Concise) chapters with free 30-question MCQ sets. */
+export const icse8QuizChapters: string[] = ["Rational Numbers", "Exponents (Powers)", "Squares and Square Roots", "Cubes and Cube Roots", "Playing with Numbers", "Sets", "Percent and Percentage", "Profit, Loss and Discount", "Interest (Simple and Compound)", "Direct and Inverse Variations", "Algebraic Expressions", "Identities", "Factorisation", "Linear Equations in One Variable", "Linear Inequations", "Understanding Shapes (Polygons)", "Special Types of Quadrilaterals", "Constructions (Quadrilaterals)", "Representing 3-D in 2-D", "Area of Trapezium and a Polygon", "Surface Area, Volume and Capacity", "Data Handling", "Probability"];
+const icse8Chapters = icse8QuizChapters;
 export const icse9QuizChapters: string[] = ["Rational and Irrational Numbers", "Compound Interest (Without using formula)", "Compound Interest (Using formula)", "Expansions (Including Substitution)", "Factorisation", "Simultaneous (Linear) Equations (Including Problems)", "Indices (Exponents)", "Logarithms", "Triangles (Congruency in Triangles)", "Isosceles Triangles", "Inequalities", "Mid-point and Its Converse (Including Intercept Theorem)", "Pythagoras Theorem (Proof and Simple Applications with Converse)", "Rectilinear Figures (Quadrilaterals: Parallelogram, Rectangle, Rhombus, Square and Trapezium)", "Construction of Polygons (Using ruler and compass only)", "Area Theorems (Proof and Use)", "Circle", "Statistics", "Mean and Median (For Ungrouped Data Only)", "Area and Perimeter of Plane Figures", "Solids (Surface Area and Volume of 3-D Solids)", "Trigonometrical Ratios", "Trigonometrical Ratios of Standard Angles", "Solution of Right Triangles", "Complementary Angles", "Co-ordinate Geometry", "Graphical Solution (Solution of Simultaneous Linear Equations, Graphically)", "Distance Formula"];
 const icse9Chapters = icse9QuizChapters;
 /** ICSE chapter names for a grade that has MCQ sets. */
-export const icseQuizChapters = (grade: number): string[] => grade === 6 ? icse6QuizChapters : grade === 9 ? icse9Chapters : grade === 10 ? icse10QuizChapters : icse7QuizChapters;
+export const icseQuizChapters = (grade: number): string[] => grade === 6 ? icse6QuizChapters : grade === 8 ? icse8Chapters : grade === 9 ? icse9Chapters : grade === 10 ? icse10QuizChapters : icse7QuizChapters;
 
 export const quizPath = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `/icse/grade-${grade}/ch-${chapter}/mcq` : `/cbse/grade-${grade}/ch-${chapter}/mcq`;
 export const quizId = (chapter: number, grade = 10, board: QuizBoard = 'CBSE') => board === 'ICSE' ? `icse-${grade}-ch-${chapter}-30` : `cbse-${grade}-ch-${chapter}-50`;
@@ -34,7 +36,7 @@ export const quizCount = (_board: QuizBoard = 'CBSE') => 30;
 export function quizInfo(id: string): { board: QuizBoard; grade: number; chapter: number } | null {
   const added = publicNotesQuizChapters.find(q => quizId(q.chapter, q.grade) === id);
   if (added) return { board: 'CBSE', grade: added.grade, chapter: added.chapter };
-  const icse = /^icse-(6|7|9|10)-ch-(\d+)-30$/.exec(id);
+  const icse = /^icse-(6|7|8|9|10)-ch-(\d+)-30$/.exec(id);
   if (icse) { const grade = Number(icse[1]), chapter = Number(icse[2]); const count = icseQuizChapters(grade).length; return chapter >= 1 && chapter <= count ? { board: 'ICSE', grade, chapter } : null; }
   const g6 = /^cbse-(6|7)-ch-(\d+)-50$/.exec(id);
   const g8 = /^cbse-8-ch-(\d+)-50$/.exec(id);
@@ -65,7 +67,7 @@ export function quizChapter(id:string) { const n=Number(/^cbse-10-ch-(\d+)-50$/.
 /** Owner decision (7 December 2026): one free sample MCQ test each for CBSE Class 10 and Class 12. All other chapter MCQs stay paid. */
 export const freeSampleQuizzes = [{ board: 'CBSE' as QuizBoard, grade: 10, chapter: 1 }, { board: 'CBSE' as QuizBoard, grade: 12, chapter: 1 }];
 /** ICSE Grade 9 MCQ sets are free for everyone. */
-export const isFreeSampleQuiz = (chapter:number, grade=10, board: QuizBoard = 'CBSE') => (board === 'ICSE' && grade === 9) || freeSampleQuizzes.some((q) => q.board === board && q.grade === grade && q.chapter === chapter);
+export const isFreeSampleQuiz = (chapter:number, grade=10, board: QuizBoard = 'CBSE') => (board === 'ICSE' && (grade === 8 || grade === 9)) || freeSampleQuizzes.some((q) => q.board === board && q.grade === grade && q.chapter === chapter);
 /** Price label for a quiz: "Free" or "₹20". */
 export const quizPriceLabel = (chapter:number, grade=10, board: QuizBoard = 'CBSE') => { const p = quizPrice(chapter, grade, board); return p === 0 ? 'Free' : `₹${p / 100}`; };
 export function quizPrice(chapter:number, grade=10, board: QuizBoard = 'CBSE') {
@@ -87,6 +89,7 @@ export const quizListings = [
   ...Object.entries(cbse8QuizChapters).map(([n,title]) => ({board:'CBSE' as QuizBoard,grade:8,chapter:Number(n),title,id:quizId(Number(n),8),path:quizPath(Number(n),8),count:30})),
   ...cbse7QuizChapters.map((title,i) => ({board:'CBSE' as QuizBoard,grade:7,chapter:i+1,title,id:quizId(i+1,7),path:quizPath(i+1,7),count:30})),
   ...icse6QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:6,chapter:i+1,title,id:quizId(i+1,6,'ICSE'),path:quizPath(i+1,6,'ICSE'),count:30})),
+  ...icse8Chapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:8,chapter:i+1,title,id:quizId(i+1,8,'ICSE'),path:quizPath(i+1,8,'ICSE'),count:30})),
   ...icse9Chapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:9,chapter:i+1,title,id:quizId(i+1,9,'ICSE'),path:quizPath(i+1,9,'ICSE'),count:30})),
   ...icse10QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:10,chapter:i+1,title,id:quizId(i+1,10,'ICSE'),path:quizPath(i+1,10,'ICSE'),count:30})),
   ...icse7QuizChapters.map((title,i) => ({board:'ICSE' as QuizBoard,grade:7,chapter:i+1,title,id:quizId(i+1,7,'ICSE'),path:quizPath(i+1,7,'ICSE'),count:30})),
