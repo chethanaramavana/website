@@ -52,7 +52,7 @@ export default function Homepage({ signedIn = false }: { signedIn?: boolean }) {
           <h2 id="syllabus-title">Choose your class</h2>
           <p className="home-section-intro">Open the chapter list for your board and class.</p>
           <div className="home-class-boards">
-            {([{ name: 'CBSE', grades: [6,7,8,9,10,11,12] }, { name: 'ICSE', grades: [6,7,10] }] as const).map(board => <div className={`home-board home-board-${board.name.toLowerCase()}`} key={board.name}>
+            {([{ name: 'CBSE', grades: [6,7,8,9,10,11,12] }, { name: 'ICSE', grades: [6,7,8,9,10] }] as const).map(board => <div className={`home-board home-board-${board.name.toLowerCase()}`} key={board.name}>
               <h3>{board.name}</h3>
               <div className="home-class-tiles">{board.grades.map(grade => <a key={grade} href={`/${board.name.toLowerCase()}/grade-${grade}`} aria-label={`${board.name} Class ${grade}`}><span>Class</span><strong>{grade}</strong></a>)}</div>
             </div>)}
