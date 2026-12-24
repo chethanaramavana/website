@@ -4,7 +4,7 @@ export const THIRTY_MARK_PAPER_IDS: ReadonlySet<string> = new Set([RELATIONS_TES
 // ICSE papers for grades other than 6 (ids icse5-…, icse7-… to icse12-…) all use the 30-mark format.
 export const isThirtyMarkPaper = (id: string) => THIRTY_MARK_PAPER_IDS.has(id) || (!isIcseFullPaper(id) && /^icse(?:5|7|8|9|10|11|12)-/.test(id)) || /^g(?:7|8|9)-/.test(id);
 // Full ICSE Class 10 sample papers (80 marks, 2½ hours): Question 1 has 15 objective parts (shown 1–15); written Questions 2–10 use slots 16–24.
-export function isIcseFullPaper(id: string) { return /^icse10-sp-\d\d$/.test(id); }
+export function isIcseFullPaper(id: string) { return /^icse(?:8|9|10)-sp-\d\d$/.test(id); }
 const icseFullWrittenMarks: Record<number, number> = {16: 12, 17: 13, 18: 10, 19: 10, 20: 10, 21: 10, 22: 10, 23: 10, 24: 10};
 export const writtenQuestionMarks: Record<number, number> = {17:2,18:2,19:2,20:3,21:3,22:3,23:5,24:4};
 export const objectiveMaximum = (id: string) => isIcseFullPaper(id) ? 15 : isFullPaper(id) ? 20 : isThirtyMarkPaper(id) ? 6 : 16;

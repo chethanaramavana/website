@@ -366,6 +366,128 @@
     "solution": "$(\\sqrt5-2)(\\sqrt5+2)=1$, so A is true, by the method in R.",
     "topic": "Rationalisation",
     "assertion": true
+   },
+   {
+    "prompt": "$\\sqrt{11+2\\sqrt{30}}=$",
+    "options": [
+     "$\\sqrt6+\\sqrt5$",
+     "$\\sqrt{11}+\\sqrt{30}$",
+     "$\\sqrt3+\\sqrt{10}$",
+     "$\\sqrt{15}+\\sqrt2$"
+    ],
+    "answer": 0,
+    "solution": "$(\\sqrt6+\\sqrt5)^2=11+2\\sqrt{30}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $a=\\sqrt3+\\sqrt2$ and $b=\\sqrt3-\\sqrt2$, then $a^2b+ab^2=$",
+    "options": [
+     "$2\\sqrt3$",
+     "$2\\sqrt2$",
+     "$1$",
+     "$4\\sqrt3$"
+    ],
+    "answer": 0,
+    "solution": "$ab=1$ and $a+b=2\\sqrt3$; $a^2b+ab^2=ab(a+b)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sqrt3+\\sqrt{12}+\\sqrt{27}=k\\sqrt3$, then $k=$",
+    "options": [
+     "$42$",
+     "$5$",
+     "$6$",
+     "$9$"
+    ],
+    "answer": 2,
+    "solution": "$\\sqrt3+2\\sqrt3+3\\sqrt3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{1}{\\sqrt2+1}+\\dfrac{1}{\\sqrt3+\\sqrt2}+\\dfrac{1}{2+\\sqrt3}=$",
+    "options": [
+     "$3$",
+     "$\\sqrt3$",
+     "$1$",
+     "$2+\\sqrt3$"
+    ],
+    "answer": 2,
+    "solution": "Rationalise: $(\\sqrt2-1)+(\\sqrt3-\\sqrt2)+(2-\\sqrt3)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Which is greater: $\\sqrt2$ or $\\sqrt[3]{3}$?",
+    "options": [
+     "$\\sqrt[3]{3}$",
+     "$\\sqrt2$",
+     "they are equal",
+     "they cannot be compared"
+    ],
+    "answer": 0,
+    "solution": "Sixth powers: $8$ and $9$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sqrt2=1.414$, then $\\dfrac{1}{\\sqrt2-1}=$",
+    "options": [
+     "$2.414$",
+     "$0.414$",
+     "$1.414$",
+     "$3.414$"
+    ],
+    "answer": 0,
+    "solution": "It equals $\\sqrt2+1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A rational number between $\\sqrt2$ and $\\sqrt3$ is",
+    "options": [
+     "$1.5$",
+     "$1.2$",
+     "$1.8$",
+     "$1.75$"
+    ],
+    "answer": 0,
+    "solution": "$1.5^2=2.25$ lies between $2$ and $3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sqrt x+\\dfrac{1}{\\sqrt x}=3$, then $x+\\dfrac1x=$",
+    "options": [
+     "$7$",
+     "$9$",
+     "$11$",
+     "$3$"
+    ],
+    "answer": 0,
+    "solution": "Square: $x+2+\\dfrac1x=9$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $\\sqrt2+\\sqrt3$ is irrational.\nReason (R): The sum of two irrational numbers is always irrational.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 2,
+    "solution": "A is true. R is false: $\\sqrt2+(-\\sqrt2)=0$.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $0.101001000100001\\ldots$ is irrational.\nReason (R): Its decimal expansion is non-terminating and non-recurring.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R is the test for irrationality.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -735,6 +857,128 @@
     "answer": 3,
     "solution": "Value $=10{,}000\\to9000\\to8100$, so A is false. R is true.",
     "topic": "Depreciation",
+    "assertion": true
+   },
+   {
+    "prompt": "At $10\\%$ CI, the interest for the third year is what percent of the principal?",
+    "options": [
+     "$10\\%$",
+     "$11\\%$",
+     "$12.1\\%$",
+     "$33.1\\%$"
+    ],
+    "answer": 2,
+    "solution": "$1.21\\times10\\%$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A sum at CI earns ₹$1000$ in year $1$ and ₹$1100$ in year $2$. The interest in year $3$ is",
+    "options": [
+     "₹$1200$",
+     "₹$1100$",
+     "₹$1210$",
+     "₹$3310$"
+    ],
+    "answer": 2,
+    "solution": "The rate is $10\\%$; $1100\\times1.1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "CI $-$ SI on ₹$P$ for $3$ years at $10\\%$ is",
+    "options": [
+     "$0.031P$",
+     "$0.01P$",
+     "$0.03P$",
+     "$0.331P$"
+    ],
+    "answer": 0,
+    "solution": "$0.331P-0.3P$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "On ₹$1000$ for $2$ years, which is more: $10\\%$ CI or $10.5\\%$ SI?",
+    "options": [
+     "both give ₹$210$",
+     "CI by ₹$5$",
+     "SI by ₹$5$",
+     "SI by ₹$10$"
+    ],
+    "answer": 0,
+    "solution": "CI $=210$, SI $=210$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A sum becomes ₹$11\\,025$ in $2$ years at $5\\%$ CI. The interest for the second year is",
+    "options": [
+     "₹$500$",
+     "₹$1025$",
+     "₹$550$",
+     "₹$525$"
+    ],
+    "answer": 3,
+    "solution": "Sum $10000$; $10500\\times0.05$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If the second-year interest is $1.08$ times the first-year interest, the rate is",
+    "options": [
+     "$1.08\\%$",
+     "$8\\%$",
+     "$10.8\\%$",
+     "$0.8\\%$"
+    ],
+    "answer": 1,
+    "solution": "Each year multiplies by $1+r$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "After depreciating $10\\%$ a year for $2$ years, a machine is worth ₹$8100$. It cost",
+    "options": [
+     "₹$10\\,000$",
+     "₹$9900$",
+     "₹$9720$",
+     "₹$10\\,100$"
+    ],
+    "answer": 0,
+    "solution": "$8100\\div0.81$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The CI on a sum for $2$ years at $10\\%$ is ₹$420$. The SI on it for $2$ years at $10\\%$ is",
+    "options": [
+     "₹$420$",
+     "₹$380$",
+     "₹$400$",
+     "₹$441$"
+    ],
+    "answer": 2,
+    "solution": "Sum $=420\\div0.21=2000$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): On ₹$1000$ at $10\\%$ CI, the second-year interest exceeds the first-year interest by ₹$10$.\nReason (R): The second year also earns $10\\%$ on the first year's interest.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "$10\\%$ of ₹$100$.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): ₹$1000$ at $10\\%$ compounded half-yearly for $1$ year earns ₹$100$.\nReason (R): Half-yearly compounding uses $5\\%$ for $2$ periods.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "It earns ₹$102.50$. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -1106,6 +1350,128 @@
     "solution": "$8\\div4=2$; R explains A.",
     "topic": "Conversions",
     "assertion": true
+   },
+   {
+    "prompt": "For $2$ years at $10\\%$ per annum compounded half-yearly, $\\dfrac{A}{P}=$",
+    "options": [
+     "$1.05^4$",
+     "$1.1^2$",
+     "$1.05^2$",
+     "$1.1^4$"
+    ],
+    "answer": 0,
+    "solution": "$4$ periods at $5\\%$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "On ₹$10\\,000$ for $2$ years at $10\\%$, half-yearly compounding gives more than yearly by",
+    "options": [
+     "₹$50$",
+     "₹$55.06$",
+     "₹$0$",
+     "₹$105$"
+    ],
+    "answer": 1,
+    "solution": "$12155.06-12100$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A sum at CI becomes $4$ times in $6$ years. It becomes $64$ times in",
+    "options": [
+     "$18$ years",
+     "$24$ years",
+     "$12$ years",
+     "$96$ years"
+    ],
+    "answer": 0,
+    "solution": "$64=4^3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A sum at CI is ₹$6050$ after $2$ years and ₹$6655$ after $3$ years. After $4$ years it is",
+    "options": [
+     "₹$7260$",
+     "₹$7320.50$",
+     "₹$7200$",
+     "₹$7986$"
+    ],
+    "answer": 1,
+    "solution": "Rate $10\\%$; $6655\\times1.1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A population falls $10\\%$ and then rises $20\\%$. The net change is",
+    "options": [
+     "a rise of $10\\%$",
+     "a rise of $8\\%$",
+     "no change",
+     "a rise of $12\\%$"
+    ],
+    "answer": 1,
+    "solution": "$0.9\\times1.2=1.08$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A car worth ₹$5{,}00{,}000$ loses $20\\%$ in year $1$ and $10\\%$ in each later year. After $3$ years it is worth",
+    "options": [
+     "₹$3{,}00{,}000$",
+     "₹$3{,}60{,}000$",
+     "₹$3{,}24{,}000$",
+     "₹$2{,}56{,}000$"
+    ],
+    "answer": 2,
+    "solution": "$500000\\times0.8\\times0.81$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If ₹$P$ becomes ₹$1.44P$ in $2$ years at CI, the rate is",
+    "options": [
+     "$22\\%$",
+     "$44\\%$",
+     "$20\\%$",
+     "$12\\%$"
+    ],
+    "answer": 2,
+    "solution": "$\\sqrt{1.44}=1.2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "At $r\\%$ CI, ₹$1000$ becomes ₹$1331$ in $3$ years. In $6$ years it becomes",
+    "options": [
+     "₹$2662$",
+     "₹$1662$",
+     "₹$1600$",
+     "₹$1771.56$"
+    ],
+    "answer": 3,
+    "solution": "$1000\\times1.331^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Doubling the rate doubles the compound interest.\nReason (R): Compound interest is not proportional to the rate.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "At $10\\%$ for $2$ years: $0.21P$; at $20\\%$: $0.44P$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $10\\%$ compounded half-yearly is the same as $10.25\\%$ compounded yearly.\nReason (R): $1.05^2=1.1025$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R shows A.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -1475,6 +1841,128 @@
     "answer": 0,
     "solution": "$(100-1)^2=10000-200+1=9801$, using R.",
     "topic": "Squares",
+    "assertion": true
+   },
+   {
+    "prompt": "$(x+2)(x-2)(x^2+4)=$",
+    "options": [
+     "$x^4-16$",
+     "$x^4+16$",
+     "$x^4-8x^2+16$",
+     "$(x^2-4)^2$"
+    ],
+    "answer": 0,
+    "solution": "Two steps of $a^2-b^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $a+b+c=0$, then $\\dfrac{(a+b)^2}{ab}+\\dfrac{(b+c)^2}{bc}+\\dfrac{(c+a)^2}{ca}=$",
+    "options": [
+     "$0$",
+     "$1$",
+     "$3$",
+     "$-3$"
+    ],
+    "answer": 2,
+    "solution": "$(a+b)^2=c^2$ and so on: $\\dfrac{a^3+b^3+c^3}{abc}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $3x-2y=5$ and $xy=2$, then $27x^3-8y^3=$",
+    "options": [
+     "$125$",
+     "$305$",
+     "$65$",
+     "$185$"
+    ],
+    "answer": 1,
+    "solution": "$(3x-2y)^3+18xy(3x-2y)=125+180$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $a^2+b^2+c^2-ab-bc-ca=0$ for real $a$, $b$, $c$, then",
+    "options": [
+     "$a+b+c=0$",
+     "$a=b=c$",
+     "$abc=0$",
+     "$a=-b$"
+    ],
+    "answer": 1,
+    "solution": "Twice it is $(a-b)^2+(b-c)^2+(c-a)^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$(1.02)^2-(0.98)^2=$",
+    "options": [
+     "$0.04$",
+     "$0.0016$",
+     "$0.8$",
+     "$0.08$"
+    ],
+    "answer": 3,
+    "solution": "$(a+b)^2-(a-b)^2=4ab$ with $a=1$, $b=0.02$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $x=2y+6$, then $x^3-8y^3-36xy=$",
+    "options": [
+     "$0$",
+     "$36$",
+     "$216$",
+     "$6$"
+    ],
+    "answer": 2,
+    "solution": "$x-2y=6$; $(x-2y)^3=x^3-8y^3-6xy(x-2y)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$(a+b+c)^2-(a-b-c)^2=$",
+    "options": [
+     "$4bc$",
+     "$4ab+4ac$",
+     "$2ab+2ac$",
+     "$0$"
+    ],
+    "answer": 1,
+    "solution": "$(2a)(2b+2c)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $a-b=4$ and $a^3-b^3=208$, then $ab=$",
+    "options": [
+     "$13$",
+     "$48$",
+     "$36$",
+     "$12$"
+    ],
+    "answer": 3,
+    "solution": "$64+12ab=208$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $(a+b)^3-(a-b)^3=6a^2b+2b^3$.\nReason (R): When the two cubes are subtracted, the terms with even powers of $b$ cancel.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "Only $3a^2b$ and $b^3$ survive, twice each.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $(a+b)^2=(a-b)^2$ for all $a$ and $b$.\nReason (R): $(a+b)^2-(a-b)^2=4ab$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Equal only when $ab=0$. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -1846,6 +2334,128 @@
     "solution": "R shows A.",
     "topic": "Squares",
     "assertion": true
+   },
+   {
+    "prompt": "$a^2+b^2+2ab-2a-2b=$",
+    "options": [
+     "$(a-b)(a+b-2)$",
+     "$(a+b-1)^2$",
+     "$(a+b)(a-b+2)$",
+     "$(a+b)(a+b-2)$"
+    ],
+    "answer": 3,
+    "solution": "$(a+b)^2-2(a+b)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$x^3-3x^2+3x-1=$",
+    "options": [
+     "$(x-1)^3$",
+     "$(x+1)^3$",
+     "$(x-1)(x^2+1)$",
+     "$(x-1)^2(x+1)$"
+    ],
+    "answer": 0,
+    "solution": "It is the cube of $x-1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$a(a-1)-b(b-1)=$",
+    "options": [
+     "$(a-b)(a+b+1)$",
+     "$(a-b)(a+b-1)$",
+     "$(a+b)(a-b-1)$",
+     "$(a-b)^2$"
+    ],
+    "answer": 1,
+    "solution": "$a^2-b^2-(a-b)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$x^2+\\dfrac{1}{x^2}-3=$",
+    "options": [
+     "$\\left(x-\\dfrac1x-1\\right)\\left(x-\\dfrac1x+1\\right)$",
+     "$\\left(x+\\dfrac1x-1\\right)\\left(x+\\dfrac1x+1\\right)$",
+     "$\\left(x-\\dfrac1x\\right)^2+1$",
+     "$\\left(x+\\dfrac1x\\right)\\left(x-\\dfrac1x\\right)$"
+    ],
+    "answer": 0,
+    "solution": "$\\left(x-\\dfrac1x\\right)^2-1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$4x^4-(x+6)^2=$",
+    "options": [
+     "$(2x^2-x-6)(2x^2+x+6)$",
+     "$(2x^2-x+6)(2x^2+x-6)$",
+     "$(4x^2-x-6)(x^2+x+6)$",
+     "$(2x-x-6)^2$"
+    ],
+    "answer": 0,
+    "solution": "Difference of squares of $2x^2$ and $x+6$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $x^2+px+12=(x+m)(x+n)$ for positive whole numbers $m$, $n$, the number of possible $p$ is",
+    "options": [
+     "$6$",
+     "$3$",
+     "$2$",
+     "$12$"
+    ],
+    "answer": 1,
+    "solution": "Pairs $(1,12)$, $(2,6)$, $(3,4)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$8a^3+b^3+12a^2b+6ab^2=$",
+    "options": [
+     "$(2a+b)^3$",
+     "$(2a+b)(4a^2+b^2)$",
+     "$(8a+b)^3$",
+     "$(2a+b)(4a^2-2ab+b^2)$"
+    ],
+    "answer": 0,
+    "solution": "It is the expansion of $(2a+b)^3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$a^4-2a^2b^2+b^4=$",
+    "options": [
+     "$(a-b)^2(a+b)^2$",
+     "$(a^2+b^2)^2$",
+     "$(a-b)^4$",
+     "$(a^2-b^2)(a^2+b^2)$"
+    ],
+    "answer": 0,
+    "solution": "$(a^2-b^2)^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $x^2+x+1$ has no factors with integer coefficients.\nReason (R): No two integers have product $1$ and sum $1$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $a^4+4$ is a prime number for every whole number $a>1$.\nReason (R): $a^4+4=(a^2+2a+2)(a^2-2a+2)$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "For $a=3$: $85=17\\times5$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -2215,6 +2825,128 @@
     "answer": 0,
     "solution": "The $y$ terms are $+y$ and $-y$.",
     "topic": "Elimination",
+    "assertion": true
+   },
+   {
+    "prompt": "$2x+ky=1$ and $3x-5y=7$ have exactly one solution when",
+    "options": [
+     "$k\\ne-\\dfrac{10}{3}$",
+     "$k=-\\dfrac{10}{3}$",
+     "$k=0$ only",
+     "$k\\ne\\dfrac{10}{3}$"
+    ],
+    "answer": 0,
+    "solution": "Need $\\dfrac23\\ne\\dfrac{k}{-5}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$kx+2y=5$ and $3x+y=1$ have no solution when $k=$",
+    "options": [
+     "$3$",
+     "$\\dfrac32$",
+     "$-6$",
+     "$6$"
+    ],
+    "answer": 3,
+    "solution": "$\\dfrac{k}{3}=\\dfrac21\\ne\\dfrac51$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A boat goes at $12$ km/h downstream and $8$ km/h upstream. The speed of the stream is",
+    "options": [
+     "$4$ km/h",
+     "$10$ km/h",
+     "$20$ km/h",
+     "$2$ km/h"
+    ],
+    "answer": 3,
+    "solution": "$\\dfrac{12-8}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\dfrac{1}{x+y}=\\dfrac15$ and $\\dfrac{1}{x-y}=1$, then $x=$",
+    "options": [
+     "$2$",
+     "$5$",
+     "$1$",
+     "$3$"
+    ],
+    "answer": 3,
+    "solution": "$x+y=5$, $x-y=1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The solution of $x-y=a-b$ and $ax-by=a^2-b^2$ is",
+    "options": [
+     "$x=b,\\ y=a$",
+     "$x=a+b,\\ y=0$",
+     "$x=a,\\ y=b$",
+     "$x=1,\\ y=1$"
+    ],
+    "answer": 2,
+    "solution": "Check both equations.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $(2,3)$ solves $px+qy=13$ and $qx-py=0$, then",
+    "options": [
+     "$p=2,\\ q=3$",
+     "$p=3,\\ q=2$",
+     "$p=5,\\ q=1$",
+     "$p=2,\\ q=-3$"
+    ],
+    "answer": 0,
+    "solution": "$2p+3q=13$ and $2q=3p$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A two-digit number is $4$ times the sum of its digits and $2$ times their product. The number is",
+    "options": [
+     "$24$",
+     "$36$",
+     "$48$",
+     "$63$"
+    ],
+    "answer": 1,
+    "solution": "$36=4\\times9=2\\times18$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two angles are supplementary; one is $20^\\circ$ more than three times the other. The smaller is",
+    "options": [
+     "$50^\\circ$",
+     "$20^\\circ$",
+     "$140^\\circ$",
+     "$40^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "$x+3x+20=180$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): The lines $x=3$ and $y=-2$ meet at exactly one point.\nReason (R): One line is vertical and the other is horizontal.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "They meet at $(3,-2)$.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Elimination and substitution can give different solutions for the same system.\nReason (R): Both methods use only steps that keep the equations true.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "They always agree. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -2586,6 +3318,128 @@
     "solution": "R gives A directly.",
     "topic": "Equations",
     "assertion": true
+   },
+   {
+    "prompt": "$\\left(\\dfrac{81}{16}\\right)^{-\\frac34}\\times\\left(\\dfrac{25}{9}\\right)^{-\\frac32}=$",
+    "options": [
+     "$\\dfrac{125}{8}$",
+     "$\\dfrac{2}{5}$",
+     "$\\dfrac{27}{125}$",
+     "$\\dfrac{8}{125}$"
+    ],
+    "answer": 3,
+    "solution": "$\\left(\\dfrac23\\right)^3\\times\\left(\\dfrac35\\right)^3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $2^x=4^y=8^z$, then $x:y:z=$",
+    "options": [
+     "$1:2:3$",
+     "$3:2:1$",
+     "$2:3:6$",
+     "$6:3:2$"
+    ],
+    "answer": 3,
+    "solution": "$x=2y=3z$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $3^x=9^y$ and $x+y=6$, then $x=$",
+    "options": [
+     "$4$",
+     "$2$",
+     "$3$",
+     "$6$"
+    ],
+    "answer": 0,
+    "solution": "$x=2y$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\sqrt{2\\sqrt{2\\sqrt2}}=$",
+    "options": [
+     "$2^{\\frac78}$",
+     "$2^{\\frac34}$",
+     "$2^{\\frac18}$",
+     "$2^{\\frac74}$"
+    ],
+    "answer": 0,
+    "solution": "$\\frac12+\\frac14+\\frac18$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $4^x-4^{x-1}=24$, then $(2x)^x=$",
+    "options": [
+     "$25\\sqrt5$",
+     "$25$",
+     "$125$",
+     "$5\\sqrt5$"
+    ],
+    "answer": 0,
+    "solution": "$3\\times4^{x-1}=24$, $x=\\dfrac52$, $5^{\\frac52}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\left(\\dfrac{x^a}{x^b}\\right)^{a^2+ab+b^2}\\left(\\dfrac{x^b}{x^c}\\right)^{b^2+bc+c^2}\\left(\\dfrac{x^c}{x^a}\\right)^{c^2+ca+a^2}=$",
+    "options": [
+     "$x$",
+     "$1$",
+     "$x^{a+b+c}$",
+     "$0$"
+    ],
+    "answer": 1,
+    "solution": "Indices add to $(a^3-b^3)+(b^3-c^3)+(c^3-a^3)=0$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{2^n+2^{n-1}}{2^{n+1}-2^n}=$",
+    "options": [
+     "$\\dfrac12$",
+     "$2$",
+     "$\\dfrac32$",
+     "$\\dfrac23$"
+    ],
+    "answer": 2,
+    "solution": "$\\dfrac{2^{n-1}\\times3}{2^n\\times1}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Which is larger: $2^{300}$ or $3^{200}$?",
+    "options": [
+     "$2^{300}$",
+     "$3^{200}$",
+     "they are equal",
+     "it cannot be found"
+    ],
+    "answer": 1,
+    "solution": "$8^{100}$ and $9^{100}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $(-8)^{\\frac13}=-2$.\nReason (R): $(-2)^3=-8$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $a^m+a^n=a^{m+n}$.\nReason (R): $a^m\\times a^n=a^{m+n}$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Add for a product, not a sum. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -2955,6 +3809,128 @@
     "answer": 1,
     "solution": "Both are true: $\\log25+\\log4=\\log100=2$. R alone does not show the combining step.",
     "topic": "Laws",
+    "assertion": true
+   },
+   {
+    "prompt": "$\\log_2 3\\times\\log_3 4\\times\\log_4 5\\times\\cdots\\times\\log_{15}16=$",
+    "options": [
+     "$4$",
+     "$16$",
+     "$15$",
+     "$8$"
+    ],
+    "answer": 0,
+    "solution": "It telescopes to $\\log_2 16$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\log_a 2=x$ and $\\log_a 3=y$, then $\\log_a 72=$",
+    "options": [
+     "$2x+3y$",
+     "$6xy$",
+     "$x^3y^2$",
+     "$3x+2y$"
+    ],
+    "answer": 3,
+    "solution": "$72=2^3\\times3^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Given $\\log3=0.4771$, the number of digits in $3^{20}$ is",
+    "options": [
+     "$9$",
+     "$20$",
+     "$10$",
+     "$11$"
+    ],
+    "answer": 2,
+    "solution": "$20\\times0.4771=9.542$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\log(a+b)=\\log a+\\log b$, then $a=$",
+    "options": [
+     "$\\dfrac{b-1}{b}$",
+     "$\\dfrac{b}{b-1}$",
+     "$b-1$",
+     "$\\dfrac{1}{b}$"
+    ],
+    "answer": 1,
+    "solution": "$a+b=ab$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{1}{\\log_2 30}+\\dfrac{1}{\\log_3 30}+\\dfrac{1}{\\log_5 30}=$",
+    "options": [
+     "$1$",
+     "$30$",
+     "$10$",
+     "$0$"
+    ],
+    "answer": 0,
+    "solution": "$\\log_{30}2+\\log_{30}3+\\log_{30}5=\\log_{30}30$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\log_2(\\log_3 x)=2$, then $x=$",
+    "options": [
+     "$9$",
+     "$81$",
+     "$27$",
+     "$64$"
+    ],
+    "answer": 1,
+    "solution": "$\\log_3 x=4$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\log_{\\sqrt2}8=$",
+    "options": [
+     "$3$",
+     "$4$",
+     "$6$",
+     "$\\dfrac32$"
+    ],
+    "answer": 2,
+    "solution": "$8=(\\sqrt2)^6$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $x^2+y^2=23xy$ with $x,y>0$, then $\\log\\dfrac{x+y}{5}=$",
+    "options": [
+     "$\\log x+\\log y$",
+     "$\\dfrac12(\\log x+\\log y)$",
+     "$\\dfrac12\\log(x+y)$",
+     "$2(\\log x+\\log y)$"
+    ],
+    "answer": 1,
+    "solution": "$(x+y)^2=25xy$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $\\log_2 9\\times\\log_3 4=4$.\nReason (R): $\\log_a b\\times\\log_b c=\\log_a c$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 1,
+    "solution": "$2\\log_2 3\\times2\\log_3 2=4$: A true. R is true but A also needs the powers.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $\\log_a a^n=n$ for $a>0$, $a\\ne1$.\nReason (R): By definition, $\\log_a b=c$ means $a^c=b$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -3326,6 +4302,128 @@
     "solution": "A is false; R is true.",
     "topic": "Tests",
     "assertion": true
+   },
+   {
+    "prompt": "$AB=DE$, $\\angle A=\\angle D$ and $\\angle C=\\angle F$. Then $\\triangle ABC\\cong\\triangle DEF$ by",
+    "options": [
+     "SAS",
+     "RHS",
+     "AAS",
+     "SSS"
+    ],
+    "answer": 2,
+    "solution": "Two angles and a side not between them.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two triangles have all three angles equal. They are",
+    "options": [
+     "always congruent",
+     "congruent by ASA",
+     "congruent by AAA",
+     "not necessarily congruent"
+    ],
+    "answer": 3,
+    "solution": "Same shape, possibly different size.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In square $ABCD$, $P$ on $BC$ and $Q$ on $CD$ have $BP=CQ$. The angle between $AP$ and $BQ$ is",
+    "options": [
+     "$45^\\circ$",
+     "$60^\\circ$",
+     "it depends on $BP$",
+     "$90^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "From $\\triangle ABP\\cong\\triangle BCQ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Equilateral triangles $ABD$ and $ACE$ are drawn outside $\\triangle ABC$. Which is always true?",
+    "options": [
+     "$BD=CE$",
+     "$AD=AE$",
+     "$BE=CD$",
+     "$BE\\parallel CD$"
+    ],
+    "answer": 2,
+    "solution": "$\\triangle ABE\\cong\\triangle ADC$ by SAS.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If the median $AD$ of $\\triangle ABC$ also bisects $\\angle A$, then",
+    "options": [
+     "$AB=AC$",
+     "$AB=BC$",
+     "$\\angle A=90^\\circ$",
+     "$AD=BC$"
+    ],
+    "answer": 0,
+    "solution": "Extend $AD$ to double it and use SAS.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "When both diagonals of a rhombus are drawn, the number of congruent triangles formed at the centre is",
+    "options": [
+     "$4$",
+     "$2$",
+     "$8$",
+     "$6$"
+    ],
+    "answer": 0,
+    "solution": "All four small triangles are congruent (SSS).",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "When both diagonals of a parallelogram are drawn, the number of pairs of congruent triangles is",
+    "options": [
+     "$2$",
+     "$4$",
+     "$6$",
+     "$8$"
+    ],
+    "answer": 1,
+    "solution": "$AOB,COD$; $AOD,COB$; $ABC,CDA$; $ABD,CDB$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$M$ is the mid-point of the hypotenuse $AB$ of right $\\triangle ABC$ and $AB=10$ cm. Then $CM=$",
+    "options": [
+     "$10$ cm",
+     "$5$ cm",
+     "$2.5$ cm",
+     "it cannot be found"
+    ],
+    "answer": 1,
+    "solution": "$CM=\\dfrac12AB$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Two triangles with two sides and a non-included angle equal must be congruent.\nReason (R): SSA is not a test for congruence.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Two right triangles with equal hypotenuses and one pair of equal sides are congruent.\nReason (R): RHS is a test for congruence.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives A.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -3695,6 +4793,128 @@
     "answer": 0,
     "solution": "R is exactly why A holds.",
     "topic": "Sides",
+    "assertion": true
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $D$ is on $BC$ with $AD=BD=DC$. Then $\\angle BAC=$",
+    "options": [
+     "$60^\\circ$",
+     "$120^\\circ$",
+     "$45^\\circ$",
+     "$90^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "Angles $x$, $y$ at $A$: $2x+2y=180^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The exterior angles at $B$ and $C$ of $\\triangle ABC$ are equal. Then",
+    "options": [
+     "$AB=BC$",
+     "$AB=AC$",
+     "$\\angle A=90^\\circ$",
+     "$BC=CA$"
+    ],
+    "answer": 1,
+    "solution": "Their supplements $\\angle B=\\angle C$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$AB=AC$ and $\\angle ACB=72^\\circ$. $AB$ is produced to $D$ with $BD=BC$. Then $\\angle BDC=$",
+    "options": [
+     "$72^\\circ$",
+     "$36^\\circ$",
+     "$54^\\circ$",
+     "$18^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "$\\angle CBD=108^\\circ$; base angles $36^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In equilateral $\\triangle ABC$, $D$ is the mid-point of $BC$. Then $\\angle BAD=$",
+    "options": [
+     "$60^\\circ$",
+     "$45^\\circ$",
+     "$90^\\circ$",
+     "$30^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "The median is also the bisector.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two sides of an isosceles triangle are $4$ cm and $9$ cm. Its perimeter is",
+    "options": [
+     "$17$ cm",
+     "$13$ cm",
+     "$22$ cm or $17$ cm",
+     "$22$ cm"
+    ],
+    "answer": 3,
+    "solution": "$4,4,9$ fails the triangle inequality.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $AB=AC=10$ cm and $BC=12$ cm. The altitude from $A$ is",
+    "options": [
+     "$6$ cm",
+     "$10$ cm",
+     "$\\sqrt{136}$ cm",
+     "$8$ cm"
+    ],
+    "answer": 3,
+    "solution": "$\\sqrt{100-36}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $AB=AC$ and $\\angle A=50^\\circ$. The bisectors of $\\angle B$ and $\\angle C$ meet at $O$. Then $\\angle BOC=$",
+    "options": [
+     "$130^\\circ$",
+     "$65^\\circ$",
+     "$100^\\circ$",
+     "$115^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "$180^\\circ-2\\times32.5^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "An equilateral triangle $DCE$ is drawn inside square $ABCD$ on $DC$. Then $\\angle DAE=$",
+    "options": [
+     "$75^\\circ$",
+     "$60^\\circ$",
+     "$15^\\circ$",
+     "$30^\\circ$"
+    ],
+    "answer": 0,
+    "solution": "$\\angle ADE=30^\\circ$ and $AD=DE$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): An equilateral triangle is isosceles.\nReason (R): An isosceles triangle has at least two equal sides.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): A triangle with angles $50^\\circ$, $60^\\circ$ and $70^\\circ$ is isosceles.\nReason (R): Equal angles are opposite equal sides.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "No two angles are equal. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -4066,6 +5286,128 @@
     "solution": "Both interior angles are positive, so the sum is bigger. A false, R true.",
     "topic": "Exterior angle",
     "assertion": true
+   },
+   {
+    "prompt": "Sides $x$, $x+2$ and $10$ form a triangle exactly when",
+    "options": [
+     "$x>2$",
+     "$x<10$",
+     "$x>4$",
+     "$4<x<10$"
+    ],
+    "answer": 2,
+    "solution": "$x+(x+2)>10$; the other two always hold.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $AB=5$ and $AC=7$. The median $AD$ satisfies",
+    "options": [
+     "$AD>6$",
+     "$AD=6$",
+     "$AD<2$",
+     "$AD<6$"
+    ],
+    "answer": 3,
+    "solution": "$AB+AC>2AD$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The angles of a triangle are in the ratio $2:3:4$. The longest side is opposite the angle",
+    "options": [
+     "$60^\\circ$",
+     "$40^\\circ$",
+     "$80^\\circ$",
+     "$90^\\circ$"
+    ],
+    "answer": 2,
+    "solution": "Angles $40^\\circ$, $60^\\circ$, $80^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $\\angle A=2\\angle B$ and $\\angle C=3\\angle B$. The shortest side is",
+    "options": [
+     "$AB$",
+     "$AC$",
+     "$BC$",
+     "none: all are equal"
+    ],
+    "answer": 1,
+    "solution": "$\\angle B=30^\\circ$ is the smallest angle.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two sides of a triangle are $5$ cm and $8$ cm. The number of whole-number values of the third side is",
+    "options": [
+     "$13$",
+     "$9$",
+     "$8$",
+     "$12$"
+    ],
+    "answer": 1,
+    "solution": "$3<x<13$: $4$ to $12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In quadrilateral $ABCD$, $AB$ is the shortest side and $CD$ the longest. Then",
+    "options": [
+     "$\\angle B<\\angle D$",
+     "$\\angle B=\\angle D$",
+     "$\\angle A=\\angle C$",
+     "$\\angle B>\\angle D$"
+    ],
+    "answer": 3,
+    "solution": "Join $BD$ and compare in two triangles.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$O$ is a point inside $\\triangle ABC$. Then $OA+OB+OC$ is",
+    "options": [
+     "less than half the perimeter",
+     "more than half the perimeter",
+     "equal to the perimeter",
+     "more than the perimeter always"
+    ],
+    "answer": 1,
+    "solution": "Add $OA+OB>AB$ and the other two.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $AD$ bisects $\\angle A$ with $D$ on $BC$. Then",
+    "options": [
+     "$AB>BD$",
+     "$AB<BD$",
+     "$AB=BD$",
+     "$AD>AB+BD$"
+    ],
+    "answer": 0,
+    "solution": "$\\angle ADB=\\angle DAC+\\angle C>\\angle BAD$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): In a right triangle the hypotenuse is the longest side.\nReason (R): The right angle is the largest angle of the triangle.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "The largest angle faces the largest side.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): A triangle can have sides $4$, $5$ and $9$ cm.\nReason (R): The sum of any two sides of a triangle is greater than the third side.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "$4+5=9$ is not greater. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -4435,6 +5777,128 @@
     "answer": 3,
     "solution": "A is false without the parallel condition; R is true.",
     "topic": "Converse",
+    "assertion": true
+   },
+   {
+    "prompt": "In parallelogram $ABCD$, $E$ and $F$ are the mid-points of $AB$ and $CD$. $AF$ and $CE$ divide $BD$ into",
+    "options": [
+     "$2$ equal parts",
+     "$3$ equal parts",
+     "$4$ equal parts",
+     "parts in the ratio $1:2$"
+    ],
+    "answer": 1,
+    "solution": "They trisect the diagonal.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$P$, $Q$ are the mid-points of $AB$, $AC$ and $R$ is on $BC$. $PQ$ meets $AR$ at $M$. Then $AM:MR=$",
+    "options": [
+     "$1:2$",
+     "$1:1$",
+     "$2:1$",
+     "$1:3$"
+    ],
+    "answer": 1,
+    "solution": "Converse of the mid-point theorem in $\\triangle ABR$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The mid-point triangle of the mid-point triangle of $\\triangle ABC$ has perimeter",
+    "options": [
+     "$\\dfrac14$ of the perimeter of $ABC$",
+     "$\\dfrac12$ of it",
+     "$\\dfrac18$ of it",
+     "equal to it"
+    ],
+    "answer": 0,
+    "solution": "Each step halves the perimeter.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In trapezium $ABCD$ ($AB\\parallel DC$), $AB=14$ cm and $DC=8$ cm. The segment joining the mid-points of the diagonals is",
+    "options": [
+     "$11$ cm",
+     "$6$ cm",
+     "$3$ cm",
+     "$22$ cm"
+    ],
+    "answer": 2,
+    "solution": "$\\dfrac{AB-DC}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$DE$ joins the mid-points of $AB$ and $AC$. $DE=3x-1$ and $BC=4x+4$. Then $x=$",
+    "options": [
+     "$3$",
+     "$2$",
+     "$5$",
+     "$1$"
+    ],
+    "answer": 0,
+    "solution": "$2(3x-1)=4x+4$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Three parallel lines cut intercepts of $3$ cm and $3$ cm on one transversal. On another transversal the intercepts are $5$ cm and",
+    "options": [
+     "$3$ cm",
+     "$5$ cm",
+     "$8$ cm",
+     "$2$ cm"
+    ],
+    "answer": 1,
+    "solution": "Equal intercepts on one give equal intercepts on all.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$D$ is the mid-point of $BC$; $DE\\parallel AB$ and $DF\\parallel AC$. The perimeter of $AFDE$ is",
+    "options": [
+     "$AB+BC$",
+     "$\\dfrac12(AB+AC)$",
+     "$BC$",
+     "$AB+AC$"
+    ],
+    "answer": 3,
+    "solution": "$AF=\\dfrac12AB$ and $FD=\\dfrac12AC$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Joining the mid-points of the sides of a kite gives a",
+    "options": [
+     "rectangle",
+     "square always",
+     "kite",
+     "trapezium only"
+    ],
+    "answer": 0,
+    "solution": "The diagonals of a kite are perpendicular.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Any line through the mid-point of one side of a triangle bisects another side.\nReason (R): Only the line parallel to the third side does so.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): In trapezium $ABCD$ ($AB\\parallel DC$), the line joining the mid-points of $AD$ and $BC$ is parallel to $AB$.\nReason (R): Its length is half the sum of the parallel sides.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 1,
+    "solution": "Both true; the length does not explain the parallel.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -4806,6 +6270,128 @@
     "solution": "Similarity gives $BD^2=AD\\cdot DC$.",
     "topic": "Proof",
     "assertion": true
+   },
+   {
+    "prompt": "In equilateral $\\triangle ABC$ with altitude $AD$, $AD^2=$",
+    "options": [
+     "$\\dfrac34AB^2$",
+     "$\\dfrac12AB^2$",
+     "$\\dfrac14AB^2$",
+     "$\\dfrac{\\sqrt3}{2}AB^2$"
+    ],
+    "answer": 0,
+    "solution": "$AB^2-\\left(\\dfrac{AB}{2}\\right)^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A rhombus has side $10$ cm and one diagonal $12$ cm. The other diagonal is",
+    "options": [
+     "$8$ cm",
+     "$14$ cm",
+     "$20$ cm",
+     "$16$ cm"
+    ],
+    "answer": 3,
+    "solution": "Half: $\\sqrt{100-36}=8$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In right $\\triangle ABC$ ($\\angle B=90^\\circ$), $D$ is on $AB$ and $E$ on $BC$. Then $AE^2+CD^2=$",
+    "options": [
+     "$AC^2+DE^2$",
+     "$AC^2-DE^2$",
+     "$2AC^2$",
+     "$AD^2+CE^2$"
+    ],
+    "answer": 0,
+    "solution": "Write all four with $B$ as the right angle.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A right triangle has hypotenuse $13$ cm and perimeter $30$ cm. Its area is",
+    "options": [
+     "$60\\text{ cm}^2$",
+     "$65\\text{ cm}^2$",
+     "$30\\text{ cm}^2$",
+     "$78\\text{ cm}^2$"
+    ],
+    "answer": 2,
+    "solution": "Legs $5$ and $12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$O$ is inside rectangle $ABCD$. Then $OA^2+OC^2=$",
+    "options": [
+     "$OA^2+OB^2$",
+     "$AC^2$",
+     "$OB^2+OD^2$",
+     "$2OB^2$"
+    ],
+    "answer": 2,
+    "solution": "Split each square into perpendicular parts.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The longest rod that fits in a cube of edge $a$ has length",
+    "options": [
+     "$a\\sqrt3$",
+     "$a\\sqrt2$",
+     "$3a$",
+     "$2a$"
+    ],
+    "answer": 0,
+    "solution": "Face diagonal $a\\sqrt2$, then $\\sqrt{2a^2+a^2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $AB=20$, $AC=13$, $BC=21$ and $AD\\perp BC$. Then $AD=$",
+    "options": [
+     "$16$",
+     "$5$",
+     "$12$",
+     "$15$"
+    ],
+    "answer": 2,
+    "solution": "$BD=16$ from $AB^2-AC^2=BD^2-CD^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A $17$ m ladder reaches $15$ m up a wall. Its foot slides $7$ m further from the wall. The top slides down by",
+    "options": [
+     "$7$ m",
+     "$8$ m",
+     "$2$ m",
+     "$15$ m"
+    ],
+    "answer": 0,
+    "solution": "Foot $8\\to15$; height $15\\to8$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Sides $7$, $24$ and $25$ form a right triangle.\nReason (R): $7^2+24^2=25^2$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "Converse of Pythagoras.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): In every triangle, the square on the longest side equals the sum of the squares on the other two.\nReason (R): This holds only when the angle opposite the longest side is $90^\\circ$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -5175,6 +6761,128 @@
     "answer": 3,
     "solution": "A is false (only for a square); R is true.",
     "topic": "Special",
+    "assertion": true
+   },
+   {
+    "prompt": "The bisectors of the four angles of a parallelogram enclose a",
+    "options": [
+     "rhombus",
+     "square always",
+     "trapezium",
+     "rectangle"
+    ],
+    "answer": 3,
+    "solution": "Each corner of the inner figure is $90^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In parallelogram $ABCD$, $AB=2AD$ and $M$ is the mid-point of $AB$. Then $\\angle DMC=$",
+    "options": [
+     "$60^\\circ$",
+     "$45^\\circ$",
+     "$120^\\circ$",
+     "$90^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "$AM=AD$ and $MB=BC$ give two isosceles triangles.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two regular polygons have sides in the ratio $1:2$ and interior angles in the ratio $3:4$. The smaller one has",
+    "options": [
+     "$4$ sides",
+     "$5$ sides",
+     "$6$ sides",
+     "$8$ sides"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{n-2}{n-1}=\\dfrac34$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The difference between the interior angles of a regular octagon and a regular hexagon is",
+    "options": [
+     "$10^\\circ$",
+     "$15^\\circ$",
+     "$20^\\circ$",
+     "$30^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "$135^\\circ-120^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Each interior angle of a regular polygon is $150^\\circ$. Its number of diagonals is",
+    "options": [
+     "$12$",
+     "$54$",
+     "$66$",
+     "$48$"
+    ],
+    "answer": 1,
+    "solution": "$n=12$; $\\dfrac{12\\times9}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In rhombus $ABCD$, $\\angle DAB=70^\\circ$. Then $\\angle ACB=$",
+    "options": [
+     "$55^\\circ$",
+     "$70^\\circ$",
+     "$35^\\circ$",
+     "$110^\\circ$"
+    ],
+    "answer": 2,
+    "solution": "$\\angle BCD=70^\\circ$, halved by $AC$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A quadrilateral has angles in the ratio $1:2:3:4$, in order. It is a",
+    "options": [
+     "parallelogram",
+     "rectangle",
+     "trapezium",
+     "kite"
+    ],
+    "answer": 2,
+    "solution": "$36^\\circ+144^\\circ=180^\\circ$: one pair of sides is parallel.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Can a regular polygon have each interior angle $100^\\circ$?",
+    "options": [
+     "No: $360^\\circ\\div80^\\circ$ is not a whole number",
+     "Yes: it has $4$ sides",
+     "Yes: it has $5$ sides",
+     "No: interior angles must be acute"
+    ],
+    "answer": 0,
+    "solution": "Exterior angle $80^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): A quadrilateral with one pair of opposite sides equal and parallel is a parallelogram.\nReason (R): A diagonal splits it into two congruent triangles, which makes the other pair parallel too.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R is the proof.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Every rhombus is a square.\nReason (R): A square is a rhombus with a right angle.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -5546,6 +7254,128 @@
     "solution": "This property tells us how to place them.",
     "topic": "Special",
     "assertion": true
+   },
+   {
+    "prompt": "A rhombus has perimeter $20$ cm and one diagonal $8$ cm. Its other diagonal is",
+    "options": [
+     "$5$ cm",
+     "$4$ cm",
+     "$12$ cm",
+     "$6$ cm"
+    ],
+    "answer": 3,
+    "solution": "Side $5$; half-diagonals $4$ and $3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A rectangle has diagonals of $6$ cm meeting at $60^\\circ$. Its shorter side is",
+    "options": [
+     "$3$ cm",
+     "$6$ cm",
+     "$2\\sqrt3$ cm",
+     "$4$ cm"
+    ],
+    "answer": 0,
+    "solution": "The triangle at $60^\\circ$ is equilateral.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A parallelogram has diagonals $6$ cm and $8$ cm and one side $5$ cm. It is a",
+    "options": [
+     "rectangle",
+     "rhombus",
+     "square",
+     "trapezium"
+    ],
+    "answer": 1,
+    "solution": "$3,4,5$ makes the diagonals perpendicular.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "For trapezium $ABCD$ with $AB\\parallel DC$, $AB=7$ cm and $CD=3$ cm, the helper triangle has a side of",
+    "options": [
+     "$10$ cm",
+     "$3$ cm",
+     "$4$ cm",
+     "$7$ cm"
+    ],
+    "answer": 2,
+    "solution": "$AB-CD$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A regular hexagon has its longest diagonal $7$ cm. Its side is",
+    "options": [
+     "$7$ cm",
+     "$2.5$ cm",
+     "$3.5$ cm",
+     "$7\\sqrt3$ cm"
+    ],
+    "answer": 2,
+    "solution": "Longest diagonal $=2\\times$ side.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "An angle of $105^\\circ$ is constructed by bisecting the angle between",
+    "options": [
+     "$90^\\circ$ and $120^\\circ$",
+     "$60^\\circ$ and $90^\\circ$",
+     "$120^\\circ$ and $150^\\circ$",
+     "$90^\\circ$ and $150^\\circ$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{90+120}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A square has perimeter $24$ cm. Its diagonal is about",
+    "options": [
+     "$6$ cm",
+     "$12$ cm",
+     "$8.49$ cm",
+     "$7.35$ cm"
+    ],
+    "answer": 2,
+    "solution": "$6\\sqrt2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Sides $3$, $4$, $5$ and $13$ cm",
+    "options": [
+     "form a trapezium",
+     "cannot form a quadrilateral",
+     "form a kite",
+     "form a rectangle"
+    ],
+    "answer": 1,
+    "solution": "$3+4+5<13$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): A parallelogram can be constructed from its two diagonals and the angle between them.\nReason (R): The diagonals of a parallelogram bisect each other.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "Mark the half-diagonals from the mid-point.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): A square is fixed by its diagonal alone.\nReason (R): The diagonals of a square are equal and bisect each other at right angles.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives the construction.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -5915,6 +7745,128 @@
     "answer": 3,
     "solution": "Equal area does not mean congruent. A false, R true.",
     "topic": "Triangles",
+    "assertion": true
+   },
+   {
+    "prompt": "The diagonals of $ABCD$ meet at $O$ and $ar(AOD)=ar(BOC)$. Then",
+    "options": [
+     "$AD\\parallel BC$",
+     "$ABCD$ is a rhombus",
+     "$AB\\parallel DC$",
+     "$AC=BD$"
+    ],
+    "answer": 2,
+    "solution": "$ar(ADC)=ar(BDC)$ on base $DC$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Lines through the vertices of quadrilateral $ABCD$ parallel to its diagonals form a parallelogram of area",
+    "options": [
+     "$ar(ABCD)$",
+     "$4\\,ar(ABCD)$",
+     "$\\dfrac12ar(ABCD)$",
+     "$2\\,ar(ABCD)$"
+    ],
+    "answer": 3,
+    "solution": "Four parallelograms, each twice a triangle.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Parallelogram $ABCD$ has area $96\\text{ cm}^2$ and $E$ is the mid-point of $CD$. Then $ar(ADE)=$",
+    "options": [
+     "$48\\text{ cm}^2$",
+     "$24\\text{ cm}^2$",
+     "$32\\text{ cm}^2$",
+     "$12\\text{ cm}^2$"
+    ],
+    "answer": 1,
+    "solution": "Half the base, same height: a quarter.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $D$ on $BC$ has $BD:DC=2:3$. Then $ar(ABD):ar(ADC)=$",
+    "options": [
+     "$3:2$",
+     "$2:3$",
+     "$4:9$",
+     "$1:1$"
+    ],
+    "answer": 1,
+    "solution": "Same height from $A$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$G$ is the centroid of $\\triangle ABC$. Then $ar(GBC)=$",
+    "options": [
+     "$\\dfrac12ar(ABC)$",
+     "$\\dfrac13ar(ABC)$",
+     "$\\dfrac14ar(ABC)$",
+     "$\\dfrac23ar(ABC)$"
+    ],
+    "answer": 1,
+    "solution": "$G$ is one-third of the way up each median.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In parallelogram $ABCD$, $P$ is the mid-point of $AB$. Then $ar(PCD):ar(ABCD)=$",
+    "options": [
+     "$1:4$",
+     "$1:3$",
+     "$2:3$",
+     "$1:2$"
+    ],
+    "answer": 3,
+    "solution": "Same base $DC$ and same parallels.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$ABCD$ is a square of side $10$ cm and $P$ is any point on $AB$. Then $ar(PCD)=$",
+    "options": [
+     "$100\\text{ cm}^2$",
+     "$50\\text{ cm}^2$",
+     "$25\\text{ cm}^2$",
+     "it depends on $P$"
+    ],
+    "answer": 1,
+    "solution": "Base $10$, height $10$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$AD$ is a median of $\\triangle ABC$ of area $60\\text{ cm}^2$. $P$ on $AD$ has $AP:PD=1:2$. Then $ar(PBC)=$",
+    "options": [
+     "$40\\text{ cm}^2$",
+     "$20\\text{ cm}^2$",
+     "$30\\text{ cm}^2$",
+     "$45\\text{ cm}^2$"
+    ],
+    "answer": 0,
+    "solution": "$ar(PBD)=\\dfrac23\\times30$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Two triangles of equal area on the same base have equal heights.\nReason (R): Area $=\\dfrac12\\times$ base $\\times$ height.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Two parallelograms of equal area are congruent.\nReason (R): Parallelograms on the same base and between the same parallels have equal areas.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Equal area does not force equal shape. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -6286,6 +8238,128 @@
     "solution": "A is false; R is true.",
     "topic": "Chords",
     "assertion": true
+   },
+   {
+    "prompt": "Circles of radii $10$ cm and $17$ cm meet at two points $16$ cm apart, with the centres on opposite sides of the common chord. The distance between the centres is",
+    "options": [
+     "$9$ cm",
+     "$21$ cm",
+     "$27$ cm",
+     "$15$ cm"
+    ],
+    "answer": 1,
+    "solution": "$6+15$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two circles meet at $A$ and $B$. The line joining their centres",
+    "options": [
+     "passes through $A$",
+     "is parallel to $AB$",
+     "is the perpendicular bisector of $AB$",
+     "is equal to $AB$"
+    ],
+    "answer": 2,
+    "solution": "Both centres are equally far from $A$ and $B$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Equal chords $AB$ and $CD$ meet at $P$ inside a circle, with $AP=3$ cm and $PB=7$ cm. The parts of $CD$ are",
+    "options": [
+     "$5$ cm and $5$ cm",
+     "$4$ cm and $6$ cm",
+     "$2$ cm and $8$ cm",
+     "$3$ cm and $7$ cm"
+    ],
+    "answer": 3,
+    "solution": "Corresponding parts of equal chords are equal.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A chord of $8$ cm is $3$ cm from the centre. A chord $4$ cm from the centre has length",
+    "options": [
+     "$8$ cm",
+     "$6$ cm",
+     "$4$ cm",
+     "$10$ cm"
+    ],
+    "answer": 1,
+    "solution": "Radius $5$; $2\\sqrt{25-16}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The perpendicular bisectors of two non-parallel chords of a circle meet at",
+    "options": [
+     "a point on the circle",
+     "the centre",
+     "the mid-point of a chord",
+     "no point"
+    ],
+    "answer": 1,
+    "solution": "The centre is on every such bisector.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A square of side $8$ cm has all its vertices on a circle. The radius is",
+    "options": [
+     "$8$ cm",
+     "$4\\sqrt2$ cm",
+     "$4$ cm",
+     "$8\\sqrt2$ cm"
+    ],
+    "answer": 1,
+    "solution": "The diagonal $8\\sqrt2$ is a diameter.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two circles of radius $5$ cm have centres $6$ cm apart. Their common chord is",
+    "options": [
+     "$8$ cm",
+     "$6$ cm",
+     "$4$ cm",
+     "$10$ cm"
+    ],
+    "answer": 0,
+    "solution": "Half: $\\sqrt{25-9}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The shortest chord through a point $3$ cm from the centre of a circle of radius $5$ cm is",
+    "options": [
+     "$8$ cm",
+     "$10$ cm",
+     "$6$ cm",
+     "$4$ cm"
+    ],
+    "answer": 0,
+    "solution": "It is perpendicular to the radius through the point.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): A circle can be drawn through any three points.\nReason (R): Three points on one straight line cannot lie on a circle.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Equal chords of a circle subtend equal angles at the centre.\nReason (R): The triangles they form with the centre are congruent by SSS.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R proves A.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -6655,6 +8729,128 @@
     "answer": 0,
     "solution": "R explains A.",
     "topic": "Graphs",
+    "assertion": true
+   },
+   {
+    "prompt": "Which variable is continuous?",
+    "options": [
+     "the height of a student",
+     "the number of students",
+     "the number of goals",
+     "the number of pages"
+    ],
+    "answer": 0,
+    "solution": "Height is measured, not counted.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Which variable is discrete?",
+    "options": [
+     "the weight of a bag",
+     "the time for a race",
+     "the number of rooms in a house",
+     "the temperature"
+    ],
+    "answer": 2,
+    "solution": "Rooms are counted.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Classes $0$–$10$ ($f=6$) and $10$–$30$ ($f=16$) are drawn in a histogram. The height of the $10$–$30$ bar per $10$ units is",
+    "options": [
+     "$16$",
+     "$32$",
+     "$8$",
+     "$6$"
+    ],
+    "answer": 2,
+    "solution": "$16\\div2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The class boundaries of the inclusive class $20$–$29$ (classes $10$ apart) are",
+    "options": [
+     "$20$ and $29$",
+     "$20$ and $30$",
+     "$19.5$ and $29.5$",
+     "$19$ and $30$"
+    ],
+    "answer": 2,
+    "solution": "Subtract and add $0.5$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Cumulative frequencies are $5$, $12$, $20$, $26$, $30$. The frequency of the third class is",
+    "options": [
+     "$20$",
+     "$12$",
+     "$8$",
+     "$7$"
+    ],
+    "answer": 2,
+    "solution": "$20-12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A frequency polygon passes through $(15,8)$, $(25,12)$ and $(35,7)$ for classes of size $10$. The class with the highest frequency is",
+    "options": [
+     "$10$–$20$",
+     "$30$–$40$",
+     "$25$–$35$",
+     "$20$–$30$"
+    ],
+    "answer": 3,
+    "solution": "Class mark $25$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The class with lower boundary $34.5$ and upper boundary $44.5$ has class mark",
+    "options": [
+     "$39$",
+     "$40$",
+     "$10$",
+     "$39.5$"
+    ],
+    "answer": 3,
+    "solution": "$\\dfrac{34.5+44.5}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Of $50$ students, $30\\%$ scored below $40$ and $18$ scored $40$–$60$. The number who scored $60$ or more is",
+    "options": [
+     "$32$",
+     "$15$",
+     "$20$",
+     "$17$"
+    ],
+    "answer": 3,
+    "solution": "$50-15-18$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): The number of children in a family is a discrete variable.\nReason (R): It takes only whole-number values.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R gives A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): For unequal classes, the heights of histogram bars are the frequencies.\nReason (R): For unequal classes, the areas of the bars must be proportional to the frequencies.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Heights must be adjusted. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -7026,6 +9222,128 @@
     "solution": "R explains the formula.",
     "topic": "Frequency table",
     "assertion": true
+   },
+   {
+    "prompt": "Thirty students have mean $60$ and twenty have mean $70$. The combined mean is",
+    "options": [
+     "$65$",
+     "$64$",
+     "$66$",
+     "$62$"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{1800+1400}{50}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The mean of $4$ tests is $72$. For a mean of $75$ over $5$ tests, the fifth score must be",
+    "options": [
+     "$75$",
+     "$87$",
+     "$78$",
+     "$90$"
+    ],
+    "answer": 1,
+    "solution": "$375-288$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The sum of the deviations of values from their mean is",
+    "options": [
+     "$1$",
+     "$0$",
+     "the mean",
+     "the number of values"
+    ],
+    "answer": 1,
+    "solution": "$\\sum x-n\\bar x=0$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Data in order $10$, $12$, $x$, $x+4$, $25$, $30$ has median $17$. Then $x=$",
+    "options": [
+     "$15$",
+     "$17$",
+     "$13$",
+     "$16$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{2x+4}{2}=17$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The mean of the first $n$ odd numbers is",
+    "options": [
+     "$2n$",
+     "$n+1$",
+     "$\\dfrac{n}{2}$",
+     "$n$"
+    ],
+    "answer": 3,
+    "solution": "Their sum is $n^2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The mean of $a$, $b$, $c$ is $10$ and the mean of $a$, $b$ is $9$. Then $c=$",
+    "options": [
+     "$11$",
+     "$10$",
+     "$1$",
+     "$12$"
+    ],
+    "answer": 3,
+    "solution": "$30-18$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The median of the first $50$ natural numbers is",
+    "options": [
+     "$25$",
+     "$26$",
+     "$50$",
+     "$25.5$"
+    ],
+    "answer": 3,
+    "solution": "Mean of the $25$th and $26$th.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The mean of $20$ numbers is $15$. $3$ is added to each of the first $10$ and $2$ is taken from each of the rest. The new mean is",
+    "options": [
+     "$16$",
+     "$15$",
+     "$16.5$",
+     "$15.5$"
+    ],
+    "answer": 3,
+    "solution": "Total changes by $30-20=10$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): The mean of $2, 4, 6, 8, 100$ is a poor average for these numbers.\nReason (R): An extreme value pulls the mean towards it.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "The mean $24$ is far from most values.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): The median of $3, 1, 7, 5$ is $5$.\nReason (R): The median is the middle value after arranging in order.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "It is $\\dfrac{3+5}{2}=4$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -7395,6 +9713,128 @@
     "answer": 3,
     "solution": "Perimeter $=\\pi r+2r$. A false, R true.",
     "topic": "Rings",
+    "assertion": true
+   },
+   {
+    "prompt": "A triangle with sides in the ratio $5:12:13$ and perimeter $60$ cm has area",
+    "options": [
+     "$240\\text{ cm}^2$",
+     "$120\\text{ cm}^2$",
+     "$130\\text{ cm}^2$",
+     "$60\\text{ cm}^2$"
+    ],
+    "answer": 1,
+    "solution": "Sides $10, 24, 26$: right-angled.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A goat is tied at a corner of a square field of side $20$ m with a $14$ m rope. It can graze",
+    "options": [
+     "$616\\text{ m}^2$",
+     "$308\\text{ m}^2$",
+     "$196\\text{ m}^2$",
+     "$154\\text{ m}^2$"
+    ],
+    "answer": 3,
+    "solution": "A quadrant of radius $14$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A square and an equilateral triangle have the same perimeter. The one with more area is",
+    "options": [
+     "the square",
+     "the triangle",
+     "neither: they are equal",
+     "it depends on the perimeter"
+    ],
+    "answer": 0,
+    "solution": "The square is closer to a circle.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Semicircles are drawn inward on the four sides of a square of side $14$ cm. The four petals have area",
+    "options": [
+     "$154\\text{ cm}^2$",
+     "$112\\text{ cm}^2$",
+     "$84\\text{ cm}^2$",
+     "$308\\text{ cm}^2$"
+    ],
+    "answer": 1,
+    "solution": "$308-196$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A car wheel of diameter $70$ cm turns how many times to cover $1.1$ km?",
+    "options": [
+     "$500$",
+     "$250$",
+     "$5000$",
+     "$1000$"
+    ],
+    "answer": 0,
+    "solution": "Circumference $220$ cm.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A square and a circle have the same perimeter. The one with more area is",
+    "options": [
+     "the square",
+     "neither",
+     "it depends on the size",
+     "the circle"
+    ],
+    "answer": 3,
+    "solution": "For a fixed perimeter the circle encloses the most.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A ring lies between circles of circumferences $88$ cm and $44$ cm. Its area is",
+    "options": [
+     "$616\\text{ cm}^2$",
+     "$462\\text{ cm}^2$",
+     "$154\\text{ cm}^2$",
+     "$1386\\text{ cm}^2$"
+    ],
+    "answer": 1,
+    "solution": "Radii $14$ and $7$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If each side of a triangle is doubled, its area becomes",
+    "options": [
+     "$2$ times",
+     "$8$ times",
+     "$4$ times",
+     "$\\sqrt2$ times"
+    ],
+    "answer": 2,
+    "solution": "Heron: $s$ doubles and each factor doubles.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): Of all rectangles with perimeter $20$ cm, the square has the greatest area.\nReason (R): For a fixed sum $l+b$, the product $lb$ is greatest when $l=b$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Two triangles with equal perimeters always have equal areas.\nReason (R): Heron's formula uses the three sides, not only the perimeter.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Sides $3,4,5$ and $4,4,4$: areas $6$ and $4\\sqrt3$. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -7766,6 +10206,128 @@
     "solution": "R explains why the formula works.",
     "topic": "Prism",
     "assertion": true
+   },
+   {
+    "prompt": "A cuboid has $l+b+h=19$ cm and diagonal $13$ cm. Its total surface area is",
+    "options": [
+     "$192\\text{ cm}^2$",
+     "$169\\text{ cm}^2$",
+     "$361\\text{ cm}^2$",
+     "$228\\text{ cm}^2$"
+    ],
+    "answer": 0,
+    "solution": "$361-169$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Three adjacent faces of a cuboid have areas $24$, $32$ and $48\\text{ cm}^2$. Its volume is",
+    "options": [
+     "$192\\text{ cm}^3$",
+     "$104\\text{ cm}^3$",
+     "$36864\\text{ cm}^3$",
+     "$208\\text{ cm}^3$"
+    ],
+    "answer": 0,
+    "solution": "$\\sqrt{24\\times32\\times48}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If the edge of a cube increases by $50\\%$, its volume increases by",
+    "options": [
+     "$237.5\\%$",
+     "$150\\%$",
+     "$125\\%$",
+     "$337.5\\%$"
+    ],
+    "answer": 0,
+    "solution": "$1.5^3=3.375$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A painted cube of edge $6$ cm is cut into $1$ cm cubes. The number with no paint is",
+    "options": [
+     "$64$",
+     "$216$",
+     "$96$",
+     "$8$"
+    ],
+    "answer": 0,
+    "solution": "Inner cube $4^3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In the same cube, the number of small cubes with exactly three painted faces is",
+    "options": [
+     "$8$",
+     "$24$",
+     "$12$",
+     "$6$"
+    ],
+    "answer": 0,
+    "solution": "Only the corners.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The length, breadth and height of a cuboid are each doubled. Its surface area becomes",
+    "options": [
+     "$2$ times",
+     "$8$ times",
+     "$6$ times",
+     "$4$ times"
+    ],
+    "answer": 3,
+    "solution": "Area scales as the square.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The longest rod that fits in a room $12\\times4\\times3$ m is",
+    "options": [
+     "$19$ m",
+     "$13$ m",
+     "$12.6$ m",
+     "$15$ m"
+    ],
+    "answer": 1,
+    "solution": "$\\sqrt{144+16+9}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A cube and a cuboid $9\\times8\\times3$ cm have equal volumes. The edge of the cube is",
+    "options": [
+     "$6$ cm",
+     "$8$ cm",
+     "$7$ cm",
+     "$216$ cm"
+    ],
+    "answer": 0,
+    "solution": "$\\sqrt[3]{216}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): If the volume of a cube is $8$ times another, its edge is $2$ times the other.\nReason (R): Volume of a cube $=a^3$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "$\\sqrt[3]{8}=2$.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): Two cuboids with equal volumes have equal surface areas.\nReason (R): Surface area depends on the shape, not only on the volume.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "$1\\times1\\times8$ and $2\\times2\\times2$: $34$ and $24$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -8135,6 +10697,128 @@
     "answer": 2,
     "solution": "A is true by similar triangles. R is false: $\\sin^2+\\cos^2=1$.",
     "topic": "Proofs",
+    "assertion": true
+   },
+   {
+    "prompt": "If $\\sec\\theta+\\tan\\theta=3$, then $\\sec\\theta-\\tan\\theta=$",
+    "options": [
+     "$3$",
+     "$-3$",
+     "$1$",
+     "$\\dfrac13$"
+    ],
+    "answer": 3,
+    "solution": "Their product is $1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\tan\\theta=\\dfrac{5}{12}$, then $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta-\\cos\\theta}=$",
+    "options": [
+     "$\\dfrac{17}{7}$",
+     "$-\\dfrac{7}{17}$",
+     "$-\\dfrac{17}{7}$",
+     "$\\dfrac{5}{12}$"
+    ],
+    "answer": 2,
+    "solution": "Divide by $\\cos\\theta$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{\\sin\\theta}{1-\\cos\\theta}$ equals",
+    "options": [
+     "$\\dfrac{1-\\cos\\theta}{\\sin\\theta}$",
+     "$\\dfrac{1+\\cos\\theta}{\\sin\\theta}$",
+     "$\\dfrac{\\sin\\theta}{1+\\cos\\theta}$",
+     "$1+\\cos\\theta$"
+    ],
+    "answer": 1,
+    "solution": "Multiply top and bottom by $1+\\cos\\theta$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$(1+\\tan\\theta+\\sec\\theta)(1+\\cot\\theta-\\csc\\theta)=$",
+    "options": [
+     "$1$",
+     "$2$",
+     "$0$",
+     "$\\sec\\theta\\csc\\theta$"
+    ],
+    "answer": 1,
+    "solution": "Write in $\\sin$ and $\\cos$ and expand.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\csc\\theta-\\cot\\theta=\\dfrac15$, then $\\csc\\theta+\\cot\\theta=$",
+    "options": [
+     "$5$",
+     "$\\dfrac15$",
+     "$\\dfrac{24}{5}$",
+     "$1$"
+    ],
+    "answer": 0,
+    "solution": "$\\csc^2\\theta-\\cot^2\\theta=1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The greatest value of $\\sin\\theta\\cos\\theta$ for acute $\\theta$ is",
+    "options": [
+     "$1$",
+     "$\\dfrac12$",
+     "$\\dfrac{1}{\\sqrt2}$",
+     "$2$"
+    ],
+    "answer": 1,
+    "solution": "$(\\sin\\theta-\\cos\\theta)^2\\ge0$ gives $2\\sin\\theta\\cos\\theta\\le1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sin\\theta=\\dfrac{a}{b}$ with $b>a>0$, then $\\cot\\theta=$",
+    "options": [
+     "$\\dfrac{\\sqrt{b^2-a^2}}{a}$",
+     "$\\dfrac{a}{\\sqrt{b^2-a^2}}$",
+     "$\\dfrac{b}{a}$",
+     "$\\dfrac{\\sqrt{b^2-a^2}}{b}$"
+    ],
+    "answer": 0,
+    "solution": "Adjacent $=\\sqrt{b^2-a^2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\sin^4\\theta-\\cos^4\\theta=$",
+    "options": [
+     "$\\sin^2\\theta-\\cos^2\\theta$",
+     "$1$",
+     "$\\sin^2\\theta+\\cos^2\\theta$",
+     "$2\\sin^2\\theta$"
+    ],
+    "answer": 0,
+    "solution": "Difference of squares, times $1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $\\sin\\theta=\\dfrac43$ for some acute angle $\\theta$.\nReason (R): For an acute angle, the opposite side is shorter than the hypotenuse.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "So $\\sin\\theta<1$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $\\sec\\theta\\ge1$ for every acute angle $\\theta$.\nReason (R): $\\sec\\theta=\\dfrac{1}{\\cos\\theta}$ and $0<\\cos\\theta\\le1$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -8506,6 +11190,128 @@
     "solution": "The side adjacent to $60^\\circ$ is opposite $30^\\circ$.",
     "topic": "Values",
     "assertion": true
+   },
+   {
+    "prompt": "For acute $\\theta$, $2\\sin^2\\theta-3\\sin\\theta+1=0$ gives $\\theta=$",
+    "options": [
+     "$30^\\circ$",
+     "$60^\\circ$",
+     "$45^\\circ$",
+     "$90^\\circ$"
+    ],
+    "answer": 0,
+    "solution": "$\\sin\\theta=\\dfrac12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sin(A+B)=1$ and $\\cos(A-B)=\\dfrac{\\sqrt3}{2}$, then $A=$",
+    "options": [
+     "$30^\\circ$",
+     "$60^\\circ$",
+     "$45^\\circ$",
+     "$75^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "$A+B=90^\\circ$, $A-B=30^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\dfrac{\\cos\\theta}{1-\\sin\\theta}+\\dfrac{\\cos\\theta}{1+\\sin\\theta}=4$ with $\\theta$ acute, then $\\theta=$",
+    "options": [
+     "$30^\\circ$",
+     "$45^\\circ$",
+     "$0^\\circ$",
+     "$60^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "LHS $=2\\sec\\theta$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{\\tan60^\\circ-\\tan30^\\circ}{1+\\tan60^\\circ\\tan30^\\circ}$ equals",
+    "options": [
+     "$\\tan60^\\circ$",
+     "$\\tan90^\\circ$",
+     "$\\tan30^\\circ$",
+     "$1$"
+    ],
+    "answer": 2,
+    "solution": "Value $\\dfrac{1}{\\sqrt3}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\theta=15^\\circ$, then $\\sin2\\theta\\cos4\\theta=$",
+    "options": [
+     "$\\dfrac14$",
+     "$\\dfrac12$",
+     "$\\dfrac{\\sqrt3}{4}$",
+     "$1$"
+    ],
+    "answer": 0,
+    "solution": "$\\sin30^\\circ\\cos60^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\tan\\theta+\\cot\\theta=2$ for acute $\\theta$, then $\\theta=$",
+    "options": [
+     "$30^\\circ$",
+     "$45^\\circ$",
+     "$60^\\circ$",
+     "$90^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "$(\\tan\\theta-1)^2=0$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sqrt3\\tan2\\theta-3=0$ with $2\\theta$ acute, then $\\theta=$",
+    "options": [
+     "$60^\\circ$",
+     "$30^\\circ$",
+     "$15^\\circ$",
+     "$45^\\circ$"
+    ],
+    "answer": 1,
+    "solution": "$\\tan2\\theta=\\sqrt3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\sin^260^\\circ+\\cos^245^\\circ+\\tan^230^\\circ$ equals",
+    "options": [
+     "$\\dfrac{7}{4}$",
+     "$\\dfrac{3}{2}$",
+     "$\\dfrac{19}{12}$",
+     "$2$"
+    ],
+    "answer": 2,
+    "solution": "$\\dfrac34+\\dfrac12+\\dfrac13$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $\\sin2A=2\\sin A$ when $A=30^\\circ$.\nReason (R): $\\sin$ of a double angle is not double the $\\sin$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "$\\sin60^\\circ\\ne1$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): If $\\tan\\theta=\\cot\\theta$ for acute $\\theta$, then $\\theta=45^\\circ$.\nReason (R): $\\tan45^\\circ=\\cot45^\\circ=1$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "For acute $\\theta$, $\\tan^2\\theta=1$ only at $45^\\circ$.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -8875,6 +11681,128 @@
     "answer": 3,
     "solution": "Height $=L\\sin\\theta$, so A is false. R is true.",
     "topic": "Situations",
+    "assertion": true
+   },
+   {
+    "prompt": "From points $40$ m apart in line with a tower, the elevations of its top are $30^\\circ$ and $60^\\circ$. The height is",
+    "options": [
+     "$40\\sqrt3$ m",
+     "$20$ m",
+     "$\\dfrac{40}{\\sqrt3}$ m",
+     "$20\\sqrt3$ m"
+    ],
+    "answer": 3,
+    "solution": "$\\dfrac{2h}{\\sqrt3}=40$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "From the top of a $20$ m building the depression of a tower's foot is $30^\\circ$. The distance between them is",
+    "options": [
+     "$20$ m",
+     "$\\dfrac{20}{\\sqrt3}$ m",
+     "$20\\sqrt3$ m",
+     "$40$ m"
+    ],
+    "answer": 2,
+    "solution": "$\\dfrac{20}{\\tan30^\\circ}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In the same figure the elevation of the tower's top is $45^\\circ$. The tower is",
+    "options": [
+     "$20\\sqrt3$ m",
+     "$20+20\\sqrt3$ m",
+     "$40$ m",
+     "$20+\\dfrac{20}{\\sqrt3}$ m"
+    ],
+    "answer": 1,
+    "solution": "Add $20\\sqrt3\\tan45^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $\\angle B=60^\\circ$, $\\angle C=45^\\circ$ and altitude $AD=6$ cm. Then $BC=$",
+    "options": [
+     "$6+2\\sqrt3$ cm",
+     "$12$ cm",
+     "$6+6\\sqrt3$ cm",
+     "$6\\sqrt3$ cm"
+    ],
+    "answer": 0,
+    "solution": "$BD=\\dfrac{6}{\\sqrt3}=2\\sqrt3$, $DC=6$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The shadow of a tower is $x$ m longer when the sun's elevation falls from $60^\\circ$ to $30^\\circ$. If the tower is $h$ m, then $x=$",
+    "options": [
+     "$h\\sqrt3$",
+     "$2h$",
+     "$\\dfrac{h}{\\sqrt3}$",
+     "$\\dfrac{2h}{\\sqrt3}$"
+    ],
+    "answer": 3,
+    "solution": "$h\\sqrt3-\\dfrac{h}{\\sqrt3}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A tree breaks and its top touches the ground at $30^\\circ$, $10$ m from the foot. The tree was",
+    "options": [
+     "$20$ m",
+     "$10\\sqrt3$ m",
+     "$\\dfrac{20}{\\sqrt3}$ m",
+     "$10+10\\sqrt3$ m"
+    ],
+    "answer": 1,
+    "solution": "Standing part $\\dfrac{10}{\\sqrt3}$, broken part $\\dfrac{20}{\\sqrt3}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "An observer $1.5$ m tall sees the top of a $31.5$ m tower at $45^\\circ$. His distance from the tower is",
+    "options": [
+     "$31.5$ m",
+     "$33$ m",
+     "$15$ m",
+     "$30$ m"
+    ],
+    "answer": 3,
+    "solution": "Height above eye level $30$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A kite string is $100$ m and makes $30^\\circ$ with the ground. The string is replaced by one at $60^\\circ$ for the same height. The new length is",
+    "options": [
+     "$50$ m",
+     "$100\\sqrt3$ m",
+     "$\\dfrac{100}{\\sqrt3}$ m",
+     "$200$ m"
+    ],
+    "answer": 2,
+    "solution": "Height $50$, length $\\dfrac{50}{\\sin60^\\circ}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): If the sun's elevation increases, the shadow of a pole gets shorter.\nReason (R): Shadow $=\\dfrac{h}{\\tan\\theta}$ and $\\tan\\theta$ increases with $\\theta$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): The angle of depression of a boat from a cliff equals the angle of elevation of the cliff top from the boat.\nReason (R): The two angles are corresponding angles.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 2,
+    "solution": "They are alternate angles. A true, R false.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -9246,6 +12174,128 @@
     "solution": "$\\cos(90^\\circ-\\theta)=\\sin\\theta$. A is false, R is true.",
     "topic": "Co-ratios",
     "assertion": true
+   },
+   {
+    "prompt": "$\\sin^25^\\circ+\\sin^210^\\circ+\\cdots+\\sin^285^\\circ$ (steps of $5^\\circ$) equals",
+    "options": [
+     "$9$",
+     "$8$",
+     "$\\dfrac{19}{2}$",
+     "$\\dfrac{17}{2}$"
+    ],
+    "answer": 3,
+    "solution": "$8$ pairs plus $\\sin^245^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\log\\tan1^\\circ+\\log\\tan2^\\circ+\\cdots+\\log\\tan89^\\circ=$",
+    "options": [
+     "$0$",
+     "$1$",
+     "$89$",
+     "$\\log89$"
+    ],
+    "answer": 0,
+    "solution": "The product of the tan values is $1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sec4A=\\csc(A-20^\\circ)$ with $4A$ acute, then $A=$",
+    "options": [
+     "$20^\\circ$",
+     "$18^\\circ$",
+     "$22^\\circ$",
+     "$24^\\circ$"
+    ],
+    "answer": 2,
+    "solution": "$5A=110^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "In $\\triangle ABC$, $\\tan\\dfrac{A+B}{2}\\tan\\dfrac{C}{2}=$",
+    "options": [
+     "$0$",
+     "$1$",
+     "$\\tan\\dfrac{A+B+C}{2}$",
+     "$2$"
+    ],
+    "answer": 1,
+    "solution": "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac{C}{2}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\cos^21^\\circ+\\cos^22^\\circ+\\cdots+\\cos^289^\\circ=$",
+    "options": [
+     "$45$",
+     "$44$",
+     "$89$",
+     "$\\dfrac{89}{2}$"
+    ],
+    "answer": 3,
+    "solution": "$44$ pairs plus $\\cos^245^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$\\dfrac{\\cos^220^\\circ+\\cos^270^\\circ}{\\sec^250^\\circ-\\cot^240^\\circ}$ equals",
+    "options": [
+     "$2$",
+     "$0$",
+     "$\\dfrac12$",
+     "$1$"
+    ],
+    "answer": 3,
+    "solution": "Top $1$, bottom $\\sec^250^\\circ-\\tan^250^\\circ=1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $\\sin3A=\\cos(A-26^\\circ)$ with $3A$ acute, then $A=$",
+    "options": [
+     "$26^\\circ$",
+     "$32^\\circ$",
+     "$22^\\circ$",
+     "$29^\\circ$"
+    ],
+    "answer": 3,
+    "solution": "$4A-26^\\circ=90^\\circ$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $A+B=90^\\circ$, then $\\sqrt{\\dfrac{\\tan A\\tan B+\\tan A\\cot B}{\\sin A\\sec B}-\\dfrac{\\sin^2B}{\\cos^2A}}=$",
+    "options": [
+     "$\\tan A$",
+     "$\\cot A$",
+     "$1$",
+     "$\\sin A$"
+    ],
+    "answer": 0,
+    "solution": "$\\tan B=\\cot A$, $\\sec B=\\csc A$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): $\\sin(A+B)$ equals $1$ for every pair of acute angles $A$ and $B$ that are complementary.\nReason (R): $\\sin90^\\circ=1$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): $\\cos35^\\circ=\\sin35^\\circ$.\nReason (R): $\\cos\\theta=\\sin(90^\\circ-\\theta)$.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "$\\cos35^\\circ=\\sin55^\\circ$. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -9615,6 +12665,128 @@
     "answer": 3,
     "solution": "Different points. A is false, R is true.",
     "topic": "Points",
+    "assertion": true
+   },
+   {
+    "prompt": "In $C=25n+50$ for the cost of $n$ hours of work, the dependent variable is",
+    "options": [
+     "$C$",
+     "$n$",
+     "$25$",
+     "$50$"
+    ],
+    "answer": 0,
+    "solution": "$C$ depends on the chosen $n$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The temperature $T$ of water is recorded every minute $t$. The independent variable is",
+    "options": [
+     "$T$",
+     "both",
+     "$t$",
+     "neither"
+    ],
+    "answer": 2,
+    "solution": "We choose the times.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $A(1,2)$, $B(3,8)$ and $C(5,k)$ are collinear, then $k=$",
+    "options": [
+     "$12$",
+     "$16$",
+     "$10$",
+     "$14$"
+    ],
+    "answer": 3,
+    "solution": "Slope $3$ again.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The line through $(2,k)$ and $(5,7)$ is parallel to $y=2x+9$. Then $k=$",
+    "options": [
+     "$1$",
+     "$3$",
+     "$-1$",
+     "$13$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac{7-k}{3}=2$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A spring of $12$ cm stretches $0.5$ cm per $100$ g. With a $600$ g load its length is",
+    "options": [
+     "$18$ cm",
+     "$13$ cm",
+     "$15$ cm",
+     "$12.5$ cm"
+    ],
+    "answer": 2,
+    "solution": "$12+3$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A line has slope $-\\dfrac23$ and $y$-intercept $4$. It cuts the $x$-axis at",
+    "options": [
+     "$(-6,0)$",
+     "$(4,0)$",
+     "$\\left(\\dfrac83,0\\right)$",
+     "$(6,0)$"
+    ],
+    "answer": 3,
+    "solution": "$0=-\\dfrac23x+4$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "For $y=3x-5$, when $x$ increases by $4$, $y$ increases by",
+    "options": [
+     "$7$",
+     "$4$",
+     "$-5$",
+     "$12$"
+    ],
+    "answer": 3,
+    "solution": "Slope times the change.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The lines $y=mx+3$ and $2x-y=5$ are parallel. Then $m=$",
+    "options": [
+     "$2$",
+     "$-2$",
+     "$\\dfrac12$",
+     "$5$"
+    ],
+    "answer": 0,
+    "solution": "$2x-y=5$ is $y=2x-5$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): In a graph of distance against time, time is the independent variable.\nReason (R): Time is chosen or measured first, and distance depends on it.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): The points $(0,0)$, $(1,2)$ and $(2,5)$ are collinear.\nReason (R): Collinear points give equal slopes between each pair.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "Slopes $2$ and $3$. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]
@@ -9986,6 +13158,128 @@
     "solution": "A is false: 0, 1 or infinitely many. R is true.",
     "topic": "Cases",
     "assertion": true
+   },
+   {
+    "prompt": "The lines $x+y=6$, $y=x$ and $y=2$ form a triangle of area",
+    "options": [
+     "$2$ square units",
+     "$3$ square units",
+     "$\\dfrac12$ square unit",
+     "$1$ square unit"
+    ],
+    "answer": 3,
+    "solution": "Base $2$, height $1$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "For $2x+ky=5$ and $4x+6y=10$ to have infinitely many solutions, $k=$",
+    "options": [
+     "$3$",
+     "$6$",
+     "$2$",
+     "$12$"
+    ],
+    "answer": 0,
+    "solution": "All three ratios equal $\\dfrac12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "For $3x-y=4$ and $6x+my=9$ to have no solution, $m=$",
+    "options": [
+     "$-2$",
+     "$2$",
+     "$-3$",
+     "$\\dfrac12$"
+    ],
+    "answer": 0,
+    "solution": "$\\dfrac36=\\dfrac{-1}{m}$ and $\\dfrac49\\ne\\dfrac12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "A boat goes $12$ km per hour downstream and $4$ km per hour upstream. The stream flows at",
+    "options": [
+     "$8$ km per hour",
+     "$16$ km per hour",
+     "$2$ km per hour",
+     "$4$ km per hour"
+    ],
+    "answer": 3,
+    "solution": "$b+s=12$, $b-s=4$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The lines $x=3$, $y=4$ and the two axes enclose an area of",
+    "options": [
+     "$7$ square units",
+     "$6$ square units",
+     "$24$ square units",
+     "$12$ square units"
+    ],
+    "answer": 3,
+    "solution": "A $3$ by $4$ rectangle.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The lines $y=2x$ and $y=-2x$ and $y=4$ form a triangle of area",
+    "options": [
+     "$16$ square units",
+     "$4$ square units",
+     "$2$ square units",
+     "$8$ square units"
+    ],
+    "answer": 3,
+    "solution": "Vertices $(0,0)$, $(2,4)$, $(-2,4)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The pair $\\dfrac{x}{2}+\\dfrac{y}{3}=2$ and $x-y=-1$ meets at",
+    "options": [
+     "$(3,2)$",
+     "$(2,3)$",
+     "$(1,2)$",
+     "$(0,1)$"
+    ],
+    "answer": 1,
+    "solution": "$3x+2y=12$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Two lines meet on the $y$-axis at $(0,3)$. One line is $x+y=3$. The other could be",
+    "options": [
+     "$x-y=3$",
+     "$x+2y=3$",
+     "$2x-y=-3$",
+     "$2x+y=6$"
+    ],
+    "answer": 2,
+    "solution": "Check $(0,3)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): The pair $x+2y=4$ and $2x+4y=8$ has infinitely many solutions.\nReason (R): The second equation is twice the first.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "The lines coincide.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): The lines $y=x+1$ and $y=x-1$ meet at one point.\nReason (R): Lines with equal slopes are parallel or coincide.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "They are parallel. A false, R true.",
+    "topic": "Higher order",
+    "assertion": true
    }
   ]
  },
@@ -10355,6 +13649,128 @@
     "answer": 3,
     "solution": "It is a rhombus unless the diagonals are equal. A is false, R is true.",
     "topic": "Shapes",
+    "assertion": true
+   },
+   {
+    "prompt": "The triangle $A(3,0)$, $B(6,4)$, $C(-1,3)$ is",
+    "options": [
+     "equilateral",
+     "scalene and obtuse",
+     "right-angled and isosceles",
+     "right-angled and scalene"
+    ],
+    "answer": 2,
+    "solution": "$AB^2=AC^2=25$, $BC^2=50$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The point on the $y$-axis equidistant from $(5,-2)$ and $(-3,2)$ is",
+    "options": [
+     "$(0,-2)$",
+     "$(0,2)$",
+     "$(1,0)$",
+     "$(0,0)$"
+    ],
+    "answer": 0,
+    "solution": "$8y=-16$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The centre of the circle through $(0,0)$, $(8,0)$ and $(0,6)$ is",
+    "options": [
+     "$(8,6)$",
+     "$(4,3)$",
+     "$(3,4)$",
+     "$(0,0)$"
+    ],
+    "answer": 1,
+    "solution": "The mid-point of the hypotenuse.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $P(x,y)$ is equidistant from $(3,4)$ and $(-3,-4)$, then",
+    "options": [
+     "$3x+4y=0$",
+     "$x+y=0$",
+     "$4x+3y=0$",
+     "$3x-4y=0$"
+    ],
+    "answer": 0,
+    "solution": "Square and simplify.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The points $(1,-1)$, $(5,2)$, $(9,5)$ are",
+    "options": [
+     "an equilateral triangle",
+     "a right triangle",
+     "collinear",
+     "a scalene triangle"
+    ],
+    "answer": 2,
+    "solution": "$5+5=10$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "$A(0,0)$, $B(3,4)$, $C(8,4)$, $D(5,0)$ form a",
+    "options": [
+     "square",
+     "rectangle",
+     "kite with two unequal pairs",
+     "rhombus"
+    ],
+    "answer": 3,
+    "solution": "All sides $5$, diagonals $\\sqrt{80}$ and $\\sqrt{20}$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "The distance between $(a\\cos\\theta,0)$ and $(0,a\\sin\\theta)$ is",
+    "options": [
+     "$a$",
+     "$a^2$",
+     "$2a$",
+     "$a\\sqrt2$"
+    ],
+    "answer": 0,
+    "solution": "$a^2(\\cos^2\\theta+\\sin^2\\theta)$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "If $(x,3)$ is $10$ units from $(2,-3)$, then $x=$",
+    "options": [
+     "$8$ or $-8$",
+     "$10$ only",
+     "$12$ or $-8$",
+     "$10$ or $-6$"
+    ],
+    "answer": 3,
+    "solution": "$(x-2)^2=64$.",
+    "topic": "Higher order"
+   },
+   {
+    "prompt": "Assertion (A): A quadrilateral with all sides equal and equal diagonals is a square.\nReason (R): A rhombus with equal diagonals is a square.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 0,
+    "solution": "R explains A.",
+    "topic": "Higher order",
+    "assertion": true
+   },
+   {
+    "prompt": "Assertion (A): The points $(0,0)$, $(3,4)$ and $(6,8)$ form a triangle.\nReason (R): Three points are collinear if the sum of two distances equals the third.",
+    "options": [
+     "Both A and R are true, and R is the correct explanation of A.",
+     "Both A and R are true, but R is not the correct explanation of A.",
+     "A is true, but R is false.",
+     "A is false, but R is true."
+    ],
+    "answer": 3,
+    "solution": "$5+5=10$: collinear. A false, R true.",
+    "topic": "Higher order",
     "assertion": true
    }
   ]

@@ -103,6 +103,108 @@
    }
   },
   {
+   "id": "icse8-rational-numbers-02",
+   "chapter": "Rational Numbers",
+   "chapterNumber": 1,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Rationals between numbers, word problems and nested fractions.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The mean of −1/4 and 2/3 is",
+     "options": [
+      "5/12",
+      "5/24",
+      "1/12",
+      "−5/24"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A rod loses 1/4 of its length and then 1/3 of the rest. The part left is",
+     "options": [
+      "5/12",
+      "1/3",
+      "7/12",
+      "1/2"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "1 ÷ (2 − 1 ÷ (2 − 1/2)) =",
+     "options": [
+      "3/4",
+      "4/3",
+      "2/3",
+      "1/2"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The sum of two rationals is −3/5. One is 7/10. The other is",
+     "options": [
+      "1/10",
+      "−13/10",
+      "−1/10",
+      "13/10"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The product of a rational number and its reciprocal is 1.",
+     "reason": "a/b × b/a = 1 for a, b ≠ 0."
+    },
+    {
+     "number": 6,
+     "assertion": "There are exactly 5 rational numbers between 1/5 and 2/5.",
+     "reason": "Between 2/10 and 4/10 there is only 3/10."
+    }
+   ],
+   "written": {
+    "17": "Find five rational numbers between −2/3 and −1/2. Show your method.",
+    "18": "Simplify: 1 + 1 ÷ (1 + 1 ÷ (1 + 1/3)).",
+    "19": "A man spends 2/5 of his salary on rent and 1/3 of the rest on food. He saves ₹8000. Find his salary.",
+    "20": "Find x if (−3/4) × x = (−5/8) + (1/2).",
+    "21": "Evaluate (−1/2) × (−2/3) × (−3/4) × … × (−11/12). State whether the answer is positive or negative, and why.",
+    "22": "The sum of two rational numbers is −1/2. One of them is 3/8 more than the other. Find both numbers.",
+    "23": [
+     "Use a = −2/3, b = 3/4 and c = −5/6.",
+     "(a) Show that a × (b + c) = a × b + a × c.",
+     "(b) Show that (a − b) − c is not equal to a − (b − c).",
+     "(c) Find the reciprocal of a + b + c."
+    ],
+    "24": [
+     "(a) What part of the field is used for maize? [1]",
+     "(b) What part of the field is left? [1]",
+     "(c) The part left is 3 1/2 acres. Find the area of the whole field. [2]"
+    ]
+   },
+   "caseStudy": "A farmer uses 1/3 of his field for wheat and 3/5 of the rest for maize.",
+   "answerKey": [
+    1,
+    3,
+    0,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "In 60ths: −40/60 and −30/60. Five numbers: −39/60, −38/60, −37/60, −36/60, −35/60, that is −13/20, −19/30, −37/60, −3/5, −7/12.",
+    "18": "1 + 1/3 = 4/3; 1 ÷ 4/3 = 3/4; 1 + 3/4 = 7/4; 1 ÷ 7/4 = 4/7; 1 + 4/7 = 11/7.",
+    "19": "Left after rent: 3/5. Food: 1/3 × 3/5 = 1/5. Saved: 3/5 − 1/5 = 2/5. Salary = 8000 ÷ 2/5 = ₹20,000.",
+    "20": "RHS = −5/8 + 4/8 = −1/8. x = (−1/8) ÷ (−3/4) = 1/6.",
+    "21": "All middle numbers cancel: the value is 1/12 in size. There are 11 negative factors (odd), so the answer is −1/12.",
+    "22": "Let the numbers be x and x + 3/8. 2x + 3/8 = −1/2, so 2x = −7/8 and x = −7/16. The numbers are −7/16 and −1/16.",
+    "23": "(a) b + c = −1/12; a × (−1/12) = 1/18. a × b + a × c = −1/2 + 5/9 = 1/18. (b) (a − b) − c = −17/12 + 5/6 = −7/12. a − (b − c) = −2/3 − 19/12 = −9/4. (c) a + b + c = −3/4; reciprocal −4/3.",
+    "24": "(a) Rest after wheat = 2/3; maize = 3/5 × 2/3 = 2/5. (b) 1 − 1/3 − 2/5 = 4/15. (c) Field = 7/2 ÷ 4/15 = 105/8 = 13 1/8 acres."
+   }
+  },
+  {
    "id": "icse8-exponents-01",
    "chapter": "Exponents (Powers)",
    "chapterNumber": 2,
@@ -202,6 +304,108 @@
     "22": "(a) 5.2 × 10⁻⁷ (b) 4.3 × 10⁷. Product = 22.36 × 10⁰ = 2.236 × 10¹.",
     "23": "(a) 81 = 3⁴, 243 = 3⁵. (b) 3⁸ × 3⁵ ÷ 3¹⁰ = 3³ = 27. (c) x = 3.",
     "24": "(a) 1.5 × 10⁸ km. (b) 3 × 10⁵ km/s. (c) Time = 1.5 × 10⁸ ÷ (3 × 10⁵) = 0.5 × 10³ = 500 s."
+   }
+  },
+  {
+   "id": "icse8-exponents-02",
+   "chapter": "Exponents (Powers)",
+   "chapterNumber": 2,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Equations with exponents, comparing powers and simplifying with n.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "If 9^x = 27, then x =",
+     "options": [
+      "3",
+      "2/3",
+      "3/2",
+      "1/3"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Which is greater: 5^30 or 3^45 (compare 25 and 27)?",
+     "options": [
+      "3^45",
+      "5^30",
+      "they are equal",
+      "cannot be found"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "(3^(n+1) + 3^n) ÷ 3^n =",
+     "options": [
+      "3",
+      "6",
+      "4",
+      "3^n"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The units digit of 7^100 is",
+     "options": [
+      "7",
+      "9",
+      "1",
+      "3"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "4^x = 8 has the solution x = 3/2.",
+     "reason": "4^x = 2^(2x) and 8 = 2^3."
+    },
+    {
+     "number": 6,
+     "assertion": "(2 + 3)^2 = 2^2 + 3^2.",
+     "reason": "(a + b)^2 = a^2 + 2ab + b^2."
+    }
+   ],
+   "written": {
+    "17": "Solve: 27^x = 9 ÷ 3^x.",
+    "18": "Arrange in ascending order: 2^60, 3^40, 5^20.",
+    "19": "Simplify: (3^(n+3) − 3 × 3^(n+1)) ÷ (2 × 3^(n+2)).",
+    "20": "Find x if (2/3)^(x−1) × (3/2)^(−2x) = 8/27.",
+    "21": "If 2^a = 3 and 2^b = 5, write 2^(a+b), 2^(2a) and 2^(a−b) as numbers.",
+    "22": "Find the units digit of 2^50 + 3^50. Explain the pattern you use.",
+    "23": [
+     "A sheet of paper is 0.1 mm thick. It is folded in half again and again.",
+     "(a) Write the thickness after n folds as a power of 2 times 0.1 mm.",
+     "(b) Find the thickness after 10 folds, in mm and in cm.",
+     "(c) How many folds make the paper more than 1 m thick?"
+    ],
+    "24": [
+     "(a) Write the number of bacteria after 5 hours as a power of 2. [1]",
+     "(b) After how many hours are there 1024 bacteria? [1]",
+     "(c) Write the number after 20 hours in standard form, using 2^10 ≈ 1.024 × 10^3. [2]"
+    ]
+   },
+   "caseStudy": "A colony starts with 1 bacterium and doubles every hour.",
+   "answerKey": [
+    2,
+    0,
+    2,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "3^(3x) = 3^(2 − x). 3x = 2 − x, so x = 1/2.",
+    "18": "Use exponent 20: 2^60 = 8^20, 3^40 = 9^20, 5^20. Ascending: 5^20, 2^60, 3^40.",
+    "19": "Take out 3^n: 3^n(27 − 9) ÷ (3^n × 18) = 18 ÷ 18 = 1.",
+    "20": "(2/3)^(x − 1) × (2/3)^(2x) = (2/3)^(3x − 1) = (2/3)^3. So 3x − 1 = 3 and x = 4/3.",
+    "21": "2^(a+b) = 3 × 5 = 15. 2^(2a) = 3^2 = 9. 2^(a−b) = 3/5.",
+    "22": "Units digits of powers of 2 repeat 2, 4, 8, 6; 50 leaves 2 on division by 4, so 4. Powers of 3 repeat 3, 9, 7, 1; so 9. 4 + 9 = 13: the units digit is 3.",
+    "23": "(a) 0.1 × 2^n mm. (b) 0.1 × 1024 = 102.4 mm = 10.24 cm. (c) 1 m = 1000 mm, so 2^n > 10000. 2^13 = 8192 and 2^14 = 16384: 14 folds.",
+    "24": "(a) 2^5 = 32. (b) 1024 = 2^10: after 10 hours. (c) 2^20 = (2^10)^2 ≈ (1.024 × 10^3)^2 ≈ 1.05 × 10^6."
    }
   },
   {
@@ -307,6 +511,108 @@
    }
   },
   {
+   "id": "icse8-squares-roots-02",
+   "chapter": "Squares and Square Roots",
+   "chapterNumber": 3,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Patterns of squares, square plots and making squares.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The smallest perfect square divisible by 4, 6 and 10 is",
+     "options": [
+      "60",
+      "3600",
+      "900",
+      "400"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If 47² = 2209, then 48² =",
+     "options": [
+      "2210",
+      "2256",
+      "2300",
+      "2304"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The number of non-square numbers between 30² and 31² is",
+     "options": [
+      "60",
+      "61",
+      "62",
+      "31"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The square root of 0.000441 is",
+     "options": [
+      "0.21",
+      "0.0021",
+      "0.441",
+      "0.021"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The sum of the first 20 odd numbers is 400.",
+     "reason": "The sum of the first n odd numbers is n²."
+    },
+    {
+     "number": 6,
+     "assertion": "The square of 0.5 is greater than 0.5.",
+     "reason": "Squaring a number between 0 and 1 makes it larger."
+    }
+   ],
+   "written": {
+    "17": "Find the smallest number which is a perfect square and is divisible by each of 8, 15 and 20.",
+    "18": "Without finding the squares, find 75² − 74² and 1001² − 999². Explain the pattern.",
+    "19": "Find the least number of 4 digits which is a perfect square. Find the greatest number of 6 digits which is a perfect square.",
+    "20": "Find the value of √(248 + √(52 + √144)).",
+    "21": "A square field has an area of 5184 m². A path 2 m wide runs inside it along the edge. Find the area of the path.",
+    "22": "Find the Pythagorean triplets whose smallest number is 16 and 18. Check one of them.",
+    "23": [
+     "A gardener has 1000 plants. He wants to plant them in a square with the same number of rows and columns.",
+     "(a) How many plants are left over if he uses the largest possible square?",
+     "(b) How many more plants does he need for the next larger square?",
+     "(c) He buys these plants. How many rows does he plant?"
+    ],
+    "24": [
+     "(a) Find the side of the hall. [1]",
+     "(b) How many square tiles of side 25 cm cover the floor? [1]",
+     "(c) Find the length of the diagonal of the hall, to the nearest cm. [2]"
+    ]
+   },
+   "caseStudy": "A square hall has a floor area of 144 m².",
+   "answerKey": [
+    2,
+    3,
+    0,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "LCM(8, 15, 20) = 120 = 2³ × 3 × 5. Multiply by 2 × 3 × 5 = 30: the number is 3600 = 60².",
+    "18": "75² − 74² = 75 + 74 = 149. 1001² − 999² = 2000 × 2 = 4000. (n + 1)² − n² = 2n + 1, and a² − b² = (a + b)(a − b).",
+    "19": "31² = 961 has 3 digits and 32² = 1024. Smallest: 1024. 999² = 998001 and 1000² has 7 digits. Greatest: 998001.",
+    "20": "√144 = 12. √(52 + 12) = 8. √(248 + 8) = √256 = 16.",
+    "21": "Side = 72 m. Inner side = 72 − 4 = 68 m. Path area = 5184 − 4624 = 560 m².",
+    "22": "16: m = 8, triplet 16, 63, 65. 18: m = 9, triplet 18, 80, 82. Check: 16² + 63² = 256 + 3969 = 4225 = 65².",
+    "23": "(a) 31² = 961, so 39 plants are left over. (b) 32² = 1024: 24 more plants. (c) 32 rows.",
+    "24": "(a) 12 m. (b) (1200 ÷ 25)² = 48² = 2304 tiles. (c) 12√2 m ≈ 16.97 m = 1697 cm."
+   }
+  },
+  {
    "id": "icse8-cubes-roots-01",
    "chapter": "Cubes and Cube Roots",
    "chapterNumber": 4,
@@ -406,6 +712,108 @@
     "22": "x³ + 8x³ + 27x³ = 36x³ = 98784, so x³ = 2744 and x = 14. Numbers: 14, 28, 42.",
     "23": "(a) ∛2.197 = 1.3 m. (b) 1.69 m². (c) 2.197 × 1000 = 2197 litres.",
     "24": "(a) 8 × 27 = 216 cm³. (b) ∛216 = 6 cm. (c) New cube: 6 × 36 = 216 cm². Small cubes: 8 × 6 × 9 = 432 cm². The new cube has half the surface area."
+   }
+  },
+  {
+   "id": "icse8-cubes-roots-02",
+   "chapter": "Cubes and Cube Roots",
+   "chapterNumber": 4,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Cube roots by reasoning, making cubes and solids made of cubes.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The cube root of 274625 is",
+     "options": [
+      "55",
+      "65",
+      "75",
+      "45"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The smallest number by which 1350 must be divided to get a perfect cube is",
+     "options": [
+      "2",
+      "25",
+      "50",
+      "10"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A painted 4 cm cube is cut into 1 cm cubes. The cubes with no paint number",
+     "options": [
+      "27",
+      "24",
+      "16",
+      "8"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If the volume of a cube is 8 times another, the ratio of their sides is",
+     "options": [
+      "2 : 1",
+      "8 : 1",
+      "4 : 1",
+      "3 : 1"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "729 is both a perfect square and a perfect cube.",
+     "reason": "729 = 3⁶, and 6 is a multiple of both 2 and 3."
+    },
+    {
+     "number": 6,
+     "assertion": "The cube root of 0.27 is 0.3.",
+     "reason": "0.3³ = 0.027."
+    }
+   ],
+   "written": {
+    "17": "Find the cube root of 175616 by looking at the last digit and the leading part. Check your answer by prime factorisation.",
+    "18": "Find the smallest number by which 2560 must be multiplied to make it a perfect cube. Find the cube root of the product.",
+    "19": "Without finding the cubes, find 21³ − 20³ using (n + 1)³ − n³ = 3n² + 3n + 1. Check by direct calculation.",
+    "20": "Three numbers are in the ratio 2 : 3 : 4. The sum of their cubes is 0.334125. Find the numbers.",
+    "21": "A cube of side 5 cm is painted on all faces and cut into 1 cm cubes. Find the number of small cubes with 3, 2, 1 and 0 painted faces.",
+    "22": "Find the least number that must be added to 2000 to make it a perfect cube, and the least number that must be taken away.",
+    "23": [
+     "A solid metal cuboid is 12 cm × 9 cm × 2 cm.",
+     "(a) Find its volume.",
+     "(b) It is melted and made into a cube. Find the side of the cube.",
+     "(c) Find how many cubes of side 2 cm can be made from the same metal."
+    ],
+    "24": [
+     "(a) Find the side of each small cube. [1]",
+     "(b) How many small cubes are there? [1]",
+     "(c) The small cubes are joined into a cuboid 1 small cube high, in a square layer. Is this possible? Explain. [2]"
+    ]
+   },
+   "caseStudy": "A cube of volume 512 cm³ is cut into small cubes, each of volume 8 cm³.",
+   "answerKey": [
+    1,
+    2,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Last digit 6, so the root ends in 6. 175 lies between 5³ = 125 and 6³ = 216: the root is 56. 175616 = 2⁹ × 7³ = (2³ × 7)³ = 56³.",
+    "18": "2560 = 2⁹ × 5. Multiply by 5² = 25: 64000 = 40³.",
+    "19": "3 × 400 + 3 × 20 + 1 = 1261. Direct: 9261 − 8000 = 1261.",
+    "20": "Let the numbers be 2k, 3k, 4k. 99k³ = 0.334125, so k³ = 0.003375 and k = 0.15. The numbers are 0.3, 0.45 and 0.6.",
+    "21": "3 faces: 8 corners. 2 faces: 12 × 3 = 36. 1 face: 6 × 9 = 54. 0 faces: 3³ = 27. Total 125.",
+    "22": "12³ = 1728 and 13³ = 2197. Add 197, or take away 272.",
+    "23": "(a) 216 cm³. (b) ∛216 = 6 cm. (c) 216 ÷ 8 = 27 cubes.",
+    "24": "(a) ∛8 = 2 cm. (b) 512 ÷ 8 = 64 cubes. (c) Yes: 64 = 8 × 8, a square layer of 8 by 8 cubes (16 cm × 16 cm × 2 cm)."
    }
   },
   {
@@ -511,6 +919,108 @@
    }
   },
   {
+   "id": "icse8-playing-numbers-02",
+   "chapter": "Playing with Numbers",
+   "chapterNumber": 5,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. General form, divisibility proofs and digit puzzles.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A two-digit number minus its reverse is 63. The difference of its digits is",
+     "options": [
+      "9",
+      "7",
+      "6",
+      "63"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "abcabc (a six-digit number) is always divisible by",
+     "options": [
+      "101",
+      "111",
+      "1001",
+      "11 only"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If 4x6 is divisible by 3, the possible values of x are",
+     "options": [
+      "1, 4, 7",
+      "2, 5, 8",
+      "0, 3, 6, 9",
+      "3, 6, 9"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The least number that leaves remainder 2 on division by 3, 4 and 5 is",
+     "options": [
+      "62",
+      "60",
+      "22",
+      "32"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "abcabc is divisible by 7, 11 and 13.",
+     "reason": "abcabc = 1001 × abc and 1001 = 7 × 11 × 13."
+    },
+    {
+     "number": 6,
+     "assertion": "Every number divisible by 3 is divisible by 9.",
+     "reason": "A number is divisible by 9 if its digit sum is divisible by 9."
+    }
+   ],
+   "written": {
+    "17": "The digits of a two-digit number differ by 3. The number plus its reverse is 121. Find all such numbers.",
+    "18": "Prove that a six-digit number of the form abcabc is divisible by 7, 11 and 13.",
+    "19": "Find the digits x and y if the number 5x4y is divisible by 9 and by 10.",
+    "20": "In the addition 3A + A5 = 9B (two-digit numbers), find the digits A and B. Show that there is only one answer.",
+    "21": "Find the least number which, when divided by 6, 8 and 12, leaves remainder 5 each time, and which is itself divisible by 7.",
+    "22": "Show that the sum of three consecutive whole numbers is always divisible by 3, and that the sum of four consecutive whole numbers is never divisible by 4.",
+    "23": [
+     "A magician says: think of a three-digit number with first digit larger than its last digit. Reverse it and subtract. Reverse the answer and add.",
+     "(a) Try the trick with 732.",
+     "(b) Show that the difference is 99(a − c).",
+     "(c) Explain why the final answer is always 1089 (use the possible differences 198, 297, …, 891)."
+    ],
+    "24": [
+     "(a) Find the check digit d for bill number 457. [1]",
+     "(b) Show that the four-digit number 457d is divisible by 9. [1]",
+     "(c) A clerk swaps two digits of a bill number. Explain why the check cannot find this mistake. [2]"
+    ]
+   },
+   "caseStudy": "A shop adds a check digit d to each three-digit bill number abc, so that a + b + c + d is a multiple of 9 and d is from 0 to 8.",
+   "answerKey": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "11(a + b) = 121, so a + b = 11. With a − b = 3 or b − a = 3: a = 7, b = 4 or a = 4, b = 7. The numbers are 74 and 47.",
+    "18": "abcabc = 1000 × abc + abc = 1001 × abc. 1001 = 7 × 11 × 13, so it is divisible by all three.",
+    "19": "Divisible by 10: y = 0. Digit sum 5 + x + 4 + 0 = 9 + x must be 9 or 18: x = 0 or 9. Numbers 5040 and 5940.",
+    "20": "(30 + A) + (10A + 5) = 90 + B, so 11A + 35 = 90 + B and B = 11A − 55. B is a digit, so A = 5 and B = 0: 35 + 55 = 90.",
+    "21": "LCM(6, 8, 12) = 24. Numbers 24k + 5: 29, 53, 77. 77 = 7 × 11. The answer is 77.",
+    "22": "n + (n + 1) + (n + 2) = 3(n + 1). Four: 4n + 6 = 4(n + 1) + 2 leaves remainder 2, so it is never divisible by 4.",
+    "23": "(a) 732 − 237 = 495; 495 + 594 = 1089. (b) (100a + 10b + c) − (100c + 10b + a) = 99(a − c). (c) The difference is 99, 198, …, 891 (written with three digits, 099 for 99), and each such number plus its reverse is 1089, for example 198 + 891 = 1089.",
+    "24": "(a) 4 + 5 + 7 = 16, so d = 2. (b) 4572 has digit sum 18, so it is divisible by 9: 4572 = 9 × 508. (c) Swapping digits does not change the digit sum, so the new number also passes the test."
+   }
+  },
+  {
    "id": "icse8-sets-01",
    "chapter": "Sets",
    "chapterNumber": 6,
@@ -610,6 +1120,108 @@
     "22": "At least one: 80 − 15 = 65. Both = 50 + 40 − 65 = 25.",
     "23": "(a) Overlap 8, Art only 17, Music only 12. (b) 17. (c) 45 − (17 + 8 + 12) = 8.",
     "24": "(a) V = {apple, orange}. C = {apple, grape, lemon, mango}. (b) V ∩ C = {apple}. V ∪ C = {apple, grape, lemon, mango, orange}. (c) 8 − 5 = 3: banana, cherry, kiwi."
+   }
+  },
+  {
+   "id": "icse8-sets-02",
+   "chapter": "Sets",
+   "chapterNumber": 6,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Survey problems with x, subsets and least and greatest values.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A set has 31 proper subsets. The number of its elements is",
+     "options": [
+      "6",
+      "31",
+      "4",
+      "5"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "n(A) = 15, n(B) = 12 and n(A ∪ B) = 20. Then n(A ∩ B) =",
+     "options": [
+      "7",
+      "3",
+      "27",
+      "8"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In a group of 60, 35 like tea and 30 like coffee, and 10 like neither. The number who like both is",
+     "options": [
+      "5",
+      "25",
+      "20",
+      "15"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If A ∩ B = A, then",
+     "options": [
+      "B ⊆ A",
+      "A ⊆ B",
+      "A = ∅",
+      "A ∪ B = A"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A set with 3 elements has 8 subsets.",
+     "reason": "A set with n elements has 2ⁿ subsets."
+    },
+    {
+     "number": 6,
+     "assertion": "n(A ∪ B) = n(A) + n(B) for all sets A and B.",
+     "reason": "Elements in A ∩ B are counted twice in n(A) + n(B)."
+    }
+   ],
+   "written": {
+    "17": "In a group of 70 people, 37 like coffee, 52 like tea and each person likes at least one of the two. How many like both? How many like only tea?",
+    "18": "n(U) = 60, n(A) = 30, n(B) = 25 and n((A ∪ B)′) = 15. Find n(A ∩ B), n(A − B) and n(B − A).",
+    "19": "List all the subsets of {1, 2, 3} that contain the element 2. How many subsets of {1, 2, 3, 4, 5} contain both 1 and 2?",
+    "20": "U = {x : x is a whole number, x < 12}, A = {multiples of 3} and B = {even numbers}. Find A ∩ B, (A ∪ B)′ and A − B.",
+    "21": "n(A) = 25 and n(B) = 18. Find the greatest and the least possible values of n(A ∪ B) and of n(A ∩ B).",
+    "22": "Draw a Venn diagram to show A ⊆ B. Shade A′ ∩ B. Describe the shaded set in words.",
+    "23": [
+     "In a school of 120 students, 70 take Science club, 55 take Maths club and 20 take neither.",
+     "(a) Let x take both. Write the four regions in terms of x.",
+     "(b) Find x.",
+     "(c) What percent take exactly one club?"
+    ],
+    "24": [
+     "(a) Find the number who passed both subjects. [1]",
+     "(b) Find the number who passed only English. [1]",
+     "(c) Find the number who failed in Hindi. [2]"
+    ]
+   },
+   "caseStudy": "In a test taken by 200 students, 140 passed English, 120 passed Hindi and 20 failed both.",
+   "answerKey": [
+    3,
+    0,
+    3,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "n(T ∪ C) = 70 = 37 + 52 − x, so x = 19. Only tea = 52 − 19 = 33.",
+    "18": "n(A ∪ B) = 60 − 15 = 45. n(A ∩ B) = 30 + 25 − 45 = 10. n(A − B) = 20, n(B − A) = 15.",
+    "19": "{2}, {1, 2}, {2, 3}, {1, 2, 3}. For {1, …, 5}: any subset of {3, 4, 5} with 1 and 2 added: 2³ = 8.",
+    "20": "U = {0, 1, …, 11}. A = {0, 3, 6, 9}, B = {0, 2, 4, 6, 8, 10}. A ∩ B = {0, 6}. A ∪ B = {0, 2, 3, 4, 6, 8, 9, 10}, so (A ∪ B)′ = {1, 5, 7, 11}. A − B = {3, 9}.",
+    "21": "n(A ∪ B): greatest 43 (no overlap), least 25 (B ⊆ A). n(A ∩ B): greatest 18 (B ⊆ A), least 0.",
+    "22": "Draw B as a large circle and A as a circle inside it. A′ ∩ B is the ring in B outside A: the elements of B that are not in A.",
+    "23": "(a) Science only 70 − x, both x, Maths only 55 − x, neither 20. (b) 70 − x + x + 55 − x + 20 = 120, so x = 25. (c) Exactly one: 45 + 30 = 75, that is 62.5%.",
+    "24": "(a) Passed at least one: 180 = 140 + 120 − x, so x = 80. (b) Only English: 140 − 80 = 60. (c) Failed Hindi: 200 − 120 = 80."
    }
   },
   {
@@ -715,6 +1327,108 @@
    }
   },
   {
+   "id": "icse8-percent-02",
+   "chapter": "Percent and Percentage",
+   "chapterNumber": 7,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Successive changes, mixtures and working backwards.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A price is cut by 20% and then cut again by 20%. The total cut is",
+     "options": [
+      "40%",
+      "20%",
+      "44%",
+      "36%"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A's salary is 20% less than B's. B's salary is more than A's by",
+     "options": [
+      "25%",
+      "20%",
+      "80%",
+      "120%"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "After two years of 10% growth, a town has 12100 people. Two years ago it had",
+     "options": [
+      "10000",
+      "9800",
+      "10100",
+      "9680"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "In 30 L of a mixture, 20% is juice. Juice to be added to make it 50% juice is",
+     "options": [
+      "15 L",
+      "18 L",
+      "9 L",
+      "12 L"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Two successive discounts of 10% equal one discount of 19%.",
+     "reason": "0.9 × 0.9 = 0.81."
+    },
+    {
+     "number": 6,
+     "assertion": "If x is 50% of y, then y is 50% more than x.",
+     "reason": "y = 2x, which is 100% more than x."
+    }
+   ],
+   "written": {
+    "17": "A shopkeeper raises the price of a TV by 40% and then gives a discount of 25% on the new price. Find the net percent change.",
+    "18": "The population of a town rose by 10% in one year and fell by 10% in the next year. It is now 29700. Find the population two years ago.",
+    "19": "In 60 L of a mixture of milk and water, water is 25%. How much milk must be added so that water becomes 20%?",
+    "20": "In an election between two candidates, 5% of the voters did not vote and 40 votes were invalid. The winner got 55% of the valid votes and won by 186 votes. Find the total number of voters.",
+    "21": "The side of a square is increased by 10%. Find the percent increase in its perimeter and in its area.",
+    "22": "A man spends 75% of his income. His income rises by 20% and his spending rises by 10%. Find the percent increase in his savings.",
+    "23": [
+     "A shop sells 400 bags in March. Sales rise by 25% in April and fall by 20% in May.",
+     "(a) Find the sales in April.",
+     "(b) Find the sales in May.",
+     "(c) Find the percent change from March to May, and explain the answer."
+    ],
+    "24": [
+     "(a) Find the number of boys and girls. [1]",
+     "(b) Find the total number who passed. [1]",
+     "(c) Find the pass percent of the whole school. [2]"
+    ]
+   },
+   "caseStudy": "A school has 800 students, of whom 45% are girls. 90% of the girls and 80% of the boys pass an exam.",
+   "answerKey": [
+    3,
+    0,
+    0,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Net = 40 − 25 − (40 × 25) ÷ 100 = 5%: a rise of 5%. Check: 1.4 × 0.75 = 1.05.",
+    "18": "Factor 1.1 × 0.9 = 0.99. Population two years ago = 29700 ÷ 0.99 = 30000.",
+    "19": "Water = 15 L stays the same. 15 L must be 20% of the new mixture: 75 L. Add 15 L of milk.",
+    "20": "Let the voters be N. Margin = 55% − 45% = 10% of the valid votes = 186, so the valid votes are 1860. Votes cast = 1860 + 40 = 1900 = 95% of N. N = 2000.",
+    "21": "Perimeter: 10% increase. Area: 1.1² = 1.21, an increase of 21%.",
+    "22": "Take income 100: spending 75, saving 25. New income 120, new spending 82.5, new saving 37.5. Increase = 12.5 on 25 = 50%.",
+    "23": "(a) 500. (b) 400. (c) 0%. The 20% fall is on the larger number 500, and 1.25 × 0.8 = 1.",
+    "24": "(a) Girls 360, boys 440. (b) 324 + 352 = 676. (c) 676 ÷ 800 × 100 = 84.5%."
+   }
+  },
+  {
    "id": "icse8-profit-loss-discount-01",
    "chapter": "Profit, Loss and Discount",
    "chapterNumber": 8,
@@ -814,6 +1528,108 @@
     "22": "25000 × 0.9 × 0.95 = ₹21375. With GST: 21375 × 1.18 = ₹25222.50.",
     "23": "(a) 50 × 12 = ₹600. (b) 30 × 15 + 20 × 10 = 450 + 200 = ₹650. (c) Profit ₹50, profit percent = 50 ÷ 600 × 100 = 8 1/3%.",
     "24": "(a) 20000 × 0.75 = ₹15000. (b) 20000 × 0.85 × 0.9 = ₹15300. (c) Shop A is cheaper by ₹300."
+   }
+  },
+  {
+   "id": "icse8-profit-loss-discount-02",
+   "chapter": "Profit, Loss and Discount",
+   "chapterNumber": 8,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Mark-up with discount, equal selling prices and chains of sales.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "Goods are marked 25% above cost and a 12% discount is given. The profit is",
+     "options": [
+      "13%",
+      "10%",
+      "12%",
+      "37%"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A shop gives 1 item free with every 4 items bought. The discount is",
+     "options": [
+      "25%",
+      "20%",
+      "4%",
+      "80%"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A sells to B at 20% gain, B to C at 25% gain. C pays ₹225. A paid",
+     "options": [
+      "₹150",
+      "₹180",
+      "₹160",
+      "₹135"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The SP of 12 pens equals the CP of 15 pens. The gain is",
+     "options": [
+      "20%",
+      "3%",
+      "25%",
+      "80%"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A shopkeeper who marks goods 20% above cost and gives a 20% discount makes a loss.",
+     "reason": "1.2 × 0.8 = 0.96, which is less than 1."
+    },
+    {
+     "number": 6,
+     "assertion": "Discount is calculated on the cost price.",
+     "reason": "Discount is calculated on the marked price."
+    }
+   ],
+   "written": {
+    "17": "A shopkeeper marks his goods 50% above the cost price and gives a 20% discount. He gains ₹600 on an article. Find its cost price and marked price.",
+    "18": "A man sells two watches for ₹5040 each. On one he gains 12% and on the other he loses 12%. Find his total gain or loss in rupees and as a percent.",
+    "19": "At what percent above the cost price must a shop mark a toy, so that after a discount of 15% it still gains 19%?",
+    "20": "A trader uses a weight of 950 g in place of 1 kg and also sells at 5% above the cost price. Find his total gain percent.",
+    "21": "By selling an article for ₹1440, a man loses 10%. At what price must he sell it to gain 15%?",
+    "22": "A manufacturer sells a TV to a dealer at 10% profit, and the dealer sells it to a customer at 15% profit. The customer pays ₹25300. Find the cost to the manufacturer.",
+    "23": [
+     "A shop buys 200 eggs at ₹6 each. 20 eggs break. The rest are sold at ₹7.50 each.",
+     "(a) Find the total cost and the total selling price.",
+     "(b) Find the gain or loss percent.",
+     "(c) At what price per egg should the shop sell the unbroken eggs to gain 20% overall?"
+    ],
+    "24": [
+     "(a) Find the price after the discount. [1]",
+     "(b) Find the GST and the final bill. [1]",
+     "(c) The shop made 20% profit on the price after discount. Find the cost price to the shop. [2]"
+    ]
+   },
+   "caseStudy": "A bag is marked ₹3000. The shop gives a 15% discount, and then GST of 12% is added to the discounted price.",
+   "answerKey": [
+    1,
+    1,
+    0,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "CP = 100x, MP = 150x, SP = 120x. Gain 20x = 600, x = 30. CP = ₹3000 and MP = ₹4500.",
+    "18": "CPs: 5040 ÷ 1.12 = 4500 and 5040 ÷ 0.88 ≈ 5727.27. Total CP ≈ 10227.27, total SP = 10080. Loss ≈ ₹147.27, which is 1.44% (= 12² ÷ 100).",
+    "19": "CP 100, SP 119. MP = 119 ÷ 0.85 = 140. Mark 40% above cost.",
+    "20": "For goods worth ₹950 he charges 1.05 × 1000 = ₹1050. Gain = 100 on 950 = 10 10/19% ≈ 10.53%.",
+    "21": "CP = 1440 ÷ 0.9 = 1600. New SP = 1600 × 1.15 = ₹1840.",
+    "22": "Cost = 25300 ÷ (1.1 × 1.15) = 25300 ÷ 1.265 = ₹20000.",
+    "23": "(a) Cost = ₹1200. SP = 180 × 7.50 = ₹1350. (b) Gain 150 on 1200 = 12.5%. (c) Needed SP = 1440, so 1440 ÷ 180 = ₹8 per egg.",
+    "24": "(a) 3000 × 0.85 = ₹2550. (b) GST = 12% of 2550 = ₹306. Bill = ₹2856. (c) CP = 2550 ÷ 1.2 = ₹2125."
    }
   },
   {
@@ -919,6 +1735,108 @@
    }
   },
   {
+   "id": "icse8-interest-02",
+   "chapter": "Interest (Simple and Compound)",
+   "chapterNumber": 9,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Working back from interests, CI against SI, growth and depreciation.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The CI for year 2 is ₹1320 and for year 3 is ₹1452. The sum lent is",
+     "options": [
+      "₹13200",
+      "₹12000",
+      "₹11000",
+      "₹10000"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "CI − SI for 2 years at 10% on a sum is ₹50. The sum is",
+     "options": [
+      "₹500",
+      "₹50,000",
+      "₹2500",
+      "₹5000"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A sum becomes 1.69 times in 2 years at CI. The rate is",
+     "options": [
+      "69%",
+      "13%",
+      "35%",
+      "30%"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "At CI a sum triples in 4 years. It becomes 9 times in",
+     "options": [
+      "8 years",
+      "12 years",
+      "16 years",
+      "36 years"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The CI for the second year is more than the CI for the first year.",
+     "reason": "In the second year, interest is also paid on the first year's interest."
+    },
+    {
+     "number": 6,
+     "assertion": "At 5% CI, a sum doubles in exactly 20 years.",
+     "reason": "At 5% SI, a sum doubles in 20 years."
+    }
+   ],
+   "written": {
+    "17": "The compound interest on a sum for the first year is ₹1200 and for the second year is ₹1296. Find the rate and the sum.",
+    "18": "The difference between the CI and the SI on a sum for 2 years at 8% per annum is ₹96. Find the sum.",
+    "19": "A sum of money amounts to ₹9680 in 2 years and to ₹10648 in 3 years at compound interest. Find the rate and the sum.",
+    "20": "The value of a car falls by 20% in the first year and by 10% in each later year. It was bought for ₹5,00,000. Find its value after 3 years.",
+    "21": "In how many years will ₹15625 amount to ₹17576 at 4% per annum compound interest?",
+    "22": "Ravi lends ₹20000 at 10% SI for 2 years. Meena lends the same sum at 10% CI for 2 years. Who earns more interest, and by how much? Explain why without long working.",
+    "23": [
+     "A sum of ₹16000 is lent for 1 year at 10% per annum.",
+     "(a) Find the interest compounded yearly.",
+     "(b) Find the interest compounded half-yearly.",
+     "(c) Find the interest compounded half-yearly for 1½ years."
+    ],
+    "24": [
+     "(a) Find the population after 1 year. [1]",
+     "(b) Find the population after 2 years. [1]",
+     "(c) Find the overall percent change in 2 years. [2]"
+    ]
+   },
+   "caseStudy": "The population of a town is 40000. It rises by 10% in the first year. Many people then move away, and it falls by 10% in the second year.",
+   "answerKey": [
+    1,
+    3,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "1296 − 1200 = 96 is interest on 1200 for 1 year: R = 8%. Sum = 1200 × 100 ÷ 8 = ₹15000.",
+    "18": "P × (8/100)² = 96, so P = 96 × 10000 ÷ 64 = ₹15000.",
+    "19": "10648 − 9680 = 968 = 10% of 9680, so R = 10%. Sum = 9680 ÷ 1.21 = ₹8000.",
+    "20": "500000 × 0.8 × 0.9 × 0.9 = ₹3,24,000.",
+    "21": "17576 ÷ 15625 = 1.124864 = 1.04³ (since 26³ = 17576 and 25³ = 15625). The time is 3 years.",
+    "22": "SI = ₹4000. CI = 20000 × 1.21 − 20000 = ₹4200. Meena earns ₹200 more: the interest of ₹2000 for the first year earns 10% in the second year.",
+    "23": "(a) ₹1600. (b) 16000 × 1.05² − 16000 = ₹1640. (c) 16000 × 1.05³ − 16000 = ₹2522.",
+    "24": "(a) 44000. (b) 39600. (c) A fall of 400 on 40000: −1%."
+   }
+  },
+  {
    "id": "icse8-variation-01",
    "chapter": "Direct and Inverse Variations",
    "chapterNumber": 10,
@@ -1018,6 +1936,108 @@
     "22": "Man-hours: 15 × 20 × 8 = 2400 = 20 × D × 6, so D = 20 days.",
     "23": "(a) 48 × 5 = 240 km. (b) 240 ÷ 60 = 4 hours. (c) 3 h 12 min = 3.2 h. Speed = 240 ÷ 3.2 = 75 km/h.",
     "24": "(a) 1275 ÷ 15 = ₹85. (b) 22.5 × 85 = ₹1912.50. (c) 1530 ÷ 85 = 18 m."
+   }
+  },
+  {
+   "id": "icse8-variation-02",
+   "chapter": "Direct and Inverse Variations",
+   "chapterNumber": 10,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Combined variation, pipes with leaks and work in groups.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "8 men working 6 hours a day dig 2 trenches in 12 days. 12 men working 8 hours a day dig 4 trenches in",
+     "options": [
+      "8 days",
+      "16 days",
+      "6 days",
+      "12 days"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A pipe fills a tank in 4 h. With a leak it takes 5 h. The leak alone empties the full tank in",
+     "options": [
+      "9 h",
+      "1 h",
+      "10 h",
+      "20 h"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A does a job in 10 days and B in 15 days. They work together for 2 days, then A leaves. B finishes in",
+     "options": [
+      "8 more days",
+      "12 more days",
+      "5 more days",
+      "10 more days"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "y varies directly as x². If y = 12 when x = 2, then y when x = 5 is",
+     "options": [
+      "30",
+      "60",
+      "48",
+      "75"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A tank fills faster with two filling pipes than with one.",
+     "reason": "The rates of the two pipes add."
+    },
+    {
+     "number": 6,
+     "assertion": "If 5 pens cost ₹40, then 15 pens cost ₹100.",
+     "reason": "Cost and number of pens vary directly."
+    }
+   ],
+   "written": {
+    "17": "18 workers working 7 hours a day make 210 toys in 10 days. How many days will 15 workers working 8 hours a day take to make 300 toys?",
+    "18": "Pipe A fills a tank in 12 hours and pipe B in 18 hours. A leak can empty the full tank in 36 hours. All three are opened together. In how many hours is the tank full?",
+    "19": "A and B together can do a job in 10 days. B and C in 15 days, and A and C in 12 days. How long will each take alone?",
+    "20": "A garrison of 1200 men has food for 28 days. After 4 days, 400 men leave. How long will the rest of the food last for the men who stay?",
+    "21": "A can do a job in 20 days. B is 25% more efficient than A. In how many days can they finish the job together?",
+    "22": "The time taken for a journey varies inversely as the speed. A car takes 5 hours at 60 km per hour. Find the time at 75 km per hour, and the speed needed to finish in 3 hours 20 minutes.",
+    "23": [
+     "A farmer has 40 workers to harvest a field in 15 days. After 5 days, he finds that only 1/4 of the work is done.",
+     "(a) How much work does 1 worker do in 1 day?",
+     "(b) How much work is left?",
+     "(c) How many more workers must he hire to finish on time?"
+    ],
+    "24": [
+     "(a) Find the part of the tank that the two pipes fill in 1 hour. [1]",
+     "(b) Find the time to fill the tank. [1]",
+     "(c) Pipe B is closed after 1 hour. Find the total time to fill the tank. [2]"
+    ]
+   },
+   "caseStudy": "A tank has two filling pipes. Pipe A fills it in 6 hours and pipe B fills it in 3 hours.",
+   "answerKey": [
+    3,
+    3,
+    3,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "18 × 7 × 10 ÷ 210 = 15 × 8 × x ÷ 300. 6 = 120x ÷ 300, so x = 15 days.",
+    "18": "Net rate = 1/12 + 1/18 − 1/36 = (3 + 2 − 1)/36 = 1/9. The tank is full in 9 hours.",
+    "19": "2(A + B + C) = 1/10 + 1/15 + 1/12 = 1/4, so A + B + C = 1/8. A = 1/8 − 1/15 = 7/120: 120/7 ≈ 17.1 days. B = 1/8 − 1/12 = 1/24: 24 days. C = 1/8 − 1/10 = 1/40: 40 days.",
+    "20": "Food left feeds 1200 men for 24 days. 1200 × 24 = 800 × x, so x = 36 days.",
+    "21": "A does 1/20 a day, B does 1.25/20 = 1/16. Together 1/20 + 1/16 = 9/80. They take 80/9 = 8 8/9 days.",
+    "22": "Distance = 300 km. At 75 km per hour: 4 hours. For 10/3 hours: speed = 300 ÷ 10/3 = 90 km per hour.",
+    "23": "(a) 1/4 ÷ (40 × 5) = 1/800. (b) 3/4. (c) Needed: 3/4 ÷ (10 × 1/800) = 60 workers, so 20 more.",
+    "24": "(a) 1/6 + 1/3 = 1/2. (b) 2 hours. (c) In 1 hour both fill 1/2. A fills the other 1/2 in 3 hours. Total time = 4 hours."
    }
   },
   {
@@ -1123,6 +2143,108 @@
    }
   },
   {
+   "id": "icse8-algebraic-expressions-02",
+   "chapter": "Algebraic Expressions",
+   "chapterNumber": 11,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Missing expressions, division with unknowns and areas.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "What must be added to 2x² − 3x + 1 to get 5x² + x − 4?",
+     "options": [
+      "3x² − 2x − 3",
+      "7x² − 2x − 3",
+      "3x² + 4x − 5",
+      "3x² + 4x + 5"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The area of a rectangle is x² + 7x + 12 and its breadth is x + 3. Its length is",
+     "options": [
+      "x + 3",
+      "x − 4",
+      "x + 9",
+      "x + 4"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "x² − 5x + k is divisible by x − 3 when k =",
+     "options": [
+      "−6",
+      "24",
+      "3",
+      "6"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The remainder when x³ + 1 is divided by x + 1 is",
+     "options": [
+      "2",
+      "1",
+      "−2",
+      "0"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "(x − 3) is a factor of x² − 9.",
+     "reason": "x² − 9 = (x − 3)(x + 3)."
+    },
+    {
+     "number": 6,
+     "assertion": "The product of two binomials always has 4 terms.",
+     "reason": "(x + 1)(x − 1) = x² − 1 has 2 terms."
+    }
+   ],
+   "written": {
+    "17": "What must be subtracted from 5a² − 3ab + 2b² to get 2a² + ab − b²? Check your answer by adding.",
+    "18": "When x² + px + q is divided by x − 1, the remainder is 4. When it is divided by x + 2, the remainder is 1. Find p and q.",
+    "19": "Find the value of k if x + 2 divides x³ + 3x² + kx + 4 exactly.",
+    "20": "The area of a rectangle is (12x² − 5x − 2) cm² and its length is (4x + 1) cm. Find its breadth and its perimeter. Find both when x = 2.",
+    "21": "Simplify (x + y)² − (x − y)² − 4xy, and explain what the answer shows.",
+    "22": "Find the quotient and the remainder when 3x³ + 4x² − 5x + 8 is divided by x + 2. Find the value of 3x³ + 4x² − 5x + 8 at x = −2 and compare.",
+    "23": [
+     "A box has length (x + 4) cm, breadth (x + 2) cm and height x cm.",
+     "(a) Write the volume as a polynomial.",
+     "(b) Write the total surface area as a polynomial.",
+     "(c) Find the volume and the surface area when x = 3."
+    ],
+    "24": [
+     "(a) Write the area of the whole frame. [1]",
+     "(b) Write the area of the border as a polynomial. [1]",
+     "(c) Find the area of the border when x = 10. [2]"
+    ]
+   },
+   "caseStudy": "A photo x cm by (x + 5) cm is in a frame with a border 2 cm wide all round.",
+   "answerKey": [
+    2,
+    3,
+    3,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(5a² − 3ab + 2b²) − (2a² + ab − b²) = 3a² − 4ab + 3b². Check: (2a² + ab − b²) + (3a² − 4ab + 3b²) = 5a² − 3ab + 2b².",
+    "18": "At x = 1: 1 + p + q = 4. At x = −2: 4 − 2p + q = 1. Subtract: 3p = 6, so p = 2 and q = 1. The expression is x² + 2x + 1.",
+    "19": "Put x = −2: −8 + 12 − 2k + 4 = 0, so 2k = 8 and k = 4.",
+    "20": "(12x² − 5x − 2) ÷ (4x + 1) = 3x − 2. Perimeter = 2(4x + 1 + 3x − 2) = 14x − 2. At x = 2: breadth 4 cm, perimeter 26 cm.",
+    "21": "(x + y)² − (x − y)² = 4xy, so the expression is 0. The two sides are the same for all x and y.",
+    "22": "Quotient 3x² − 2x − 1, remainder 10. At x = −2: −24 + 16 + 10 + 8 = 10, the same as the remainder.",
+    "23": "(a) x(x + 4)(x + 2) = x³ + 6x² + 8x. (b) 2[(x + 4)(x + 2) + (x + 2)x + x(x + 4)] = 6x² + 24x + 16. (c) Volume 27 + 54 + 24 = 105 cm³. Area 54 + 72 + 16 = 142 cm².",
+    "24": "(a) (x + 4)(x + 9) = x² + 13x + 36. (b) x² + 13x + 36 − (x² + 5x) = 8x + 36. (c) 116 cm²."
+   }
+  },
+  {
    "id": "icse8-identities-01",
    "chapter": "Identities",
    "chapterNumber": 12,
@@ -1222,6 +2344,108 @@
     "22": "a³ + b³ = (a + b)³ − 3ab(a + b) = 343 − 210 = 133.",
     "23": "(a) (a + b)² = a² + 2ab + b² m². (b) a² + 2ab m². (c) 144 + 72 = 216 m².",
     "24": "(a) 53 = 50 + 3, 47 = 50 − 3. (b) 50² − 3² = 2500 − 9 = 2491. (c) (53 + 47)(53 − 47) = 100 × 6 = 600."
+   }
+  },
+  {
+   "id": "icse8-identities-02",
+   "chapter": "Identities",
+   "chapterNumber": 12,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. The square of a trinomial, and finding values from sums and products.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The coefficient of ab in (a + 2b − 3c)² is",
+     "options": [
+      "2",
+      "−12",
+      "−6",
+      "4"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If a + b + c = 10 and ab + bc + ca = 31, then a² + b² + c² =",
+     "options": [
+      "69",
+      "38",
+      "100",
+      "62"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If x − 1/x = 2, then x⁴ + 1/x⁴ =",
+     "options": [
+      "36",
+      "16",
+      "34",
+      "38"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If a + b = 8 and a² + b² = 34, then ab =",
+     "options": [
+      "30",
+      "13",
+      "17",
+      "15"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "If a + b + c = 0, then a² + b² + c² = −2(ab + bc + ca).",
+     "reason": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)."
+    },
+    {
+     "number": 6,
+     "assertion": "(x + y + 1)² = x² + y² + 1.",
+     "reason": "Squaring a sum also gives double products."
+    }
+   ],
+   "written": {
+    "17": "Expand: (a) (3a − 2b + c)² (b) (x/2 + y/3 − 1)².",
+    "18": "If a + b + c = 15 and a² + b² + c² = 83, find ab + bc + ca.",
+    "19": "If a² + b² + c² = 50 and ab + bc + ca = 47, find the two possible values of a + b + c.",
+    "20": "If x + 1/x = 5, find x² + 1/x², x⁴ + 1/x⁴ and (x − 1/x)².",
+    "21": "Simplify: (a + b + c)² + (a − b − c)² and find its value when a = 1, b = 2 and c = −3.",
+    "22": "Use (a + b + c)² to find 111² mentally, writing 111 = 100 + 10 + 1. Check your answer.",
+    "23": [
+     "A square garden has side (x + y + 2) m.",
+     "(a) Write its area as a polynomial in six terms.",
+     "(b) A square pond of side x m is in one corner. Write the area left.",
+     "(c) Find the area left when x = 5 and y = 3."
+    ],
+    "24": [
+     "(a) Write a² + b² + c² in terms of the sum and the products. [1]",
+     "(b) Find a² + b² + c². [1]",
+     "(c) The three squares of sides a, b and c are cut from one card. Find the area of the card left, if the card is a square of side a + b + c. [2]"
+    ]
+   },
+   "caseStudy": "Three numbers a, b and c have a + b + c = 14 and ab + bc + ca = 59.",
+   "answerKey": [
+    3,
+    1,
+    2,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(a) 9a² + 4b² + c² − 12ab − 4bc + 6ca. (b) x²/4 + y²/9 + 1 + xy/3 − 2y/3 − x.",
+    "18": "225 = 83 + 2(ab + bc + ca), so ab + bc + ca = 71.",
+    "19": "(a + b + c)² = 50 + 94 = 144, so a + b + c = 12 or −12.",
+    "20": "x² + 1/x² = 25 − 2 = 23. x⁴ + 1/x⁴ = 23² − 2 = 527. (x − 1/x)² = 23 − 2 = 21.",
+    "21": "2a² + 2b² + 2c² + 4bc. At a = 1, b = 2, c = −3: 2 + 8 + 18 − 24 = 4. Check: (0)² + (2)² = 4.",
+    "22": "111² = 10000 + 100 + 1 + 2(1000 + 10 + 100) = 10101 + 2220 = 12321.",
+    "23": "(a) x² + y² + 4 + 2xy + 4y + 4x. (b) y² + 4 + 2xy + 4y + 4x. (c) 9 + 4 + 30 + 12 + 20 = 75 m².",
+    "24": "(a) a² + b² + c² = (a + b + c)² − 2(ab + bc + ca). (b) 196 − 118 = 78. (c) Card area 196. Left: 196 − 78 = 118, which is 2(ab + bc + ca)."
    }
   },
   {
@@ -1327,6 +2551,108 @@
    }
   },
   {
+   "id": "icse8-factorisation-02",
+   "chapter": "Factorisation",
+   "chapterNumber": 13,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Two-step factorising, hidden squares and substitution.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "x⁴ + x² + 1 =",
+     "options": [
+      "(x² + 1)²",
+      "(x² + 1)(x² − 1)",
+      "(x + 1)⁴",
+      "(x² + x + 1)(x² − x + 1)"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "(a + b)² − 4(a + b) − 12 =",
+     "options": [
+      "(a + b + 6)(a + b − 2)",
+      "(a − 6)(b + 2)",
+      "(a + b − 4)(a + b + 3)",
+      "(a + b − 6)(a + b + 2)"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "(68² − 32²) ÷ 36 =",
+     "options": [
+      "36",
+      "64",
+      "100",
+      "200"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "4x² − 9y² − 2x − 3y =",
+     "options": [
+      "(2x − 3y)(2x + 3y − 1)",
+      "(2x + 3y)²",
+      "(2x − 3y)(2x + 3y + 1)",
+      "(2x + 3y)(2x − 3y − 1)"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "x² − 1 is a factor of x⁴ − 1.",
+     "reason": "x⁴ − 1 = (x² − 1)(x² + 1)."
+    },
+    {
+     "number": 6,
+     "assertion": "a² + b² = (a + b)(a − b).",
+     "reason": "(a + b)(a − b) = a² − b²."
+    }
+   ],
+   "written": {
+    "17": "Factorise completely: (a) x⁴ − 13x² + 36 (b) (x² − 3x)² − 2(x² − 3x) − 8.",
+    "18": "Factorise: x² + 2xy + y² − 4z².",
+    "19": "Factorise: 6x² + 5xy − 6y². Check by multiplying.",
+    "20": "Factorise completely: 2x³ − 2x² − 12x. Then find the values of x that make the expression 0.",
+    "21": "Factorise: 9 − a² + 2ab − b².",
+    "22": "Use factorisation to find the value of (987² − 13²) ÷ 974.",
+    "23": [
+     "The area of a rectangle is (x² − 2x − 35) cm².",
+     "(a) Factorise the area to find the length and the breadth.",
+     "(b) Find the perimeter in terms of x.",
+     "(c) Find x if the perimeter is 40 cm, and then the area."
+    ],
+    "24": [
+     "(a) Write the area of the path as a difference of two squares. [1]",
+     "(b) Factorise it. [1]",
+     "(c) Find the area of the path when the outer side is 25.5 m and the inner side is 24.5 m. [2]"
+    ]
+   },
+   "caseStudy": "A square park of side a m has a square lawn of side b m in the middle. The rest is a path.",
+   "answerKey": [
+    3,
+    3,
+    2,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(a) (x² − 4)(x² − 9) = (x + 2)(x − 2)(x + 3)(x − 3). (b) Put t = x² − 3x: (t − 4)(t + 2) = (x² − 3x − 4)(x² − 3x + 2) = (x − 4)(x + 1)(x − 1)(x − 2).",
+    "18": "(x + y)² − (2z)² = (x + y + 2z)(x + y − 2z).",
+    "19": "Split 5xy as 9xy − 4xy: 6x² + 9xy − 4xy − 6y² = 3x(2x + 3y) − 2y(2x + 3y) = (3x − 2y)(2x + 3y).",
+    "20": "2x(x² − x − 6) = 2x(x − 3)(x + 2). It is 0 when x = 0, 3 or −2.",
+    "21": "9 − (a − b)² = (3 + a − b)(3 − a + b).",
+    "22": "(987 + 13)(987 − 13) ÷ 974 = 1000 × 974 ÷ 974 = 1000.",
+    "23": "(a) (x − 7)(x + 5): length x + 5, breadth x − 7. (b) 2(2x − 2) = 4x − 4. (c) 4x − 4 = 40, x = 11: 16 cm by 4 cm, area 64 cm².",
+    "24": "(a) a² − b². (b) (a + b)(a − b). (c) 50 × 1 = 50 m²."
+   }
+  },
+  {
    "id": "icse8-linear-equations-01",
    "chapter": "Linear Equations in One Variable",
    "chapterNumber": 14,
@@ -1426,6 +2752,108 @@
     "22": "Fraction (x − 4)/x. 3(x − 2) = 2(x + 2), so x = 10. The fraction is 6/10.",
     "23": "(a) x + (x + 5) + 2x = 60. (b) 4x + 5 = 60, x = 13.75. (c) 13.75 cm, 18.75 cm, 27.5 cm.",
     "24": "(a) Let x coins be ₹2: 2x + 5(50 − x) = 169. (b) 250 − 3x = 169, x = 27. So 27 coins of ₹2 and 23 coins of ₹5. (c) 54 + 115 = 169."
+   }
+  },
+  {
+   "id": "icse8-linear-equations-02",
+   "chapter": "Linear Equations in One Variable",
+   "chapterNumber": 14,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Word problems with tables, fractions in equations and checking answers.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A man walks to a park at 4 km per hour and returns at 6 km per hour. The total time is 5 hours. The distance is",
+     "options": [
+      "10 km",
+      "15 km",
+      "12 km",
+      "20 km"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "x/3 − x/4 = 2 gives x =",
+     "options": [
+      "24",
+      "12",
+      "8",
+      "6"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The ages of A and B are in the ratio 5 : 3. In 6 years the ratio is 7 : 5. A is now",
+     "options": [
+      "15 years",
+      "10 years",
+      "25 years",
+      "21 years"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A number exceeds its two-fifths by 18. The number is",
+     "options": [
+      "45",
+      "12",
+      "20",
+      "30"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The equation 2x + 3 = 2x + 5 has no solution.",
+     "reason": "Subtracting 2x from both sides gives 3 = 5, which is false."
+    },
+    {
+     "number": 6,
+     "assertion": "Every linear equation in one variable has two solutions.",
+     "reason": "A linear equation ax + b = 0 with a ≠ 0 has exactly one solution."
+    }
+   ],
+   "written": {
+    "17": "A train goes from A to B at 60 km per hour and returns at 40 km per hour. The whole journey takes 10 hours. Find the distance AB.",
+    "18": "Solve: (3x − 2)/4 − (2x + 3)/3 = 2/3 − x.",
+    "19": "The digits of a two-digit number differ by 3. If the digits are reversed and the new number is added to the original, the sum is 143. Find the number (tens digit larger).",
+    "20": "A purse has ₹5, ₹2 and ₹1 coins. There are twice as many ₹2 coins as ₹5 coins, and three times as many ₹1 coins as ₹5 coins. The total is ₹96. Find the number of each coin.",
+    "21": "The ages of a mother and her daughter are in the ratio 7 : 2. In 10 years, the ratio will be 9 : 4. Find their present ages.",
+    "22": "A shopkeeper mixes some tea at ₹320 per kg with 20 kg of tea at ₹200 per kg. The mixture is worth ₹280 per kg. How many kg of the first tea does he use?",
+    "23": [
+     "A rectangle is 3 cm longer than it is wide. If the length is increased by 2 cm and the width reduced by 1 cm, the area stays the same.",
+     "(a) Write the old and new areas in terms of the width x.",
+     "(b) Form an equation and solve it.",
+     "(c) Find the old perimeter and the area."
+    ],
+    "24": [
+     "(a) Write an equation for the total marks. [1]",
+     "(b) Solve it to find the number of correct answers. [1]",
+     "(c) How many correct answers give at least 40 marks? [2]"
+    ]
+   },
+   "caseStudy": "In a quiz of 25 questions, each correct answer gets 4 marks and each wrong answer loses 1 mark. Riya answers every question and scores 60.",
+   "answerKey": [
+    2,
+    0,
+    0,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Let AB = d. d/60 + d/40 = 10. Multiply by 120: 2d + 3d = 1200, so d = 240 km.",
+    "18": "Multiply by 12: 9x − 6 − 8x − 12 = 8 − 12x. So x − 18 = 8 − 12x, 13x = 26 and x = 2.",
+    "19": "11(a + b) = 143, so a + b = 13. With a − b = 3: a = 8, b = 5. The number is 85.",
+    "20": "Let ₹5 coins = n. 5n + 2(2n) + 1(3n) = 96, so 12n = 96 and n = 8. Coins: 8 of ₹5, 16 of ₹2 and 24 of ₹1.",
+    "21": "Ages 7k and 2k. 4(7k + 10) = 9(2k + 10), so 10k = 50 and k = 5. Mother 35 years, daughter 10 years.",
+    "22": "Let x kg be used. 320x + 20 × 200 = 280(x + 20). 320x + 4000 = 280x + 5600, so 40x = 1600 and x = 40 kg.",
+    "23": "(a) Old: x(x + 3). New: (x + 5)(x − 1). (b) x² + 3x = x² + 4x − 5, so x = 5. (c) 5 cm by 8 cm: perimeter 26 cm, area 40 cm².",
+    "24": "(a) 4c − (25 − c) = 60. (b) 5c = 85, c = 17. (c) 5c − 25 ≥ 40, c ≥ 13: at least 13 correct answers."
    }
   },
   {
@@ -1531,6 +2959,108 @@
    }
   },
   {
+   "id": "icse8-linear-inequations-02",
+   "chapter": "Linear Inequations",
+   "chapterNumber": 15,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Two inequations together, negative multipliers and word problems.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "3x − 4 ≤ 8 and 2x + 7 > 3, x ∈ Z, gives",
+     "options": [
+      "{−2, −1, 0, 1, 2, 3, 4}",
+      "{0, 1, 2, 3, 4}",
+      "{−1, 0, 1, 2, 3, 4}",
+      "{−1, 0, 1, 2, 3}"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "−5 < (3 − 2x)/2 ≤ 1 gives",
+     "options": [
+      "−13/2 < x ≤ −1/2",
+      "1/2 < x ≤ 13/2",
+      "−1/2 ≤ x < 13/2",
+      "1/2 ≤ x < 13/2"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The largest whole number x with 4x/3 − 1 < 5 is",
+     "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "Three consecutive even numbers have sum at most 50. The largest possible first number is",
+     "options": [
+      "16",
+      "12",
+      "15",
+      "14"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "If −x ≤ −3, then x ≥ 3.",
+     "reason": "Multiplying both sides by −1 reverses the sign."
+    },
+    {
+     "number": 6,
+     "assertion": "If a > b, then −a > −b.",
+     "reason": "Multiplying by a negative number reverses the inequality."
+    }
+   ],
+   "written": {
+    "17": "Solve 3(x − 2) ≤ 2x + 1 and 5 − 2x < 3x − 10, x ∈ N. Graph the solution set.",
+    "18": "Solve −2 ≤ (1 − 3x)/2 < 5, x ∈ R, and graph the solution on the number line.",
+    "19": "Find the smallest three consecutive natural numbers whose sum is more than 50.",
+    "20": "Ravi scored 58, 65 and 71 in three tests. What must he score in the fourth test to have an average of at least 65, if the most marks possible are 100? Give the range of marks.",
+    "21": "List the integers x that satisfy both x/2 + 3 > 1 and 2 − x ≥ −3.",
+    "22": "A rectangle has length 3 cm more than its breadth. Its perimeter is at most 50 cm and at least 30 cm. Find the possible values of the breadth.",
+    "23": [
+     "A phone plan costs ₹199 a month plus ₹1.50 for each SMS. Another plan costs ₹299 a month with free SMS.",
+     "(a) Write the cost of the first plan for n SMS.",
+     "(b) For how many SMS is the first plan cheaper?",
+     "(c) Rina sends about 80 SMS a month. Which plan should she choose, and how much does she save?"
+    ],
+    "24": [
+     "(a) Write an inequation for the number of children. [1]",
+     "(b) Solve it. [1]",
+     "(c) For safety, there must be at least 1 adult for every 3 children. Find the greatest number of children now. [2]"
+    ]
+   },
+   "caseStudy": "A hall holds at most 150 people. 12 teachers and 25 parents will come, and the rest are children.",
+   "answerKey": [
+    2,
+    3,
+    0,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "3x − 6 ≤ 2x + 1 gives x ≤ 7. 15 < 5x gives x > 3. Solution {4, 5, 6, 7}.",
+    "18": "Multiply by 2: −4 ≤ 1 − 3x < 10. Subtract 1: −5 ≤ −3x < 9. Divide by −3 and reverse: 5/3 ≥ x > −3. So −3 < x ≤ 5/3.",
+    "19": "n + (n + 1) + (n + 2) > 50, so 3n > 47 and n ≥ 16. The numbers are 16, 17 and 18.",
+    "20": "(58 + 65 + 71 + x) ÷ 4 ≥ 65, so 194 + x ≥ 260 and x ≥ 66. The range is 66 ≤ x ≤ 100.",
+    "21": "x/2 > −2 gives x > −4. 2 − x ≥ −3 gives x ≤ 5. Integers −3, −2, −1, 0, 1, 2, 3, 4, 5.",
+    "22": "30 ≤ 2(2b + 3) ≤ 50, so 30 ≤ 4b + 6 ≤ 50, 24 ≤ 4b ≤ 44 and 6 ≤ b ≤ 11 cm.",
+    "23": "(a) 199 + 1.5n. (b) 199 + 1.5n < 299 gives n < 66 2/3: up to 66 SMS. (c) At 80 SMS the first plan costs ₹319. She should choose the second plan and save ₹20.",
+    "24": "(a) 12 + 25 + c ≤ 150. (b) c ≤ 113. (c) There are 37 adults, so c ≤ 3 × 37 = 111. Both conditions hold for c ≤ 111: the greatest number is 111."
+   }
+  },
+  {
    "id": "icse8-understanding-shapes-01",
    "chapter": "Understanding Shapes (Polygons)",
    "chapterNumber": 16,
@@ -1630,6 +3160,108 @@
     "22": "10∠B = 360°, ∠B = 36°. ∠A = 72°, ∠C = 108°, ∠D = 144°.",
     "23": "(a) e = (180 − e)/5. (b) 6e = 180, e = 30°. (c) n = 360 ÷ 30 = 12.",
     "24": "(a) 120°. (b) Three hexagons meet at a point: 3 × 120° = 360°, a full turn. (c) Each angle is 108°. 360 ÷ 108 = 3.33 is not whole, so they leave a gap."
+   }
+  },
+  {
+   "id": "icse8-understanding-shapes-02",
+   "chapter": "Understanding Shapes (Polygons)",
+   "chapterNumber": 16,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Diagonals, angle equations and angles inside regular polygons.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A polygon has 20 diagonals. Its number of sides is",
+     "options": [
+      "8",
+      "10",
+      "5",
+      "7"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "In a regular polygon the interior angle exceeds the exterior angle by 132°. The number of sides is",
+     "options": [
+      "15",
+      "12",
+      "10",
+      "18"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In a regular pentagon ABCDE, ∠ABE =",
+     "options": [
+      "36°",
+      "72°",
+      "54°",
+      "108°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A polygon has interior angle sum 2340°. Its number of diagonals is",
+     "options": [
+      "90",
+      "105",
+      "77",
+      "15"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A hexagon has 9 diagonals.",
+     "reason": "From each vertex of a hexagon, 4 diagonals start."
+    },
+    {
+     "number": 6,
+     "assertion": "A regular polygon can have each interior angle 170°.",
+     "reason": "The exterior angle would be 10°, and 360 ÷ 10 is a whole number."
+    }
+   ],
+   "written": {
+    "17": "Find the number of sides of a polygon that has 54 diagonals.",
+    "18": "Two regular polygons have numbers of sides in the ratio 2 : 3 and interior angles in the ratio 9 : 10. Find the number of sides of each.",
+    "19": "ABCDEF is a regular hexagon. Find ∠BAC and ∠CAE. Show that ACE is an equilateral triangle.",
+    "20": "In a regular pentagon ABCDE, the diagonals AC and BD meet at P. Find ∠BAC, ∠ABD and ∠APB.",
+    "21": "The exterior angles of a polygon are 60°, 75°, 85°, 70°, and each of the others is 35°. Find the number of sides.",
+    "22": "Is there a polygon whose interior angles add up to 1000°? Is there one with sum 1800°? Explain using (n − 2) × 180°.",
+    "23": [
+     "Floor tiles are regular octagons and squares of the same side.",
+     "(a) Find each interior angle of a regular octagon.",
+     "(b) Show that two octagons and one square fit together at a point with no gap.",
+     "(c) Two regular pentagons and one more regular polygon meet at a point with no gap. Find the third polygon."
+    ],
+    "24": [
+     "(a) Find the number of corners of the path. [1]",
+     "(b) Find each interior angle. [1]",
+     "(c) Each side is 25 m. Find the length of one lap, and the number of straight paths that join two corners that are not next to each other. [2]"
+    ]
+   },
+   "caseStudy": "A walker goes round a park path in the shape of a regular polygon. She turns through 30° at each corner.",
+   "answerKey": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "solutions": {
+    "17": "n(n − 3)/2 = 54, so n(n − 3) = 108 = 12 × 9. n = 12.",
+    "18": "Sides 2k and 3k. Interior angles (2k − 2)/(2k) × 180 and (3k − 2)/(3k) × 180. Ratio 3(k − 1)/(3k − 2) = 9/10, so 30k − 30 = 27k − 18 and k = 4. The polygons have 8 and 12 sides (135° and 150°, ratio 9 : 10).",
+    "19": "Each angle is 120°. In ΔABC, AB = BC, so ∠BAC = 30°. Also ∠FAE = 30°, so ∠CAE = 120 − 60 = 60°. In the same way each angle of ΔACE is 60°: it is equilateral.",
+    "20": "∠BAC = 36° (ΔABC is isosceles with ∠B = 108°). ∠CBD = 36°, so ∠ABD = 108 − 36 = 72°. In ΔAPB, ∠APB = 180 − 36 − 72 = 72°.",
+    "21": "60 + 75 + 85 + 70 = 290. The rest is 360 − 290 = 70 = 2 × 35. The polygon has 4 + 2 = 6 sides.",
+    "22": "1000 ÷ 180 is not a whole number, so no polygon has sum 1000°. 1800 ÷ 180 = 10 = n − 2, so a 12-sided polygon has sum 1800°.",
+    "23": "(a) 135°. (b) 135 + 135 + 90 = 360°. (c) 360 − 2 × 108 = 144°, the interior angle of a regular decagon (10 sides).",
+    "24": "(a) 360 ÷ 30 = 12 corners. (b) 150°. (c) 12 × 25 = 300 m. Diagonals: 12 × 9 ÷ 2 = 54."
    }
   },
   {
@@ -1735,6 +3367,108 @@
    }
   },
   {
+   "id": "icse8-quadrilaterals-02",
+   "chapter": "Special Types of Quadrilaterals",
+   "chapterNumber": 17,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Proofs with special quadrilaterals, and lengths from angles.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A rhombus has perimeter 52 cm and one diagonal 24 cm. The other diagonal is",
+     "options": [
+      "5 cm",
+      "10 cm",
+      "13 cm",
+      "20 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "In rectangle ABCD the diagonals meet at O and ∠AOD = 3∠AOB. Then ∠OAB =",
+     "options": [
+      "45°",
+      "22.5°",
+      "67.5°",
+      "135°"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In parallelogram ABCD the bisector of ∠A meets DC at E, and AD = 6 cm. Then DE =",
+     "options": [
+      "3 cm",
+      "12 cm",
+      "6 cm",
+      "9 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "An isosceles trapezium has parallel sides 12 cm and 4 cm and slant side 5 cm. Its height is",
+     "options": [
+      "4 cm",
+      "3 cm",
+      "5 cm",
+      "8 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A parallelogram with equal diagonals is a rectangle.",
+     "reason": "The diagonals of a rectangle are equal."
+    },
+    {
+     "number": 6,
+     "assertion": "Every kite is a rhombus.",
+     "reason": "A rhombus has all four sides equal."
+    }
+   ],
+   "written": {
+    "17": "ABCD is a parallelogram. The bisectors of ∠A and ∠D meet at P on BC. Prove that AD = 2AB.",
+    "18": "In parallelogram ABCD, the bisector of ∠A meets DC at E. AB = 10 cm and AD = 6 cm. Find DE and EC.",
+    "19": "A rhombus has side 13 cm and area 120 cm². Find the lengths of its diagonals.",
+    "20": "ABCD is a rectangle and P is the mid-point of BC. Prove that PA = PD, and that ΔAPD is isosceles.",
+    "21": "In an isosceles trapezium ABCD, AB ∥ DC, AB = 16 cm, DC = 6 cm and the height is 12 cm. Find the slant side and the perimeter.",
+    "22": "In square ABCD, E is a point on BD with BE = BA. Find ∠BAE and ∠EAD.",
+    "23": [
+     "PQRS is a parallelogram with ∠P = 60°, PQ = 8 cm and PS = 5 cm.",
+     "(a) Find all the angles.",
+     "(b) Find the height from S to PQ. (Hint: the foot N of the height makes ΔPNS half of an equilateral triangle.)",
+     "(c) Find the area of the parallelogram."
+    ],
+    "24": [
+     "(a) Find the length of each diagonal of the frame when it is a square. [1]",
+     "(b) The frame is pushed so that one angle is 60°. Find the shorter diagonal. [1]",
+     "(c) Find the longer diagonal in the same position. [2]"
+    ]
+   },
+   "caseStudy": "A picture frame is made of four rods of 30 cm hinged at the corners.",
+   "answerKey": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    3
+   ],
+   "solutions": {
+    "17": "AP bisects ∠A, so ∠DAP = ∠PAB = ∠APB (alternate angles, AD ∥ BC). So AB = BP. In the same way DC = CP. BC = BP + PC = AB + DC = 2AB, and AD = BC, so AD = 2AB.",
+    "18": "∠DAE = ∠EAB = ∠AED (alternate angles), so DE = AD = 6 cm. EC = DC − DE = 10 − 6 = 4 cm.",
+    "19": "Half-diagonals p and q: p² + q² = 169 and 2pq = 120 (area = ½ × 2p × 2q = 2pq). (p + q)² = 289, (p − q)² = 49: p = 12, q = 5. Diagonals 24 cm and 10 cm.",
+    "20": "In ΔPBA and ΔPCD: PB = PC, AB = DC and ∠B = ∠C = 90°. The triangles are congruent (SAS), so PA = PD.",
+    "21": "Each end piece = (16 − 6) ÷ 2 = 5 cm. Slant side = √(25 + 144) = 13 cm. Perimeter = 16 + 6 + 13 + 13 = 48 cm.",
+    "22": "∠ABE = 45°. In ΔABE, BA = BE, so ∠BAE = (180 − 45) ÷ 2 = 67.5°. ∠EAD = 90 − 67.5 = 22.5°.",
+    "23": "(a) ∠P = ∠R = 60°, ∠Q = ∠S = 120°. (b) PN = 2.5 cm, so SN = √(25 − 6.25) = √18.75 ≈ 4.33 cm. (c) Area = 8 × 4.33 ≈ 34.64 cm².",
+    "24": "(a) 30√2 ≈ 42.43 cm. (b) The shorter diagonal makes an equilateral triangle: 30 cm. (c) The diagonals bisect at 90°. Half the longer diagonal = √(900 − 225) = √675 ≈ 25.98 cm, so it is about 51.96 cm."
+   }
+  },
+  {
    "id": "icse8-constructions-01",
    "chapter": "Constructions (Quadrilaterals)",
    "chapterNumber": 18,
@@ -1834,6 +3568,108 @@
     "22": "Draw AB = 6.5 cm, 60° at B, BC = 4 cm. At C make 120° (co-interior) so CD ∥ AB, cut CD = 3.5 cm. AD ≈ 3.6 cm.",
     "23": "(a) Draw AC = 8 cm, mark its mid-point O, draw a line at 45° through O, mark OB = OD = 3 cm, join. (b) AB ≈ 2.8 cm, BC ≈ 6.5 cm. (c) CD = AB and DA = BC by measuring.",
     "24": "(a) Square with diagonal 6.4 cm. (b) Draw the diagonal, its perpendicular bisector, mark 3.2 cm on each side, join the four points. (c) Side = 6.4 ÷ √2 ≈ 4.53 m."
+   }
+  },
+  {
+   "id": "icse8-constructions-02",
+   "chapter": "Constructions (Quadrilaterals)",
+   "chapterNumber": 18,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Constructions where a measure must be found first.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A trapezium has parallel sides 8 cm and 5 cm. To construct it from its four sides, first draw a triangle with one side",
+     "options": [
+      "13 cm",
+      "5 cm",
+      "8 cm",
+      "3 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A rhombus has area 96 cm² and one diagonal 16 cm. Its side is",
+     "options": [
+      "10 cm",
+      "12 cm",
+      "8 cm",
+      "6 cm"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A square has the same perimeter as a rectangle 7 cm by 5 cm. Its side is",
+     "options": [
+      "12 cm",
+      "35 cm",
+      "6 cm",
+      "5 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The angle 22.5° is made by bisecting",
+     "options": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A rectangle can be drawn when one side and one diagonal are given.",
+     "reason": "The angle between the sides of a rectangle is 90°."
+    },
+    {
+     "number": 6,
+     "assertion": "A quadrilateral can have angles 100°, 100°, 100° and 70°.",
+     "reason": "The angles of a quadrilateral add up to 360°."
+    }
+   ],
+   "written": {
+    "17": "Construct a trapezium ABCD with AB ∥ DC, AB = 8 cm, DC = 5 cm, AD = 4 cm and BC = 3.5 cm. Write the steps, and state the triangle you draw first.",
+    "18": "A rhombus has area 96 cm² and one diagonal 12 cm. Find the other diagonal and the side. Construct the rhombus.",
+    "19": "Construct a regular hexagon of side 3.5 cm. Join alternate vertices and say what figure you get.",
+    "20": "A rectangle has perimeter 34 cm and diagonal 13 cm. Find its sides, then construct it.",
+    "21": "Construct a quadrilateral ABCD with AB = 5 cm, BC = 4.5 cm, ∠A = 75°, ∠B = 90° and ∠C = 120°. Find ∠D by calculation and check it by measuring.",
+    "22": "Construct a parallelogram whose diagonals are 7 cm and 5 cm and meet at 60°. Measure its sides.",
+    "23": [
+     "A kite ABCD has AB = AD = 4 cm, CB = CD = 6 cm and the diagonal BD = 5 cm.",
+     "(a) Explain why drawing BD first makes the construction easy.",
+     "(b) Write the steps of construction.",
+     "(c) Measure AC and check that AC ⊥ BD."
+    ],
+    "24": [
+     "(a) Find the side of the square. [1]",
+     "(b) Find the diagonal of the square by calculation. [1]",
+     "(c) Construct the square from its diagonal, using 1 cm for 1 m. [2]"
+    ]
+   },
+   "caseStudy": "A square plot has area 16 m². A fence is to be drawn on a plan.",
+   "answerKey": [
+    3,
+    0,
+    2,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Mark E on AB with AE = 5 cm. AECD is a parallelogram, so EC = AD = 4 cm and EB = 3 cm. Draw ΔEBC with EB = 3 cm, BC = 3.5 cm and EC = 4 cm. Extend BE to A with EA = 5 cm. Through C draw CD ∥ AB with CD = 5 cm. Join AD.",
+    "18": "½ × 12 × d = 96, so d = 16 cm. Side = √(6² + 8²) = 10 cm. Draw AC = 12 cm, its perpendicular bisector, and mark 8 cm on each side of the mid-point.",
+    "19": "Draw a circle of radius 3.5 cm and step off 3.5 cm six times. Joining alternate vertices gives an equilateral triangle.",
+    "20": "l + b = 17 and l² + b² = 169. 2lb = 289 − 169 = 120, (l − b)² = 49, so l = 12 cm and b = 5 cm.",
+    "21": "∠D = 360 − (75 + 90 + 120) = 75°. Draw AB, make 75° at A and 90° at B, cut BC = 4.5 cm, make 120° at C; the arms meet at D.",
+    "22": "Draw AC = 7 cm with mid-point O. Draw a line through O at 60° and mark OB = OD = 2.5 cm. Join the four points. By calculation the sides are about 3.12 cm and 5.22 cm.",
+    "23": "(a) BD = 5 cm is shared by ΔABD and ΔCBD, which can both be drawn from three sides. (b) Draw BD; arcs of 4 cm from B and D meet at A; arcs of 6 cm from B and D meet at C on the other side. (c) AC ≈ 8.6 cm; it cuts BD at its mid-point at 90°.",
+    "24": "(a) 4 m. (b) 4√2 ≈ 5.66 m. (c) Draw AC = 5.66 cm, its perpendicular bisector, mark 2.83 cm on each side, and join."
    }
   },
   {
@@ -1939,6 +3775,108 @@
    }
   },
   {
+   "id": "icse8-3d-shapes-02",
+   "chapter": "Representing 3-D in 2-D",
+   "chapterNumber": 19,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Euler's formula in reverse, prisms and pyramids, nets and painted blocks.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A prism has 24 edges. Its number of faces is",
+     "options": [
+      "8",
+      "16",
+      "12",
+      "10"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A pyramid has 7 faces. Its number of edges is",
+     "options": [
+      "12",
+      "14",
+      "7",
+      "10"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A solid has 20 triangular faces. Its number of edges is",
+     "options": [
+      "30",
+      "60",
+      "20",
+      "40"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A 4 × 4 × 4 painted cube is cut into unit cubes. The cubes with exactly one painted face number",
+     "options": [
+      "16",
+      "8",
+      "24",
+      "32"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A pyramid always has the same number of faces as vertices.",
+     "reason": "A pyramid on an n-gon base has n + 1 faces and n + 1 vertices."
+    },
+    {
+     "number": 6,
+     "assertion": "A prism can have 10 edges.",
+     "reason": "The number of edges of a prism is 3n."
+    }
+   ],
+   "written": {
+    "17": "A prism has 18 vertices. Find its faces and edges, and name the prism. Check Euler's formula.",
+    "18": "A pyramid has 16 edges. Find its faces and vertices, and name the base.",
+    "19": "A solid has 8 faces, all triangles, with 4 faces at each vertex. Find E and V, and check Euler's formula.",
+    "20": "Is a polyhedron possible with F = 10, V = 15 and E = 20? Give a reason. Then find E if F = 10 and V = 16.",
+    "21": "A cuboid 6 × 4 × 3 is painted on all faces and cut into unit cubes. Find the number of cubes with 3, 2, 1 and 0 painted faces, and check the total.",
+    "22": "Draw two different nets of a cube. In each, mark the pairs of opposite faces with the same letter.",
+    "23": [
+     "A hut is a square pyramid fixed on top of a cube. The top face of the cube is hidden inside the solid.",
+     "(a) Find F, V and E of the whole outside surface.",
+     "(b) Check Euler's formula.",
+     "(c) How many edges meet at the top point of the tent?"
+    ],
+    "24": [
+     "(a) Write F, V and E for the box. [1]",
+     "(b) A triangular prism is cut off one corner of the box, so one corner becomes a triangle. Find the new F, V and E. [1]",
+     "(c) Check Euler's formula for the new solid. [2]"
+    ]
+   },
+   "caseStudy": "A closed box is a cuboid.",
+   "answerKey": [
+    3,
+    0,
+    0,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "2n = 18, n = 9: a nonagonal prism. F = 11, E = 27. 11 + 18 − 27 = 2.",
+    "18": "2n = 16, n = 8: an octagonal base. F = V = 9. 9 + 9 − 16 = 2.",
+    "19": "E = 8 × 3 ÷ 2 = 12. V = 8 × 3 ÷ 4 = 6. 8 + 6 − 12 = 2.",
+    "20": "10 + 15 − 20 = 5, not 2: not possible. E = 10 + 16 − 2 = 24.",
+    "21": "3 faces: 8. 2 faces: 4(6 − 2) + 4(4 − 2) + 4(3 − 2) = 16 + 8 + 4 = 28. 1 face: 2(4 × 2 + 4 × 1 + 2 × 1) = 28. 0 faces: 4 × 2 × 1 = 8. Total 72 = 6 × 4 × 3.",
+    "22": "For example a cross: a row of 4 faces with one above and one below the second face. In a row of four, the 1st and 3rd faces are opposite, and so are the 2nd and 4th; the faces above and below are opposite.",
+    "23": "(a) Cube without its top: 5 faces; tent: 4 triangles. F = 9. V = 8 + 1 = 9. E = 12 + 4 = 16. (b) 9 + 9 − 16 = 2. (c) 4 edges.",
+    "24": "(a) F = 6, V = 8, E = 12. (b) One corner (1 vertex, 3 edges meet there) becomes a triangle: F = 7, V = 8 − 1 + 3 = 10, E = 12 + 3 = 15. (c) 7 + 10 − 15 = 2."
+   }
+  },
+  {
    "id": "icse8-area-trapezium-polygon-01",
    "chapter": "Area of Trapezium and a Polygon",
    "chapterNumber": 20,
@@ -2038,6 +3976,108 @@
     "22": "Upper part: triangle ABH (½ × 4 × 6 = 12), rectangle-like trapezium BCKH (½ × (6 + 6) × 10 = 60), triangle CKD (½ × 4 × 6 = 12): 84. Lower part: 10 + 50 + 10 = 70. Total = 154 cm².",
     "23": "(a) ½ × 200 × 50 = 5000 m². (b) 5000 × 2.5 = ₹12500. (c) 5000 − 300 = 4700 m².",
     "24": "(a) ½ × 20 × 10 = 100 cm². (b) 30 × 20 = 600 cm². (c) 600 + 2 × 100 = 800 cm²."
+   }
+  },
+  {
+   "id": "icse8-area-trapezium-polygon-02",
+   "chapter": "Area of Trapezium and a Polygon",
+   "chapterNumber": 20,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Working backwards from areas, splitting figures and comparing areas.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A trapezium has area 150 cm² and parallel sides 17 cm and 13 cm. Its height is",
+     "options": [
+      "5 cm",
+      "15 cm",
+      "10 cm",
+      "30 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A rhombus has diagonals in the ratio 5 : 12 and side 26 cm. Its area is",
+     "options": [
+      "240 cm²",
+      "960 cm²",
+      "520 cm²",
+      "480 cm²"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The area of a regular hexagon of side 4 cm is",
+     "options": [
+      "24√3 cm²",
+      "16√3 cm²",
+      "48 cm²",
+      "96 cm²"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A square and a rhombus have the same side 13 cm. The rhombus has a diagonal of 10 cm. The square has more area by",
+     "options": [
+      "49 cm²",
+      "0 cm²",
+      "120 cm²",
+      "29 cm²"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Two trapeziums with the same height and the same sum of parallel sides have equal areas.",
+     "reason": "Trapezium area = ½ × (sum of parallel sides) × height."
+    },
+    {
+     "number": 6,
+     "assertion": "The area of a rhombus is the product of its diagonals.",
+     "reason": "Area of a rhombus = ½ × d₁ × d₂."
+    }
+   ],
+   "written": {
+    "17": "The area of a trapezium is 384 cm². Its parallel sides are in the ratio 3 : 5 and the distance between them is 12 cm. Find the parallel sides.",
+    "18": "A trapezium ABCD has AB ∥ DC, AB = 25 cm, DC = 10 cm, AD = 9 cm and BC = 12 cm. Cut off a triangle with sides 15 cm, 9 cm and 12 cm to find the height. Then find the area.",
+    "19": "A rhombus has side 25 cm and one diagonal 48 cm. Find its area. A square has the same area. Find its side.",
+    "20": "A field ABCDE has a diagonal AD = 30 m. The offsets from B and C to AD are 8 m and 12 m, and their feet are 6 m and 22 m from A. E is on the other side of AD with offset 10 m. Find the area of the field.",
+    "21": "Find the area of a regular hexagon of side 10 cm by splitting it into 6 equilateral triangles. Then find the area of the largest rectangle inside it with two sides on opposite sides of the hexagon.",
+    "22": "A trapezium has parallel sides 15 cm and 9 cm. A line through the top of the shorter side parallel to a slant side cuts off a triangle with sides 6 cm, 5 cm and 5 cm. Find the height and the area of the trapezium.",
+    "23": [
+     "A garden is a rectangle 30 m × 20 m. A path in the shape of a trapezium runs across it from one long side to the other. The path is 4 m wide at one end and 6 m wide at the other.",
+     "(a) Find the area of the path.",
+     "(b) Find the area of the garden left.",
+     "(c) Find the cost of paving the path at ₹45 per m²."
+    ],
+    "24": [
+     "(a) Find the area of the rectangle. [1]",
+     "(b) Find the area of the two triangles. [1]",
+     "(c) Find the total area and the cost of painting at ₹2 per 100 cm². [2]"
+    ]
+   },
+   "caseStudy": "A house front is a rectangle 300 cm wide and 200 cm high. Its roof is a triangle on top, with base 300 cm and height 100 cm, and a small triangle of the same height over the door porch with base 100 cm.",
+   "answerKey": [
+    2,
+    3,
+    0,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Sides 3k and 5k. ½ × 8k × 12 = 384, so k = 8. Parallel sides 24 cm and 40 cm.",
+    "18": "Through C draw CE ∥ DA to meet AB at E. Then EB = 15 cm, CE = 9 cm and BC = 12 cm. 9² + 12² = 15², so ∠ECB = 90° and the height = 9 × 12 ÷ 15 = 7.2 cm. Area = ½ × 35 × 7.2 = 126 cm².",
+    "19": "Half-diagonal 24, other half √(625 − 576) = 7: diagonals 48 and 14. Area = ½ × 48 × 14 = 336 cm². Square side = √336 ≈ 18.33 cm.",
+    "20": "Triangle at A: ½ × 6 × 8 = 24. Trapezium: ½ × (8 + 12) × 16 = 160. Triangle at D: ½ × 8 × 12 = 48. Triangle AED: ½ × 30 × 10 = 150. Total = 382 m².",
+    "21": "Area = 6 × (√3/4) × 100 = 150√3 ≈ 259.8 cm². The rectangle is 10 cm by 10√3 cm: area 100√3 ≈ 173.2 cm².",
+    "22": "The triangle has base 6 and equal sides 5: height = √(25 − 9) = 4 cm. Area = ½ × 24 × 4 = 48 cm².",
+    "23": "(a) The path is a trapezium with parallel sides 4 m and 6 m and height 20 m: ½ × 10 × 20 = 100 m². (b) 600 − 100 = 500 m². (c) 100 × 45 = ₹4500.",
+    "24": "(a) 300 × 200 = 60000 cm². (b) ½ × 300 × 100 + ½ × 100 × 100 = 15000 + 5000 = 20000 cm². (c) 80000 cm²; cost = 800 × ₹2 = ₹1600."
    }
   },
   {
@@ -2143,6 +4183,108 @@
    }
   },
   {
+   "id": "icse8-surface-volume-02",
+   "chapter": "Surface Area, Volume and Capacity",
+   "chapterNumber": 21,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Recasting, rolling sheets, flow of water and scale changes. Use π = 22/7.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A sheet 66 cm × 21 cm is rolled along its length into a cylinder. Its radius is",
+     "options": [
+      "10.5 cm",
+      "21 cm",
+      "3.5 cm",
+      "7 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Water flows at 5 km per hour through a pipe of cross-section 0.2 m². The water in 30 minutes is",
+     "options": [
+      "500 m³",
+      "1000 m³",
+      "50 m³",
+      "5000 m³"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "Each edge of a cuboid is increased by 50%. Its volume becomes",
+     "options": [
+      "1.5 times",
+      "2.25 times",
+      "3 times",
+      "3.375 times"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The number of 4 cm cubes that can be cut from a cuboid 16 cm × 12 cm × 8 cm is",
+     "options": [
+      "48",
+      "12",
+      "24",
+      "96"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A cylinder of radius r and height 2r has volume 2πr³.",
+     "reason": "Volume = πr²h."
+    },
+    {
+     "number": 6,
+     "assertion": "Doubling the radius of a cylinder doubles its volume.",
+     "reason": "The volume of a cylinder varies as r² for a fixed height."
+    }
+   ],
+   "written": {
+    "17": "A rectangular sheet 33 cm × 14 cm is rolled into a cylinder of height 14 cm. Find the radius and the volume. Find the volume if it is rolled the other way.",
+    "18": "How many coins 1.75 cm in diameter and 2 mm thick must be melted to make a cuboid 5.5 cm × 10 cm × 3.5 cm?",
+    "19": "Water flows through a pipe of diameter 14 cm at 15 km per hour into a cuboid pond 50 m × 44 m. In how many hours will the water level rise by 21 cm?",
+    "20": "The radius and the height of a cylinder are in the ratio 2 : 3. Its volume is 12936 cm³. Find the radius, the height and the total surface area.",
+    "21": "A metal pipe is 77 cm long. Its inner diameter is 4 cm and its outer diameter is 4.4 cm. Find the volume of metal and the outer curved surface area.",
+    "22": "A cuboid tank 4 m × 3 m × 2 m is full of water. The water is pumped into a cylindrical tank of radius 2 m. Find the height of the water in the cylinder, correct to 2 decimal places.",
+    "23": [
+     "A school has a cylindrical water tank of radius 1.4 m and height 2 m. It is filled from a cuboid sump 3 m × 2 m × 1.5 m.",
+     "(a) Find the capacity of each tank in litres.",
+     "(b) Can one full sump fill the cylinder? How much is left over or short?",
+     "(c) The school uses 1000 litres a day. For how many days does a full cylinder last?"
+    ],
+    "24": [
+     "(a) Find the outer volume of the box. [1]",
+     "(b) Find the inner dimensions and the inner volume. [1]",
+     "(c) Find the volume of wood used, and its mass if 1 cm³ of wood weighs 0.8 g. [2]"
+    ]
+   },
+   "caseStudy": "An open wooden box (no lid) has outer size 40 cm × 30 cm × 25 cm. The wood is 2.5 cm thick on the sides and the bottom.",
+   "answerKey": [
+    0,
+    0,
+    3,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "2πr = 33, so r = 5.25 cm. V = 22/7 × 5.25² × 14 = 1212.75 cm³. Other way: 2πr = 14, r = 49/22 cm, V = 22/7 × (49/22)² × 33 = 514.5 cm³.",
+    "18": "Coin volume = 22/7 × 0.875² × 0.2 = 0.48125 cm³. Cuboid = 192.5 cm³. Number = 192.5 ÷ 0.48125 = 400 coins.",
+    "19": "Water needed = 50 × 44 × 0.21 = 462 m³. Flow per hour = 22/7 × 0.07² × 15000 = 231 m³. Time = 2 hours.",
+    "20": "r = 2k, h = 3k. 22/7 × 4k² × 3k = 12936, so k³ = 343 and k = 7. r = 14 cm, h = 21 cm. TSA = 2πr(r + h) = 2 × 22/7 × 14 × 35 = 3080 cm².",
+    "21": "Metal = 22/7 × (2.2² − 2²) × 77 = 22/7 × 0.84 × 77 = 203.28 cm³. Outer CSA = 2 × 22/7 × 2.2 × 77 = 1064.8 cm².",
+    "22": "Water = 24 m³. Height = 24 ÷ (22/7 × 4) = 24 × 7 ÷ 88 ≈ 1.91 m.",
+    "23": "(a) Cylinder = 22/7 × 1.96 × 2 = 12.32 m³ = 12320 litres. Sump = 9 m³ = 9000 litres. (b) No: it is short by 3320 litres. (c) 12320 ÷ 1000 = 12.32, so 12 full days.",
+    "24": "(a) 40 × 30 × 25 = 30000 cm³. (b) Inner 35 × 25 × 22.5 = 19687.5 cm³. (c) Wood = 10312.5 cm³; mass = 8250 g = 8.25 kg."
+   }
+  },
+  {
    "id": "icse8-data-handling-01",
    "chapter": "Data Handling",
    "chapterNumber": 22,
@@ -2242,6 +4384,108 @@
     "22": "Sum changes by 4 × 5 − 4 × 3 = 8. New sum = 200 + 8 = 208. New mean = 26.",
     "23": "(a) Cricket 120°, football 90°, hockey 60°, badminton 90°. (b) Four sectors with these angles. (c) 30 ÷ 120 × 100 = 25%.",
     "24": "(a) Sum 18, mean = 2. (b) Ordered 0, 1, 1, 2, 2, 2, 2, 3, 5: median 2, mode 2. (c) The median or mode (2): the single 5 does not change them, and 2 is most common."
+   }
+  },
+  {
+   "id": "icse8-data-handling-02",
+   "chapter": "Data Handling",
+   "chapterNumber": 22,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Double bar graphs, missing values and corrected means.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The mean of 8 numbers is 15. One number is removed and the mean of the rest is 14. The number removed is",
+     "options": [
+      "15",
+      "1",
+      "14",
+      "22"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A pie chart shows 1200 people. A sector of 108° stands for",
+     "options": [
+      "108 people",
+      "400 people",
+      "360 people",
+      "300 people"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The mean of 10 values is 25. A value 42 was copied as 24. The correct mean is",
+     "options": [
+      "23.2",
+      "25.8",
+      "27.4",
+      "26.8"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "In a double bar graph, shop A sold 30, 45, 40 and shop B sold 35, 40, 50 in three months. The total for B is more by",
+     "options": [
+      "5",
+      "15",
+      "0",
+      "10"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A double bar graph can show the marks of two terms for each subject.",
+     "reason": "It draws two bars side by side for each item."
+    },
+    {
+     "number": 6,
+     "assertion": "The median of 2, 8, 5, 1 is 6.5.",
+     "reason": "The median of an even number of values is the mean of the two middle values after ordering."
+    }
+   ],
+   "written": {
+    "17": "The rainfall (mm) in a town for four months in two years: 2024: June 120, July 180, August 150, September 90. 2025: June 100, July 210, August 140, September 110. Draw a double bar graph. In which month did the rainfall change the most?",
+    "18": "From the data in Question 17, find the total rainfall in each year, and the percent change in July.",
+    "19": "The mean of 25 values is 40. Later it is found that two values 48 and 36 were copied as 84 and 63. Find the correct mean.",
+    "20": "The numbers 3, 5, x, 10, 12 are in ascending order and the mean equals the median. Find x.",
+    "21": "The mean of 5 numbers is 18. When one more number is included, the mean becomes 20. Find the number included. Also find the new mean if the number 30 is then removed.",
+    "22": "In a pie chart, the angles for four items are in the ratio 2 : 3 : 4 : 6. Find each angle. If the total is ₹4800, find the amount for each item.",
+    "23": [
+     "The boys and girls in four classes: Class 5: 18 boys, 22 girls; Class 6: 25, 20; Class 7: 20, 24; Class 8: 22, 18.",
+     "(a) Draw a double bar graph.",
+     "(b) Which class has the most students, and which has more boys than girls?",
+     "(c) What percent of all the students are girls?"
+    ],
+    "24": [
+     "(a) Find the mean of the marks. [1]",
+     "(b) Find the median and the mode. [1]",
+     "(c) The teacher adds 5 marks to each student. Find the new mean, median and mode without listing the marks again. [2]"
+    ]
+   },
+   "caseStudy": "The marks of 9 students in a test are 12, 15, 9, 15, 18, 11, 15, 20, 14.",
+   "answerKey": [
+    3,
+    2,
+    3,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Draw paired bars for each month. Changes: June −20, July +30, August −10, September +20. July changed the most.",
+    "18": "2024: 540 mm. 2025: 560 mm. July change = 30 ÷ 180 × 100 ≈ 16.7%.",
+    "19": "Wrong total = 1000. Correct total = 1000 − 84 − 63 + 48 + 36 = 937. Correct mean = 37.48.",
+    "20": "The median is x. (30 + x) ÷ 5 = x, so 4x = 30 and x = 7.5, which lies between 5 and 10.",
+    "21": "Total of 5 = 90. Total of 6 = 120, so the number is 30. Removing 30 gives back 90 ÷ 5 = 18.",
+    "22": "15 parts make 360°, so 1 part = 24°. Angles 48°, 72°, 96°, 144°. Amounts ₹640, ₹960, ₹1280, ₹1920.",
+    "23": "(a) Paired bars. (b) Totals 40, 45, 44, 40: Class 6 has the most; Classes 6 and 8 have more boys than girls. (c) Girls 84 of 169 ≈ 49.7%.",
+    "24": "(a) 129 ÷ 9 ≈ 14.33. (b) In order: 9, 11, 12, 14, 15, 15, 15, 18, 20. Median 15, mode 15. (c) Each average rises by 5: mean ≈ 19.33, median 20, mode 20."
    }
   },
   {
@@ -2345,6 +4589,772 @@
     "23": "(a) 5/12 (b) 7/12 (c) 3/12 × 240 = 60 times.",
     "24": "(a) 12/400 = 3/100 = 0.03. (b) 0.97. (c) 0.03 × 1500 = 45 shirts."
    }
+  },
+  {
+   "id": "icse8-probability-02",
+   "chapter": "Probability",
+   "chapterNumber": 23,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Tables of outcomes, missing numbers and the opposite event.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "Two dice are thrown. P(the product is a multiple of 6) =",
+     "options": [
+      "1/6",
+      "5/12",
+      "1/3",
+      "7/12"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A box has 12 pens, some red. P(red) = 1/4. If 3 more red pens are added, P(red) becomes",
+     "options": [
+      "1/2",
+      "2/5",
+      "1/4",
+      "3/5"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "Three coins are tossed. P(at most one head) =",
+     "options": [
+      "1/2",
+      "3/8",
+      "1/8",
+      "7/8"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A number is chosen from 1 to 100. P(it is a multiple of 7) =",
+     "options": [
+      "7/50",
+      "1/7",
+      "13/100",
+      "3/20"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The probability of an event can be 0.",
+     "reason": "An impossible event has no favourable outcome."
+    },
+    {
+     "number": 6,
+     "assertion": "If P(E) = 0.35, then P(not E) = 0.35.",
+     "reason": "P(not E) = 1 − P(E)."
+    }
+   ],
+   "written": {
+    "17": "Two dice are thrown. Make a table of the sums. Find P(sum is a prime number) and P(sum is at least 10).",
+    "18": "A bag has red, blue and green balls. P(red) = 1/3 and P(blue) = 1/4. There are 15 green balls. Find the total number of balls and the number of each colour.",
+    "19": "A coin is tossed and a die is thrown. List the 12 outcomes. Find P(head and an even number) and P(tail or a 6).",
+    "20": "Cards numbered 1 to 30 are in a box. One card is drawn. Find the probability that the number is (a) divisible by 2 or 3 (b) neither divisible by 2 nor by 3.",
+    "21": "Two dice are thrown. Find the probability that the larger of the two numbers is 4. (Count (4, 4) as larger number 4.)",
+    "22": "In a game, a player wins if the sum of two dice is 7 or 11. Find the probability of winning and of losing. Is the game fair if it costs ₹10 to play and the prize is ₹30? Explain.",
+    "23": [
+     "A spinner has 8 equal sectors numbered 1 to 8. It is spun twice.",
+     "(a) How many outcomes are there?",
+     "(b) Find P(both numbers are even).",
+     "(c) Find P(the sum is 9)."
+    ],
+    "24": [
+     "(a) Find the experimental probability of a late bus. [1]",
+     "(b) Find the experimental probability of a bus that is not late. [1]",
+     "(c) How many late buses do you expect in the next 75 trips? [2]"
+    ]
+   },
+   "caseStudy": "A school bus was late on 9 of the last 60 school days.",
+   "answerKey": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Prime sums 2, 3, 5, 7, 11 have 1 + 2 + 4 + 6 + 2 = 15 outcomes: P = 15/36 = 5/12. Sum ≥ 10: 3 + 2 + 1 = 6 outcomes: P = 1/6.",
+    "18": "P(green) = 1 − 1/3 − 1/4 = 5/12. Total = 15 ÷ 5/12 = 36. Red 12, blue 9, green 15.",
+    "19": "H1, H2, …, H6, T1, …, T6. P(head and even) = 3/12 = 1/4. P(tail or 6) = (6 + 1)/12 = 7/12.",
+    "20": "(a) Multiples of 2: 15, of 3: 10, of 6: 5. 15 + 10 − 5 = 20: P = 2/3. (b) 1 − 2/3 = 1/3.",
+    "21": "Outcomes with both numbers ≤ 4: 16. With both ≤ 3: 9. Larger number is 4 in 16 − 9 = 7 outcomes: P = 7/36.",
+    "22": "Sum 7: 6 outcomes, sum 11: 2 outcomes. P(win) = 8/36 = 2/9, P(lose) = 7/9. In 9 games a player pays ₹90 and expects to win 2 × ₹30 = ₹60, so the game is not fair to the player.",
+    "23": "(a) 64. (b) 4 × 4 = 16 outcomes: P = 1/4. (c) (1, 8), (2, 7), …, (8, 1): 8 outcomes: P = 1/8.",
+    "24": "(a) 9/60 = 3/20. (b) 17/20. (c) 3/20 × 75 = 11.25, so about 11 late buses."
+   }
+  },
+  {
+   "id": "icse8-circle-01",
+   "chapter": "Circle",
+   "chapterNumber": 24,
+   "paperNumber": "01",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw a figure for each question and use π = 22/7 unless told otherwise.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The radius of a circle is 10 cm and a chord is 8 cm from the centre. The chord is",
+     "options": [
+      "12 cm",
+      "6 cm",
+      "16 cm",
+      "18 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A circle has circumference 132 cm. Its area is",
+     "options": [
+      "693 cm²",
+      "1386 cm²",
+      "462 cm²",
+      "2772 cm²"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The perimeter of a quadrant of radius 14 cm is",
+     "options": [
+      "22 cm",
+      "50 cm",
+      "36 cm",
+      "44 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A wheel covers 440 m in 200 turns. Its radius is",
+     "options": [
+      "70 cm",
+      "35 cm",
+      "22 cm",
+      "14 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "All radii of a circle are equal.",
+     "reason": "Every point of a circle is at the same distance from its centre."
+    },
+    {
+     "number": 6,
+     "assertion": "A chord can be longer than a diameter.",
+     "reason": "A diameter is a chord through the centre."
+    }
+   ],
+   "written": {
+    "17": "Draw a circle with centre O and radius 3 cm. Draw and name a radius, a diameter, a chord that is not a diameter, a minor arc and a sector.",
+    "18": "A chord of length 30 cm is drawn in a circle of radius 17 cm. Find its distance from the centre.",
+    "19": "Find the circumference and the area of a circle of diameter 42 cm.",
+    "20": "The area of a circle is 2464 cm². Find its radius and its circumference.",
+    "21": "A wire is bent into a circle of radius 28 cm. It is then bent into a square. Find the side of the square, and say which shape has the larger area.",
+    "22": "Find the area of a ring between two circles with the same centre, of radii 21 cm and 14 cm.",
+    "23": [
+     "A rectangular lawn is 40 m by 28 m. A circular flower bed of diameter 14 m is in the middle.",
+     "(a) Find the area of the lawn.",
+     "(b) Find the area of the flower bed.",
+     "(c) Find the area of the lawn left for grass, and the cost of turfing it at ₹12 per m²."
+    ],
+    "24": [
+     "(a) Find the circumference of the wheel. [1]",
+     "(b) Find how many turns the wheel makes in 1.1 km. [1]",
+     "(c) Find the speed of the cycle in km per hour if the wheel makes 250 turns in 1 minute. [2]"
+    ]
+   },
+   "caseStudy": "The wheel of a cycle has a diameter of 70 cm.",
+   "answerKey": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Draw the circle; mark O; OA is a radius, a line through O ending on the circle on both sides is a diameter, any other line joining two points of the circle is a chord, the smaller part of the circle between two points is a minor arc, and the region between two radii and their arc is a sector.",
+    "18": "Half chord = 15 cm. Distance = √(17² − 15²) = √64 = 8 cm.",
+    "19": "r = 21 cm. C = 2 × 22/7 × 21 = 132 cm. A = 22/7 × 441 = 1386 cm².",
+    "20": "r² = 2464 × 7 ÷ 22 = 784, r = 28 cm. C = 2 × 22/7 × 28 = 176 cm.",
+    "21": "Length of wire = 176 cm. Side of square = 44 cm. Circle area = 2464 cm², square area = 1936 cm². The circle has the larger area.",
+    "22": "22/7 × (441 − 196) = 22/7 × 245 = 770 cm².",
+    "23": "(a) 1120 m². (b) 22/7 × 49 = 154 m². (c) 966 m²; cost = 966 × 12 = ₹11592.",
+    "24": "(a) 22/7 × 70 = 220 cm. (b) 110000 ÷ 220 = 500 turns. (c) 250 × 2.2 m = 550 m per minute = 33 km per hour."
+   }
+  },
+  {
+   "id": "icse8-circle-02",
+   "chapter": "Circle",
+   "chapterNumber": 24,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Paper 02: higher-order thinking. Chords with Pythagoras, working back to the radius and combined figures. Use π = 22/7.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "Two parallel chords of 10 cm and 24 cm are on opposite sides of the centre of a circle of radius 13 cm. They are apart by",
+     "options": [
+      "7 cm",
+      "13 cm",
+      "17 cm",
+      "12 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The circumference of a circle exceeds its radius by 37 cm. The radius is",
+     "options": [
+      "14 cm",
+      "3.5 cm",
+      "7 cm",
+      "37 cm"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The perimeter of a semicircle is 72 cm. Its radius is",
+     "options": [
+      "7 cm",
+      "21 cm",
+      "14 cm",
+      "12 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The radius of a circle is reduced by 20%. Its area falls by",
+     "options": [
+      "36%",
+      "20%",
+      "40%",
+      "64%"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Equal chords of a circle are equally far from the centre.",
+     "reason": "For a chord of length ℓ at distance d, r² = d² + (ℓ/2)², so ℓ fixes d."
+    },
+    {
+     "number": 6,
+     "assertion": "The area of a semicircle of radius r is πr².",
+     "reason": "A semicircle is half of a circle."
+    }
+   ],
+   "written": {
+    "17": "Two parallel chords AB = 30 cm and CD = 16 cm are on the same side of the centre of a circle of radius 17 cm. Find the distance between them. Find it also if they are on opposite sides.",
+    "18": "The difference between the circumference and the diameter of a circle is 60 cm. Find the radius and the area.",
+    "19": "A circle has area 1386 cm². A square has the same perimeter as the circle. Find the side of the square and compare the two areas.",
+    "20": "Four equal circles, each of radius 14 cm, touch each other, and their centres form a square. Find the area of the region enclosed between the circles.",
+    "21": "The wheels of a car have diameter 70 cm. How many turns does each wheel make in 10 minutes when the car moves at 66 km per hour?",
+    "22": "A chord of a circle is 8 cm from the centre and 30 cm long. Find the radius, and the length of a chord 15 cm from the centre.",
+    "23": [
+     "A rectangle is 28 cm long and 14 cm wide. A semicircle is drawn outward on each of its two shorter sides.",
+     "(a) Find the total area of the two semicircles.",
+     "(b) Find the area of the whole figure.",
+     "(c) Find the perimeter of the whole figure."
+    ],
+    "24": [
+     "(a) Find the area of the whole garden. [1]",
+     "(b) Find the area of the grass ring. [1]",
+     "(c) Find the cost of fencing the outer edge at ₹25 per metre. [2]"
+    ]
+   },
+   "caseStudy": "A circular pond of radius 21 m is surrounded by a grass ring 7 m wide.",
+   "answerKey": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Distances: √(289 − 225) = 8 cm and √(289 − 64) = 15 cm. Same side: 15 − 8 = 7 cm. Opposite sides: 23 cm.",
+    "18": "2r(22/7 − 1) = 60, so 2r × 15/7 = 60 and r = 14 cm. Area = 616 cm².",
+    "19": "r² = 1386 × 7 ÷ 22 = 441, r = 21. Circumference = 132 cm, square side = 33 cm, area 1089 cm². The circle (1386 cm²) has the larger area.",
+    "20": "The centres form a square of side 28 cm, area 784 cm². The four quadrants inside it make one circle of area 616 cm². Region = 168 cm².",
+    "21": "66 km per hour = 1100 m per minute. In 10 minutes: 11000 m = 1100000 cm. Circumference = 220 cm. Turns = 5000.",
+    "22": "r = √(64 + 225) = 17 cm. Half chord at 15 cm = √(289 − 225) = 8, so the chord is 16 cm.",
+    "23": "(a) The two semicircles of radius 7 cm make one circle: 154 cm². (b) 28 × 14 + 154 = 546 cm². (c) 2 × 28 + 2 × 22/7 × 7 = 56 + 44 = 100 cm.",
+    "24": "(a) Radius 28 m: 22/7 × 784 = 2464 m². (b) 2464 − 22/7 × 441 = 2464 − 1386 = 1078 m². (c) Outer circumference = 176 m; cost = ₹4400."
+   }
+  },
+  {
+   "id": "icse8-sp-01",
+   "chapter": "Sample Papers",
+   "chapterNumber": 25,
+   "paperNumber": "01",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "ICSE Mathematics · full 80-mark school exam pattern",
+   "focus": "Standard · Full ICSE school exam pattern for Class 8: 80 marks, 2½ hours. Section A (40 marks) is compulsory. In Section B, answer any four questions. Show all working; use π = 22/7 unless told otherwise.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "(−2/3) × (9/−4) =",
+     "options": [
+      "−3/2",
+      "2/3",
+      "3/2",
+      "−2/3"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "(3/4)⁻² =",
+     "options": [
+      "9/16",
+      "−9/16",
+      "3/2",
+      "16/9"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "√1.44 =",
+     "options": [
+      "1.2",
+      "0.12",
+      "12",
+      "0.72"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "∛(−343) =",
+     "options": [
+      "7",
+      "−49",
+      "49",
+      "−7"
+     ]
+    },
+    {
+     "number": 5,
+     "question": "The digit x for which 41x6 is divisible by 9 is",
+     "options": [
+      "7",
+      "2",
+      "9",
+      "5"
+     ]
+    },
+    {
+     "number": 6,
+     "question": "The number of subsets of {1, 2, 3} is",
+     "options": [
+      "8",
+      "6",
+      "3",
+      "9"
+     ]
+    },
+    {
+     "number": 7,
+     "question": "15 is what percent of 60?",
+     "options": [
+      "25%",
+      "15%",
+      "40%",
+      "4%"
+     ]
+    },
+    {
+     "number": 8,
+     "question": "An article marked ₹800 is sold at a discount of 15%. Its selling price is",
+     "options": [
+      "₹680",
+      "₹920",
+      "₹785",
+      "₹120"
+     ]
+    },
+    {
+     "number": 9,
+     "question": "The simple interest on ₹2400 at 5% per annum for 3 years is",
+     "options": [
+      "₹120",
+      "₹360",
+      "₹2760",
+      "₹240"
+     ]
+    },
+    {
+     "number": 10,
+     "question": "The degree of 4x³y² − 7xy is",
+     "options": [
+      "5",
+      "3",
+      "2",
+      "6"
+     ]
+    },
+    {
+     "number": 11,
+     "question": "(x + 3)(x − 3) =",
+     "options": [
+      "x² − 9",
+      "x² + 9",
+      "x² − 6x + 9",
+      "x² + 6x − 9"
+     ]
+    },
+    {
+     "number": 12,
+     "question": "Each exterior angle of a regular octagon is",
+     "options": [
+      "135°",
+      "40°",
+      "45°",
+      "60°"
+     ]
+    },
+    {
+     "number": 13,
+     "question": "A cube has 6 faces and 8 vertices. Its number of edges is",
+     "options": [
+      "12",
+      "14",
+      "10",
+      "16"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 14,
+     "assertion": "Every rational number is an integer.",
+     "reason": "Every integer can be written as p/q with q = 1."
+    },
+    {
+     "number": 15,
+     "assertion": "The diagonals of a rectangle are equal.",
+     "reason": "A rectangle is a parallelogram with one right angle."
+    }
+   ],
+   "written": {
+    "16": [
+     "(i) Simplify: (−3/4 + 5/6) ÷ (2/3 − 1/2). [4]",
+     "(ii) Find the square root of 6889 by the long division method. Find the least number that must be added to 6880 to make it a perfect square. [4]",
+     "(iii) Solve: (3x − 1)/4 − (x + 2)/3 = 1. [4]"
+    ],
+    "17": [
+     "(i) Find the compound interest on ₹8000 for 2 years at 10% per annum. Find also the simple interest for the same time and rate, and the difference. [4]",
+     "(ii) 12 men can build a wall in 15 days. How many men can build it in 9 days? In how many days can 18 men build it? [4]",
+     "(iii) In a class of 50 students, 30 play cricket, 25 play football and 8 play neither. Draw a Venn diagram. Find how many play both, only cricket and only football. [5]"
+    ],
+    "18": [
+     "(i) Factorise: 2x² + 7x + 6. [3]",
+     "(ii) Use an identity to find 104 × 96. [3]",
+     "(iii) Solve 2x − 3 < 3x + 1 ≤ 7, x ∈ Z. Write the solution set and graph it on a number line. [4]"
+    ],
+    "19": [
+     "(i) The angles of a quadrilateral are in the ratio 3 : 4 : 5 : 6. Find the angles. [3]",
+     "(ii) In rhombus ABCD, ∠BAC = 35°. Find ∠ABC and ∠ADB. [3]",
+     "(iii) Construct a parallelogram ABCD with AB = 6 cm, BC = 4 cm and ∠B = 60°. Measure the diagonal AC. [4]"
+    ],
+    "20": [
+     "(i) Find the area of a trapezium whose parallel sides are 18 cm and 12 cm and whose height is 8 cm. [3]",
+     "(ii) A cylinder has radius 7 cm and height 10 cm. Find its curved surface area and its volume. [3]",
+     "(iii) A man buys an old car for ₹1,20,000, spends ₹15,000 on repairs and sells it for ₹1,62,000. Find his profit percent. [4]"
+    ],
+    "21": [
+     "(i) Simplify: (5³ × 25²) ÷ 125². [3]",
+     "(ii) Find the cube root of 21952 by prime factorisation. [3]",
+     "(iii) x varies directly as y, and x = 12 when y = 18. Find x when y = 30, and y when x = 16. [4]"
+    ],
+    "22": [
+     "(i) A family spends ₹12000 a month: food ₹4500, rent ₹3000, education ₹1800 and others ₹2700. Find the sector angles for a pie chart. [3]",
+     "(ii) Find the mean, the median and the mode of 5, 8, 6, 8, 10, 7, 8, 4. [3]",
+     "(iii) Two coins are tossed together. List the outcomes and find P(exactly one head) and P(at least one head). A die is thrown: find P(a prime number). [4]"
+    ],
+    "23": [
+     "(i) The interior angles of a polygon add up to 1440°. Find the number of sides and the number of diagonals. [3]",
+     "(ii) A polyhedron has 12 vertices and 30 edges. Find the number of its faces. [3]",
+     "(iii) A chord of a circle of radius 13 cm is 24 cm long. Find its distance from the centre. Find also the circumference of a circle of radius 14 cm. [4]"
+    ],
+    "24": [
+     "(i) The length of a rectangle is 5 cm more than its breadth, and its perimeter is 46 cm. Find its length and breadth. [3]",
+     "(ii) Expand: (2x + 3y − 1)². [3]",
+     "(iii) Ravi and Sita scored these marks (out of 20) in four tests: Ravi 12, 15, 18, 14; Sita 14, 13, 17, 19. Draw a double bar graph. Who did better in total, and in which test was the gap the largest? [4]"
+    ]
+   },
+   "caseStudy": "",
+   "answerKey": [
+    2,
+    3,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    3,
+    1
+   ],
+   "solutions": {
+    "16": "(i) −3/4 + 5/6 = 1/12 and 2/3 − 1/2 = 1/6. (1/12) ÷ (1/6) = 1/2. (ii) √6889 = 83. 83² = 6889, so 9 must be added to 6880. (iii) Multiply by 12: 9x − 3 − 4x − 8 = 12, so 5x = 23 and x = 23/5.",
+    "17": "(i) Amount = 8000 × 1.1² = 9680, CI = ₹1680. SI = 8000 × 10 × 2 ÷ 100 = ₹1600. Difference = ₹80. (ii) Men × days = 180. 180 ÷ 9 = 20 men. 180 ÷ 18 = 10 days. (iii) Play at least one = 42 = 30 + 25 − both, so both = 13. Only cricket 17, only football 12.",
+    "18": "(i) 2x² + 4x + 3x + 6 = (2x + 3)(x + 2). (ii) (100 + 4)(100 − 4) = 10000 − 16 = 9984. (iii) 2x − 3 < 3x + 1 gives x > −4. 3x + 1 ≤ 7 gives x ≤ 2. Solution set {−3, −2, −1, 0, 1, 2}.",
+    "19": "(i) 18 parts = 360°, so 1 part = 20°: 60°, 80°, 100°, 120°. (ii) The diagonals of a rhombus bisect its angles: ∠BAD = 70°, so ∠ABC = 180° − 70° = 110°. ∠ADC = ∠ABC = 110°, so ∠ADB = 55°. (iii) Draw BC = 4 cm, ∠B = 60°, BA = 6 cm, then complete with arcs of 4 cm from A and 6 cm from C. AC ≈ 5.3 cm (by calculation √28 ≈ 5.29 cm).",
+    "20": "(i) ½ × 30 × 8 = 120 cm². (ii) CSA = 2 × 22/7 × 7 × 10 = 440 cm². Volume = 22/7 × 49 × 10 = 1540 cm³. (iii) Cost = ₹1,35,000. Profit = ₹27,000. Profit % = 27000 ÷ 135000 × 100 = 20%.",
+    "21": "(i) 5³ × 5⁴ ÷ 5⁶ = 5. (ii) 21952 = 2⁶ × 7³ = (2² × 7)³, so the cube root is 28. (iii) x = ky with k = 2/3. y = 30 gives x = 20. x = 16 gives y = 24.",
+    "22": "(i) Food 4500/12000 × 360° = 135°, rent 90°, education 54°, others 81°. (ii) Sum 56, mean 7. In order 4, 5, 6, 7, 8, 8, 8, 10: median (7 + 8)/2 = 7.5, mode 8. (iii) HH, HT, TH, TT. P(exactly one head) = 2/4 = 1/2, P(at least one head) = 3/4. Primes 2, 3, 5: P = 1/2.",
+    "23": "(i) (n − 2) × 180 = 1440, n = 10. Diagonals = 10 × 7 ÷ 2 = 35. (ii) F = 2 − V + E = 2 − 12 + 30 = 20. (iii) Half chord = 12 cm, distance = √(169 − 144) = 5 cm. C = 2 × 22/7 × 14 = 88 cm.",
+    "24": "(i) 2(b + 5 + b) = 46, so b = 9 cm and l = 14 cm. (ii) 4x² + 9y² + 1 + 12xy − 6y − 4x. (iii) Ravi 59, Sita 63: Sita did better. Gaps 2, 2, 1, 5: the largest gap is in test 4."
+   }
+  },
+  {
+   "id": "icse8-sp-02",
+   "chapter": "Sample Papers",
+   "chapterNumber": 25,
+   "paperNumber": "02",
+   "grade": 8,
+   "board": "ICSE",
+   "book": "ICSE Mathematics · full 80-mark school exam pattern",
+   "focus": "Challenge · Harder full ICSE school exam paper for Class 8: 80 marks, 2½ hours, with more multi-step and higher-order questions. Section A (40 marks) is compulsory. In Section B, answer any four questions. Use π = 22/7 unless told otherwise.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A rational number between −1/3 and −1/4 is",
+     "options": [
+      "−5/24",
+      "−9/24",
+      "−7/24",
+      "−1/24"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If 5^(2x − 1) = 125, then x =",
+     "options": [
+      "2",
+      "3",
+      "1",
+      "3/2"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The smallest number by which 3087 must be multiplied to make a perfect square is",
+     "options": [
+      "7",
+      "3",
+      "21",
+      "49"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "√0.0729 + ∛0.027 =",
+     "options": [
+      "0.3",
+      "0.27",
+      "0.84",
+      "0.57"
+     ]
+    },
+    {
+     "number": 5,
+     "question": "A two-digit number is 4 times the sum of its digits. The ratio of its tens digit to its units digit is",
+     "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "4 : 1"
+     ]
+    },
+    {
+     "number": 6,
+     "question": "n(A) = 15, n(B) = 12 and n(A ∩ B) = 5. Then n(A ∪ B) − n(A − B) =",
+     "options": [
+      "10",
+      "22",
+      "7",
+      "12"
+     ]
+    },
+    {
+     "number": 7,
+     "question": "A price is raised by 25%. To bring it back to the old price, it must be cut by",
+     "options": [
+      "20%",
+      "25%",
+      "15%",
+      "30%"
+     ]
+    },
+    {
+     "number": 8,
+     "question": "Two successive discounts of 20% and 10% equal a single discount of",
+     "options": [
+      "30%",
+      "32%",
+      "28%",
+      "25%"
+     ]
+    },
+    {
+     "number": 9,
+     "question": "Interest at 20% per annum compounded half-yearly for 1 year equals simple interest at",
+     "options": [
+      "21%",
+      "20%",
+      "22%",
+      "10%"
+     ]
+    },
+    {
+     "number": 10,
+     "question": "If x − 1/x = 3, then x² + 1/x² =",
+     "options": [
+      "9",
+      "7",
+      "11",
+      "13"
+     ]
+    },
+    {
+     "number": 11,
+     "question": "The solution set of −3 < 2x − 1 ≤ 5, x ∈ N, is",
+     "options": [
+      "{0, 1, 2, 3}",
+      "{1, 2, 3}",
+      "{1, 2}",
+      "{−1, 0, 1, 2, 3}"
+     ]
+    },
+    {
+     "number": 12,
+     "question": "The number of diagonals of a 12-sided polygon is",
+     "options": [
+      "66",
+      "48",
+      "54",
+      "108"
+     ]
+    },
+    {
+     "number": 13,
+     "question": "A cylinder and a cube both have height 14 cm and equal volumes. The radius of the cylinder is about",
+     "options": [
+      "7 cm",
+      "7.9 cm",
+      "14 cm",
+      "4.4 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 14,
+     "assertion": "A number divisible by both 8 and 12 need not be divisible by 96.",
+     "reason": "The LCM of 8 and 12 is 24."
+    },
+    {
+     "number": 15,
+     "assertion": "The probability of a total of 1 with two dice is 1/36.",
+     "reason": "The smallest possible total with two dice is 2."
+    }
+   ],
+   "written": {
+    "16": [
+     "(i) Find x if (2/3)^x × (3/2)^(2x − 5) = 9/4. [4]",
+     "(ii) Find the smallest number which leaves remainder 5 when divided by 12, 15 and 18. Show that it is divisible by 37. [4]",
+     "(iii) A shopkeeper marks his goods 40% above the cost price and gives a discount of 10%. He gains ₹520 on an article. Find its cost price and marked price. [4]"
+    ],
+    "17": [
+     "(i) A sum of money at compound interest amounts to ₹6050 in 2 years and to ₹6655 in 3 years. Find the rate and the sum. [4]",
+     "(ii) Tap A fills a tank in 6 hours and tap B in 8 hours. A leak empties the full tank in 12 hours. If all three are open, in how long is the tank full? [4]",
+     "(iii) In a survey of 100 people, 60 drink tea and 45 drink coffee. 15 drink neither. Draw a Venn diagram. Find how many drink both, and what percent drink exactly one of the two. [5]"
+    ],
+    "18": [
+     "(i) If a + b = 10 and a² + b² = 58, find ab and a³ + b³. [3]",
+     "(ii) Factorise completely: x⁴ − 5x² + 4. [3]",
+     "(iii) The present ages of A and B are in the ratio 4 : 5. Eight years from now, the ratio will be 5 : 6. Find their present ages. [4]"
+    ],
+    "19": [
+     "(i) Each interior angle of a regular polygon with 2n sides is 15° more than each interior angle of a regular polygon with n sides. Find n. [3]",
+     "(ii) ABCD is a rectangle whose diagonals meet at O. If ∠OAB = 28°, find ∠OBC, ∠AOB and ∠AOD. [3]",
+     "(iii) Construct a rhombus whose diagonals are 8 cm and 6 cm. Measure its side and find its area. [4]"
+    ],
+    "20": [
+     "(i) A trapezium has area 216 cm² and height 12 cm. Its parallel sides are in the ratio 5 : 7. Find them. [3]",
+     "(ii) How many cubes of edge 3 cm can be cut from a cuboid 18 cm × 12 cm × 9 cm? Find the total surface area of the cuboid and of all the cubes. [3]",
+     "(iii) Water flows through a pipe of radius 3.5 cm at 2 m per second into a tank 2.2 m × 1.4 m × 1 m. How long does it take to fill the tank? [4]"
+    ],
+    "21": [
+     "(i) Simplify: (2^(n + 3) − 2^(n + 1)) ÷ (3 × 2^n). [3]",
+     "(ii) Find the smallest number by which 1323 must be multiplied to make it a perfect cube, and the cube root of the product. [3]",
+     "(iii) 15 workers working 8 hours a day finish a job in 12 days. How many workers working 6 hours a day are needed to finish twice the job in 20 days? [4]"
+    ],
+    "22": [
+     "(i) The mean of 12 numbers is 25. The numbers 30 and 40 are removed. Find the mean of the rest. [3]",
+     "(ii) In a pie chart of a family budget of ₹30000, the angles for four items are in the ratio 1 : 2 : 3 : 4. Find each angle and each amount. [3]",
+     "(iii) Two dice are thrown. Find P(the sum is a multiple of 3) and P(the product is a perfect square). [4]"
+    ],
+    "23": [
+     "(i) A polyhedron has 30 edges, and every face is a triangle. Find the number of faces and vertices. [3]",
+     "(ii) A student must score at least 60% of the total in 5 tests of 50 marks each. Her first four marks are 28, 32, 25 and 30. Find the least mark she needs in the fifth test. [3]",
+     "(iii) Two circles with the same centre have radii 13 cm and 5 cm. A chord of the larger circle is 5 cm from the centre. Find its length and the area of the ring between the circles. [4]"
+    ],
+    "24": [
+     "(i) If x + y + z = 11 and x² + y² + z² = 45, find xy + yz + zx. [3]",
+     "(ii) Divide 184 into two parts such that one-third of one part is 8 more than one-seventh of the other. [3]",
+     "(iii) Two shops sold TVs in four months: shop A 30, 45, 25, 40; shop B 35, 30, 40, 45. Draw a double bar graph. By what percent is the total of B more than the total of A? In which month did A beat B by the most? [4]"
+    ]
+   },
+   "caseStudy": "",
+   "answerKey": [
+    2,
+    0,
+    0,
+    3,
+    0,
+    3,
+    0,
+    2,
+    0,
+    2,
+    1,
+    2,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "16": "(i) (2/3)^x × (2/3)^(5 − 2x) = (2/3)^(5 − x) = (2/3)^(−2). So 5 − x = −2 and x = 7. (ii) LCM(12, 15, 18) = 180. The number is 180 + 5 = 185 = 5 × 37. (iii) CP 100, MP 140, SP 126: gain 26%. 0.26 × CP = 520, so CP = ₹2000 and MP = ₹2800.",
+    "17": "(i) 6655 − 6050 = 605 = 10% of 6050: R = 10%. P = 6050 ÷ 1.21 = ₹5000. (ii) 1/6 + 1/8 − 1/12 = 5/24. Time = 24/5 hours = 4 hours 48 minutes. (iii) At least one: 85 = 60 + 45 − both, so both = 20. Exactly one = 40 + 25 = 65, that is 65%.",
+    "18": "(i) 2ab = 100 − 58, ab = 21. a³ + b³ = 1000 − 3 × 21 × 10 = 370. (ii) (x² − 1)(x² − 4) = (x − 1)(x + 1)(x − 2)(x + 2). (iii) Ages 4k and 5k. 6(4k + 8) = 5(5k + 8), so k = 8. A is 32 and B is 40.",
+    "19": "(i) The exterior angles are 360/n and 360/(2n). The interior angle grows by 360/n − 180/n = 180/n = 15, so n = 12. (ii) OA = OB, so ∠OBA = 28° and ∠OBC = 62°. ∠AOB = 180 − 56 = 124°. ∠AOD = 56°. (iii) Draw AC = 8 cm, its perpendicular bisector, and mark 3 cm on each side. Side = √(16 + 9) = 5 cm. Area = ½ × 8 × 6 = 24 cm².",
+    "20": "(i) ½ × 12k × 12 = 216, so k = 3. The sides are 15 cm and 21 cm. (ii) 6 × 4 × 3 = 72 cubes. Cuboid TSA = 2(216 + 108 + 162) = 972 cm². Cubes: 72 × 54 = 3888 cm². (iii) Flow = 22/7 × 3.5² × 200 = 7700 cm³ each second. Tank = 3,080,000 cm³. Time = 400 s = 6 min 40 s.",
+    "21": "(i) 2^n(8 − 2) ÷ (3 × 2^n) = 2. (ii) 1323 = 3³ × 7². Multiply by 7: 9261 = 21³. (iii) 15 × 8 × 12 ÷ 1 = W × 6 × 20 ÷ 2, so 1440 = 60W and W = 24 workers.",
+    "22": "(i) Total 300. Rest = 230 for 10 numbers: mean 23. (ii) 10 parts = 360°: 36°, 72°, 108°, 144°. Amounts ₹3000, ₹6000, ₹9000, ₹12000. (iii) Sums 3, 6, 9, 12: 2 + 5 + 4 + 1 = 12 outcomes, P = 1/3. Square products: (1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (1, 4), (4, 1): P = 8/36 = 2/9.",
+    "23": "(i) Each face has 3 edges and each edge is shared: 3F = 60, F = 20. V = 2 − F + E = 12. (ii) Needed total = 150. 28 + 32 + 25 + 30 = 115. Least fifth mark = 35. (iii) Half chord = √(169 − 25) = 12: chord 24 cm. Ring = 22/7 × (169 − 25) = 22/7 × 144 ≈ 452.57 cm².",
+    "24": "(i) 121 = 45 + 2(xy + yz + zx), so xy + yz + zx = 38. (ii) x/3 − (184 − x)/7 = 8. 7x − 552 + 3x = 168, so x = 72. The parts are 72 and 112. (iii) A 140, B 150. B is more by 10 ÷ 140 × 100 ≈ 7.14%. A beat B by the most in month 2 (45 against 30)."
+   }
   }
  ],
  "notes": [
@@ -2375,6 +5385,10 @@
     },
     {
      "title": "Properties and puzzles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2416,6 +5430,10 @@
     {
      "title": "Solving for the exponent and standard form",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2455,6 +5473,10 @@
     },
     {
      "title": "Pythagorean triplets and puzzles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2496,6 +5518,10 @@
     {
      "title": "Patterns and problems",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2535,6 +5561,10 @@
     },
     {
      "title": "Number puzzles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2576,6 +5606,10 @@
     {
      "title": "Counting with Venn diagrams",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2615,6 +5649,10 @@
     },
     {
      "title": "Successive changes and mixtures",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2656,6 +5694,10 @@
     {
      "title": "Successive discounts and GST",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2695,6 +5737,10 @@
     },
     {
      "title": "Growth, depreciation and half-years",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2736,6 +5782,10 @@
     {
      "title": "Problems with two steps",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2775,6 +5825,10 @@
     },
     {
      "title": "Simplifying and using expressions",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2816,6 +5870,10 @@
     {
      "title": "Cubes of a sum and a difference",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2855,6 +5913,10 @@
     },
     {
      "title": "Mixed factorising and uses",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2896,6 +5958,10 @@
     {
      "title": "Word problems: geometry, money and speed",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -2935,6 +6001,10 @@
     },
     {
      "title": "Problems with inequations",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -2976,6 +6046,10 @@
     {
      "title": "Can it be a regular polygon?",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -3015,6 +6089,10 @@
     },
     {
      "title": "Angle problems with diagonals",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -3056,6 +6134,10 @@
     {
      "title": "Trapezium and harder cases",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -3095,6 +6177,10 @@
     },
     {
      "title": "Counting cubes and mapping space",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -3136,6 +6222,10 @@
     {
      "title": "Paths, costs and missing lengths",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -3175,6 +6265,10 @@
     },
     {
      "title": "Melting, recasting and comparing",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],
@@ -3216,6 +6310,10 @@
     {
      "title": "Mean from a frequency table",
      "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
     }
    ],
    "formulas": [],
@@ -3255,6 +6353,54 @@
     },
     {
      "title": "Experimental probability",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse8-circle",
+   "chapter": "Circle",
+   "number": 24,
+   "grade": 8,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Parts of a circle, chords and the centre, circumference, area of circles, semicircles, quadrants and rings, combined figures",
+   "concepts": [
+    {
+     "title": "Parts of a circle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Chords and the centre",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Circumference",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Area of a circle and its parts",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Combined figures with circles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Higher-order thinking",
      "text": "Worked examples with pictures in the notes."
     }
    ],

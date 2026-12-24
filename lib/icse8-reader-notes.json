@@ -867,6 +867,282 @@
       "result": "$\\dfrac{-1}{4}$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Between any two rational numbers there are infinitely many more. Use the mean, or write both with a large common denominator. In word problems, write each part as a fraction of the whole and add or subtract."
+    ],
+    "formulas": [
+     "Mean of $a$ and $b$ $=\\dfrac{a+b}{2}$",
+     "$\\dfrac{a}{b}\\div\\dfrac{c}{d}=\\dfrac{a}{b}\\times\\dfrac{d}{c}$",
+     "Reciprocal of $\\dfrac{a}{b}$ is $\\dfrac{b}{a}$, $a\\ne0$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 230,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        60.0,
+        150,
+        580.0,
+        150
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60.0,
+        142,
+        60.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        60.0,
+        182
+       ],
+       "v": "−1",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        125.0,
+        142,
+        125.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        125.0,
+        182
+       ],
+       "v": "−3/4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        190.0,
+        142,
+        190.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        190.0,
+        182
+       ],
+       "v": "−1/2",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        255.0,
+        142,
+        255.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        255.0,
+        182
+       ],
+       "v": "−1/4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        320.0,
+        142,
+        320.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        182
+       ],
+       "v": "0",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        385.0,
+        142,
+        385.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        385.0,
+        182
+       ],
+       "v": "1/4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        450.0,
+        142,
+        450.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        450.0,
+        182
+       ],
+       "v": "1/2",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        515.0,
+        142,
+        515.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        515.0,
+        182
+       ],
+       "v": "3/4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        580.0,
+        142,
+        580.0,
+        158
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        580.0,
+        182
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "dot",
+       "p": [
+        233.3,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        233.3,
+        125
+       ],
+       "v": "−1/3",
+       "color": "orange"
+      },
+      {
+       "t": "dot",
+       "p": [
+        450.0,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        450.0,
+        125
+       ],
+       "v": "1/2",
+       "color": "green"
+      },
+      {
+       "t": "dot",
+       "p": [
+        341.7,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        341.7,
+        100
+       ],
+       "v": "mean = 1/12",
+       "color": "purple",
+       "size": "s"
+      }
+     ],
+     "caption": "The mean of two rational numbers always lies between them. Repeat to find as many rationals as you need."
+    },
+    "examples": [
+     {
+      "question": "Find three rational numbers between $-\\dfrac13$ and $\\dfrac12$ by the mean method.",
+      "steps": [
+       "Mean $=\\dfrac12\\left(-\\dfrac13+\\dfrac12\\right)=\\dfrac{1}{12}$",
+       "Means of $-\\dfrac13,\\dfrac{1}{12}$ and $\\dfrac{1}{12},\\dfrac12$"
+      ],
+      "result": "$\\dfrac{1}{12}$, $-\\dfrac18$, $\\dfrac{7}{24}$"
+     },
+     {
+      "question": "Ravi spends $\\dfrac13$ of his money on books and $\\dfrac14$ of the rest on food. He has ₹$300$ left. How much did he have?",
+      "steps": [
+       "After books: $\\dfrac23$ left; after food: $\\dfrac34\\times\\dfrac23=\\dfrac12$ left",
+       "Half of the money is ₹$300$"
+      ],
+      "result": "₹$600$"
+     },
+     {
+      "question": "The product of two rational numbers is $-\\dfrac{8}{9}$ and their sum is $-\\dfrac{2}{3}$. Show that $\\dfrac23$ and $-\\dfrac43$ fit.",
+      "steps": [
+       "$\\dfrac23\\times\\left(-\\dfrac43\\right)=-\\dfrac89$",
+       "$\\dfrac23-\\dfrac43=-\\dfrac23$"
+      ],
+      "result": "Both conditions hold"
+     },
+     {
+      "question": "Simplify $\\dfrac{1}{1+\\dfrac{1}{1+\\dfrac12}}$.",
+      "steps": [
+       "$1+\\dfrac12=\\dfrac32$, and $1\\div\\dfrac32=\\dfrac23$",
+       "$1+\\dfrac23=\\dfrac53$; reciprocal"
+      ],
+      "result": "$\\dfrac35$"
+     }
+    ]
    }
   ]
  },
@@ -1899,6 +2175,207 @@
       "result": "$4.5\\times10^{-5}$ and $3.8\\times10^{6}$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "To solve an equation with exponents, write both sides as powers of the same base, then equate the exponents. To compare large powers, change them to the same exponent or the same base."
+    ],
+    "formulas": [
+     "$a^m\\times a^n=a^{m+n}$",
+     "$(a^m)^n=a^{mn}$",
+     "If $a^m=a^n$ ($a\\ne0,1,-1$), then $m=n$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 270,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         55.0,
+         50
+        ],
+        [
+         205.0,
+         50
+        ],
+        [
+         205.0,
+         110
+        ],
+        [
+         55.0,
+         110
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        130.0,
+        88.0
+       ],
+       "v": "8ˣ"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         245.0,
+         50
+        ],
+        [
+         395.0,
+         50
+        ],
+        [
+         395.0,
+         110
+        ],
+        [
+         245.0,
+         110
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        88.0
+       ],
+       "v": "(2³)ˣ"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         435.0,
+         50
+        ],
+        [
+         585.0,
+         50
+        ],
+        [
+         585.0,
+         110
+        ],
+        [
+         435.0,
+         110
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        510.0,
+        88.0
+       ],
+       "v": "2³ˣ"
+      },
+      {
+       "t": "text",
+       "p": [
+        225,
+        88
+       ],
+       "v": "=",
+       "size": 22
+      },
+      {
+       "t": "text",
+       "p": [
+        415,
+        88
+       ],
+       "v": "=",
+       "size": 22
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         210.0,
+         150
+        ],
+        [
+         430.0,
+         150
+        ],
+        [
+         430.0,
+         210
+        ],
+        [
+         210.0,
+         210
+        ]
+       ],
+       "fill": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        188.0
+       ],
+       "v": "2³ˣ = 2⁵⁻ˣ"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        245
+       ],
+       "v": "same base, so 3x = 5 − x and x = 5/4",
+       "color": "orange",
+       "size": "s"
+      }
+     ],
+     "caption": "Write every number as a power of the same base. Then equal powers give equal exponents."
+    },
+    "examples": [
+     {
+      "question": "Solve $8^x=32\\div2^x$.",
+      "steps": [
+       "$2^{3x}=2^{5-x}$",
+       "$3x=5-x$"
+      ],
+      "result": "$x=\\dfrac54$"
+     },
+     {
+      "question": "Which is greater: $2^{30}$ or $3^{20}$?",
+      "steps": [
+       "$2^{30}=(2^3)^{10}=8^{10}$",
+       "$3^{20}=(3^2)^{10}=9^{10}$"
+      ],
+      "result": "$3^{20}$ is greater"
+     },
+     {
+      "question": "Find $x$ if $\\left(\\dfrac{3}{5}\\right)^{x}\\times\\left(\\dfrac{5}{3}\\right)^{2x}=\\dfrac{125}{27}$.",
+      "steps": [
+       "$\\left(\\dfrac53\\right)^{-x}\\times\\left(\\dfrac53\\right)^{2x}=\\left(\\dfrac53\\right)^{x}$",
+       "$\\dfrac{125}{27}=\\left(\\dfrac53\\right)^3$"
+      ],
+      "result": "$x=3$"
+     },
+     {
+      "question": "Simplify $\\dfrac{2^{n+2}-2^{n}}{2^{n+1}}$.",
+      "steps": [
+       "Take out $2^n$: $\\dfrac{2^n(4-1)}{2^n\\times2}$",
+       "Cancel $2^n$"
+      ],
+      "result": "$\\dfrac32$"
+     }
+    ]
    }
   ]
  },
@@ -2865,6 +3342,917 @@
       "result": "$9801$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "A square number has every prime factor an even number of times. Squares also follow patterns: the sum of the first $n$ odd numbers is $n^2$, and $(n+1)^2-n^2=2n+1$. Use these to reason without long working."
+    ],
+    "formulas": [
+     "$1+3+5+\\cdots+(2n-1)=n^2$",
+     "$(n+1)^2-n^2=2n+1$",
+     "Triplet: $2m$, $m^2-1$, $m^2+1$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 270,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         40
+        ],
+        [
+         114,
+         40
+        ],
+        [
+         114,
+         74
+        ],
+        [
+         80,
+         74
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         40
+        ],
+        [
+         148,
+         40
+        ],
+        [
+         148,
+         74
+        ],
+        [
+         114,
+         74
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         40
+        ],
+        [
+         182,
+         40
+        ],
+        [
+         182,
+         74
+        ],
+        [
+         148,
+         74
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         40
+        ],
+        [
+         216,
+         40
+        ],
+        [
+         216,
+         74
+        ],
+        [
+         182,
+         74
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         40
+        ],
+        [
+         250,
+         40
+        ],
+        [
+         250,
+         74
+        ],
+        [
+         216,
+         74
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         40
+        ],
+        [
+         284,
+         40
+        ],
+        [
+         284,
+         74
+        ],
+        [
+         250,
+         74
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         74
+        ],
+        [
+         114,
+         74
+        ],
+        [
+         114,
+         108
+        ],
+        [
+         80,
+         108
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         74
+        ],
+        [
+         148,
+         74
+        ],
+        [
+         148,
+         108
+        ],
+        [
+         114,
+         108
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         74
+        ],
+        [
+         182,
+         74
+        ],
+        [
+         182,
+         108
+        ],
+        [
+         148,
+         108
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         74
+        ],
+        [
+         216,
+         74
+        ],
+        [
+         216,
+         108
+        ],
+        [
+         182,
+         108
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         74
+        ],
+        [
+         250,
+         74
+        ],
+        [
+         250,
+         108
+        ],
+        [
+         216,
+         108
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         74
+        ],
+        [
+         284,
+         74
+        ],
+        [
+         284,
+         108
+        ],
+        [
+         250,
+         108
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         108
+        ],
+        [
+         114,
+         108
+        ],
+        [
+         114,
+         142
+        ],
+        [
+         80,
+         142
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         108
+        ],
+        [
+         148,
+         108
+        ],
+        [
+         148,
+         142
+        ],
+        [
+         114,
+         142
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         108
+        ],
+        [
+         182,
+         108
+        ],
+        [
+         182,
+         142
+        ],
+        [
+         148,
+         142
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         108
+        ],
+        [
+         216,
+         108
+        ],
+        [
+         216,
+         142
+        ],
+        [
+         182,
+         142
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         108
+        ],
+        [
+         250,
+         108
+        ],
+        [
+         250,
+         142
+        ],
+        [
+         216,
+         142
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         108
+        ],
+        [
+         284,
+         108
+        ],
+        [
+         284,
+         142
+        ],
+        [
+         250,
+         142
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         142
+        ],
+        [
+         114,
+         142
+        ],
+        [
+         114,
+         176
+        ],
+        [
+         80,
+         176
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         142
+        ],
+        [
+         148,
+         142
+        ],
+        [
+         148,
+         176
+        ],
+        [
+         114,
+         176
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         142
+        ],
+        [
+         182,
+         142
+        ],
+        [
+         182,
+         176
+        ],
+        [
+         148,
+         176
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         142
+        ],
+        [
+         216,
+         142
+        ],
+        [
+         216,
+         176
+        ],
+        [
+         182,
+         176
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         142
+        ],
+        [
+         250,
+         142
+        ],
+        [
+         250,
+         176
+        ],
+        [
+         216,
+         176
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         142
+        ],
+        [
+         284,
+         142
+        ],
+        [
+         284,
+         176
+        ],
+        [
+         250,
+         176
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         176
+        ],
+        [
+         114,
+         176
+        ],
+        [
+         114,
+         210
+        ],
+        [
+         80,
+         210
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         176
+        ],
+        [
+         148,
+         176
+        ],
+        [
+         148,
+         210
+        ],
+        [
+         114,
+         210
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         176
+        ],
+        [
+         182,
+         176
+        ],
+        [
+         182,
+         210
+        ],
+        [
+         148,
+         210
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         176
+        ],
+        [
+         216,
+         176
+        ],
+        [
+         216,
+         210
+        ],
+        [
+         182,
+         210
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         176
+        ],
+        [
+         250,
+         176
+        ],
+        [
+         250,
+         210
+        ],
+        [
+         216,
+         210
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         176
+        ],
+        [
+         284,
+         176
+        ],
+        [
+         284,
+         210
+        ],
+        [
+         250,
+         210
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         210
+        ],
+        [
+         114,
+         210
+        ],
+        [
+         114,
+         244
+        ],
+        [
+         80,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         114,
+         210
+        ],
+        [
+         148,
+         210
+        ],
+        [
+         148,
+         244
+        ],
+        [
+         114,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         148,
+         210
+        ],
+        [
+         182,
+         210
+        ],
+        [
+         182,
+         244
+        ],
+        [
+         148,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         182,
+         210
+        ],
+        [
+         216,
+         210
+        ],
+        [
+         216,
+         244
+        ],
+        [
+         182,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         216,
+         210
+        ],
+        [
+         250,
+         210
+        ],
+        [
+         250,
+         244
+        ],
+        [
+         216,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         250,
+         210
+        ],
+        [
+         284,
+         210
+        ],
+        [
+         284,
+         244
+        ],
+        [
+         250,
+         244
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        62
+       ],
+       "v": "1 = 1",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        96
+       ],
+       "v": "1 + 3 = 4",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        130
+       ],
+       "v": "1 + 3 + … + 5 = 9",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        164
+       ],
+       "v": "1 + 3 + … + 7 = 16",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        198
+       ],
+       "v": "1 + 3 + … + 9 = 25",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        314,
+        232
+       ],
+       "v": "1 + 3 + … + 11 = 36",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Each L-shaped layer adds the next odd number, so the first n odd numbers add to n²."
+    },
+    "examples": [
+     {
+      "question": "Find the smallest number that is divisible by $6$, $9$ and $15$ and is also a perfect square.",
+      "steps": [
+       "LCM $=90=2\\times3^2\\times5$",
+       "Multiply by $2\\times5$ to make all powers even"
+      ],
+      "result": "$900$"
+     },
+     {
+      "question": "Without squaring, find $51^2-50^2$ and $101^2-99^2$.",
+      "steps": [
+       "$51^2-50^2=51+50$",
+       "$a^2-b^2=(a+b)(a-b)=200\\times2$"
+      ],
+      "result": "$101$ and $400$"
+     },
+     {
+      "question": "A square plot has area $1764\\text{ m}^2$. It is cut into $4$ equal square beds with paths of width $1$ m between and around them. Find the side of each bed.",
+      "steps": [
+       "Side of plot $=42$ m",
+       "Across: $3$ paths of $1$ m and $2$ beds: $2x+3=42$"
+      ],
+      "result": "Each bed is $19.5$ m"
+     },
+     {
+      "question": "Find a Pythagorean triplet whose smallest number is $14$.",
+      "steps": [
+       "$2m=14$, so $m=7$",
+       "$m^2-1=48$, $m^2+1=50$"
+      ],
+      "result": "$14$, $48$, $50$"
+     }
+    ]
    }
   ]
  },
@@ -3717,6 +5105,704 @@
       "result": "$6$ cm"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "A perfect cube has every prime factor a multiple of $3$ times. Cube roots of large numbers can be found from the last digit and the leading part. Cubes of solids grow fast: doubling a side makes the volume $8$ times."
+    ],
+    "formulas": [
+     "$\\sqrt[3]{a\\times b}=\\sqrt[3]a\\times\\sqrt[3]b$",
+     "Volume scales by $k^3$ when sides scale by $k$",
+     "$(n+1)^3-n^3=3n^2+3n+1$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         50,
+         115
+        ],
+        [
+         100,
+         115
+        ],
+        [
+         100,
+         165
+        ],
+        [
+         50,
+         165
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         115
+        ],
+        [
+         150,
+         115
+        ],
+        [
+         150,
+         165
+        ],
+        [
+         100,
+         165
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         115
+        ],
+        [
+         200,
+         115
+        ],
+        [
+         200,
+         165
+        ],
+        [
+         150,
+         165
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         50,
+         165
+        ],
+        [
+         100,
+         165
+        ],
+        [
+         100,
+         215
+        ],
+        [
+         50,
+         215
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         165
+        ],
+        [
+         150,
+         165
+        ],
+        [
+         150,
+         215
+        ],
+        [
+         100,
+         215
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         165
+        ],
+        [
+         200,
+         165
+        ],
+        [
+         200,
+         215
+        ],
+        [
+         150,
+         215
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         50,
+         215
+        ],
+        [
+         100,
+         215
+        ],
+        [
+         100,
+         265
+        ],
+        [
+         50,
+         265
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         215
+        ],
+        [
+         150,
+         215
+        ],
+        [
+         150,
+         265
+        ],
+        [
+         100,
+         265
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         215
+        ],
+        [
+         200,
+         215
+        ],
+        [
+         200,
+         265
+        ],
+        [
+         150,
+         265
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         50,
+         115
+        ],
+        [
+         100,
+         115
+        ],
+        [
+         130,
+         85
+        ],
+        [
+         80,
+         85
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         115
+        ],
+        [
+         150,
+         115
+        ],
+        [
+         180,
+         85
+        ],
+        [
+         130,
+         85
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         115
+        ],
+        [
+         200,
+         115
+        ],
+        [
+         230,
+         85
+        ],
+        [
+         180,
+         85
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         85
+        ],
+        [
+         130,
+         85
+        ],
+        [
+         160,
+         55
+        ],
+        [
+         110,
+         55
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         130,
+         85
+        ],
+        [
+         180,
+         85
+        ],
+        [
+         210,
+         55
+        ],
+        [
+         160,
+         55
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         180,
+         85
+        ],
+        [
+         230,
+         85
+        ],
+        [
+         260,
+         55
+        ],
+        [
+         210,
+         55
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         110,
+         55
+        ],
+        [
+         160,
+         55
+        ],
+        [
+         190,
+         25
+        ],
+        [
+         140,
+         25
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         160,
+         55
+        ],
+        [
+         210,
+         55
+        ],
+        [
+         240,
+         25
+        ],
+        [
+         190,
+         25
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         210,
+         55
+        ],
+        [
+         260,
+         55
+        ],
+        [
+         290,
+         25
+        ],
+        [
+         240,
+         25
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         115
+        ],
+        [
+         230,
+         85
+        ],
+        [
+         230,
+         135
+        ],
+        [
+         200,
+         165
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         165
+        ],
+        [
+         230,
+         135
+        ],
+        [
+         230,
+         185
+        ],
+        [
+         200,
+         215
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         215
+        ],
+        [
+         230,
+         185
+        ],
+        [
+         230,
+         235
+        ],
+        [
+         200,
+         265
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         85
+        ],
+        [
+         260,
+         55
+        ],
+        [
+         260,
+         105
+        ],
+        [
+         230,
+         135
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         135
+        ],
+        [
+         260,
+         105
+        ],
+        [
+         260,
+         155
+        ],
+        [
+         230,
+         185
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         185
+        ],
+        [
+         260,
+         155
+        ],
+        [
+         260,
+         205
+        ],
+        [
+         230,
+         235
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         55
+        ],
+        [
+         290,
+         25
+        ],
+        [
+         290,
+         75
+        ],
+        [
+         260,
+         105
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         105
+        ],
+        [
+         290,
+         75
+        ],
+        [
+         290,
+         125
+        ],
+        [
+         260,
+         155
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         260,
+         155
+        ],
+        [
+         290,
+         125
+        ],
+        [
+         290,
+         175
+        ],
+        [
+         260,
+         205
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        120
+       ],
+       "v": "3 × 3 × 3 = 27 small cubes",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        150
+       ],
+       "v": "corners: 8 (3 faces painted)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        175
+       ],
+       "v": "edges: 12 (2 faces)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        200
+       ],
+       "v": "faces: 6 (1 face)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        340,
+        225
+       ],
+       "v": "centre: 1 (no paint)",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A painted 3 cm cube cut into 1 cm cubes. 8 + 12 + 6 + 1 = 27 = 3³."
+    },
+    "examples": [
+     {
+      "question": "Find the cube root of $91125$ without factorising fully.",
+      "steps": [
+       "Last digit $5$: cube root ends in $5$",
+       "$91$ lies between $4^3=64$ and $5^3=125$"
+      ],
+      "result": "$45$"
+     },
+     {
+      "question": "Find the smallest number by which $3600$ must be multiplied to make it a perfect cube.",
+      "steps": [
+       "$3600=2^4\\times3^2\\times5^2$",
+       "Need $2^2\\times3\\times5$ more"
+      ],
+      "result": "$60$; the cube is $216000=60^3$"
+     },
+     {
+      "question": "A cube of side $3$ cm is painted and cut into $1$ cm cubes. How many have exactly $2$ painted faces?",
+      "steps": [
+       "They are the middle cubes of the $12$ edges",
+       "Each edge has $3-2=1$ such cube"
+      ],
+      "result": "$12$"
+     },
+     {
+      "question": "Three cubes of sides $3$ cm, $4$ cm and $5$ cm are melted into one cube. Find its side.",
+      "steps": [
+       "Volume $=27+64+125=216$",
+       "$\\sqrt[3]{216}$"
+      ],
+      "result": "$6$ cm"
+     }
+    ]
    }
   ]
  },
@@ -4441,6 +6527,178 @@
       "result": "$83$ or $38$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Write a two-digit number as $10a+b$ and a three-digit number as $100a+10b+c$. Then algebra shows why a test of divisibility or a number trick always works."
+    ],
+    "formulas": [
+     "$\\overline{ab}+\\overline{ba}=11(a+b)$",
+     "$\\overline{ab}-\\overline{ba}=9(a-b)$",
+     "Divisible by $11$: alternate digit sums differ by a multiple of $11$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 250,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         65.0,
+         40
+        ],
+        [
+         215.0,
+         40
+        ],
+        [
+         215.0,
+         100
+        ],
+        [
+         65.0,
+         100
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        140.0,
+        78.0
+       ],
+       "v": "A B"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         245.0,
+         40
+        ],
+        [
+         395.0,
+         40
+        ],
+        [
+         395.0,
+         100
+        ],
+        [
+         245.0,
+         100
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        78.0
+       ],
+       "v": "+ B A"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         425.0,
+         40
+        ],
+        [
+         575.0,
+         40
+        ],
+        [
+         575.0,
+         100
+        ],
+        [
+         425.0,
+         100
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        500.0,
+        78.0
+       ],
+       "v": "= 1 3 2"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        150
+       ],
+       "v": "(10A + B) + (10B + A) = 11(A + B)",
+       "color": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        185
+       ],
+       "v": "11(A + B) = 132, so A + B = 12",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        215
+       ],
+       "v": "A − B = 2 gives A = 7, B = 5: 75 + 57 = 132",
+       "color": "green",
+       "size": "s"
+      }
+     ],
+     "caption": "Write the number in general form first. The form shows which number always divides the answer."
+    },
+    "examples": [
+     {
+      "question": "The sum of a two-digit number and its reverse is $132$, and the digits differ by $2$. Find the number (tens digit larger).",
+      "steps": [
+       "$11(a+b)=132$, so $a+b=12$",
+       "$a-b=2$"
+      ],
+      "result": "$75$"
+     },
+     {
+      "question": "Show that $\\overline{abab}$ is always divisible by $101$.",
+      "steps": [
+       "$\\overline{abab}=1000a+100b+10a+b$",
+       "$=1010a+101b=101(10a+b)$"
+      ],
+      "result": "It is $101\\times\\overline{ab}$"
+     },
+     {
+      "question": "Find the digits $x$ and $y$ if $\\overline{2x6y}$ is divisible by both $9$ and $5$, and $y\\ne0$.",
+      "steps": [
+       "Divisible by $5$ and $y\\ne0$: $y=5$",
+       "Digit sum $2+x+6+5=13+x$ must be $18$"
+      ],
+      "result": "$x=5$, $y=5$: $2565$"
+     },
+     {
+      "question": "Prove that the difference of a three-digit number and the number formed by reversing it is divisible by $99$.",
+      "steps": [
+       "$(100a+10b+c)-(100c+10b+a)$",
+       "$=99a-99c$"
+      ],
+      "result": "$99(a-c)$"
+     }
+    ]
    }
   ]
  },
@@ -5144,6 +7402,172 @@
        "$20+28-36$"
       ],
       "result": "$12$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In a survey problem, put $x$ in the overlap first, then write every other region in terms of $x$. The regions must add up to the total. For two sets, $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$."
+    ],
+    "formulas": [
+     "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$",
+     "$n(A-B)=n(A)-n(A\\cap B)$",
+     "A set with $n$ elements has $2^n$ subsets"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         30
+        ],
+        [
+         580,
+         30
+        ],
+        [
+         580,
+         250
+        ],
+        [
+         60,
+         250
+        ]
+       ],
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        75,
+        52
+       ],
+       "v": "U",
+       "anchor": "start"
+      },
+      {
+       "t": "circle",
+       "c": [
+        260,
+        140
+       ],
+       "r": 95,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        380,
+        140
+       ],
+       "r": 95,
+       "fill": "green"
+      },
+      {
+       "t": "circle",
+       "c": [
+        260,
+        140
+       ],
+       "r": 95,
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        210,
+        145
+       ],
+       "v": "25 − x",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        145
+       ],
+       "v": "x",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        430,
+        145
+       ],
+       "v": "30 − x",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        170,
+        62
+       ],
+       "v": "Hindi",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        62
+       ],
+       "v": "English",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        520,
+        238
+       ],
+       "v": "none: 5",
+       "size": "s"
+      }
+     ],
+     "caption": "Of 50 students, 25 speak Hindi, 30 speak English, 5 speak neither. 25 − x + x + 30 − x + 5 = 50 gives x = 10."
+    },
+    "examples": [
+     {
+      "question": "Of $50$ students, $25$ speak Hindi, $30$ speak English and $5$ speak neither. How many speak both?",
+      "steps": [
+       "Speak at least one: $45$",
+       "$45=25+30-x$"
+      ],
+      "result": "$10$"
+     },
+     {
+      "question": "A set has $64$ subsets. How many elements does it have, and how many proper subsets?",
+      "steps": [
+       "$2^n=64$",
+       "Proper subsets $=64-1$"
+      ],
+      "result": "$6$ elements; $63$ proper subsets"
+     },
+     {
+      "question": "$U=\\{1,2,\\dots,10\\}$, $A=\\{$primes$\\}$, $B=\\{$odd numbers$\\}$. Find $n(A\\cup B)$ and $(A\\cup B)'$.",
+      "steps": [
+       "$A=\\{2,3,5,7\\}$, $B=\\{1,3,5,7,9\\}$",
+       "$A\\cup B=\\{1,2,3,5,7,9\\}$"
+      ],
+      "result": "$6$; $\\{4,6,8,10\\}$"
+     },
+     {
+      "question": "$n(A)=20$, $n(B)=15$. Find the greatest and the least possible values of $n(A\\cup B)$.",
+      "steps": [
+       "Greatest when $A\\cap B=\\varnothing$",
+       "Least when $B\\subseteq A$"
+      ],
+      "result": "$35$ and $20$"
      }
     ]
    }
@@ -6024,6 +8448,183 @@
       "result": "$8\\%$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Successive percent changes multiply. A change of $a\\%$ followed by $b\\%$ gives a net change of $a+b+\\dfrac{ab}{100}$ percent. Use a negative number for a fall. In mixtures, the part that does not change stays the same."
+    ],
+    "formulas": [
+     "Net change $=a+b+\\dfrac{ab}{100}$ percent",
+     "New value $=$ old $\\times\\left(1+\\dfrac{a}{100}\\right)$",
+     "If $A$ is $r\\%$ more than $B$, $B$ is $\\dfrac{100r}{100+r}\\%$ less than $A$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 250,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         40
+        ],
+        [
+         440,
+         40
+        ],
+        [
+         440,
+         80
+        ],
+        [
+         100,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        90,
+        67
+       ],
+       "v": "start",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        450,
+        67
+       ],
+       "v": "100",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         100
+        ],
+        [
+         542.0,
+         100
+        ],
+        [
+         542.0,
+         140
+        ],
+        [
+         100,
+         140
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        90,
+        127
+       ],
+       "v": "+30%",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        552.0,
+        127
+       ],
+       "v": "130",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         160
+        ],
+        [
+         453.6,
+         160
+        ],
+        [
+         453.6,
+         200
+        ],
+        [
+         100,
+         200
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        90,
+        187
+       ],
+       "v": "−20%",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        463.6,
+        187
+       ],
+       "v": "104",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A rise of 30% and then a fall of 20% do not give +10%: the fall is 20% of the bigger number 130. Net change +4%."
+    },
+    "examples": [
+     {
+      "question": "A price rises $30\\%$ and then falls $20\\%$. Find the net change.",
+      "steps": [
+       "$30+(-20)+\\dfrac{30\\times(-20)}{100}$"
+      ],
+      "result": "A rise of $4\\%$"
+     },
+     {
+      "question": "The price of tea rises by $60\\%$. By what percent must a family cut its use to keep the bill the same?",
+      "steps": [
+       "$\\dfrac{100\\times60}{160}$"
+      ],
+      "result": "$37.5\\%$"
+     },
+     {
+      "question": "$40$ L of milk has $10\\%$ water. How much water must be added so that water is $20\\%$ of the new mixture?",
+      "steps": [
+       "Milk $=36$ L and does not change",
+       "Milk is $80\\%$ of the new mixture: $36\\div0.8=45$"
+      ],
+      "result": "$5$ L"
+     },
+     {
+      "question": "In an election between two candidates, the winner gets $58\\%$ of the votes and wins by $1200$ votes. Find the total votes.",
+      "steps": [
+       "Margin $=58\\%-42\\%=16\\%$",
+       "$16\\%$ of total $=1200$"
+      ],
+      "result": "$7500$"
+     }
+    ]
    }
   ]
  },
@@ -6747,6 +9348,238 @@
        "Two give $28\\%$"
       ],
       "result": "One discount of $30\\%$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Take the cost price as $100$ when no amount is given. Profit and loss are percents of CP. Discount is a percent of MP. When two items sell at the same price, one at $x\\%$ profit and one at $x\\%$ loss, there is always a loss of $\\dfrac{x^2}{100}\\%$."
+    ],
+    "formulas": [
+     "SP $=$ CP $\\times\\dfrac{100+\\text{gain}\\%}{100}$",
+     "SP $=$ MP $\\times\\dfrac{100-\\text{discount}\\%}{100}$",
+     "Same SP, $x\\%$ gain and $x\\%$ loss: loss $=\\dfrac{x^2}{100}\\%$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 240,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         50.0,
+         60
+        ],
+        [
+         200.0,
+         60
+        ],
+        [
+         200.0,
+         120
+        ],
+        [
+         50.0,
+         120
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        125.0,
+        98.0
+       ],
+       "v": "CP 100"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         245.0,
+         60
+        ],
+        [
+         395.0,
+         60
+        ],
+        [
+         395.0,
+         120
+        ],
+        [
+         245.0,
+         120
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        98.0
+       ],
+       "v": "MP 160"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         440.0,
+         60
+        ],
+        [
+         590.0,
+         60
+        ],
+        [
+         590.0,
+         120
+        ],
+        [
+         440.0,
+         120
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        515.0,
+        98.0
+       ],
+       "v": "SP 120"
+      },
+      {
+       "t": "line",
+       "p": [
+        210,
+        90,
+        240,
+        90
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        240,
+        90,
+        229.2,
+        95.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        240,
+        90,
+        229.2,
+        84.8
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        405,
+        90,
+        435,
+        90
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        435,
+        90,
+        424.2,
+        95.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        435,
+        90,
+        424.2,
+        84.8
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "text",
+       "p": [
+        225,
+        150
+       ],
+       "v": "+60%",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        150
+       ],
+       "v": "−25%",
+       "color": "coral",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        200
+       ],
+       "v": "profit 20% on CP, discount 25% on MP",
+       "color": "purple"
+      }
+     ],
+     "caption": "Take CP = 100. Mark up on CP, then discount on MP. Profit percent is always on CP and discount percent on MP."
+    },
+    "examples": [
+     {
+      "question": "A shop marks goods $60\\%$ above cost and gives a $25\\%$ discount. Find the profit percent.",
+      "steps": [
+       "CP $100$, MP $160$",
+       "SP $=160\\times0.75=120$"
+      ],
+      "result": "$20\\%$"
+     },
+     {
+      "question": "A man sells two phones at ₹$9600$ each, one at $20\\%$ profit and one at $20\\%$ loss. Find his overall gain or loss.",
+      "steps": [
+       "CPs: $\\dfrac{9600}{1.2}=8000$ and $\\dfrac{9600}{0.8}=12000$",
+       "Total CP $20000$, total SP $19200$"
+      ],
+      "result": "Loss of ₹$800$, that is $4\\%$"
+     },
+     {
+      "question": "How much above cost must a shop mark an item so that it gains $17\\%$ after a $10\\%$ discount?",
+      "steps": [
+       "CP $100$, SP $117$",
+       "MP $=\\dfrac{117}{0.9}$"
+      ],
+      "result": "$30\\%$ above cost"
+     },
+     {
+      "question": "A dishonest trader uses a $900$ g weight for $1$ kg and sells at cost price. Find his gain percent.",
+      "steps": [
+       "He gives $900$ g for the price of $1000$ g",
+       "Gain $=\\dfrac{100}{900}\\times100$"
+      ],
+      "result": "$11\\tfrac19\\%$"
      }
     ]
    }
@@ -7704,6 +10537,93 @@
        "$8000\\times1.05^2=8820$"
       ],
       "result": "₹$820$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In compound interest each year's interest is added to the principal. The interest of one year is $R\\%$ more than the interest of the year before. Use this to find the rate or the principal from two interests."
+    ],
+    "formulas": [
+     "$A=P\\left(1+\\dfrac{R}{100}\\right)^n$",
+     "CI $-$ SI for $2$ years $=P\\left(\\dfrac{R}{100}\\right)^2$",
+     "Interest of year $2$ $=$ interest of year $1$ $\\times\\left(1+\\dfrac{R}{100}\\right)$"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Year",
+       "Principal (₹)",
+       "Interest at 10% (₹)",
+       "SI each year (₹)"
+      ],
+      [
+       "1",
+       "10,000",
+       "1,000",
+       "1,000"
+      ],
+      [
+       "2",
+       "11,000",
+       "1,100",
+       "1,000"
+      ],
+      [
+       "3",
+       "12,100",
+       "1,210",
+       "1,000"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     "caption": "Compound interest earns interest on interest: the yearly interest grows (1000, 1100, 1210) while simple interest stays 1000."
+    },
+    "examples": [
+     {
+      "question": "The CI on a sum for the first year is ₹$500$ and for the second year is ₹$540$. Find the rate and the sum.",
+      "steps": [
+       "$540-500=40$ is interest on $500$",
+       "$R=\\dfrac{40}{500}\\times100$; sum $=\\dfrac{500\\times100}{8}$"
+      ],
+      "result": "$R=8\\%$; sum ₹$6250$"
+     },
+     {
+      "question": "The difference between CI and SI on a sum for $2$ years at $5\\%$ is ₹$25$. Find the sum.",
+      "steps": [
+       "$P\\times\\left(\\dfrac{5}{100}\\right)^2=25$",
+       "$P=25\\times400$"
+      ],
+      "result": "₹$10\\,000$"
+     },
+     {
+      "question": "A sum becomes ₹$7260$ in $2$ years and ₹$7986$ in $3$ years at CI. Find the rate and the sum.",
+      "steps": [
+       "$7986-7260=726$ is interest on $7260$ for $1$ year",
+       "$R=10\\%$; $P=\\dfrac{7260}{1.21}$"
+      ],
+      "result": "$10\\%$; ₹$6000$"
+     },
+     {
+      "question": "At what rate does a sum become $1.44$ times itself in $2$ years at CI?",
+      "steps": [
+       "$\\left(1+\\dfrac{R}{100}\\right)^2=1.44$",
+       "$1+\\dfrac{R}{100}=1.2$"
+      ],
+      "result": "$20\\%$"
      }
     ]
    }
@@ -9801,6 +12721,85 @@
       "result": "$675$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When several quantities change together, compare each with the unknown. More men, fewer days: inverse. More work, more days: direct. The product men $\\times$ hours $\\times$ days divided by work stays the same."
+    ],
+    "formulas": [
+     "$\\dfrac{M_1H_1D_1}{W_1}=\\dfrac{M_2H_2D_2}{W_2}$",
+     "Work in $1$ day $=\\dfrac{1}{\\text{days for the whole job}}$",
+     "A leak takes away work: subtract its rate"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "",
+       "Men",
+       "Hours a day",
+       "Days",
+       "Work"
+      ],
+      [
+       "Given",
+       "12",
+       "8",
+       "10",
+       "1 wall"
+      ],
+      [
+       "Asked",
+       "16",
+       "6",
+       "x",
+       "2 walls"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       3
+      ]
+     ],
+     "caption": "Men × hours × days is the total effort, and it varies directly as the work: 12 × 8 × 10 ÷ 1 = 16 × 6 × x ÷ 2."
+    },
+    "examples": [
+     {
+      "question": "$12$ men working $8$ hours a day build a wall in $10$ days. How many days will $16$ men working $6$ hours a day take to build $2$ such walls?",
+      "steps": [
+       "$\\dfrac{12\\times8\\times10}{1}=\\dfrac{16\\times6\\times x}{2}$",
+       "$960=48x$"
+      ],
+      "result": "$20$ days"
+     },
+     {
+      "question": "A tap fills a tank in $6$ hours. A leak empties the full tank in $9$ hours. How long does the tap take to fill the tank with the leak open?",
+      "steps": [
+       "Net work per hour $=\\dfrac16-\\dfrac19=\\dfrac{1}{18}$"
+      ],
+      "result": "$18$ hours"
+     },
+     {
+      "question": "A and B do a job in $12$ days, B and C in $15$ days, and C and A in $20$ days. How long does A alone take?",
+      "steps": [
+       "$2(A+B+C)=\\dfrac1{12}+\\dfrac1{15}+\\dfrac1{20}=\\dfrac15$",
+       "$A+B+C=\\dfrac1{10}$; $A=\\dfrac1{10}-\\dfrac1{15}$"
+      ],
+      "result": "$30$ days"
+     },
+     {
+      "question": "A camp has food for $200$ people for $30$ days. After $10$ days, $50$ more people join. How long does the rest of the food last?",
+      "steps": [
+       "Food left feeds $200$ for $20$ days",
+       "$200\\times20=250\\times x$"
+      ],
+      "result": "$16$ days"
+     }
+    ]
    }
   ]
  },
@@ -10484,6 +13483,221 @@
        "At $x=5$: $75-5-2$"
       ],
       "result": "$3x^2-x-2$; $68$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "To find a missing expression, use the inverse operation: subtract to undo an addition and divide to undo a multiplication. When an expression is divided by a factor, the remainder is $0$."
+    ],
+    "formulas": [
+     "Dividend $=$ divisor $\\times$ quotient $+$ remainder",
+     "Value of $p(x)$ at $x=a$ is the remainder on division by $x-a$",
+     "Area of a rectangle $=$ length $\\times$ breadth"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 260,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         50
+        ],
+        [
+         420,
+         50
+        ],
+        [
+         420,
+         230
+        ],
+        [
+         120,
+         230
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         50
+        ],
+        [
+         300,
+         50
+        ],
+        [
+         300,
+         230
+        ],
+        [
+         120,
+         230
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         170
+        ],
+        [
+         300,
+         170
+        ],
+        [
+         300,
+         230
+        ],
+        [
+         120,
+         230
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        210,
+        30
+       ],
+       "v": "2x",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        360,
+        30
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        100,
+        115
+       ],
+       "v": "x",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        100,
+        205
+       ],
+       "v": "1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        210,
+        115
+       ],
+       "v": "2x²",
+       "color": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        360,
+        140
+       ],
+       "v": "3(x + 1)",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        210,
+        205
+       ],
+       "v": "2x",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        450,
+        120
+       ],
+       "v": "(2x + 3)(x + 1)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        450,
+        150
+       ],
+       "v": "= 2x² + 2x + 3x + 3",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        450,
+        180
+       ],
+       "v": "= 2x² + 5x + 3",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A rectangle (2x + 3) by (x + 1) splits into pieces. Their areas add up to the product."
+    },
+    "examples": [
+     {
+      "question": "What must be subtracted from $3x^2-5x+7$ to get $x^2+2x-4$?",
+      "steps": [
+       "Required $=(3x^2-5x+7)-(x^2+2x-4)$"
+      ],
+      "result": "$2x^2-7x+11$"
+     },
+     {
+      "question": "The area of a rectangle is $6x^2+7x-3$ and its length is $3x-1$. Find the breadth and the perimeter.",
+      "steps": [
+       "$(6x^2+7x-3)\\div(3x-1)=2x+3$",
+       "Perimeter $=2(3x-1+2x+3)$"
+      ],
+      "result": "Breadth $2x+3$; perimeter $10x+4$"
+     },
+     {
+      "question": "Find $k$ so that $x^2+kx-12$ is exactly divisible by $x+4$.",
+      "steps": [
+       "Put $x=-4$: $16-4k-12=0$"
+      ],
+      "result": "$k=1$"
+     },
+     {
+      "question": "Simplify $(a+b)(a-b)(a^2+b^2)-(a^4-b^4)$ and explain the answer.",
+      "steps": [
+       "$(a+b)(a-b)=a^2-b^2$",
+       "$(a^2-b^2)(a^2+b^2)=a^4-b^4$"
+      ],
+      "result": "$0$: the two expressions are the same"
      }
     ]
    }
@@ -11357,6 +14571,395 @@
       "result": "$35$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "The square of a trinomial has $6$ terms: three squares and three double products. Many problems give a sum and a product and ask for another expression. Write the asked expression using the given ones."
+    ],
+    "formulas": [
+     "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca$",
+     "$a^2+b^2+c^2=(a+b+c)^2-2(ab+bc+ca)$",
+     "$x^2+\\dfrac{1}{x^2}=\\left(x-\\dfrac1x\\right)^2+2$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         30
+        ],
+        [
+         220,
+         30
+        ],
+        [
+         220,
+         150
+        ],
+        [
+         100,
+         150
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        160.0,
+        96.0
+       ],
+       "v": "a²",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         30
+        ],
+        [
+         298.0,
+         30
+        ],
+        [
+         298.0,
+         150
+        ],
+        [
+         220,
+         150
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        259.0,
+        96.0
+       ],
+       "v": "ab",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         298.0,
+         30
+        ],
+        [
+         346.0,
+         30
+        ],
+        [
+         346.0,
+         150
+        ],
+        [
+         298.0,
+         150
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        322.0,
+        96.0
+       ],
+       "v": "ac",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         150
+        ],
+        [
+         220,
+         150
+        ],
+        [
+         220,
+         228.0
+        ],
+        [
+         100,
+         228.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        160.0,
+        195.0
+       ],
+       "v": "ab",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         150
+        ],
+        [
+         298.0,
+         150
+        ],
+        [
+         298.0,
+         228.0
+        ],
+        [
+         220,
+         228.0
+        ]
+       ],
+       "fill": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        259.0,
+        195.0
+       ],
+       "v": "b²",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         298.0,
+         150
+        ],
+        [
+         346.0,
+         150
+        ],
+        [
+         346.0,
+         228.0
+        ],
+        [
+         298.0,
+         228.0
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        322.0,
+        195.0
+       ],
+       "v": "bc",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         228.0
+        ],
+        [
+         220,
+         228.0
+        ],
+        [
+         220,
+         276.0
+        ],
+        [
+         100,
+         276.0
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        160.0,
+        258.0
+       ],
+       "v": "ac",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         220,
+         228.0
+        ],
+        [
+         298.0,
+         228.0
+        ],
+        [
+         298.0,
+         276.0
+        ],
+        [
+         220,
+         276.0
+        ]
+       ],
+       "fill": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        259.0,
+        258.0
+       ],
+       "v": "bc",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         298.0,
+         228.0
+        ],
+        [
+         346.0,
+         228.0
+        ],
+        [
+         346.0,
+         276.0
+        ],
+        [
+         298.0,
+         276.0
+        ]
+       ],
+       "fill": "pink"
+      },
+      {
+       "t": "text",
+       "p": [
+        322.0,
+        258.0
+       ],
+       "v": "c²",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        160.0,
+        22
+       ],
+       "v": "a",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        259.0,
+        22
+       ],
+       "v": "b",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        322.0,
+        22
+       ],
+       "v": "c",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        366.0,
+        120
+       ],
+       "v": "(a + b + c)²",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        366.0,
+        150
+       ],
+       "v": "= a² + b² + c²",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        366.0,
+        180
+       ],
+       "v": "+ 2ab + 2bc + 2ca",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A square of side a + b + c splits into 3 squares and 6 rectangles: each product ab, bc, ca appears twice."
+    },
+    "examples": [
+     {
+      "question": "Expand $(2x+3y-z)^2$.",
+      "steps": [
+       "Squares: $4x^2$, $9y^2$, $z^2$",
+       "Double products: $2(2x)(3y)$, $2(3y)(-z)$, $2(-z)(2x)$"
+      ],
+      "result": "$4x^2+9y^2+z^2+12xy-6yz-4zx$"
+     },
+     {
+      "question": "If $a+b+c=12$ and $ab+bc+ca=47$, find $a^2+b^2+c^2$.",
+      "steps": [
+       "$a^2+b^2+c^2=144-2\\times47$"
+      ],
+      "result": "$50$"
+     },
+     {
+      "question": "If $a^2+b^2+c^2=29$ and $ab+bc+ca=26$, find $a+b+c$ (positive).",
+      "steps": [
+       "$(a+b+c)^2=29+52=81$"
+      ],
+      "result": "$9$"
+     },
+     {
+      "question": "If $x+\\dfrac1x=3$, find $x^4+\\dfrac{1}{x^4}$.",
+      "steps": [
+       "$x^2+\\dfrac{1}{x^2}=9-2=7$",
+       "Square again: $49-2$"
+      ],
+      "result": "$47$"
+     }
+    ]
    }
   ]
  },
@@ -12127,6 +15730,90 @@
       "result": "$(a+b+2c)(a+b-2c)$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Some expressions need two steps: first take out a common factor or make a perfect square, then use a difference of squares. Look for hidden squares such as $x^4=(x^2)^2$."
+    ],
+    "formulas": [
+     "$a^2-b^2=(a+b)(a-b)$",
+     "$x^2+(p+q)x+pq=(x+p)(x+q)$",
+     "$a^2\\pm2ab+b^2=(a\\pm b)^2$"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Pair of numbers",
+       "Product",
+       "Sum"
+      ],
+      [
+       "2 and −12",
+       "−24",
+       "−10"
+      ],
+      [
+       "3 and −8",
+       "−24",
+       "−5"
+      ],
+      [
+       "−3 and 8",
+       "−24",
+       "5"
+      ],
+      [
+       "4 and −6",
+       "−24",
+       "−2"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "caption": "To factorise x² − 5x − 24, list the pairs with product −24 and pick the pair with sum −5: (x + 3)(x − 8)."
+    },
+    "examples": [
+     {
+      "question": "Factorise $x^4+4$.",
+      "steps": [
+       "Add and subtract $4x^2$: $(x^2+2)^2-(2x)^2$"
+      ],
+      "result": "$(x^2+2x+2)(x^2-2x+2)$"
+     },
+     {
+      "question": "Factorise $a^2-2ab+b^2-c^2$.",
+      "steps": [
+       "$(a-b)^2-c^2$"
+      ],
+      "result": "$(a-b+c)(a-b-c)$"
+     },
+     {
+      "question": "Factorise $(x+y)^2-5(x+y)+6$.",
+      "steps": [
+       "Put $t=x+y$: $t^2-5t+6=(t-2)(t-3)$"
+      ],
+      "result": "$(x+y-2)(x+y-3)$"
+     },
+     {
+      "question": "Use factors to evaluate $\\dfrac{57^2-43^2}{57-43}$ quickly.",
+      "steps": [
+       "$\\dfrac{(57+43)(57-43)}{57-43}$"
+      ],
+      "result": "$100$"
+     }
+    ]
    }
   ]
  },
@@ -12810,6 +16497,87 @@
        "$600-10x=480$"
       ],
       "result": "$12$ ten-rupee and $18$ twenty-rupee notes"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "For a word problem, name one unknown and make a table. Write each other quantity in terms of it. Find two expressions for the same quantity and set them equal."
+    ],
+    "formulas": [
+     "Distance $=$ speed $\\times$ time",
+     "Digit problems: number $=10a+b$",
+     "Check the answer in the words of the problem"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "",
+       "Speed (km per h)",
+       "Time (h)",
+       "Distance (km)"
+      ],
+      [
+       "Going",
+       "x",
+       "3",
+       "3x"
+      ],
+      [
+       "Coming back",
+       "x − 10",
+       "4",
+       "4(x − 10)"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "caption": "A table turns a word problem into an equation. The distance is the same both ways: 3x = 4(x − 10), so x = 40."
+    },
+    "examples": [
+     {
+      "question": "A car goes to a town at a certain speed in $3$ hours and returns $10$ km per hour slower in $4$ hours. Find the speed and the distance.",
+      "steps": [
+       "$3x=4(x-10)$",
+       "$x=40$"
+      ],
+      "result": "$40$ km per hour; $120$ km"
+     },
+     {
+      "question": "The digits of a two-digit number add up to $12$. The number is $7$ times the sum of its digits. Find it.",
+      "steps": [
+       "Let the units digit be $b$: number $=10(12-b)+b=120-9b$",
+       "$120-9b=7\\times12=84$"
+      ],
+      "result": "$b=4$: the number is $84$"
+     },
+     {
+      "question": "Solve $\\dfrac{x-1}{2}-\\dfrac{x-2}{3}=\\dfrac{x-3}{4}+1$.",
+      "steps": [
+       "Multiply by $12$: $6(x-1)-4(x-2)=3(x-3)+12$",
+       "$2x+2=3x+3$"
+      ],
+      "result": "$x=-1$"
+     },
+     {
+      "question": "The ages of a father and his son add up to $50$. Five years ago, the father was $7$ times as old as the son. Find their ages.",
+      "steps": [
+       "Son $x$, father $50-x$",
+       "$45-x=7(x-5)$, so $8x=80$"
+      ],
+      "result": "Son $10$, father $40$"
      }
     ]
    }
@@ -13809,6 +17577,320 @@
       "result": "$20$ boxes"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When two inequations must both be true, solve each one, then take the common part. When you multiply or divide both sides by a negative number, reverse the sign. In word problems, \"at least\" means $\\ge$ and \"at most\" means $\\le$."
+    ],
+    "formulas": [
+     "If $a<b$ and $c<0$, then $ac>bc$",
+     "\"at least $k$\": $\\ge k$",
+     "Common part of $x\\ge p$ and $x<q$: $p\\le x<q$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 240,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        60.0,
+        140,
+        580.0,
+        140
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60.0,
+        132,
+        60.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        60.0,
+        172
+       ],
+       "v": "−4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        125.0,
+        132,
+        125.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        125.0,
+        172
+       ],
+       "v": "−3",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        190.0,
+        132,
+        190.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        190.0,
+        172
+       ],
+       "v": "−2",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        255.0,
+        132,
+        255.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        255.0,
+        172
+       ],
+       "v": "−1",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        320.0,
+        132,
+        320.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        172
+       ],
+       "v": "0",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        385.0,
+        132,
+        385.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        385.0,
+        172
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        450.0,
+        132,
+        450.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        450.0,
+        172
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        515.0,
+        132,
+        515.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        515.0,
+        172
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        580.0,
+        132,
+        580.0,
+        148
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        580.0,
+        172
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        190.0,
+        120,
+        580.0,
+        120
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        385.0,
+        108
+       ],
+       "v": "x ≥ −2",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        60.0,
+        78,
+        515.0,
+        78
+       ],
+       "s": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        255.0,
+        66
+       ],
+       "v": "x < 3",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "dot",
+       "p": [
+        190.0,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "dot",
+       "p": [
+        255.0,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "dot",
+       "p": [
+        320.0,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "dot",
+       "p": [
+        385.0,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "dot",
+       "p": [
+        450.0,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        215
+       ],
+       "v": "Both: −2 ≤ x < 3, x ∈ Z gives {−2, −1, 0, 1, 2}",
+       "color": "purple",
+       "size": "s"
+      }
+     ],
+     "caption": "Solve each inequation, draw both on one number line, and keep only the part covered by both."
+    },
+    "examples": [
+     {
+      "question": "Solve $2x+5\\ge1$ and $3x-2<7$, $x\\in\\mathbb{Z}$.",
+      "steps": [
+       "$2x\\ge-4$, so $x\\ge-2$",
+       "$3x<9$, so $x<3$"
+      ],
+      "result": "$\\{-2,-1,0,1,2\\}$"
+     },
+     {
+      "question": "Solve $-3\\le\\dfrac{1-2x}{3}<1$, $x\\in\\mathbb{R}$.",
+      "steps": [
+       "Multiply by $3$: $-9\\le1-2x<3$",
+       "Subtract $1$ and divide by $-2$ (reverse): $5\\ge x>-1$"
+      ],
+      "result": "$-1<x\\le5$"
+     },
+     {
+      "question": "Find the greatest three consecutive odd numbers whose sum is less than $60$.",
+      "steps": [
+       "$(2n-1)+(2n+1)+(2n+3)<60$",
+       "$6n+3<60$, $n\\le9$"
+      ],
+      "result": "$17$, $19$, $21$"
+     },
+     {
+      "question": "A student has marks $62$ and $70$ in two tests. What must she score in the third test for an average of at least $68$?",
+      "steps": [
+       "$\\dfrac{62+70+x}{3}\\ge68$",
+       "$132+x\\ge204$"
+      ],
+      "result": "At least $72$"
+     }
+    ]
    }
   ]
  },
@@ -14476,6 +18558,167 @@
        "$(n-2)180=4\\times360$"
       ],
       "result": "$n=10$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "For a regular polygon, the exterior angle is the easiest way in: each exterior angle is $\\dfrac{360^\\circ}{n}$, and each interior angle is $180^\\circ$ minus it. A regular polygon exists only when $360$ divided by the exterior angle is a whole number at least $3$."
+    ],
+    "formulas": [
+     "Interior angle sum $=(n-2)\\times180^\\circ$",
+     "Exterior angle of a regular polygon $=\\dfrac{360^\\circ}{n}$",
+     "Diagonals $=\\dfrac{n(n-3)}{2}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200.0,
+         40.0
+        ],
+        [
+         95.4,
+         116.0
+        ],
+        [
+         135.3,
+         239.0
+        ],
+        [
+         264.7,
+         239.0
+        ],
+        [
+         304.6,
+         116.0
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        200.0,
+        40.0,
+        135.3,
+        239.0
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "line",
+       "p": [
+        200.0,
+        40.0,
+        264.7,
+        239.0
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "text",
+       "p": [
+        200.0,
+        28.0
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        70
+       ],
+       "v": "3 triangles from one vertex",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        100
+       ],
+       "v": "sum = 3 × 180° = 540°",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        140
+       ],
+       "v": "n sides: (n − 2) triangles",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        170
+       ],
+       "v": "sum = (n − 2) × 180°",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        210
+       ],
+       "v": "exterior angles always add to 360°",
+       "color": "green",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Diagonals from one vertex cut a pentagon into 3 triangles. This gives the angle sum of any polygon."
+    },
+    "examples": [
+     {
+      "question": "A polygon has $35$ diagonals. How many sides does it have?",
+      "steps": [
+       "$\\dfrac{n(n-3)}{2}=35$, so $n(n-3)=70$",
+       "$10\\times7=70$"
+      ],
+      "result": "$10$ sides"
+     },
+     {
+      "question": "In a regular polygon the interior angle is $108^\\circ$ more than the exterior angle. Find the number of sides.",
+      "steps": [
+       "$i+e=180^\\circ$ and $i-e=108^\\circ$",
+       "$e=36^\\circ$, $n=\\dfrac{360}{36}$"
+      ],
+      "result": "$10$ sides"
+     },
+     {
+      "question": "Two regular polygons have sides in the ratio $1:2$ and interior angles in the ratio $3:4$. Name them.",
+      "steps": [
+       "Sides $n$ and $2n$: $\\dfrac{n-2}{n}\\times\\dfrac{2n}{2n-2}=\\dfrac{n-2}{n-1}=\\dfrac34$",
+       "$4n-8=3n-3$"
+      ],
+      "result": "$n=5$: a pentagon and a decagon"
+     },
+     {
+      "question": "$ABCDE$ is a regular pentagon. Find $\\angle BAC$ and $\\angle CAD$.",
+      "steps": [
+       "Each angle $108^\\circ$; $\\triangle ABC$ is isosceles: $\\angle BAC=\\dfrac{180-108}{2}$",
+       "$\\angle CAD=108-36-36$"
+      ],
+      "result": "$36^\\circ$ and $36^\\circ$"
      }
     ]
    }
@@ -15402,6 +19645,209 @@
       "result": "$90^\\circ$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "To prove a fact about a special quadrilateral, mark the equal sides and angles first. Then look for isosceles triangles, parallel lines (co-interior angles add to $180^\\circ$) and right triangles (Pythagoras)."
+    ],
+    "formulas": [
+     "Co-interior angles: $\\angle A+\\angle B=180^\\circ$",
+     "Rhombus: diagonals bisect at $90^\\circ$, side $=\\sqrt{\\left(\\dfrac{d_1}{2}\\right)^2+\\left(\\dfrac{d_2}{2}\\right)^2}$",
+     "Rectangle: diagonals are equal and bisect each other"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         40,
+         240
+        ],
+        [
+         400,
+         240
+        ],
+        [
+         490.0,
+         84.1
+        ],
+        [
+         130.0,
+         84.1
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        130.0,
+        84.1,
+        220.0,
+        240
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        490.0,
+        84.1,
+        220.0,
+        240
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        23.0,
+        251.9
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        415.6,
+        255.0
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        507.0,
+        84.2
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        114.4,
+        81.1
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        220.0,
+        264
+       ],
+       "v": "M"
+      },
+      {
+       "t": "line",
+       "p": [
+        130.0,
+        232.0,
+        130.0,
+        248.0
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        310.0,
+        232.0,
+        310.0,
+        248.0
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        78.1,
+        158.1,
+        91.9,
+        166.1
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        438.1,
+        158.1,
+        451.9,
+        166.1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        220.0,
+        210
+       ],
+       "v": "90°",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        480,
+        180
+       ],
+       "v": "AB = 2AD",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        480,
+        210
+       ],
+       "v": "AM = AD, BM = BC",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "M is the mid-point of AB and AB = 2AD. Triangles AMD and BMC are isosceles, and the two base angles at M add to 90°."
+    },
+    "examples": [
+     {
+      "question": "$ABCD$ is a parallelogram with $AB=2AD$ and $M$ the mid-point of $AB$. Prove that $\\angle DMC=90^\\circ$.",
+      "steps": [
+       "$AM=AD$: $\\angle AMD=\\dfrac{180^\\circ-\\angle A}{2}$; $BM=BC$: $\\angle BMC=\\dfrac{180^\\circ-\\angle B}{2}$",
+       "Sum $=\\dfrac{360^\\circ-180^\\circ}{2}=90^\\circ$"
+      ],
+      "result": "$\\angle DMC=180^\\circ-90^\\circ=90^\\circ$"
+     },
+     {
+      "question": "A rhombus has perimeter $40$ cm and one diagonal $12$ cm. Find the other diagonal and the area.",
+      "steps": [
+       "Side $10$; half-diagonals $6$ and $\\sqrt{100-36}=8$",
+       "Area $=\\dfrac12\\times12\\times16$"
+      ],
+      "result": "$16$ cm; $96\\text{ cm}^2$"
+     },
+     {
+      "question": "In rectangle $ABCD$ the diagonals meet at $O$ and $\\angle AOB=2\\angle BOC$. The diagonal is $12$ cm. Find $\\angle OAB$ and the shorter side.",
+      "steps": [
+       "$\\angle BOC=60^\\circ$, and $OB=OC$: $\\triangle BOC$ is equilateral",
+       "$\\angle AOB=120^\\circ$, so $\\angle OAB=30^\\circ$"
+      ],
+      "result": "$30^\\circ$; $BC=6$ cm"
+     },
+     {
+      "question": "$ABCD$ is an isosceles trapezium with $AB\\parallel DC$, $AB=10$ cm, $DC=6$ cm and $\\angle A=60^\\circ$. Find $AD$.",
+      "steps": [
+       "Drop perpendiculars from $D$ and $C$: each end piece is $\\dfrac{10-6}{2}=2$ cm",
+       "In the $30$-$60$-$90$ triangle, $AD=2\\times2$"
+      ],
+      "result": "$4$ cm"
+     }
+    ]
    }
   ]
  },
@@ -16107,6 +20553,195 @@
        "Draw $BD$; arcs from $B$ and $D$ of $4$ and of $6$ on opposite sides"
       ],
       "result": "$AC\\approx8.6$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Some constructions do not give the data in the form you need. First calculate the missing measure, or find a triangle that can be drawn from the data. Then build the rest with parallel lines and arcs."
+    ],
+    "formulas": [
+     "Rhombus: area $=\\dfrac12d_1d_2$, so a missing diagonal can be found",
+     "Trapezium: cut off a triangle with sides $a-b$, and the two slant sides",
+     "Angle sum of a quadrilateral $=360^\\circ$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         90,
+         250
+        ],
+        [
+         440,
+         250
+        ],
+        [
+         392.1,
+         107.9
+        ],
+        [
+         192.1,
+         107.9
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         290,
+         250
+        ],
+        [
+         440,
+         250
+        ],
+        [
+         392.1,
+         107.9
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "line",
+       "p": [
+        290,
+        250,
+        392.1,
+        107.9
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        73.2,
+        262.3
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        456.5,
+        263.3
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        407.3,
+        104.3
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        178.2,
+        102.4
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        290,
+        274
+       ],
+       "v": "E"
+      },
+      {
+       "t": "text",
+       "p": [
+        190.0,
+        274
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        365.0,
+        274
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        292.1,
+        95.9
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        462,
+        178.9
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        319.0,
+        178.9
+       ],
+       "v": "3.5",
+       "color": "orange",
+       "size": "s"
+      }
+     ],
+     "caption": "Trapezium with AB = 7, DC = 4, BC = 3 and AD = 3.5 cm. Draw triangle EBC (3, 3, 3.5) first, because EC = AD and EB = 7 − 4."
+    },
+    "examples": [
+     {
+      "question": "Construct a trapezium $ABCD$ with $AB\\parallel DC$, $AB=7$ cm, $DC=4$ cm, $BC=3$ cm and $AD=3.5$ cm.",
+      "steps": [
+       "Mark $Ep$ on $AB$ with $AE=4$ cm. $AECD$ is a parallelogram, so $EC=AD=3.5$ cm",
+       "Draw $\\triangle EBC$ with sides $3$, $3$, $3.5$ cm, then draw $CD\\parallel AB$ with $CD=4$ cm"
+      ],
+      "result": "The trapezium is fixed by $\\triangle EBC$"
+     },
+     {
+      "question": "A rhombus has area $24\\text{ cm}^2$ and one diagonal $6$ cm. Find the other diagonal and the side, then say how to construct it.",
+      "steps": [
+       "$\\dfrac12\\times6\\times d=24$, so $d=8$",
+       "Side $=\\sqrt{3^2+4^2}=5$"
+      ],
+      "result": "Diagonal $8$ cm, side $5$ cm; draw the diagonals as perpendicular bisectors of each other"
+     },
+     {
+      "question": "In $ABCD$, $\\angle A=80^\\circ$, $\\angle B=110^\\circ$ and $\\angle C=100^\\circ$. Can you draw it with $AB=5$ cm, $BC=4$ cm and $\\angle D=80^\\circ$?",
+      "steps": [
+       "The angle sum must be $360^\\circ$",
+       "$80+110+100=290$, so $\\angle D$ must be $70^\\circ$"
+      ],
+      "result": "No: $\\angle D$ is fixed at $70^\\circ$"
+     },
+     {
+      "question": "Construct a regular hexagon of side $3$ cm with ruler and compass.",
+      "steps": [
+       "Draw a circle of radius $3$ cm",
+       "Step $3$ cm arcs round the circle: the side of a regular hexagon equals the radius"
+      ],
+      "result": "Join the $6$ points"
      }
     ]
    }
@@ -16963,6 +21598,301 @@
       "result": "$1$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Euler's formula $F+V-E=2$ checks whether a solid can exist. For a prism on an $n$-gon base, $F=n+2$, $V=2n$, $E=3n$. For a pyramid on an $n$-gon base, $F=n+1$, $V=n+1$, $E=2n$. In a net of a cube, two faces with one face between them in a row are opposite."
+    ],
+    "formulas": [
+     "$F+V-E=2$",
+     "Prism on $n$-gon: $F=n+2$, $V=2n$, $E=3n$",
+     "Pyramid on $n$-gon: $F=V=n+1$, $E=2n$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 230,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         175,
+         30
+        ],
+        [
+         230,
+         30
+        ],
+        [
+         230,
+         85
+        ],
+        [
+         175,
+         85
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        202.5,
+        64.5
+       ],
+       "v": "1"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         85
+        ],
+        [
+         175,
+         85
+        ],
+        [
+         175,
+         140
+        ],
+        [
+         120,
+         140
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        147.5,
+        119.5
+       ],
+       "v": "2"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         175,
+         85
+        ],
+        [
+         230,
+         85
+        ],
+        [
+         230,
+         140
+        ],
+        [
+         175,
+         140
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        202.5,
+        119.5
+       ],
+       "v": "3"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         85
+        ],
+        [
+         285,
+         85
+        ],
+        [
+         285,
+         140
+        ],
+        [
+         230,
+         140
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        257.5,
+        119.5
+       ],
+       "v": "4"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         285,
+         85
+        ],
+        [
+         340,
+         85
+        ],
+        [
+         340,
+         140
+        ],
+        [
+         285,
+         140
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        312.5,
+        119.5
+       ],
+       "v": "5"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         175,
+         140
+        ],
+        [
+         230,
+         140
+        ],
+        [
+         230,
+         195
+        ],
+        [
+         175,
+         195
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        202.5,
+        174.5
+       ],
+       "v": "6"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        70
+       ],
+       "v": "opposite faces:",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        100
+       ],
+       "v": "1 and 6 (sky)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        125
+       ],
+       "v": "2 and 4 (green)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        150
+       ],
+       "v": "3 and 5 (yellow)",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        190
+       ],
+       "v": "In a row of three, the ends",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        212
+       ],
+       "v": "are opposite faces.",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A net of a cube. Faces of the same colour never touch on the folded cube: they are opposite."
+    },
+    "examples": [
+     {
+      "question": "A prism has $15$ edges. Find its faces and vertices, and name it.",
+      "steps": [
+       "$3n=15$, so $n=5$",
+       "$F=7$, $V=10$"
+      ],
+      "result": "Pentagonal prism: $F=7$, $V=10$"
+     },
+     {
+      "question": "A pyramid has $10$ edges. How many faces and vertices does it have?",
+      "steps": [
+       "$2n=10$, $n=5$",
+       "$F=V=6$"
+      ],
+      "result": "$6$ faces and $6$ vertices; $6+6-10=2$"
+     },
+     {
+      "question": "In the net shown, which face is opposite face $3$?",
+      "steps": [
+       "$3$, $4$, $5$ are in a row: $3$ and $5$ are the ends"
+      ],
+      "result": "Face $5$"
+     },
+     {
+      "question": "A solid has $12$ faces that are all pentagons, and $3$ faces meet at each vertex. Find $E$ and $V$.",
+      "steps": [
+       "Each face has $5$ edges, each edge is shared: $E=\\dfrac{12\\times5}{2}=30$",
+       "$V=2-F+E=20$"
+      ],
+      "result": "$E=30$, $V=20$"
+     }
+    ]
    }
   ]
  },
@@ -17692,6 +22622,213 @@
        "$12x+24=180$"
       ],
       "result": "$13$ cm and $17$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When a figure is not a standard shape, split it into rectangles, triangles and trapeziums. To find a missing parallel side or height, work backwards from the area formula."
+    ],
+    "formulas": [
+     "Trapezium area $=\\dfrac12(a+b)h$",
+     "Quadrilateral with diagonal $d$ and offsets $h_1$, $h_2$: area $=\\dfrac12d(h_1+h_2)$",
+     "Heron: $\\sqrt{s(s-a)(s-b)(s-c)}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         40,
+         250
+        ],
+        [
+         400,
+         250
+        ],
+        [
+         292,
+         106
+        ],
+        [
+         112,
+         106
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        112,
+        106,
+        112,
+        250
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "line",
+       "p": [
+        292,
+        106,
+        292,
+        250
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "right",
+       "p": [
+        112,
+        250
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "right",
+       "p": [
+        292,
+        250
+       ],
+       "d1": [
+        -1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        23.4,
+        263.0
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        416.8,
+        262.4
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        305.5,
+        100.0
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        97.4,
+        101.4
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        220.0,
+        274
+       ],
+       "v": "20 m",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        202.0,
+        94
+       ],
+       "v": "10 m",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        130,
+        178
+       ],
+       "v": "8",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        430,
+        110
+       ],
+       "v": "AD = √(4² + 8²)",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        430,
+        140
+       ],
+       "v": "BC = √(6² + 8²) = 10",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A trapezium field. Dropping two heights splits it into a rectangle and two right triangles, so the slant sides can be found."
+    },
+    "examples": [
+     {
+      "question": "A trapezium field $ABCD$ has $AB=20$ m, $DC=10$ m and height $8$ m. The foot of the height from $D$ is $4$ m from $A$. Find $AD$ and $BC$.",
+      "steps": [
+       "Left triangle: legs $4$ and $8$: $AD=\\sqrt{16+64}$",
+       "Right triangle: legs $20-14=6$ and $8$: $BC=\\sqrt{36+64}$"
+      ],
+      "result": "$AD=\\sqrt{80}\\approx8.94$ m, $BC=10$ m"
+     },
+     {
+      "question": "The area of a trapezium is $91\\text{ cm}^2$ and its height is $7$ cm. One parallel side is $8$ cm longer than the other. Find both.",
+      "steps": [
+       "$\\dfrac12(2x+8)\\times7=91$",
+       "$x+4=13$"
+      ],
+      "result": "$9$ cm and $17$ cm"
+     },
+     {
+      "question": "A rhombus and a square have the same perimeter $40$ cm. The rhombus has one diagonal $12$ cm. Which has more area, and by how much?",
+      "steps": [
+       "Square: $100\\text{ cm}^2$",
+       "Rhombus: diagonals $12$ and $16$: $96\\text{ cm}^2$"
+      ],
+      "result": "The square, by $4\\text{ cm}^2$"
+     },
+     {
+      "question": "A regular hexagon has side $6$ cm. Find its area by splitting it into a rectangle and two triangles.",
+      "steps": [
+       "The rectangle is $6$ by $6\\sqrt3$ (the short diagonal)",
+       "Each triangle has base $6\\sqrt3$ and height $3$"
+      ],
+      "result": "$54\\sqrt3\\approx93.5\\text{ cm}^2$"
      }
     ]
    }
@@ -18894,6 +24031,185 @@
       "result": "It doubles"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When a solid is melted and recast, the volume stays the same. When a sheet is rolled into a cylinder, its area becomes the curved surface and one side becomes the circumference. Changing a size by a factor $k$ changes areas by $k^2$ and volumes by $k^3$."
+    ],
+    "formulas": [
+     "Cylinder: $V=\\pi r^2h$, CSA $=2\\pi rh$",
+     "Volume of a solid does not change when it is recast",
+     "$1\\text{ m}^3=1000$ litres"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         20
+        ],
+        [
+         440,
+         20
+        ],
+        [
+         440,
+         64
+        ],
+        [
+         200,
+         64
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        50.0
+       ],
+       "v": "sheet 44 cm × 20 cm"
+      },
+      {
+       "t": "ellipse",
+       "c": [
+        180,
+        140
+       ],
+       "rx": 35,
+       "ry": 9,
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        145,
+        140,
+        145,
+        240
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        215,
+        140,
+        215,
+        240
+       ]
+      },
+      {
+       "t": "ellipse",
+       "c": [
+        180,
+        240
+       ],
+       "rx": 35,
+       "ry": 9,
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        180,
+        275
+       ],
+       "v": "roll along 44: r = 7, h = 20",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "ellipse",
+       "c": [
+        460,
+        80
+       ],
+       "rx": 16,
+       "ry": 5,
+       "fill": "green"
+      },
+      {
+       "t": "line",
+       "p": [
+        444,
+        80,
+        444,
+        240
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        476,
+        80,
+        476,
+        240
+       ]
+      },
+      {
+       "t": "ellipse",
+       "c": [
+        460,
+        240
+       ],
+       "rx": 16,
+       "ry": 5,
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        275
+       ],
+       "v": "roll along 20: r ≈ 3.18, h = 44",
+       "color": "orange",
+       "size": "s"
+      }
+     ],
+     "caption": "The same sheet rolled two ways makes cylinders with the same curved surface but different volumes: 3080 cm³ and 1400 cm³."
+    },
+    "examples": [
+     {
+      "question": "A sheet $44$ cm by $20$ cm is rolled along its length into a cylinder. Find its volume. Then roll it the other way and compare.",
+      "steps": [
+       "Along $44$: $2\\pi r=44$, $r=7$, $V=\\dfrac{22}{7}\\times49\\times20$",
+       "Along $20$: $2\\pi r=20$, $r=\\dfrac{70}{22}$, $V=\\pi r^2\\times44$"
+      ],
+      "result": "$3080\\text{ cm}^3$ and $1400\\text{ cm}^3$"
+     },
+     {
+      "question": "How many cylindrical coins of diameter $1.4$ cm and thickness $0.2$ cm can be made from a cuboid $11\\times7\\times4$ cm?",
+      "steps": [
+       "Coin volume $=\\dfrac{22}{7}\\times0.49\\times0.2=0.308$",
+       "$308\\div0.308$"
+      ],
+      "result": "$1000$ coins"
+     },
+     {
+      "question": "Water flows through a pipe of radius $1$ cm at $7$ m per minute into a tank $2\\times1.1\\times1$ m. How long does it take to fill?",
+      "steps": [
+       "Each minute: $\\dfrac{22}{7}\\times1\\times700=2200\\text{ cm}^3$",
+       "Tank $=2\\,200\\,000\\text{ cm}^3$"
+      ],
+      "result": "$1000$ minutes"
+     },
+     {
+      "question": "The radius of a cylinder is halved and the height is doubled. What happens to the volume and the curved surface?",
+      "steps": [
+       "$V\\propto r^2h$: $\\dfrac14\\times2=\\dfrac12$",
+       "CSA $\\propto rh$: $\\dfrac12\\times2=1$"
+      ],
+      "result": "Volume halves; curved surface stays the same"
+     }
+    ]
    }
   ]
  },
@@ -19790,6 +25106,520 @@
        "$\\dfrac{5x+20}{5}=13$"
       ],
       "result": "$x=9$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "A double bar graph compares two sets of data for the same items. Read both bars, then find differences, totals or percent changes. When a mean is given, use the total $=$ mean $\\times$ number to find a missing value."
+    ],
+    "formulas": [
+     "Total $=$ mean $\\times$ number of values",
+     "Percent change $=\\dfrac{\\text{change}}{\\text{old}}\\times100$",
+     "Sector angle $=\\dfrac{\\text{value}}{\\text{total}}\\times360^\\circ$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        90,
+        250,
+        580,
+        250
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        90,
+        250,
+        90,
+        40
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        85,
+        250.0,
+        90,
+        250.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        80,
+        255.0
+       ],
+       "v": "0",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "line",
+       "p": [
+        85,
+        206.0,
+        90,
+        206.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        80,
+        211.0
+       ],
+       "v": "20",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "line",
+       "p": [
+        85,
+        162.0,
+        90,
+        162.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        80,
+        167.0
+       ],
+       "v": "40",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "line",
+       "p": [
+        85,
+        118.0,
+        90,
+        118.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        80,
+        123.0
+       ],
+       "v": "60",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "line",
+       "p": [
+        85,
+        74.0,
+        90,
+        74.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        80,
+        79.0
+       ],
+       "v": "80",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         115,
+         250
+        ],
+        [
+         149,
+         250
+        ],
+        [
+         149,
+         74.0
+        ],
+        [
+         115,
+         74.0
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         149,
+         250
+        ],
+        [
+         183,
+         250
+        ],
+        [
+         183,
+         96.0
+        ],
+        [
+         149,
+         96.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        132.0,
+        68.0
+       ],
+       "v": "80",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        166.0,
+        90.0
+       ],
+       "v": "70",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        149,
+        270
+       ],
+       "v": "Maths",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         235,
+         250
+        ],
+        [
+         269,
+         250
+        ],
+        [
+         269,
+         107.0
+        ],
+        [
+         235,
+         107.0
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         269,
+         250
+        ],
+        [
+         303,
+         250
+        ],
+        [
+         303,
+         85.0
+        ],
+        [
+         269,
+         85.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        252.0,
+        101.0
+       ],
+       "v": "65",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        286.0,
+        79.0
+       ],
+       "v": "75",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        269,
+        270
+       ],
+       "v": "Science",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         355,
+         250
+        ],
+        [
+         389,
+         250
+        ],
+        [
+         389,
+         96.0
+        ],
+        [
+         355,
+         96.0
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         389,
+         250
+        ],
+        [
+         423,
+         250
+        ],
+        [
+         423,
+         118.0
+        ],
+        [
+         389,
+         118.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        372.0,
+        90.0
+       ],
+       "v": "70",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        406.0,
+        112.0
+       ],
+       "v": "60",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        389,
+        270
+       ],
+       "v": "English",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         475,
+         250
+        ],
+        [
+         509,
+         250
+        ],
+        [
+         509,
+         129.0
+        ],
+        [
+         475,
+         129.0
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         509,
+         250
+        ],
+        [
+         543,
+         250
+        ],
+        [
+         543,
+         107.0
+        ],
+        [
+         509,
+         107.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        492.0,
+        123.0
+       ],
+       "v": "55",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        526.0,
+        101.0
+       ],
+       "v": "65",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        509,
+        270
+       ],
+       "v": "Hindi",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         22
+        ],
+        [
+         318,
+         22
+        ],
+        [
+         318,
+         38
+        ],
+        [
+         300,
+         38
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        324,
+        36
+       ],
+       "v": "Term 1",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         410,
+         22
+        ],
+        [
+         428,
+         22
+        ],
+        [
+         428,
+         38
+        ],
+        [
+         410,
+         38
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        434,
+        36
+       ],
+       "v": "Term 2",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A double bar graph puts two sets of data side by side, so changes are easy to see: Science and Hindi rose, Maths and English fell."
+    },
+    "examples": [
+     {
+      "question": "From the graph, in which subject did the marks change the most from Term 1 to Term 2, and by what percent?",
+      "steps": [
+       "Changes: Maths $-10$, Science $+10$, English $-10$, Hindi $+10$",
+       "Science: $\\dfrac{10}{65}\\times100$ against Hindi: $\\dfrac{10}{55}\\times100$"
+      ],
+      "result": "Hindi, by about $18.2\\%$"
+     },
+     {
+      "question": "Find the mean mark for each term from the graph and say which term was better.",
+      "steps": [
+       "Term 1: $\\dfrac{80+65+70+55}{4}$",
+       "Term 2: $\\dfrac{70+75+60+65}{4}$"
+      ],
+      "result": "Both are $67.5$: neither term is better on average"
+     },
+     {
+      "question": "The mean of $6$ numbers is $14$. One number is removed and the mean becomes $13$. Find the number removed.",
+      "steps": [
+       "Total before $=84$",
+       "Total after $=65$"
+      ],
+      "result": "$19$"
+     },
+     {
+      "question": "The numbers $4$, $6$, $x$, $12$, $13$ are in ascending order. Their mean equals their median. Find $x$.",
+      "steps": [
+       "The median is $x$",
+       "$\\dfrac{35+x}{5}=x$, so $4x=35$"
+      ],
+      "result": "$x=8.75$, which lies between $6$ and $12$"
      }
     ]
    }
@@ -20798,6 +26628,1137 @@
        "$\\dfrac{125}{500}$"
       ],
       "result": "$\\dfrac14$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "List the sample space in a table when two things happen together. Count the favourable outcomes carefully. Use $P(\\text{not }E)=1-P(E)$ when the opposite event is easier to count."
+    ],
+    "formulas": [
+     "$P(E)=\\dfrac{\\text{favourable outcomes}}{\\text{total outcomes}}$",
+     "$P(\\text{not }E)=1-P(E)$",
+     "Two dice: $36$ outcomes; three coins: $8$ outcomes"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "×",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "1",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "2",
+       "2",
+       "4",
+       "6",
+       "8",
+       "10",
+       "12"
+      ],
+      [
+       "3",
+       "3",
+       "6",
+       "9",
+       "12",
+       "15",
+       "18"
+      ],
+      [
+       "4",
+       "4",
+       "8",
+       "12",
+       "16",
+       "20",
+       "24"
+      ],
+      [
+       "5",
+       "5",
+       "10",
+       "15",
+       "20",
+       "25",
+       "30"
+      ],
+      [
+       "6",
+       "6",
+       "12",
+       "18",
+       "24",
+       "30",
+       "36"
+      ]
+     ],
+     "gold": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       5
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       5
+      ]
+     ],
+     "caption": "Two dice: the product is odd only when both numbers are odd (gold cells). 9 of the 36 outcomes, so P(odd product) = 9/36 = 1/4."
+    },
+    "examples": [
+     {
+      "question": "Two dice are thrown. Find the probability that the product is odd, and that the product is even.",
+      "steps": [
+       "Odd product: both odd, $3\\times3=9$ outcomes",
+       "Even $=1-\\dfrac14$"
+      ],
+      "result": "$\\dfrac14$ and $\\dfrac34$"
+     },
+     {
+      "question": "A bag has $5$ red and some blue balls. The probability of blue is $\\dfrac23$. How many blue balls are there?",
+      "steps": [
+       "$P(\\text{red})=\\dfrac13=\\dfrac{5}{\\text{total}}$",
+       "Total $15$"
+      ],
+      "result": "$10$ blue balls"
+     },
+     {
+      "question": "Two dice are thrown. Find the probability that the two numbers differ by $2$.",
+      "steps": [
+       "Pairs: $(1,3),(2,4),(3,5),(4,6)$ and the reverse",
+       "$8$ outcomes"
+      ],
+      "result": "$\\dfrac{8}{36}=\\dfrac29$"
+     },
+     {
+      "question": "Three coins are tossed. Find the probability of at least one head, using the opposite event.",
+      "steps": [
+       "Opposite: no heads, only $TTT$",
+       "$1-\\dfrac18$"
+      ],
+      "result": "$\\dfrac78$"
+     }
+    ]
+   }
+  ]
+ },
+ "icse8-circle": {
+  "slug": "icse8-circle",
+  "number": 24,
+  "grade": 8,
+  "board": "ICSE",
+  "title": "Circle",
+  "subtitle": "Parts of a circle, chords and the centre, circumference, area of circles, semicircles, quadrants and rings, combined figures",
+  "sheet": [
+   {
+    "title": "Parts",
+    "items": [
+     "$d=2r$",
+     "Chord, arc, sector, segment"
+    ]
+   },
+   {
+    "title": "Chord",
+    "items": [
+     "$r^2=OM^2+\\left(\\dfrac{AB}{2}\\right)^2$"
+    ]
+   },
+   {
+    "title": "Measure",
+    "items": [
+     "$C=2\\pi r$",
+     "$A=\\pi r^2$"
+    ]
+   }
+  ],
+  "lessons": [
+   {
+    "title": "Parts of a circle",
+    "level": "board",
+    "explain": [
+     "A circle is the set of all points in a plane at the same distance from a fixed point, the centre. That distance is the radius. A chord joins two points on the circle. A chord through the centre is a diameter."
+    ],
+    "formulas": [
+     "Diameter $d=2r$",
+     "An arc is a part of the circle",
+     "A sector lies between two radii and an arc; a segment lies between a chord and an arc"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        200,
+        150
+       ],
+       "r": 100,
+       "fill": "sky"
+      },
+      {
+       "t": "sector",
+       "c": [
+        200,
+        150
+       ],
+       "r": 100,
+       "a1": 20,
+       "a2": 80,
+       "fill": "yellow"
+      },
+      {
+       "t": "line",
+       "p": [
+        106.0,
+        184.2,
+        294.0,
+        115.8
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        294.0,
+        115.8
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        217.4,
+        51.5
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        135.7,
+        226.6,
+        264.3,
+        226.6
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        186,
+        172
+       ],
+       "v": "O"
+      },
+      {
+       "t": "text",
+       "p": [
+        300,
+        120
+       ],
+       "v": "sector",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        200,
+        262
+       ],
+       "v": "chord",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        140,
+        125
+       ],
+       "v": "diameter",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        70
+       ],
+       "v": "O: centre",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        100
+       ],
+       "v": "OA: radius",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        130
+       ],
+       "v": "diameter = 2 × radius",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        160
+       ],
+       "v": "arc: part of the circle",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A circle with a diameter, a chord and a sector (yellow)."
+    },
+    "examples": [
+     {
+      "question": "The diameter of a circle is $13$ cm. Find the radius.",
+      "steps": [
+       "$r=\\dfrac{d}{2}$"
+      ],
+      "result": "$6.5$ cm"
+     },
+     {
+      "question": "Points $P$ and $Q$ are on a circle with centre $O$. Is $PQ$ always shorter than or equal to the diameter?",
+      "steps": [
+       "The longest chord passes through the centre"
+      ],
+      "result": "Yes: $PQ\\le2r$"
+     },
+     {
+      "question": "Name the region between a chord and its minor arc.",
+      "steps": [
+       "It is bounded by a chord and an arc"
+      ],
+      "result": "A minor segment"
+     }
+    ]
+   },
+   {
+    "title": "Chords and the centre",
+    "level": "board",
+    "explain": [
+     "The perpendicular from the centre to a chord bisects the chord. Use Pythagoras in the right triangle made by the radius, half the chord and the distance from the centre."
+    ],
+    "formulas": [
+     "$OM\\perp AB$ gives $AM=MB$",
+     "$r^2=OM^2+\\left(\\dfrac{AB}{2}\\right)^2$",
+     "Equal chords are equally far from the centre"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        200,
+        150
+       ],
+       "r": 100,
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        113.4,
+        200.0,
+        286.6,
+        200.0
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        200,
+        200
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        286.6,
+        200.0
+       ]
+      },
+      {
+       "t": "right",
+       "p": [
+        200,
+        200
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        186,
+        142
+       ],
+       "v": "O"
+      },
+      {
+       "t": "text",
+       "p": [
+        99.4,
+        206.0
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        300.6,
+        206.0
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        200,
+        222
+       ],
+       "v": "M"
+      },
+      {
+       "t": "text",
+       "p": [
+        250,
+        162
+       ],
+       "v": "r",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        100
+       ],
+       "v": "OM ⊥ AB",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        130
+       ],
+       "v": "AM = MB",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        160
+       ],
+       "v": "OA² = OM² + AM²",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "The perpendicular OM from the centre cuts the chord AB into two equal parts."
+    },
+    "examples": [
+     {
+      "question": "A chord of length $16$ cm is $6$ cm from the centre. Find the radius.",
+      "steps": [
+       "Half chord $8$",
+       "$r=\\sqrt{36+64}$"
+      ],
+      "result": "$10$ cm"
+     },
+     {
+      "question": "The radius is $13$ cm and a chord is $5$ cm from the centre. Find the chord.",
+      "steps": [
+       "Half chord $=\\sqrt{169-25}=12$"
+      ],
+      "result": "$24$ cm"
+     },
+     {
+      "question": "A chord of a circle of radius $5$ cm is $8$ cm long. How far is it from the centre?",
+      "steps": [
+       "Half chord $4$",
+       "$\\sqrt{25-16}$"
+      ],
+      "result": "$3$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Circumference",
+    "level": "board",
+    "explain": [
+     "The distance round a circle is its circumference. For every circle, circumference divided by diameter is the same number $\\pi$, about $\\dfrac{22}{7}$ or $3.14$. A wheel moves forward one circumference in each turn."
+    ],
+    "formulas": [
+     "$C=2\\pi r=\\pi d$",
+     "Distance $=$ number of turns $\\times C$",
+     "Perimeter of a semicircle $=\\pi r+2r$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 270,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        150,
+        140
+       ],
+       "r": 70,
+       "fill": "sky"
+      },
+      {
+       "t": "dot",
+       "p": [
+        150,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        140,
+        220,
+        140
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        185,
+        130
+       ],
+       "v": "r",
+       "size": "s"
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        225,
+        349.9,
+        225
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        250.0,
+        250
+       ],
+       "v": "one turn = 2πr",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        100
+       ],
+       "v": "C ÷ d = π ≈ 22/7",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        130
+       ],
+       "v": "r = 7 cm: C = 44 cm",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Roll a wheel through one turn: it moves forward one circumference."
+    },
+    "examples": [
+     {
+      "question": "Find the circumference of a circle of radius $21$ cm.",
+      "steps": [
+       "$2\\times\\dfrac{22}{7}\\times21$"
+      ],
+      "result": "$132$ cm"
+     },
+     {
+      "question": "The circumference of a circle is $88$ cm. Find its radius.",
+      "steps": [
+       "$2\\pi r=88$",
+       "$r=\\dfrac{88\\times7}{44}$"
+      ],
+      "result": "$14$ cm"
+     },
+     {
+      "question": "A wheel of radius $35$ cm turns $100$ times. How far does it go?",
+      "steps": [
+       "$C=220$ cm",
+       "$100\\times220$ cm"
+      ],
+      "result": "$220$ m"
+     }
+    ]
+   },
+   {
+    "title": "Area of a circle and its parts",
+    "level": "board",
+    "explain": [
+     "The area of a circle is $\\pi r^2$. A semicircle has half of it and a quadrant a quarter. A ring between two circles with the same centre has area $\\pi(R^2-r^2)$."
+    ],
+    "formulas": [
+     "$A=\\pi r^2$",
+     "Semicircle $=\\dfrac12\\pi r^2$, quadrant $=\\dfrac14\\pi r^2$",
+     "Ring $=\\pi(R^2-r^2)$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        150,
+        140
+       ],
+       "r": 90,
+       "fill": "sky"
+      },
+      {
+       "t": "circle",
+       "c": [
+        150,
+        140
+       ],
+       "r": 50,
+       "fill": "yellow"
+      },
+      {
+       "t": "dot",
+       "p": [
+        150,
+        140
+       ],
+       "gold": true
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        140,
+        240,
+        140
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        140,
+        150,
+        90
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        200,
+        132
+       ],
+       "v": "R",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        140,
+        115
+       ],
+       "v": "r",
+       "size": "s"
+      },
+      {
+       "t": "sector",
+       "c": [
+        430,
+        190
+       ],
+       "r": 100,
+       "a1": 0,
+       "a2": 90,
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        160
+       ],
+       "v": "quadrant",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        150,
+        255
+       ],
+       "v": "ring = π(R² − r²)",
+       "color": "purple",
+       "size": "s"
+      }
+     ],
+     "caption": "The blue ring lies between two circles with the same centre. The green shape is a quadrant."
+    },
+    "examples": [
+     {
+      "question": "Find the area of a circle of diameter $28$ cm.",
+      "steps": [
+       "$r=14$",
+       "$\\dfrac{22}{7}\\times196$"
+      ],
+      "result": "$616\\text{ cm}^2$"
+     },
+     {
+      "question": "Find the area of a quadrant of radius $14$ cm.",
+      "steps": [
+       "$\\dfrac14\\times616$"
+      ],
+      "result": "$154\\text{ cm}^2$"
+     },
+     {
+      "question": "Find the area of a ring between circles of radii $10$ cm and $4$ cm. Use $\\pi=3.14$.",
+      "steps": [
+       "$3.14\\times(100-16)$"
+      ],
+      "result": "$263.76\\text{ cm}^2$"
+     }
+    ]
+   },
+   {
+    "title": "Combined figures with circles",
+    "level": "challenge",
+    "explain": [
+     "A shaded region is often a square or rectangle with parts of circles added or taken away. Write the shaded area as a sum or difference of simple areas, and the perimeter as straight parts plus arcs."
+    ],
+    "formulas": [
+     "Shaded area $=$ whole $-$ unshaded parts",
+     "Arc of a semicircle $=\\pi r$",
+     "Arc of a quadrant $=\\dfrac12\\pi r$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 270,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         40
+        ],
+        [
+         300,
+         40
+        ],
+        [
+         300,
+         220
+        ],
+        [
+         120,
+         220
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "sector",
+       "c": [
+        120,
+        220
+       ],
+       "r": 180,
+       "a1": 0,
+       "a2": 90,
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         40
+        ],
+        [
+         300,
+         40
+        ],
+        [
+         300,
+         220
+        ],
+        [
+         120,
+         220
+        ]
+       ],
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        210,
+        248
+       ],
+       "v": "14 cm",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        100
+       ],
+       "v": "square − quadrant",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        130
+       ],
+       "v": "196 − 154 = 42 cm²",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A quadrant of radius 14 cm inside a square of side 14 cm. The blue corner is left over."
+    },
+    "examples": [
+     {
+      "question": "A square of side $14$ cm has a quadrant of radius $14$ cm drawn from one corner. Find the area left.",
+      "steps": [
+       "Square $196$, quadrant $154$"
+      ],
+      "result": "$42\\text{ cm}^2$"
+     },
+     {
+      "question": "A running track is a rectangle $100$ m by $70$ m with a semicircle on each $70$ m side. Find the length of the track.",
+      "steps": [
+       "Two straights: $200$ m",
+       "Two semicircles of radius $35$ make one circle: $220$ m"
+      ],
+      "result": "$420$ m"
+     },
+     {
+      "question": "Find the perimeter of a semicircular protractor of diameter $14$ cm.",
+      "steps": [
+       "Arc $=\\dfrac{22}{7}\\times7=22$",
+       "Add the diameter $14$"
+      ],
+      "result": "$36$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Many circle problems join two facts: Pythagoras for chords, and $C=2\\pi r$ or $A=\\pi r^2$ for measures. Find the radius first; then every other measure follows. For two parallel chords, add the distances from the centre if the chords are on opposite sides."
+    ],
+    "formulas": [
+     "$r^2=d^2+\\left(\\dfrac{\\ell}{2}\\right)^2$ for a chord of length $\\ell$ at distance $d$",
+     "$C=2\\pi r$, $A=\\pi r^2$",
+     "Area of a figure $=$ sum of parts $-$ overlaps"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        200,
+        150
+       ],
+       "r": 110,
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        104.7,
+        95.0,
+        295.3,
+        95.0
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        109.9,
+        213.1,
+        290.1,
+        213.1
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        200,
+        95.0
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        150,
+        200,
+        213.1
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        200,
+        150
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        186,
+        156
+       ],
+       "v": "O"
+      },
+      {
+       "t": "text",
+       "p": [
+        212,
+        120
+       ],
+       "v": "?",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        212,
+        190
+       ],
+       "v": "?",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        186,
+        89.0
+       ],
+       "v": "M",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        186,
+        233.1
+       ],
+       "v": "N",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        80
+       ],
+       "v": "Two parallel chords",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        110
+       ],
+       "v": "on opposite sides of O:",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        145
+       ],
+       "v": "distance between them",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        170
+       ],
+       "v": "= OM + ON",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Each chord gives a right triangle with the radius. Add the two distances when the chords are on opposite sides of the centre, and subtract when they are on the same side."
+    },
+    "examples": [
+     {
+      "question": "Two parallel chords of lengths $16$ cm and $12$ cm are on opposite sides of the centre of a circle of radius $10$ cm. Find the distance between them.",
+      "steps": [
+       "Distances $\\sqrt{100-64}=6$ and $\\sqrt{100-36}=8$",
+       "Opposite sides: add"
+      ],
+      "result": "$14$ cm"
+     },
+     {
+      "question": "The circumference of a circle exceeds its diameter by $30$ cm. Find the radius.",
+      "steps": [
+       "$2\\pi r-2r=30$",
+       "$2r\\left(\\dfrac{22}{7}-1\\right)=30$, so $r\\times\\dfrac{30}{7}=30$"
+      ],
+      "result": "$r=7$ cm"
+     },
+     {
+      "question": "The area of a circle is numerically equal to its circumference. Find the radius.",
+      "steps": [
+       "$\\pi r^2=2\\pi r$"
+      ],
+      "result": "$r=2$ units"
+     },
+     {
+      "question": "Four equal circles of radius $7$ cm touch each other in a square pattern. Find the area enclosed between them.",
+      "steps": [
+       "Join the centres: a square of side $14$ cm, area $196$",
+       "Inside it are $4$ quadrants: one circle of area $154$"
+      ],
+      "result": "$42\\text{ cm}^2$"
      }
     ]
    }

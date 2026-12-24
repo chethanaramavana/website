@@ -468,6 +468,270 @@
       "result": "$\\sqrt7<2\\sqrt2<\\sqrt{10}$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "These problems join several ideas: proof by contradiction, constructing surds on the number line, and the conjugate trick for $x+\\dfrac1x$."
+    ],
+    "formulas": [
+     "Assume $\\sqrt2=\\dfrac pq$ in lowest terms, then reach a contradiction",
+     "$\\sqrt{n+1}$: right triangle with legs $\\sqrt n$ and $1$",
+     "If $x=a+\\sqrt b$ and $a^2-b=1$, then $\\dfrac1x=a-\\sqrt b$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        40,
+        220,
+        600,
+        220
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        212,
+        60,
+        228
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        212,
+        150,
+        228
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        240,
+        212,
+        240,
+        228
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        330,
+        212,
+        330,
+        228
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        420,
+        212,
+        420,
+        228
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        510,
+        212,
+        510,
+        228
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        60,
+        248
+       ],
+       "v": "0",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        150,
+        248
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        240,
+        248
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        330,
+        248
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        248
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        510,
+        248
+       ],
+       "v": "5",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         220
+        ],
+        [
+         240,
+         220
+        ],
+        [
+         240,
+         130
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "right",
+       "p": [
+        240,
+        220
+       ],
+       "d1": [
+        -1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "arc",
+       "c": [
+        60,
+        220
+       ],
+       "r": 201.24611797498108,
+       "a1": 0,
+       "a2": 27,
+       "s": "gold"
+      },
+      {
+       "t": "dot",
+       "p": [
+        261.2,
+        220
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        150,
+        238
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        232,
+        190
+       ],
+       "v": "1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        130,
+        160
+       ],
+       "v": "√5",
+       "color": "purple",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        261.2,
+        200
+       ],
+       "v": "√5",
+       "color": "purple",
+       "size": "s"
+      }
+     ],
+     "caption": "Legs 2 and 1 give a hypotenuse √5. Swing it down to the number line with a compass."
+    },
+    "examples": [
+     {
+      "question": "Prove that $\\sqrt2$ is irrational.",
+      "steps": [
+       "Suppose $\\sqrt2=\\dfrac pq$, with $p$, $q$ integers having no common factor",
+       "$p^2=2q^2$, so $p^2$ is even and $p$ is even: $p=2k$",
+       "$4k^2=2q^2\\Rightarrow q^2=2k^2$, so $q$ is even too",
+       "$p$ and $q$ share the factor $2$: a contradiction"
+      ],
+      "result": "$\\sqrt2$ is irrational"
+     },
+     {
+      "question": "Show $\\sqrt5$ on the number line.",
+      "steps": [
+       "Draw $OA=2$ on the line and $AB=1$ at right angles",
+       "$OB=\\sqrt{4+1}=\\sqrt5$",
+       "With centre $O$ and radius $OB$, cut the line at $P$"
+      ],
+      "result": "$OP=\\sqrt5$"
+     },
+     {
+      "question": "Find the square root of $7+4\\sqrt3$.",
+      "steps": [
+       "Look for $(a+\\sqrt b)^2=a^2+b+2a\\sqrt b$",
+       "$a^2+b=7$ and $2a\\sqrt b=4\\sqrt3$: $a=2$, $b=3$"
+      ],
+      "result": "$2+\\sqrt3$"
+     },
+     {
+      "question": "Show that $\\dfrac{1}{3-\\sqrt8}-\\dfrac{1}{\\sqrt8-\\sqrt7}+\\dfrac{1}{\\sqrt7-\\sqrt6}-\\dfrac{1}{\\sqrt6-\\sqrt5}+\\dfrac{1}{\\sqrt5-2}=5$.",
+      "steps": [
+       "Each term rationalises: $\\dfrac{1}{\\sqrt a-\\sqrt b}=\\dfrac{\\sqrt a+\\sqrt b}{a-b}$ with $a-b=1$",
+       "$(3+\\sqrt8)-(\\sqrt8+\\sqrt7)+(\\sqrt7+\\sqrt6)-(\\sqrt6+\\sqrt5)+(\\sqrt5+2)$"
+      ],
+      "result": "The surds cancel: $3+2=5$"
+     }
+    ]
    }
   ]
  },
@@ -782,6 +1046,94 @@
        "$0.01P=50$"
       ],
       "result": "₹$5000$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Harder problems work backwards from an interest, compare simple and compound interest, or use the interest of one particular year."
+    ],
+    "formulas": [
+     "Interest of year $n$ $=$ amount after $n-1$ years $\\times\\dfrac{r}{100}$",
+     "CI $-$ SI for $3$ years $=P\\left[\\left(1+\\dfrac{r}{100}\\right)^3-1-\\dfrac{3r}{100}\\right]$"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Year",
+       "SI on ₹ 1000 at 10%",
+       "CI on ₹ 1000 at 10%",
+       "Gap"
+      ],
+      [
+       "1",
+       "₹ 100",
+       "₹ 100",
+       "₹ 0"
+      ],
+      [
+       "2",
+       "₹ 100",
+       "₹ 110",
+       "₹ 10"
+      ],
+      [
+       "3",
+       "₹ 100",
+       "₹ 121",
+       "₹ 21"
+      ],
+      [
+       "Total",
+       "₹ 300",
+       "₹ 331",
+       "₹ 31"
+      ]
+     ],
+     "gold": [
+      [
+       4,
+       3
+      ]
+     ],
+     "caption": "Compound interest pulls ahead because each year earns interest on earlier interest."
+    },
+    "examples": [
+     {
+      "question": "₹$5000$ is invested for $2$ years. Which is better: $10\\%$ simple interest or $9.5\\%$ compound interest?",
+      "steps": [
+       "SI $=1000$",
+       "CI $=5000\\times(1.095^2-1)=995.13$"
+      ],
+      "result": "Simple interest, by about ₹$4.88$"
+     },
+     {
+      "question": "At what rate per cent does ₹$10\\,000$ earn ₹$2100$ compound interest in $2$ years?",
+      "steps": [
+       "$10000\\left[(1+r)^2-1\\right]=2100$",
+       "$(1+r)^2=1.21$"
+      ],
+      "result": "$10\\%$"
+     },
+     {
+      "question": "The compound interest for the third year alone on a sum at $10\\%$ is ₹$1210$. Find the sum.",
+      "steps": [
+       "Amount after $2$ years $=\\dfrac{1210}{0.1}=12100$",
+       "$P=\\dfrac{12100}{1.21}$"
+      ],
+      "result": "₹$10\\,000$"
+     },
+     {
+      "question": "The CI on a sum for $3$ years at $10\\%$ exceeds the SI by ₹$31$. Find the sum.",
+      "steps": [
+       "From the table, the gap is $0.031P$",
+       "$0.031P=31$"
+      ],
+      "result": "₹$1000$"
      }
     ]
    }
@@ -1463,6 +1815,217 @@
        "$P=\\dfrac{17{,}640}{1.05^2}$"
       ],
       "result": "$5\\%$, ₹$16{,}000$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "These problems compare compounding periods, work back to the time or rate, and combine a fall and a rise."
+    ],
+    "formulas": [
+     "Half-yearly: $A=P\\left(1+\\dfrac{r}{200}\\right)^{2n}$",
+     "Effective yearly rate at $r\\%$ half-yearly: $\\left(1+\\dfrac{r}{200}\\right)^2-1$",
+     "Successive changes multiply"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 210,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         21.0,
+         60
+        ],
+        [
+         131.0,
+         60
+        ],
+        [
+         131.0,
+         120
+        ],
+        [
+         21.0,
+         120
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        76.0,
+        98.0
+       ],
+       "v": "₹ 1000"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         143.0,
+         60
+        ],
+        [
+         253.0,
+         60
+        ],
+        [
+         253.0,
+         120
+        ],
+        [
+         143.0,
+         120
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        198.0,
+        98.0
+       ],
+       "v": "× 1.05"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         265.0,
+         60
+        ],
+        [
+         375.0,
+         60
+        ],
+        [
+         375.0,
+         120
+        ],
+        [
+         265.0,
+         120
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        98.0
+       ],
+       "v": "₹ 1050"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         387.0,
+         60
+        ],
+        [
+         497.0,
+         60
+        ],
+        [
+         497.0,
+         120
+        ],
+        [
+         387.0,
+         120
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        442.0,
+        98.0
+       ],
+       "v": "× 1.05"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         509.0,
+         60
+        ],
+        [
+         619.0,
+         60
+        ],
+        [
+         619.0,
+         120
+        ],
+        [
+         509.0,
+         120
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        564.0,
+        98.0
+       ],
+       "v": "₹ 1102.50"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        170
+       ],
+       "v": "10% yearly gives ₹ 1100; 10% half-yearly gives ₹ 1102.50",
+       "color": "purple"
+      }
+     ],
+     "caption": "Half-yearly compounding adds interest on interest within the year."
+    },
+    "examples": [
+     {
+      "question": "For $2$ years, which is better: $12\\%$ compounded yearly or $11.5\\%$ compounded half-yearly?",
+      "steps": [
+       "Yearly: $1.12^2=1.2544$",
+       "Half-yearly: $1.0575^4\\approx1.2506$"
+      ],
+      "result": "$12\\%$ yearly is slightly better"
+     },
+     {
+      "question": "In what time will ₹$4000$ amount to ₹$4630.50$ at $10\\%$ per annum compounded half-yearly?",
+      "steps": [
+       "$\\dfrac{4630.5}{4000}=1.157625=1.05^3$",
+       "$3$ half-years"
+      ],
+      "result": "$1\\tfrac12$ years"
+     },
+     {
+      "question": "A population falls $10\\%$ in one year and rises $r\\%$ the next. The net change is a rise of $8\\%$. Find $r$.",
+      "steps": [
+       "$0.9\\left(1+\\dfrac{r}{100}\\right)=1.08$"
+      ],
+      "result": "$r=20$"
+     },
+     {
+      "question": "A sum is invested at $10\\%$ CI. After how many whole years does it first become more than double?",
+      "steps": [
+       "$1.1^7\\approx1.949$",
+       "$1.1^8\\approx2.144$"
+      ],
+      "result": "$8$ years"
      }
     ]
    }
@@ -2349,6 +2912,335 @@
       "result": "$-1260$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Higher-order problems hide an identity. Look for a sum that is zero, a difference of squares inside a product, or a cube identity that uses only $a\\pm b$ and $ab$."
+    ],
+    "formulas": [
+     "$a^3+b^3=(a+b)^3-3ab(a+b)$",
+     "$a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$",
+     "$(x-a)(x+a)=x^2-a^2$, used again and again"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 230,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         30.0,
+         40
+        ],
+        [
+         210.0,
+         40
+        ],
+        [
+         210.0,
+         100
+        ],
+        [
+         30.0,
+         100
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        120.0,
+        78.0
+       ],
+       "v": "(x − 2)(x + 2)"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230.0,
+         40
+        ],
+        [
+         410.0,
+         40
+        ],
+        [
+         410.0,
+         100
+        ],
+        [
+         230.0,
+         100
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        78.0
+       ],
+       "v": "× (x² + 4)"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         430.0,
+         40
+        ],
+        [
+         610.0,
+         40
+        ],
+        [
+         610.0,
+         100
+        ],
+        [
+         430.0,
+         100
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        520.0,
+        78.0
+       ],
+       "v": "× (x⁴ + 16)"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         30.0,
+         140
+        ],
+        [
+         210.0,
+         140
+        ],
+        [
+         210.0,
+         200
+        ],
+        [
+         30.0,
+         200
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        120.0,
+        178.0
+       ],
+       "v": "x² − 4"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230.0,
+         140
+        ],
+        [
+         410.0,
+         140
+        ],
+        [
+         410.0,
+         200
+        ],
+        [
+         230.0,
+         200
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        178.0
+       ],
+       "v": "x⁴ − 16"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         430.0,
+         140
+        ],
+        [
+         610.0,
+         140
+        ],
+        [
+         610.0,
+         200
+        ],
+        [
+         430.0,
+         200
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        520.0,
+        178.0
+       ],
+       "v": "x⁸ − 256"
+      },
+      [
+       {
+        "t": "line",
+        "p": [
+         130,
+         112,
+         130,
+         136
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         130,
+         136,
+         124.8,
+         125.2
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         130,
+         136,
+         135.2,
+         125.2
+        ],
+        "s": "accent"
+       }
+      ],
+      [
+       {
+        "t": "line",
+        "p": [
+         330,
+         112,
+         330,
+         136
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         330,
+         136,
+         324.8,
+         125.2
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         330,
+         136,
+         335.2,
+         125.2
+        ],
+        "s": "accent"
+       }
+      ],
+      [
+       {
+        "t": "line",
+        "p": [
+         530,
+         112,
+         530,
+         136
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         530,
+         136,
+         524.8,
+         125.2
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         530,
+         136,
+         535.2,
+         125.2
+        ],
+        "s": "accent"
+       }
+      ]
+     ],
+     "caption": "Each new bracket turns a difference of squares into the next one."
+    },
+    "examples": [
+     {
+      "question": "If $x=a-b$, $y=b-c$ and $z=c-a$, find $x^3+y^3+z^3-3xyz$.",
+      "steps": [
+       "$x+y+z=0$",
+       "So the first factor of the identity is $0$"
+      ],
+      "result": "$0$"
+     },
+     {
+      "question": "If $a+b+c=6$ and $ab+bc+ca=11$, find $a^3+b^3+c^3-3abc$.",
+      "steps": [
+       "$a^2+b^2+c^2=36-22=14$",
+       "$6\\times(14-11)$"
+      ],
+      "result": "$18$"
+     },
+     {
+      "question": "Find $(x+2)(x-2)(x^2+4)(x^4+16)$.",
+      "steps": [
+       "$(x^2-4)(x^2+4)=x^4-16$",
+       "$(x^4-16)(x^4+16)$"
+      ],
+      "result": "$x^8-256$"
+     },
+     {
+      "question": "If $2x+3y=13$ and $xy=6$, find $8x^3+27y^3$.",
+      "steps": [
+       "$(2x)^3+(3y)^3=(2x+3y)^3-3(2x)(3y)(2x+3y)$",
+       "$2197-18\\times6\\times13$"
+      ],
+      "result": "$793$"
+     }
+    ]
    }
   ]
  },
@@ -3207,6 +4099,206 @@
       "result": "$(a+b+1)(a-b-1)$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When no rule fits at once, add and subtract a term to make a perfect square, group terms that share a factor, or match the expression with a known identity."
+    ],
+    "formulas": [
+     "Add and subtract: $x^4+x^2+1=(x^2+1)^2-x^2$",
+     "$a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$",
+     "Repeat $a^2-b^2$ until no factor splits"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 240,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         40,
+         40
+        ],
+        [
+         270,
+         40
+        ],
+        [
+         270,
+         110
+        ],
+        [
+         40,
+         110
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        155.0,
+        83.0
+       ],
+       "v": "x⁴ + x² + 1"
+      },
+      {
+       "t": "line",
+       "p": [
+        270,
+        75,
+        330,
+        75
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        330,
+        75,
+        319.2,
+        80.2
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        330,
+        75,
+        319.2,
+        69.8
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         340,
+         40
+        ],
+        [
+         600,
+         40
+        ],
+        [
+         600,
+         110
+        ],
+        [
+         340,
+         110
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        470.0,
+        83.0
+       ],
+       "v": "(x² + 1)² − x²"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         150
+        ],
+        [
+         490,
+         150
+        ],
+        [
+         490,
+         220
+        ],
+        [
+         150,
+         220
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        193.0
+       ],
+       "v": "(x² + x + 1)(x² − x + 1)"
+      },
+      {
+       "t": "line",
+       "p": [
+        470,
+        112,
+        400,
+        146
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        400,
+        146,
+        407.4,
+        136.6
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        400,
+        146,
+        412.0,
+        146.0
+       ],
+       "s": "accent"
+      }
+     ],
+     "caption": "Make a perfect square, then use the difference of squares."
+    },
+    "examples": [
+     {
+      "question": "Factorise $x^4+x^2+1$.",
+      "steps": [
+       "$x^4+2x^2+1-x^2=(x^2+1)^2-x^2$"
+      ],
+      "result": "$(x^2+x+1)(x^2-x+1)$"
+     },
+     {
+      "question": "Factorise $a^3-b^3-a+b$.",
+      "steps": [
+       "$(a-b)(a^2+ab+b^2)-(a-b)$"
+      ],
+      "result": "$(a-b)(a^2+ab+b^2-1)$"
+     },
+     {
+      "question": "Factorise $x^8-y^8$ completely.",
+      "steps": [
+       "$(x^4+y^4)(x^4-y^4)$",
+       "$x^4-y^4=(x^2+y^2)(x+y)(x-y)$"
+      ],
+      "result": "$(x^4+y^4)(x^2+y^2)(x+y)(x-y)$"
+     },
+     {
+      "question": "Factorise $x^3+8y^3-27z^3+18xyz$.",
+      "steps": [
+       "Match $a^3+b^3+c^3-3abc$ with $a=x$, $b=2y$, $c=-3z$"
+      ],
+      "result": "$(x+2y-3z)(x^2+4y^2+9z^2-2xy+6yz+3zx)$"
+     }
+    ]
    }
   ]
  },
@@ -4018,6 +5110,175 @@
       "result": "$\\dfrac14$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Some systems need a substitution such as $u=\\dfrac{1}{x+y}$. Others have letters in place of numbers, or ask when a system has no solution."
+    ],
+    "formulas": [
+     "$\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}\\ne\\dfrac{c_1}{c_2}$: no solution",
+     "Downstream speed $=b+s$, upstream speed $=b-s$",
+     "Put $u=\\dfrac{1}{x+y}$, $v=\\dfrac{1}{x-y}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 280,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         140
+        ],
+        [
+         580,
+         140
+        ],
+        [
+         580,
+         200
+        ],
+        [
+         60,
+         200
+        ]
+       ],
+       "fill": "sky"
+      },
+      [
+       {
+        "t": "line",
+        "p": [
+         150,
+         120,
+         330,
+         120
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         330,
+         120,
+         319.2,
+         125.2
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         330,
+         120,
+         319.2,
+         114.8
+        ],
+        "s": "accent"
+       }
+      ],
+      [
+       {
+        "t": "line",
+        "p": [
+         490,
+         225,
+         310,
+         225
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         310,
+         225,
+         320.8,
+         219.8
+        ],
+        "s": "accent"
+       },
+       {
+        "t": "line",
+        "p": [
+         310,
+         225,
+         320.8,
+         230.2
+        ],
+        "s": "accent"
+       }
+      ],
+      {
+       "t": "text",
+       "p": [
+        240,
+        105
+       ],
+       "v": "downstream: b + s",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        255
+       ],
+       "v": "upstream: b − s",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        175
+       ],
+       "v": "stream flows →",
+       "size": "s"
+      }
+     ],
+     "caption": "With the stream the boat gains s; against it, the boat loses s."
+    },
+    "examples": [
+     {
+      "question": "Solve $(a-b)x+(a+b)y=a^2-2ab-b^2$ and $(a+b)(x+y)=a^2+b^2$.",
+      "steps": [
+       "Subtract the first from the second: $2bx=2ab+2b^2$, so $x=a+b$",
+       "Put back: $(a+b)y=a^2+b^2-(a+b)^2=-2ab$"
+      ],
+      "result": "$x=a+b$, $y=\\dfrac{-2ab}{a+b}$"
+     },
+     {
+      "question": "Solve $\\dfrac{5}{x+y}-\\dfrac{2}{x-y}=-1$ and $\\dfrac{15}{x+y}+\\dfrac{7}{x-y}=10$.",
+      "steps": [
+       "$5u-2v=-1$, $15u+7v=10$",
+       "$13v=13$: $v=1$, $u=\\dfrac15$",
+       "$x+y=5$, $x-y=1$"
+      ],
+      "result": "$x=3$, $y=2$"
+     },
+     {
+      "question": "For what $k$ has the system $kx+3y=k-3$, $12x+ky=k$ no solution?",
+      "steps": [
+       "$\\dfrac{k}{12}=\\dfrac{3}{k}\\Rightarrow k=\\pm6$",
+       "$k=6$ gives equal ratios (many solutions); $k=-6$ gives $\\dfrac{-9}{-6}\\ne\\dfrac{-1}{2}$"
+      ],
+      "result": "$k=-6$"
+     },
+     {
+      "question": "A boat goes $30$ km upstream and $44$ km downstream in $10$ h, and $40$ km upstream and $55$ km downstream in $13$ h. Find the speeds of the boat and the stream.",
+      "steps": [
+       "$30u+44v=10$, $40u+55v=13$ with $u=\\dfrac{1}{b-s}$, $v=\\dfrac{1}{b+s}$",
+       "$v=\\dfrac1{11}$, $u=\\dfrac15$"
+      ],
+      "result": "Boat $8$ km/h, stream $3$ km/h"
+     }
+    ]
    }
   ]
  },
@@ -4573,6 +5834,168 @@
       "result": "$0$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Turn a hard index equation into a quadratic by putting $t=a^x$. In proofs, collect the indices of each base and show that they add to $0$."
+    ],
+    "formulas": [
+     "$a^{2x}=(a^x)^2$",
+     "A product equals $1$ when every base has total index $0$",
+     "Compare $a^m$ and $b^n$ by making equal indices"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 210,
+     "items": [
+      {
+       "t": "text",
+       "p": [
+        320,
+        50
+       ],
+       "v": "9ˣ − 4 × 3ˣ⁺¹ + 27 = 0",
+       "color": "purple"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         30.0,
+         75
+        ],
+        [
+         210.0,
+         75
+        ],
+        [
+         210.0,
+         135
+        ],
+        [
+         30.0,
+         135
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        120.0,
+        113.0
+       ],
+       "v": "t = 3ˣ"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230.0,
+         75
+        ],
+        [
+         410.0,
+         75
+        ],
+        [
+         410.0,
+         135
+        ],
+        [
+         230.0,
+         135
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        113.0
+       ],
+       "v": "t² − 12t + 27 = 0"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         430.0,
+         75
+        ],
+        [
+         610.0,
+         75
+        ],
+        [
+         610.0,
+         135
+        ],
+        [
+         430.0,
+         135
+        ]
+       ],
+       "fill": "coral"
+      },
+      {
+       "t": "text",
+       "p": [
+        520.0,
+        113.0
+       ],
+       "v": "t = 3 or 9"
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        175
+       ],
+       "v": "3ˣ = 3 gives x = 1;  3ˣ = 9 gives x = 2",
+       "color": "purple"
+      }
+     ],
+     "caption": "A substitution turns the index equation into a quadratic."
+    },
+    "examples": [
+     {
+      "question": "Prove that $\\dfrac{1}{1+x^{a-b}}+\\dfrac{1}{1+x^{b-a}}=1$.",
+      "steps": [
+       "Multiply the first fraction by $\\dfrac{x^b}{x^b}$: $\\dfrac{x^b}{x^b+x^a}$",
+       "Multiply the second by $\\dfrac{x^a}{x^a}$: $\\dfrac{x^a}{x^a+x^b}$",
+       "Add"
+      ],
+      "result": "$\\dfrac{x^a+x^b}{x^a+x^b}=1$"
+     },
+     {
+      "question": "Solve $9^x-4\\times3^{x+1}+27=0$.",
+      "steps": [
+       "$t=3^x$: $t^2-12t+27=0$",
+       "$(t-3)(t-9)=0$"
+      ],
+      "result": "$x=1$ or $x=2$"
+     },
+     {
+      "question": "If $a=xy^{p-1}$, $b=xy^{q-1}$ and $c=xy^{r-1}$, prove that $a^{q-r}b^{r-p}c^{p-q}=1$.",
+      "steps": [
+       "Index of $x$: $(q-r)+(r-p)+(p-q)=0$",
+       "Index of $y$: $(p-1)(q-r)+(q-1)(r-p)+(r-1)(p-q)=0$"
+      ],
+      "result": "The product is $x^0y^0=1$"
+     },
+     {
+      "question": "Find $x$ if $2^{x-7}\\times5^{x-4}=1250$.",
+      "steps": [
+       "$1250=2\\times5^4$",
+       "$x-7=1$ and $x-4=4$"
+      ],
+      "result": "$x=8$"
+     }
+    ]
    }
   ]
  },
@@ -4876,6 +6299,89 @@
        "$\\dfrac{\\log12}{\\log3}=\\dfrac{2a+b}{b}$"
       ],
       "result": "$\\dfrac{2a+b}{b}$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Change of base links logarithms with different bases. A logarithm also counts digits: a number $N\\ge1$ has $\\lfloor\\log N\\rfloor+1$ digits."
+    ],
+    "formulas": [
+     "$\\log_a b=\\dfrac{\\log b}{\\log a}$",
+     "$\\log_a b\\times\\log_b c=\\log_a c$",
+     "Digits of $N=\\lfloor\\log N\\rfloor+1$"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "N",
+       "log N",
+       "digits"
+      ],
+      [
+       "8",
+       "0.903",
+       "1"
+      ],
+      [
+       "512",
+       "2.709",
+       "3"
+      ],
+      [
+       "2²⁰",
+       "6.02",
+       "7"
+      ],
+      [
+       "2⁵⁰",
+       "15.05",
+       "16"
+      ]
+     ],
+     "gold": [
+      [
+       4,
+       2
+      ]
+     ],
+     "caption": "The whole-number part of log N is one less than the number of digits."
+    },
+    "examples": [
+     {
+      "question": "If $\\log\\dfrac{x-y}{2}=\\dfrac12(\\log x+\\log y)$, show that $x^2+y^2=6xy$.",
+      "steps": [
+       "$\\log\\dfrac{x-y}{2}=\\log\\sqrt{xy}$",
+       "$\\dfrac{(x-y)^2}{4}=xy$",
+       "$x^2-2xy+y^2=4xy$"
+      ],
+      "result": "Proved"
+     },
+     {
+      "question": "Solve $\\log_3 x+\\log_9 x=3$.",
+      "steps": [
+       "$\\log_9 x=\\dfrac{\\log_3 x}{\\log_3 9}=\\dfrac12\\log_3 x$",
+       "$\\dfrac32\\log_3 x=3$"
+      ],
+      "result": "$x=9$"
+     },
+     {
+      "question": "Prove that $\\log_b a\\times\\log_c b\\times\\log_a c=1$.",
+      "steps": [
+       "Write each as a quotient: $\\dfrac{\\log a}{\\log b}\\times\\dfrac{\\log b}{\\log c}\\times\\dfrac{\\log c}{\\log a}$"
+      ],
+      "result": "Everything cancels to $1$"
+     },
+     {
+      "question": "Given $\\log2=0.3010$, find the number of digits in $2^{50}$.",
+      "steps": [
+       "$\\log2^{50}=50\\times0.3010=15.05$"
+      ],
+      "result": "$16$ digits"
      }
     ]
    }
@@ -5729,6 +7235,201 @@
       "result": "$\\angle AGB=90^\\circ$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In harder proofs the congruent triangles overlap or must be built. Look for a common angle made of two parts, or extend a median to double it."
+    ],
+    "formulas": [
+     "Adding the same angle to equal angles keeps them equal",
+     "Extend a median $AM$ to $D$ with $MD=AM$",
+     "Then use SAS at $M$ (vertically opposite angles)"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 330,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         170
+        ],
+        [
+         250,
+         260
+        ],
+        [
+         160,
+         210
+        ],
+        [
+         210,
+         120
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         170
+        ],
+        [
+         380,
+         260
+        ],
+        [
+         470,
+         180
+        ],
+        [
+         390,
+         90
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         300,
+         170
+        ],
+        [
+         250,
+         260
+        ],
+        [
+         380,
+         260
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        260,
+        390,
+        90
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        380,
+        260,
+        210,
+        120
+       ],
+       "s": "red"
+      },
+      {
+       "t": "text",
+       "p": [
+        290.7,
+        160.6
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        239.0,
+        280.2
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        392.4,
+        279.1
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        142.3,
+        219.1
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        194.9,
+        116.2
+       ],
+       "v": "E"
+      },
+      {
+       "t": "text",
+       "p": [
+        488.0,
+        185.5
+       ],
+       "v": "F"
+      },
+      {
+       "t": "text",
+       "p": [
+        401.8,
+        82.4
+       ],
+       "v": "G"
+      }
+     ],
+     "caption": "Squares on AB and AC: BG and CE are equal (ΔABG ≅ ΔAEC by SAS)."
+    },
+    "examples": [
+     {
+      "question": "In $\\triangle ABC$, $D$ and $E$ are on $BC$ with $BD=CE$ and $AD=AE$. Prove that $\\triangle ABD\\cong\\triangle ACE$.",
+      "steps": [
+       "$AD=AE\\Rightarrow\\angle ADE=\\angle AED$",
+       "Their supplements: $\\angle ADB=\\angle AEC$",
+       "SAS: $AD=AE$, $\\angle ADB=\\angle AEC$, $BD=CE$"
+      ],
+      "result": "Proved by SAS"
+     },
+     {
+      "question": "Squares $ABDE$ and $ACFG$ are drawn outwards on $AB$ and $AC$. Prove that $BG=CE$.",
+      "steps": [
+       "$AB=AE$ and $AG=AC$ (sides of squares)",
+       "$\\angle BAG=90^\\circ+\\angle BAC=\\angle EAC$",
+       "SAS gives $\\triangle ABG\\cong\\triangle AEC$"
+      ],
+      "result": "$BG=CE$ by CPCT"
+     },
+     {
+      "question": "$ABCD$ is a square. $P$ on $BC$ and $Q$ on $CD$ have $BP=CQ$. Prove that $AP=BQ$ and $AP\\perp BQ$.",
+      "steps": [
+       "$\\triangle ABP\\cong\\triangle BCQ$ (SAS: $AB=BC$, $\\angle B=\\angle C=90^\\circ$, $BP=CQ$)",
+       "$AP=BQ$ and $\\angle BAP=\\angle CBQ$",
+       "In $\\triangle$ at the crossing: $\\angle CBQ+\\angle BPA=\\angle BAP+\\angle BPA=90^\\circ$"
+      ],
+      "result": "Equal and perpendicular"
+     },
+     {
+      "question": "Prove that the mid-point $M$ of the hypotenuse $AB$ of right $\\triangle ABC$ is equally far from $A$, $B$ and $C$.",
+      "steps": [
+       "Extend $CM$ to $D$ with $MD=CM$",
+       "$\\triangle AMC\\cong\\triangle BMD$ (SAS), so $BD=AC$ and $BD\\parallel AC$, giving $\\angle DBC=90^\\circ$",
+       "$\\triangle ACB\\cong\\triangle DBC$ (SAS), so $CD=AB$ and $CM=\\dfrac12AB$"
+      ],
+      "result": "$MA=MB=MC$"
+     }
+    ]
    }
   ]
  },
@@ -6575,6 +8276,173 @@
       "result": "$50^\\circ$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Mark every pair of equal sides first. Each pair gives a pair of equal angles. Then write the angle sums and solve for the unknown."
+    ],
+    "formulas": [
+     "Equal sides $\\Rightarrow$ equal opposite angles",
+     "Exterior angle $=$ sum of the two opposite interior angles",
+     "Let the unknown angle be $x$ and chase it round the figure"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         260
+        ],
+        [
+         370,
+         260
+        ],
+        [
+         370,
+         40
+        ],
+        [
+         150,
+         40
+        ]
+       ],
+       "fill": "none"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         150,
+         40
+        ],
+        [
+         370,
+         40
+        ],
+        [
+         260.0,
+         230.5
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "line",
+       "p": [
+        150,
+        260,
+        260.0,
+        230.5
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "sector",
+       "c": [
+        150,
+        260
+       ],
+       "r": 46,
+       "a1": 0.0,
+       "a2": 15.000000000000009,
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        219.4,
+        255.9
+       ],
+       "v": "15°",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        136.3,
+        277.7
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        383.7,
+        277.7
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        381.8,
+        32.4
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        138.2,
+        32.4
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        260.0,
+        254.5
+       ],
+       "v": "E"
+      }
+     ],
+     "caption": "Square ABCD with equilateral triangle DCE inside: AD = DE makes ΔADE isosceles."
+    },
+    "examples": [
+     {
+      "question": "The bisectors of $\\angle B$ and $\\angle C$ of $\\triangle ABC$, with $AB=AC$, meet at $O$. Prove that $AO$ bisects $\\angle A$.",
+      "steps": [
+       "$\\angle OBC=\\angle OCB$, so $OB=OC$",
+       "$\\triangle AOB\\cong\\triangle AOC$ (SSS: $AB=AC$, $OB=OC$, $AO$ common)"
+      ],
+      "result": "$\\angle OAB=\\angle OAC$"
+     },
+     {
+      "question": "In $\\triangle ABC$, $AB=AC$. $D$ on $AC$ has $AD=BD=BC$. Find $\\angle A$.",
+      "steps": [
+       "Let $\\angle A=x$; $AD=BD$ gives $\\angle ABD=x$",
+       "Exterior angle: $\\angle BDC=2x=\\angle BCD$ (as $BD=BC$)",
+       "$\\angle ABC=\\angle ACB=2x$; $x+2x+2x=180^\\circ$"
+      ],
+      "result": "$\\angle A=36^\\circ$"
+     },
+     {
+      "question": "An equilateral triangle $DCE$ is drawn inside square $ABCD$ on side $DC$. Find $\\angle EAB$.",
+      "steps": [
+       "$\\angle ADE=90^\\circ-60^\\circ=30^\\circ$",
+       "$AD=DE$, so $\\angle DAE=\\dfrac{180^\\circ-30^\\circ}{2}=75^\\circ$",
+       "$\\angle EAB=90^\\circ-75^\\circ$"
+      ],
+      "result": "$15^\\circ$"
+     },
+     {
+      "question": "In $\\triangle ABC$, $AB=AC$. $P$ is any point on $BC$, $PM\\perp AB$, $PN\\perp AC$ and $BH\\perp AC$. Prove that $PM+PN=BH$.",
+      "steps": [
+       "Area $ABC=$ area $ABP+$ area $ACP$",
+       "$\\dfrac12AC\\cdot BH=\\dfrac12AB\\cdot PM+\\dfrac12AC\\cdot PN$",
+       "Divide by $\\dfrac12AB$ (as $AB=AC$)"
+      ],
+      "result": "Proved"
+     }
+    ]
    }
   ]
  },
@@ -7269,6 +9137,160 @@
        "Add: $2(AC+BD)<2(AB+BC+CD+DA)$"
       ],
       "result": "Proved"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Inequality proofs often need an extra line: double a median, join a diagonal, or drop a perpendicular. Then apply the triangle inequality or the side–angle rule to each part."
+    ],
+    "formulas": [
+     "Triangle inequality: $AB+AC>BC$ and $|AB-AC|<BC$",
+     "Larger side $\\iff$ larger opposite angle",
+     "Add two inequalities that point the same way"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 340,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         230,
+         40
+        ],
+        [
+         110,
+         150
+        ],
+        [
+         430,
+         150
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        230,
+        40,
+        270.0,
+        150
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        270.0,
+        150,
+        310.0,
+        260
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        430,
+        150,
+        310.0,
+        260
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "text",
+       "p": [
+        223.8,
+        29.1
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        92.0,
+        156.0
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        448.0,
+        156.0
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        270.0,
+        156.0
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        316.2,
+        282.9
+       ],
+       "v": "E"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        230
+       ],
+       "v": "DE = AD, so CE = AB",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Extend the median AD to E with DE = AD. Then ΔABD ≅ ΔECD."
+    },
+    "examples": [
+     {
+      "question": "Prove that the perimeter of a triangle is greater than the sum of its three medians.",
+      "steps": [
+       "Extend median $AD$ to $E$ with $DE=AD$: $\\triangle ABD\\cong\\triangle ECD$, so $CE=AB$",
+       "In $\\triangle ACE$: $AC+CE>AE$, so $AB+AC>2AD$",
+       "In the same way $BA+BC>2BE$ and $CA+CB>2CF$; add"
+      ],
+      "result": "$AB+BC+CA>AD+BE+CF$"
+     },
+     {
+      "question": "Prove that the difference of any two sides of a triangle is less than the third side.",
+      "steps": [
+       "Triangle inequality: $AB<AC+BC$",
+       "So $AB-AC<BC$; in the same way for every pair"
+      ],
+      "result": "Proved"
+     },
+     {
+      "question": "In $\\triangle ABC$, $\\angle B>\\angle C$ and $AD\\perp BC$. Prove that $BD<CD$.",
+      "steps": [
+       "$\\angle B>\\angle C\\Rightarrow AC>AB$",
+       "$BD^2=AB^2-AD^2<AC^2-AD^2=CD^2$"
+      ],
+      "result": "$BD<CD$"
+     },
+     {
+      "question": "In quadrilateral $ABCD$, $AB$ is the shortest side and $CD$ the longest. Prove that $\\angle B>\\angle D$.",
+      "steps": [
+       "Join $BD$. In $\\triangle ABD$: $AD>AB$, so $\\angle ABD>\\angle ADB$",
+       "In $\\triangle BCD$: $CD>BC$, so $\\angle CBD>\\angle CDB$",
+       "Add the two inequalities"
+      ],
+      "result": "$\\angle B>\\angle D$"
      }
     ]
    }
@@ -8186,6 +10208,195 @@
       "result": "$5$ cm"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Look for a triangle in which a given line passes through a mid-point and is parallel to a side. Then the mid-point theorem or its converse finishes the proof."
+    ],
+    "formulas": [
+     "Mid-point theorem: $DE\\parallel BC$, $DE=\\dfrac12BC$",
+     "Converse: a line through a mid-point parallel to a side bisects the third side",
+     "Mid-point quadrilateral: sides parallel to and half of the diagonals"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         120,
+         250
+        ],
+        [
+         400,
+         250
+        ],
+        [
+         500,
+         80
+        ],
+        [
+         220,
+         80
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        400,
+        250,
+        220,
+        80
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        120,
+        250,
+        360.0,
+        80
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        500,
+        80,
+        260.0,
+        250
+       ],
+       "s": "red"
+      },
+      {
+       "t": "dot",
+       "p": [
+        340.0,
+        193.3
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        280.0,
+        136.7
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        103.6,
+        263.4
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        413.1,
+        268.4
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        516.4,
+        78.6
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        206.9,
+        73.6
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        250.9,
+        271.5
+       ],
+       "v": "E"
+      },
+      {
+       "t": "text",
+       "p": [
+        369.1,
+        70.5
+       ],
+       "v": "F"
+      },
+      {
+       "t": "text",
+       "p": [
+        350.0,
+        211.3
+       ],
+       "v": "Q",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        270.0,
+        128.7
+       ],
+       "v": "P",
+       "size": "s",
+       "anchor": "end"
+      }
+     ],
+     "caption": "E and F are mid-points of AB and CD. AF and CE cut BD into three equal parts."
+    },
+    "examples": [
+     {
+      "question": "Prove that the mid-points of the sides of a rectangle form a rhombus.",
+      "steps": [
+       "Each side of the mid-point figure is half of a diagonal",
+       "The diagonals of a rectangle are equal, so all four sides are equal"
+      ],
+      "result": "A rhombus"
+     },
+     {
+      "question": "$ABCD$ is a parallelogram. $E$, $F$ are the mid-points of $AB$, $CD$. Prove that $AF$ and $CE$ trisect $BD$.",
+      "steps": [
+       "$AE=FC$ and $AE\\parallel FC$, so $AECF$ is a parallelogram and $AF\\parallel EC$",
+       "In $\\triangle DQC$, $F$ is the mid-point of $DC$ and $FP\\parallel CQ$, so $DP=PQ$",
+       "In $\\triangle ABP$ in the same way $BQ=QP$"
+      ],
+      "result": "$DP=PQ=QB$"
+     },
+     {
+      "question": "In $\\triangle ABC$, $D$ is the mid-point of $BC$; $DE\\parallel AB$ meets $AC$ at $E$ and $DF\\parallel AC$ meets $AB$ at $F$. Find the perimeter of $AFDE$.",
+      "steps": [
+       "By the converse, $E$ and $F$ are mid-points",
+       "$AF=\\dfrac12AB$ and $FD=\\dfrac12AC$",
+       "Perimeter $=2(AF+FD)$"
+      ],
+      "result": "$AB+AC$"
+     },
+     {
+      "question": "$P$, $Q$ are the mid-points of $AB$, $AC$ and $R$ is any point on $BC$. Prove that $PQ$ bisects $AR$.",
+      "steps": [
+       "$PQ\\parallel BC$, so $PQ\\parallel BR$",
+       "In $\\triangle ABR$, the line through the mid-point $P$ parallel to $BR$ bisects $AR$"
+      ],
+      "result": "Proved"
+     }
+    ]
    }
   ]
  },
@@ -8829,6 +11040,211 @@
        "$\\sqrt{576+25}=\\sqrt{601}$"
       ],
       "result": "$\\sqrt{601}\\approx24.5$ m"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Draw a perpendicular to make right triangles. Write Pythagoras for each triangle, then add or subtract the equations so that the unknown lengths cancel."
+    ],
+    "formulas": [
+     "$AB^2-AC^2=BD^2-CD^2$ when $AD\\perp BC$",
+     "Obtuse $\\angle C$: $AB^2=AC^2+BC^2+2BC\\cdot CD$",
+     "Area: $CD\\cdot AB=AC\\cdot BC$ in a right triangle"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         130,
+         250
+        ],
+        [
+         470,
+         250
+        ],
+        [
+         470,
+         60
+        ],
+        [
+         130,
+         60
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        160,
+        130,
+        250
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        160,
+        470,
+        250
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        160,
+        470,
+        60
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        160,
+        130,
+        60
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        130,
+        160,
+        470,
+        160
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        250,
+        60,
+        250,
+        250
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "dot",
+       "p": [
+        250,
+        160
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        114.3,
+        264.8
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        485.7,
+        264.8
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        485.7,
+        57.2
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        114.3,
+        57.2
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        262,
+        152
+       ],
+       "v": "O",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        540,
+        120
+       ],
+       "v": "OA² + OC²",
+       "color": "sky",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        540,
+        145
+       ],
+       "v": "= OB² + OD²",
+       "color": "coral",
+       "size": "s"
+      }
+     ],
+     "caption": "Drop perpendiculars from O to the sides. Each length squared splits into two parts."
+    },
+    "examples": [
+     {
+      "question": "$O$ is any point inside rectangle $ABCD$. Prove that $OA^2+OC^2=OB^2+OD^2$.",
+      "steps": [
+       "Draw lines through $O$ parallel to the sides; let the distances to the sides be $p$, $q$ (left, right) and $r$, $s$ (bottom, top)",
+       "$OA^2=p^2+r^2$, $OC^2=q^2+s^2$, $OB^2=q^2+r^2$, $OD^2=p^2+s^2$"
+      ],
+      "result": "Both sums equal $p^2+q^2+r^2+s^2$"
+     },
+     {
+      "question": "In right $\\triangle ABC$ ($\\angle C=90^\\circ$), $CD\\perp AB$. Prove that $\\dfrac{1}{CD^2}=\\dfrac{1}{AC^2}+\\dfrac{1}{BC^2}$.",
+      "steps": [
+       "Twice the area: $CD\\cdot AB=AC\\cdot BC$",
+       "$\\dfrac{1}{CD^2}=\\dfrac{AB^2}{AC^2\\cdot BC^2}=\\dfrac{AC^2+BC^2}{AC^2\\cdot BC^2}$"
+      ],
+      "result": "Proved"
+     },
+     {
+      "question": "In $\\triangle ABC$, $\\angle C$ is obtuse and $AD\\perp BC$ produced. Prove that $AB^2=AC^2+BC^2+2BC\\cdot CD$.",
+      "steps": [
+       "$AB^2=AD^2+(BC+CD)^2$",
+       "$AD^2=AC^2-CD^2$",
+       "Expand and cancel $CD^2$"
+      ],
+      "result": "Proved"
+     },
+     {
+      "question": "In $\\triangle ABC$, $AD\\perp BC$ and $BD=3CD$. Prove that $2AB^2=2AC^2+BC^2$.",
+      "steps": [
+       "$BD=\\dfrac34BC$, $CD=\\dfrac14BC$",
+       "$AB^2-AC^2=BD^2-CD^2=\\dfrac{9-1}{16}BC^2=\\dfrac12BC^2$"
+      ],
+      "result": "Proved"
      }
     ]
    }
@@ -9600,6 +12016,176 @@
       "result": "$E$ is the mid-point"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Combine the angle facts of a parallelogram (adjacent angles add to $180^\\circ$) with isosceles triangles and the polygon angle formulas."
+    ],
+    "formulas": [
+     "Adjacent angles of a parallelogram: $\\angle A+\\angle B=180^\\circ$",
+     "Half of $180^\\circ$ is $90^\\circ$",
+     "Interior angle of a regular $n$-gon: $\\dfrac{(n-2)180^\\circ}{n}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         100,
+         250
+        ],
+        [
+         420,
+         250
+        ],
+        [
+         520,
+         90
+        ],
+        [
+         200,
+         90
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         344.8,
+         114.3
+        ],
+        [
+         375.7,
+         170.0
+        ],
+        [
+         275.2,
+         225.7
+        ],
+        [
+         244.3,
+         170.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "line",
+       "p": [
+        100,
+        250,
+        375.7,
+        170.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        420,
+        250,
+        244.3,
+        170.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        520,
+        90,
+        244.3,
+        170.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        200,
+        90,
+        375.7,
+        170.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "text",
+       "p": [
+        83.2,
+        262.4
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        434.6,
+        266.6
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        536.8,
+        89.6
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        185.4,
+        85.4
+       ],
+       "v": "D"
+      }
+     ],
+     "caption": "The four angle bisectors of a parallelogram enclose a rectangle (yellow)."
+    },
+    "examples": [
+     {
+      "question": "Prove that the bisectors of the angles of a parallelogram form a rectangle.",
+      "steps": [
+       "At the meeting point of the bisectors of $\\angle A$ and $\\angle B$: the angle is $180^\\circ-\\dfrac12(\\angle A+\\angle B)=90^\\circ$",
+       "The same holds at all four corners of the inner figure"
+      ],
+      "result": "Four right angles: a rectangle"
+     },
+     {
+      "question": "$ABCD$ is a parallelogram. $P$ and $Q$ on the diagonal $BD$ have $DP=BQ$. Prove that $APCQ$ is a parallelogram.",
+      "steps": [
+       "The diagonals of $ABCD$ meet at $O$: $OA=OC$, $OB=OD$",
+       "$OP=OD-DP=OB-BQ=OQ$",
+       "The diagonals $AC$ and $PQ$ of $APCQ$ bisect each other"
+      ],
+      "result": "Proved"
+     },
+     {
+      "question": "Two regular polygons have numbers of sides in the ratio $1:2$ and interior angles in the ratio $3:4$. Find the number of sides of each.",
+      "steps": [
+       "$\\dfrac{n-2}{n}\\div\\dfrac{2n-2}{2n}=\\dfrac{n-2}{n-1}=\\dfrac34$",
+       "$4n-8=3n-3$"
+      ],
+      "result": "$5$ and $10$"
+     },
+     {
+      "question": "$ABCD$ is a square. $P$ on the diagonal $AC$ has $AP=AB$. Find $\\angle PBC$.",
+      "steps": [
+       "$\\angle BAP=45^\\circ$; $AP=AB$ gives $\\angle ABP=\\dfrac{180^\\circ-45^\\circ}{2}=67.5^\\circ$",
+       "$\\angle PBC=90^\\circ-67.5^\\circ$"
+      ],
+      "result": "$22.5^\\circ$"
+     }
+    ]
    }
   ]
  },
@@ -10246,6 +12832,161 @@
        "Half-diagonals: $4$ and $\\sqrt{25-16}=3$"
       ],
       "result": "$6$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In a construction with a hidden step, first work out a length or an angle that the data does not give directly. Then construct a helper triangle."
+    ],
+    "formulas": [
+     "Rhombus: side $=\\dfrac{\\text{perimeter}}{4}$; half-diagonals are perpendicular",
+     "Rectangle: diagonals equal and bisect each other",
+     "Trapezium: move side $BC$ parallel to itself to $D$ to get a triangle"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 310,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         130,
+         250
+        ],
+        [
+         368,
+         250
+        ],
+        [
+         279.8,
+         104.7
+        ],
+        [
+         177.8,
+         104.7
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         130,
+         250
+        ],
+        [
+         266,
+         250
+        ],
+        [
+         177.8,
+         104.7
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "line",
+       "p": [
+        266,
+        250,
+        177.8,
+        104.7
+       ],
+       "s": "red"
+      },
+      {
+       "t": "text",
+       "p": [
+        115.0,
+        266.0
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        383.7,
+        264.8
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        288.6,
+        95.0
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        166.2,
+        96.9
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        266,
+        272
+       ],
+       "v": "E"
+      },
+      {
+       "t": "text",
+       "p": [
+        400,
+        150
+       ],
+       "v": "AE = AB − DC = 4",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Trapezium with AB = 7, DC = 3, AD = 4.5, BC = 5 cm: draw the helper triangle AED (sides 4, 5, 4.5) first."
+    },
+    "examples": [
+     {
+      "question": "Construct a rhombus with perimeter $20$ cm and one diagonal $8$ cm.",
+      "steps": [
+       "Side $=5$ cm",
+       "Draw $AC=8$ cm; arcs of $5$ cm from $A$ and $C$ on both sides give $B$ and $D$"
+      ],
+      "result": "The other diagonal measures $6$ cm"
+     },
+     {
+      "question": "Construct a rectangle with diagonal $6$ cm whose diagonals meet at $60^\\circ$.",
+      "steps": [
+       "Draw $AC=6$ cm with mid-point $O$",
+       "Draw a line through $O$ at $60^\\circ$ to $AC$; mark $OB=OD=3$ cm"
+      ],
+      "result": "Sides $3$ cm and $3\\sqrt3\\approx5.2$ cm"
+     },
+     {
+      "question": "Construct trapezium $ABCD$ with $AB\\parallel DC$, $AB=7$, $BC=5$, $CD=3$, $AD=4.5$ cm.",
+      "steps": [
+       "Mark $E$ on $AB$ with $AE=7-3=4$ cm",
+       "Construct $\\triangle AED$ with $ED=BC=5$ cm and $AD=4.5$ cm",
+       "Draw $DC\\parallel AB$ with $DC=3$ cm and join $CB$"
+      ],
+      "result": "$\\angle A\\approx72^\\circ$"
+     },
+     {
+      "question": "Construct a parallelogram with diagonals $6$ cm and $8$ cm and one side $5$ cm. What is it?",
+      "steps": [
+       "Half-diagonals $3$ and $4$ with side $5$: $\\triangle AOB$ is right-angled at $O$",
+       "The diagonals are perpendicular"
+      ],
+      "result": "A rhombus of side $5$ cm"
      }
     ]
    }
@@ -10996,6 +13737,189 @@
       "result": "Proved"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Two triangles have equal areas when they share a base and their third vertices lie on a line parallel to that base. Chain such equalities, or add and subtract a common part."
+    ],
+    "formulas": [
+     "Same base, same parallels $\\Rightarrow$ equal areas",
+     "Equal areas on the same base $\\Rightarrow$ the line joining the vertices is parallel to the base",
+     "Ratio of areas with the same height $=$ ratio of bases"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 320,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         322.7,
+         273.1
+        ],
+        [
+         447.7,
+         178.1
+        ],
+        [
+         319.7,
+         88.1
+        ],
+        [
+         194.7,
+         183.1
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         240,
+         215
+        ],
+        [
+         390,
+         222
+        ],
+        [
+         365,
+         120
+        ],
+        [
+         262,
+         132
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        240,
+        215,
+        365,
+        120
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "line",
+       "p": [
+        390,
+        222,
+        262,
+        132
+       ],
+       "s": "accent"
+      },
+      {
+       "t": "text",
+       "p": [
+        224.4,
+        230.0
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        405.0,
+        237.9
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        377.5,
+        113.1
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        247.7,
+        127.0
+       ],
+       "v": "D"
+      },
+      {
+       "t": "text",
+       "p": [
+        322.7,
+        293.1
+       ],
+       "v": "P"
+      },
+      {
+       "t": "text",
+       "p": [
+        461.7,
+        178.1
+       ],
+       "v": "Q",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        319.7,
+        78.1
+       ],
+       "v": "R"
+      },
+      {
+       "t": "text",
+       "p": [
+        180.7,
+        183.1
+       ],
+       "v": "S",
+       "anchor": "end"
+      }
+     ],
+     "caption": "Lines through A, B, C, D parallel to the diagonals form PQRS, twice the area of ABCD."
+    },
+    "examples": [
+     {
+      "question": "The diagonals of quadrilateral $ABCD$ meet at $O$ and $ar(AOD)=ar(BOC)$. Prove that $ABCD$ is a trapezium.",
+      "steps": [
+       "Add $ar(DOC)$ to both: $ar(ADC)=ar(BDC)$",
+       "Equal triangles on the same base $DC$ lie between the same parallels"
+      ],
+      "result": "$AB\\parallel DC$: a trapezium"
+     },
+     {
+      "question": "Through each vertex of quadrilateral $ABCD$ a line is drawn parallel to the diagonal that does not pass through it. Prove that the parallelogram $PQRS$ formed has twice the area of $ABCD$.",
+      "steps": [
+       "$PQRS$ is cut by $AC$ and $BD$ into four parallelograms",
+       "Each small parallelogram is twice the triangle of $ABCD$ inside it"
+      ],
+      "result": "$ar(PQRS)=2\\,ar(ABCD)$"
+     },
+     {
+      "question": "$P$ is any point on the diagonal $BD$ of parallelogram $ABCD$. Prove that $ar(APD)=ar(CPD)$.",
+      "steps": [
+       "The diagonals bisect each other, so $A$ and $C$ are equally far from line $BD$",
+       "The triangles share base $DP$"
+      ],
+      "result": "Equal areas"
+     },
+     {
+      "question": "$ABCD$ is a parallelogram of area $96\\text{ cm}^2$ and $E$ is the mid-point of $CD$. Find $ar(ABE)$ and $ar(ADE)$.",
+      "steps": [
+       "$\\triangle ABE$ and $ABCD$ share base $AB$ and parallels: half",
+       "$\\triangle ADE$ has base $\\dfrac12CD$ and the same height"
+      ],
+      "result": "$48\\text{ cm}^2$ and $24\\text{ cm}^2$"
+     }
+    ]
    }
   ]
  },
@@ -11686,6 +14610,159 @@
        "$576+x^2=49+x^2+34x+289\\Rightarrow34x=238$, $x=7$"
       ],
       "result": "$25$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "The centre of a circle lies on the perpendicular bisector of every chord. Use this to find the centre, to join two circles, and to prove facts about equal chords."
+    ],
+    "formulas": [
+     "The perpendicular bisector of a chord passes through the centre",
+     "Through three non-collinear points there is exactly one circle",
+     "Common chord of two circles $\\perp$ line of centres"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 330,
+     "items": [
+      {
+       "t": "circle",
+       "c": [
+        302.6,
+        170.4
+       ],
+       "r": 121.08418064761086,
+       "fill": "none"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         290,
+         50
+        ],
+        [
+         190,
+         215
+        ],
+        [
+         420,
+         200
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        240.0,
+        132.5,
+        336.8,
+        191.2
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        305.0,
+        207.5,
+        300.0,
+        130.5
+       ],
+       "s": "red"
+      },
+      {
+       "t": "line",
+       "p": [
+        355.0,
+        125.0,
+        272.4,
+        196.6
+       ],
+       "s": "red"
+      },
+      {
+       "t": "dot",
+       "p": [
+        302.6,
+        170.4
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        288.3,
+        38.1
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        174.2,
+        229.6
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        436.9,
+        212.3
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        312.6,
+        162.4
+       ],
+       "v": "O",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "The perpendicular bisectors of AB, BC and CA meet at one point O, the centre of the only circle through A, B and C."
+    },
+    "examples": [
+     {
+      "question": "Prove that one and only one circle passes through three non-collinear points $A$, $B$, $C$.",
+      "steps": [
+       "A centre must be equally far from $A$ and $B$: it lies on the perpendicular bisector of $AB$",
+       "It must also lie on the perpendicular bisector of $BC$",
+       "These two lines are not parallel, so they meet at exactly one point $O$"
+      ],
+      "result": "Exactly one circle, centre $O$, radius $OA$"
+     },
+     {
+      "question": "Two circles with centres $O$ and $O'$ meet at $A$ and $B$. Prove that $OO'$ is the perpendicular bisector of $AB$.",
+      "steps": [
+       "$OA=OB$, so $O$ is on the perpendicular bisector of $AB$",
+       "$O'A=O'B$, so $O'$ is on it too"
+      ],
+      "result": "The line $OO'$ is that bisector"
+     },
+     {
+      "question": "Circles of radii $10$ cm and $17$ cm meet at two points $16$ cm apart. Find the distance between their centres.",
+      "steps": [
+       "Half the common chord $=8$ cm",
+       "Distances from the centres: $\\sqrt{100-64}=6$ and $\\sqrt{289-64}=15$"
+      ],
+      "result": "$6+15=21$ cm"
+     },
+     {
+      "question": "Equal chords $AB$ and $CD$ of a circle meet at $P$ inside it. Prove that $PB=PD$ and $AP=CP$.",
+      "steps": [
+       "Draw $OM\\perp AB$, $ON\\perp CD$: $OM=ON$ (equal chords)",
+       "$\\triangle OMP\\cong\\triangle ONP$ (RHS), so $MP=NP$",
+       "$MB=ND$ (halves of equal chords), so $PB=MB-MP=ND-NP=PD$"
+      ],
+      "result": "Then $AP=AB-PB=CD-PD=CP$"
      }
     ]
    }
@@ -12605,6 +15682,89 @@
       "result": "$10$–$20,\\ 20$–$30,\\ 30$–$40,\\ 40$–$50$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "A variable is discrete if it takes separate values (counts) and continuous if it can take any value in a range (measurements). When classes have different widths, a histogram must use frequency density so that each bar's area matches its frequency."
+    ],
+    "formulas": [
+     "Discrete: counted; continuous: measured",
+     "Adjusted height $=\\dfrac{\\text{frequency}}{\\text{class width}}\\times$ standard width",
+     "Frequency $=$ cumulative frequency $-$ previous cumulative frequency"
+    ],
+    "picture": {
+     "kind": "table",
+     "head": true,
+     "rows": [
+      [
+       "Class",
+       "Width",
+       "Frequency",
+       "Height per 10 units"
+      ],
+      [
+       "0–10",
+       "10",
+       "5",
+       "5"
+      ],
+      [
+       "10–30",
+       "20",
+       "16",
+       "8"
+      ],
+      [
+       "30–40",
+       "10",
+       "8",
+       "8"
+      ]
+     ],
+     "gold": [
+      [
+       2,
+       3
+      ]
+     ],
+     "caption": "The 10–30 bar is twice as wide, so its height is 16 ÷ 2 = 8, not 16."
+    },
+    "examples": [
+     {
+      "question": "Classify as discrete or continuous: the number of students in a class, the height of a student, the time for a race, the number of goals.",
+      "steps": [
+       "Counts take whole-number values",
+       "Measurements can take any value in a range"
+      ],
+      "result": "Discrete: students, goals; continuous: height, time"
+     },
+     {
+      "question": "Draw a histogram for $0$–$10$: $5$, $10$–$30$: $16$, $30$–$40$: $8$.",
+      "steps": [
+       "The class $10$–$30$ is twice the standard width",
+       "Its height $=\\dfrac{16}{2}=8$"
+      ],
+      "result": "Heights $5$, $8$, $8$ per $10$ units"
+     },
+     {
+      "question": "Cumulative frequencies are $4$, $10$, $x$, $27$, $30$ and the third frequency is $9$. Find $x$ and the fourth frequency.",
+      "steps": [
+       "$x=10+9$",
+       "Fourth frequency $=27-19$"
+      ],
+      "result": "$x=19$, fourth frequency $8$"
+     },
+     {
+      "question": "A frequency polygon passes through $(5,3)$, $(15,8)$, $(25,12)$, $(35,7)$, $(45,2)$. Find the total frequency and the class with the most data.",
+      "steps": [
+       "Add the heights: $3+8+12+7+2$",
+       "The highest point is at class mark $25$"
+      ],
+      "result": "Total $32$; class $20$–$30$"
+     }
+    ]
    }
   ]
  },
@@ -12969,6 +16129,176 @@
        "$8\\times15-7\\times14=120-98$"
       ],
       "result": "$22$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Work with totals: total $=$ mean $\\times$ number of values. Combining groups, adding a new value or changing values all change the total first, and the mean follows."
+    ],
+    "formulas": [
+     "Total $=\\bar x\\times n$",
+     "Combined mean $=\\dfrac{n_1\\bar x_1+n_2\\bar x_2}{n_1+n_2}$",
+     "$\\sum(x-\\bar x)=0$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 210,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         35.0,
+         60
+        ],
+        [
+         205.0,
+         60
+        ],
+        [
+         205.0,
+         120
+        ],
+        [
+         35.0,
+         120
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        120.0,
+        98.0
+       ],
+       "v": "30 × 60 = 1800"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         235.0,
+         60
+        ],
+        [
+         405.0,
+         60
+        ],
+        [
+         405.0,
+         120
+        ],
+        [
+         235.0,
+         120
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        98.0
+       ],
+       "v": "20 × 70 = 1400"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         435.0,
+         60
+        ],
+        [
+         605.0,
+         60
+        ],
+        [
+         605.0,
+         120
+        ],
+        [
+         435.0,
+         120
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "text",
+       "p": [
+        520.0,
+        98.0
+       ],
+       "v": "3200 ÷ 50 = 64"
+      },
+      {
+       "t": "text",
+       "p": [
+        215,
+        95
+       ],
+       "v": "+",
+       "size": 22
+      },
+      {
+       "t": "text",
+       "p": [
+        425,
+        95
+       ],
+       "v": "→",
+       "size": 22
+      },
+      {
+       "t": "text",
+       "p": [
+        320,
+        170
+       ],
+       "v": "Combine the totals, not the means",
+       "color": "purple"
+      }
+     ],
+     "caption": "Class A: 30 students, mean 60. Class B: 20 students, mean 70."
+    },
+    "examples": [
+     {
+      "question": "Data in order: $10$, $12$, $x$, $x+4$, $25$, $30$. The median is $17$. Find $x$ and the mean.",
+      "steps": [
+       "Median $=\\dfrac{x+(x+4)}{2}=17$",
+       "Data: $10, 12, 15, 19, 25, 30$"
+      ],
+      "result": "$x=15$; mean $=18.5$"
+     },
+     {
+      "question": "Prove that the sum of the deviations of $n$ values from their mean is $0$.",
+      "steps": [
+       "$\\sum(x-\\bar x)=\\sum x-n\\bar x$",
+       "$\\sum x=n\\bar x$"
+      ],
+      "result": "The sum is $0$"
+     },
+     {
+      "question": "Class A has $30$ students with mean $60$; class B has $20$ with mean $70$. Find the combined mean.",
+      "steps": [
+       "Totals $1800$ and $1400$",
+       "$\\dfrac{3200}{50}$"
+      ],
+      "result": "$64$"
+     },
+     {
+      "question": "The mean of $4$ tests is $72$. What must the fifth test score be for the mean to become $75$?",
+      "steps": [
+       "Needed total $=75\\times5=375$",
+       "Present total $=288$"
+      ],
+      "result": "$87$"
      }
     ]
    }
@@ -13970,6 +17300,681 @@
        "$196-154$"
       ],
       "result": "$154\\text{ cm}^2$ and $42\\text{ cm}^2$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "For a combined figure, write the shaded area as a sum or difference of simple shapes. Overlaps are counted twice when shapes are added, so subtract them once."
+    ],
+    "formulas": [
+     "Quadrant area $=\\dfrac14\\pi r^2$",
+     "Semicircle area $=\\dfrac12\\pi r^2$",
+     "Overlap $=$ sum of pieces $-$ whole"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         40
+        ],
+        [
+         440,
+         40
+        ],
+        [
+         440,
+         280
+        ],
+        [
+         200,
+         280
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200.0,
+         40.0
+        ],
+        [
+         200.6,
+         51.8
+        ],
+        [
+         202.3,
+         63.4
+        ],
+        [
+         205.2,
+         74.8
+        ],
+        [
+         209.1,
+         85.9
+        ],
+        [
+         214.2,
+         96.6
+        ],
+        [
+         220.2,
+         106.7
+        ],
+        [
+         227.2,
+         116.1
+        ],
+        [
+         235.1,
+         124.9
+        ],
+        [
+         243.9,
+         132.8
+        ],
+        [
+         253.3,
+         139.8
+        ],
+        [
+         263.4,
+         145.8
+        ],
+        [
+         274.1,
+         150.9
+        ],
+        [
+         285.2,
+         154.8
+        ],
+        [
+         296.6,
+         157.7
+        ],
+        [
+         308.2,
+         159.4
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         319.4,
+         148.2
+        ],
+        [
+         317.7,
+         136.6
+        ],
+        [
+         314.8,
+         125.2
+        ],
+        [
+         310.9,
+         114.1
+        ],
+        [
+         305.8,
+         103.4
+        ],
+        [
+         299.8,
+         93.3
+        ],
+        [
+         292.8,
+         83.9
+        ],
+        [
+         284.9,
+         75.1
+        ],
+        [
+         276.1,
+         67.2
+        ],
+        [
+         266.7,
+         60.2
+        ],
+        [
+         256.6,
+         54.2
+        ],
+        [
+         245.9,
+         49.1
+        ],
+        [
+         234.8,
+         45.2
+        ],
+        [
+         223.4,
+         42.3
+        ],
+        [
+         211.8,
+         40.6
+        ],
+        [
+         200.0,
+         40.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         440.0,
+         40.0
+        ],
+        [
+         439.4,
+         51.8
+        ],
+        [
+         437.7,
+         63.4
+        ],
+        [
+         434.8,
+         74.8
+        ],
+        [
+         430.9,
+         85.9
+        ],
+        [
+         425.8,
+         96.6
+        ],
+        [
+         419.8,
+         106.7
+        ],
+        [
+         412.8,
+         116.1
+        ],
+        [
+         404.9,
+         124.9
+        ],
+        [
+         396.1,
+         132.8
+        ],
+        [
+         386.7,
+         139.8
+        ],
+        [
+         376.6,
+         145.8
+        ],
+        [
+         365.9,
+         150.9
+        ],
+        [
+         354.8,
+         154.8
+        ],
+        [
+         343.4,
+         157.7
+        ],
+        [
+         331.8,
+         159.4
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.6,
+         148.2
+        ],
+        [
+         322.3,
+         136.6
+        ],
+        [
+         325.2,
+         125.2
+        ],
+        [
+         329.1,
+         114.1
+        ],
+        [
+         334.2,
+         103.4
+        ],
+        [
+         340.2,
+         93.3
+        ],
+        [
+         347.2,
+         83.9
+        ],
+        [
+         355.1,
+         75.1
+        ],
+        [
+         363.9,
+         67.2
+        ],
+        [
+         373.3,
+         60.2
+        ],
+        [
+         383.4,
+         54.2
+        ],
+        [
+         394.1,
+         49.1
+        ],
+        [
+         405.2,
+         45.2
+        ],
+        [
+         416.6,
+         42.3
+        ],
+        [
+         428.2,
+         40.6
+        ],
+        [
+         440.0,
+         40.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         440.0,
+         280.0
+        ],
+        [
+         439.4,
+         268.2
+        ],
+        [
+         437.7,
+         256.6
+        ],
+        [
+         434.8,
+         245.2
+        ],
+        [
+         430.9,
+         234.1
+        ],
+        [
+         425.8,
+         223.4
+        ],
+        [
+         419.8,
+         213.3
+        ],
+        [
+         412.8,
+         203.9
+        ],
+        [
+         404.9,
+         195.1
+        ],
+        [
+         396.1,
+         187.2
+        ],
+        [
+         386.7,
+         180.2
+        ],
+        [
+         376.6,
+         174.2
+        ],
+        [
+         365.9,
+         169.1
+        ],
+        [
+         354.8,
+         165.2
+        ],
+        [
+         343.4,
+         162.3
+        ],
+        [
+         331.8,
+         160.6
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.6,
+         171.8
+        ],
+        [
+         322.3,
+         183.4
+        ],
+        [
+         325.2,
+         194.8
+        ],
+        [
+         329.1,
+         205.9
+        ],
+        [
+         334.2,
+         216.6
+        ],
+        [
+         340.2,
+         226.7
+        ],
+        [
+         347.2,
+         236.1
+        ],
+        [
+         355.1,
+         244.9
+        ],
+        [
+         363.9,
+         252.8
+        ],
+        [
+         373.3,
+         259.8
+        ],
+        [
+         383.4,
+         265.8
+        ],
+        [
+         394.1,
+         270.9
+        ],
+        [
+         405.2,
+         274.8
+        ],
+        [
+         416.6,
+         277.7
+        ],
+        [
+         428.2,
+         279.4
+        ],
+        [
+         440.0,
+         280.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200.0,
+         280.0
+        ],
+        [
+         200.6,
+         268.2
+        ],
+        [
+         202.3,
+         256.6
+        ],
+        [
+         205.2,
+         245.2
+        ],
+        [
+         209.1,
+         234.1
+        ],
+        [
+         214.2,
+         223.4
+        ],
+        [
+         220.2,
+         213.3
+        ],
+        [
+         227.2,
+         203.9
+        ],
+        [
+         235.1,
+         195.1
+        ],
+        [
+         243.9,
+         187.2
+        ],
+        [
+         253.3,
+         180.2
+        ],
+        [
+         263.4,
+         174.2
+        ],
+        [
+         274.1,
+         169.1
+        ],
+        [
+         285.2,
+         165.2
+        ],
+        [
+         296.6,
+         162.3
+        ],
+        [
+         308.2,
+         160.6
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         320.0,
+         160.0
+        ],
+        [
+         319.4,
+         171.8
+        ],
+        [
+         317.7,
+         183.4
+        ],
+        [
+         314.8,
+         194.8
+        ],
+        [
+         310.9,
+         205.9
+        ],
+        [
+         305.8,
+         216.6
+        ],
+        [
+         299.8,
+         226.7
+        ],
+        [
+         292.8,
+         236.1
+        ],
+        [
+         284.9,
+         244.9
+        ],
+        [
+         276.1,
+         252.8
+        ],
+        [
+         266.7,
+         259.8
+        ],
+        [
+         256.6,
+         265.8
+        ],
+        [
+         245.9,
+         270.9
+        ],
+        [
+         234.8,
+         274.8
+        ],
+        [
+         223.4,
+         277.7
+        ],
+        [
+         211.8,
+         279.4
+        ],
+        [
+         200.0,
+         280.0
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         200,
+         40
+        ],
+        [
+         440,
+         40
+        ],
+        [
+         440,
+         280
+        ],
+        [
+         200,
+         280
+        ]
+       ],
+       "fill": "none"
+      },
+      {
+       "t": "text",
+       "p": [
+        460,
+        70
+       ],
+       "v": "side 14 cm",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Four semicircles drawn inside the square overlap in four petals (yellow). Petals = 4 semicircles − square."
+    },
+    "examples": [
+     {
+      "question": "A triangle has perimeter $60$ cm and sides in the ratio $5:12:13$. Find its area.",
+      "steps": [
+       "Sides $10$, $24$, $26$ cm",
+       "$10^2+24^2=26^2$: right-angled"
+      ],
+      "result": "$\\dfrac12\\times10\\times24=120\\text{ cm}^2$"
+     },
+     {
+      "question": "A horse is tied to a corner of a square field of side $20$ m with a $14$ m rope. Find the grazing area, and the increase if the rope is $21$ m.",
+      "steps": [
+       "Quadrant: $\\dfrac14\\times\\dfrac{22}{7}\\times196=154$",
+       "With $21$ m: $\\dfrac14\\times\\dfrac{22}{7}\\times441=346.5$"
+      ],
+      "result": "$154\\text{ m}^2$; increase $192.5\\text{ m}^2$"
+     },
+     {
+      "question": "An equilateral triangle and a square both have perimeter $24$ cm. Which has the greater area, and by how much?",
+      "steps": [
+       "Triangle side $8$: $\\dfrac{\\sqrt3}{4}\\times64=16\\sqrt3\\approx27.71$",
+       "Square side $6$: $36$"
+      ],
+      "result": "The square, by about $8.29\\text{ cm}^2$"
+     },
+     {
+      "question": "Semicircles are drawn inward on all four sides of a square of side $14$ cm. Find the area of the four petals.",
+      "steps": [
+       "Four semicircles of radius $7$: $4\\times\\dfrac12\\times\\dfrac{22}{7}\\times49=308$",
+       "They cover the square once and the petals twice"
+      ],
+      "result": "$308-196=112\\text{ cm}^2$"
      }
     ]
    }
@@ -15173,6 +19178,216 @@
       "result": "$242$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Many solid problems give the areas of faces, the diagonal or a change in size, and ask for the dimensions. Write equations in $l$, $b$, $h$ and use identities instead of solving each one."
+    ],
+    "formulas": [
+     "Diagonal $d=\\sqrt{l^2+b^2+h^2}$",
+     "$(l+b+h)^2=l^2+b^2+h^2+2(lb+bh+hl)$",
+     "Areas of three faces $x$, $y$, $z$: $V=\\sqrt{xyz}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         110
+        ],
+        [
+         280,
+         110
+        ],
+        [
+         360,
+         60
+        ],
+        [
+         140,
+         60
+        ]
+       ],
+       "fill": "yellow"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         280,
+         110
+        ],
+        [
+         280,
+         240
+        ],
+        [
+         360,
+         190
+        ],
+        [
+         360,
+         60
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         110
+        ],
+        [
+         280,
+         110
+        ],
+        [
+         280,
+         240
+        ],
+        [
+         60,
+         240
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        240,
+        360,
+        190
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "line",
+       "p": [
+        360,
+        190,
+        360,
+        60
+       ],
+       "s": "dashed"
+      },
+      {
+       "t": "line",
+       "p": [
+        60,
+        240,
+        360,
+        60
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "right",
+       "p": [
+        360,
+        190
+       ],
+       "d1": [
+        0,
+        -1
+       ],
+       "d2": [
+        -1,
+        -0.2
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        170.0,
+        265
+       ],
+       "v": "l = 12"
+      },
+      {
+       "t": "text",
+       "p": [
+        345.0,
+        225.0
+       ],
+       "v": "b = 4"
+      },
+      {
+       "t": "text",
+       "p": [
+        30,
+        175.0
+       ],
+       "v": "h = 3"
+      },
+      {
+       "t": "text",
+       "p": [
+        375,
+        80
+       ],
+       "v": "diagonal = √(144 + 16 + 9) = 13",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        375,
+        110
+       ],
+       "v": "base diagonal = √(144 + 16)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "A cuboid 12 × 4 × 3: the space diagonal is the hypotenuse of a right triangle whose base is a face diagonal."
+    },
+    "examples": [
+     {
+      "question": "A cuboid has $l+b+h=19$ cm and diagonal $13$ cm. Find its total surface area.",
+      "steps": [
+       "$2(lb+bh+hl)=(l+b+h)^2-(l^2+b^2+h^2)$",
+       "$=361-169$"
+      ],
+      "result": "$192\\text{ cm}^2$"
+     },
+     {
+      "question": "The areas of three adjacent faces of a cuboid are $24$, $32$ and $48\\text{ cm}^2$. Find its volume and its dimensions.",
+      "steps": [
+       "$V^2=(lb)(bh)(hl)=24\\times32\\times48=36864$",
+       "$V=192$; $l=\\dfrac{192}{32}$ and so on"
+      ],
+      "result": "$V=192\\text{ cm}^3$; $6$, $4$, $8$ cm"
+     },
+     {
+      "question": "The edge of a cube increases by $50\\%$. Find the percent increase in its surface area and in its volume.",
+      "steps": [
+       "New edge $1.5a$",
+       "Area factor $2.25$, volume factor $3.375$"
+      ],
+      "result": "$125\\%$ and $237.5\\%$"
+     },
+     {
+      "question": "A cube of edge $6$ cm is painted on all faces and cut into $1$ cm cubes. How many small cubes have no paint, and how many have exactly two painted faces?",
+      "steps": [
+       "No paint: the inner cube of edge $4$: $4^3$",
+       "Two faces: $4$ on each of the $12$ edges"
+      ],
+      "result": "$64$ and $48$"
+     }
+    ]
    }
   ]
  },
@@ -16060,6 +20275,161 @@
       "result": "$\\dfrac12$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "To prove an identity, start from the more complicated side and change it to the other side. Write every ratio in $\\sin$ and $\\cos$, or use $\\sec^2\\theta=1+\\tan^2\\theta$ and $\\csc^2\\theta=1+\\cot^2\\theta$. To use a given ratio, draw a right triangle with sides $k$ times the numbers."
+    ],
+    "formulas": [
+     "$\\sin^2\\theta+\\cos^2\\theta=1$",
+     "$\\sec^2\\theta-\\tan^2\\theta=1$",
+     "$\\csc^2\\theta-\\cot^2\\theta=1$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 290,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         140,
+         240
+        ],
+        [
+         452,
+         240
+        ],
+        [
+         452,
+         110
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "right",
+       "p": [
+        452,
+        240
+       ],
+       "d1": [
+        -1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        125,
+        250
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        467,
+        250
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        467,
+        110
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        296.0,
+        265
+       ],
+       "v": "12k"
+      },
+      {
+       "t": "text",
+       "p": [
+        482,
+        175.0
+       ],
+       "v": "5k"
+      },
+      {
+       "t": "text",
+       "p": [
+        276.0,
+        160.0
+       ],
+       "v": "13k",
+       "color": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        202,
+        232
+       ],
+       "v": "θ",
+       "color": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        470,
+        60
+       ],
+       "v": "tan θ = 5/12",
+       "color": "green",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "If tan θ = 5/12, take the sides as 5k and 12k. Then the hypotenuse is 13k, and k cancels in every ratio."
+    },
+    "examples": [
+     {
+      "question": "If $\\sec\\theta+\\tan\\theta=3$, find $\\sec\\theta-\\tan\\theta$, and then $\\sec\\theta$ and $\\tan\\theta$.",
+      "steps": [
+       "$(\\sec\\theta+\\tan\\theta)(\\sec\\theta-\\tan\\theta)=1$",
+       "Add and subtract $3$ and $\\dfrac13$"
+      ],
+      "result": "$\\dfrac13$; $\\sec\\theta=\\dfrac53$, $\\tan\\theta=\\dfrac43$"
+     },
+     {
+      "question": "Prove that $\\dfrac{\\sin\\theta}{1-\\cos\\theta}=\\dfrac{1+\\cos\\theta}{\\sin\\theta}$.",
+      "steps": [
+       "Cross-multiply: $\\sin^2\\theta$ and $(1-\\cos\\theta)(1+\\cos\\theta)$",
+       "$1-\\cos^2\\theta=\\sin^2\\theta$"
+      ],
+      "result": "Both sides are equal"
+     },
+     {
+      "question": "If $\\sin\\theta+\\cos\\theta=\\sqrt2\\cos\\theta$, show that $\\cos\\theta-\\sin\\theta=\\sqrt2\\sin\\theta$.",
+      "steps": [
+       "$\\sin\\theta=(\\sqrt2-1)\\cos\\theta$",
+       "Multiply by $\\sqrt2+1$: $(\\sqrt2+1)\\sin\\theta=\\cos\\theta$"
+      ],
+      "result": "$\\cos\\theta-\\sin\\theta=\\sqrt2\\sin\\theta$"
+     },
+     {
+      "question": "If $\\tan\\theta=\\dfrac{5}{12}$, find $\\dfrac{\\sin\\theta+\\cos\\theta}{\\sin\\theta-\\cos\\theta}$ without finding the angle.",
+      "steps": [
+       "Divide the top and bottom by $\\cos\\theta$",
+       "$\\dfrac{\\tan\\theta+1}{\\tan\\theta-1}=\\dfrac{17}{12}\\div\\left(-\\dfrac{7}{12}\\right)$"
+      ],
+      "result": "$-\\dfrac{17}{7}$"
+     }
+    ]
    }
   ]
  },
@@ -16841,6 +21211,213 @@
       "result": "$x=15^\\circ$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Exact values let you solve equations in trigonometric ratios. First solve for the ratio as in algebra, then pick the angle. Check that the angle is acute when the question asks for it."
+    ],
+    "formulas": [
+     "$\\sin30^\\circ=\\cos60^\\circ=\\dfrac12$",
+     "$\\tan45^\\circ=1$",
+     "$\\tan60^\\circ=\\sqrt3$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         80,
+         250
+        ],
+        [
+         280,
+         250
+        ],
+        [
+         180.0,
+         76.8
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "line",
+       "p": [
+        180.0,
+        76.8,
+        180.0,
+        250
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "right",
+       "p": [
+        180.0,
+        250
+       ],
+       "d1": [
+        1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        130.0,
+        272
+       ],
+       "v": "1"
+      },
+      {
+       "t": "text",
+       "p": [
+        198.0,
+        180
+       ],
+       "v": "√3"
+      },
+      {
+       "t": "text",
+       "p": [
+        110,
+        150
+       ],
+       "v": "2"
+      },
+      {
+       "t": "text",
+       "p": [
+        165.0,
+        138.8
+       ],
+       "v": "30°",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        108,
+        238
+       ],
+       "v": "60°",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "poly",
+       "pts": [
+        [
+         380,
+         250
+        ],
+        [
+         550,
+         250
+        ],
+        [
+         550,
+         80
+        ],
+        [
+         380,
+         80
+        ]
+       ],
+       "fill": "green"
+      },
+      {
+       "t": "line",
+       "p": [
+        380,
+        250,
+        550,
+        80
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        465.0,
+        272
+       ],
+       "v": "1"
+      },
+      {
+       "t": "text",
+       "p": [
+        568,
+        165.0
+       ],
+       "v": "1"
+      },
+      {
+       "t": "text",
+       "p": [
+        445.0,
+        150.0
+       ],
+       "v": "√2",
+       "color": "purple"
+      },
+      {
+       "t": "text",
+       "p": [
+        420,
+        238
+       ],
+       "v": "45°",
+       "color": "orange",
+       "size": "s"
+      }
+     ],
+     "caption": "Halve an equilateral triangle of side 2 for 30° and 60°. Halve a unit square for 45°."
+    },
+    "examples": [
+     {
+      "question": "Solve $2\\sin^2\\theta-3\\sin\\theta+1=0$ for acute $\\theta$.",
+      "steps": [
+       "$(2\\sin\\theta-1)(\\sin\\theta-1)=0$",
+       "$\\sin\\theta=\\dfrac12$ or $1$, and $\\sin\\theta=1$ gives $90^\\circ$"
+      ],
+      "result": "$\\theta=30^\\circ$"
+     },
+     {
+      "question": "If $\\sin(A+B)=1$ and $\\cos(A-B)=\\dfrac{\\sqrt3}{2}$, find $A$ and $B$.",
+      "steps": [
+       "$A+B=90^\\circ$",
+       "$A-B=30^\\circ$"
+      ],
+      "result": "$A=60^\\circ$, $B=30^\\circ$"
+     },
+     {
+      "question": "Find the value of $\\theta$ (acute) if $\\dfrac{\\cos\\theta}{1-\\sin\\theta}+\\dfrac{\\cos\\theta}{1+\\sin\\theta}=4$.",
+      "steps": [
+       "LHS $=\\dfrac{2\\cos\\theta}{\\cos^2\\theta}=\\dfrac{2}{\\cos\\theta}$",
+       "$\\cos\\theta=\\dfrac12$"
+      ],
+      "result": "$\\theta=60^\\circ$"
+     },
+     {
+      "question": "Show that $\\tan^2\\theta-3=0$ and $\\sqrt3\\sin\\theta=\\dfrac32$ give the same acute angle.",
+      "steps": [
+       "$\\tan\\theta=\\sqrt3$",
+       "$\\sin\\theta=\\dfrac{\\sqrt3}{2}$"
+      ],
+      "result": "Both give $\\theta=60^\\circ$"
+     }
+    ]
    }
   ]
  },
@@ -17559,6 +22136,195 @@
     ],
     "sims": [
      "icse10-heights"
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "When one figure has two right triangles, write each unknown side in terms of one letter. A common side, such as the height of a tower, joins the two triangles into one equation."
+    ],
+    "formulas": [
+     "Opposite $=$ adjacent $\\times\\tan\\theta$",
+     "Adjacent $=\\dfrac{\\text{opposite}}{\\tan\\theta}$",
+     "Angle of depression $=$ angle of elevation (alternate angles)"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        40,
+        250,
+        560,
+        250
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        520,
+        250,
+        520,
+        100
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        260.2,
+        250,
+        520,
+        100
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        433.4,
+        250,
+        520,
+        100
+       ]
+      },
+      {
+       "t": "right",
+       "p": [
+        520,
+        250
+       ],
+       "d1": [
+        -1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        260.2,
+        250
+       ]
+      },
+      {
+       "t": "dot",
+       "p": [
+        433.4,
+        250
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        260.2,
+        272
+       ],
+       "v": "P"
+      },
+      {
+       "t": "text",
+       "p": [
+        433.4,
+        272
+       ],
+       "v": "Q"
+      },
+      {
+       "t": "text",
+       "p": [
+        538,
+        260
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        535,
+        100
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        315.2,
+        238
+       ],
+       "v": "30°",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        471.4,
+        236
+       ],
+       "v": "60°",
+       "color": "orange",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        346.8,
+        272
+       ],
+       "v": "40 m",
+       "color": "purple",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        545,
+        175.0
+       ],
+       "v": "h"
+      }
+     ],
+     "caption": "From P the top A is seen at 30°, and from Q (40 m nearer) at 60°. Write QB and PB in terms of h, then subtract."
+    },
+    "examples": [
+     {
+      "question": "From two points $40$ m apart on a straight line to the foot of a tower, the angles of elevation of the top are $30^\\circ$ and $60^\\circ$. Find the height.",
+      "steps": [
+       "$PB=h\\sqrt3$, $QB=\\dfrac{h}{\\sqrt3}$",
+       "$h\\sqrt3-\\dfrac{h}{\\sqrt3}=40$, so $\\dfrac{2h}{\\sqrt3}=40$"
+      ],
+      "result": "$h=20\\sqrt3\\approx34.64$ m"
+     },
+     {
+      "question": "A ladder makes $60^\\circ$ with the ground and reaches $6\\sqrt3$ m up a wall. Kept at the same foot, it is turned to the opposite wall and makes $45^\\circ$. Find the width of the street.",
+      "steps": [
+       "Ladder $=\\dfrac{6\\sqrt3}{\\sin60^\\circ}=12$ m",
+       "Widths $12\\cos60^\\circ+12\\cos45^\\circ$"
+      ],
+      "result": "$6+6\\sqrt2\\approx14.49$ m"
+     },
+     {
+      "question": "From the top of a $20$ m building, the angle of elevation of the top of a tower is $45^\\circ$ and the angle of depression of its foot is $30^\\circ$. Find the height of the tower.",
+      "steps": [
+       "Distance $=\\dfrac{20}{\\tan30^\\circ}=20\\sqrt3$",
+       "Part above the building $=20\\sqrt3\\tan45^\\circ$"
+      ],
+      "result": "$20+20\\sqrt3\\approx54.64$ m"
+     },
+     {
+      "question": "In $\\triangle ABC$, $\\angle B=60^\\circ$, $\\angle C=45^\\circ$ and $BC=10$ cm. Find the altitude $AD$.",
+      "steps": [
+       "$BD=\\dfrac{AD}{\\sqrt3}$, $DC=AD$",
+       "$AD\\left(1+\\dfrac{1}{\\sqrt3}\\right)=10$"
+      ],
+      "result": "$AD=\\dfrac{10\\sqrt3}{\\sqrt3+1}=5(3-\\sqrt3)\\approx6.34$ cm"
+     }
     ]
    }
   ]
@@ -18320,6 +23086,156 @@
        "$1+1-1$"
       ],
       "result": "$1$"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In a long product or sum of ratios, pair each angle with its complement. Then $\\tan\\theta\\tan(90^\\circ-\\theta)=1$ and $\\sin^2\\theta+\\sin^2(90^\\circ-\\theta)=1$ remove the pairs. In a triangle, $A+B+C=180^\\circ$ gives complements of half-angles."
+    ],
+    "formulas": [
+     "$\\sin(90^\\circ-\\theta)=\\cos\\theta$",
+     "$\\tan(90^\\circ-\\theta)=\\cot\\theta$",
+     "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac{C}{2}$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 300,
+     "items": [
+      {
+       "t": "poly",
+       "pts": [
+        [
+         60,
+         250
+        ],
+        [
+         370,
+         250
+        ],
+        [
+         370,
+         70
+        ]
+       ],
+       "fill": "sky"
+      },
+      {
+       "t": "right",
+       "p": [
+        370,
+        250
+       ],
+       "d1": [
+        -1,
+        0
+       ],
+       "d2": [
+        0,
+        -1
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        45,
+        260
+       ],
+       "v": "A"
+      },
+      {
+       "t": "text",
+       "p": [
+        385,
+        260
+       ],
+       "v": "B"
+      },
+      {
+       "t": "text",
+       "p": [
+        385,
+        65
+       ],
+       "v": "C"
+      },
+      {
+       "t": "text",
+       "p": [
+        115,
+        238
+       ],
+       "v": "θ",
+       "color": "orange"
+      },
+      {
+       "t": "text",
+       "p": [
+        352,
+        125
+       ],
+       "v": "90° − θ",
+       "color": "orange",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        510,
+        120
+       ],
+       "v": "sin θ = BC/AC",
+       "color": "green",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        510,
+        150
+       ],
+       "v": "cos (90° − θ) = BC/AC",
+       "color": "green",
+       "size": "s"
+      }
+     ],
+     "caption": "In one right triangle the two acute angles add to 90°. The side opposite θ is adjacent to 90° − θ."
+    },
+    "examples": [
+     {
+      "question": "Evaluate $\\sin^25^\\circ+\\sin^210^\\circ+\\sin^215^\\circ+\\cdots+\\sin^285^\\circ$.",
+      "steps": [
+       "Pair $5^\\circ$ with $85^\\circ$, $10^\\circ$ with $80^\\circ$: each pair gives $1$",
+       "$8$ pairs and $\\sin^245^\\circ=\\dfrac12$"
+      ],
+      "result": "$\\dfrac{17}{2}$"
+     },
+     {
+      "question": "Evaluate $\\log\\tan1^\\circ+\\log\\tan2^\\circ+\\cdots+\\log\\tan89^\\circ$.",
+      "steps": [
+       "The sum is $\\log$ of the product",
+       "The product of the tan values is $1$"
+      ],
+      "result": "$0$"
+     },
+     {
+      "question": "If $A$, $B$, $C$ are the angles of a triangle, prove that $\\tan\\dfrac{A+B}{2}\\tan\\dfrac{C}{2}=1$.",
+      "steps": [
+       "$\\dfrac{A+B}{2}=90^\\circ-\\dfrac{C}{2}$",
+       "$\\tan\\left(90^\\circ-\\dfrac{C}{2}\\right)=\\cot\\dfrac{C}{2}$"
+      ],
+      "result": "The product is $1$"
+     },
+     {
+      "question": "If $\\sec4A=\\csc(A-20^\\circ)$ with $4A$ acute, find $A$.",
+      "steps": [
+       "$\\csc(A-20^\\circ)=\\sec(110^\\circ-A)$",
+       "$4A=110^\\circ-A$"
+      ],
+      "result": "$A=22^\\circ$"
      }
     ]
    }
@@ -20854,6 +25770,304 @@
       "result": "$k=4$; $\\tan\\theta=4$, $\\theta\\approx76^\\circ$"
      }
     ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "In $y=mx+c$, we choose $x$ freely: $x$ is the independent variable. The value of $y$ depends on $x$: $y$ is the dependent variable. Plot the independent variable on the $x$-axis. The slope tells how much $y$ changes for a change of $1$ in $x$."
+    ],
+    "formulas": [
+     "Slope $m=\\dfrac{y_2-y_1}{x_2-x_1}$",
+     "Parallel lines: equal slopes",
+     "Three points are collinear if the slopes $AB$ and $BC$ are equal"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 330,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        600.0,
+        310.0
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        40.0,
+        10.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        96.0,
+        326.0
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        152.0,
+        326.0
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        208.0,
+        326.0
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        264.0,
+        326.0
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        326.0
+       ],
+       "v": "5",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        376.0,
+        326.0
+       ],
+       "v": "6",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        432.0,
+        326.0
+       ],
+       "v": "7",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        488.0,
+        326.0
+       ],
+       "v": "8",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        544.0,
+        326.0
+       ],
+       "v": "9",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        600.0,
+        326.0
+       ],
+       "v": "10",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        268.1
+       ],
+       "v": "50",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        221.2
+       ],
+       "v": "100",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        174.4
+       ],
+       "v": "150",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        127.5
+       ],
+       "v": "200",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        80.6
+       ],
+       "v": "250",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        34.0,
+        33.8
+       ],
+       "v": "300",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        596.0,
+        302.0
+       ],
+       "v": "n (hours): independent",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        48.0,
+        24.0
+       ],
+       "v": "C (₹): dependent",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        263.1,
+        544.0,
+        52.2
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        548.0,
+        46.2
+       ],
+       "v": "C = 25n + 50",
+       "color": "purple",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "dot",
+       "p": [
+        40.0,
+        263.1
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        48.0,
+        255.1
+       ],
+       "v": "fixed charge 50",
+       "color": "sky",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        264.0,
+        169.4
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        272.0,
+        161.4
+       ],
+       "v": "(4, 150)",
+       "color": "green",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "The cost C depends on the hours n. We choose n (independent variable) and read C (dependent variable). Slope 25 is the cost per hour."
+    },
+    "examples": [
+     {
+      "question": "A plumber charges a fixed ₹$50$ plus ₹$25$ per hour. Write the cost $C$ for $n$ hours. Name the dependent and independent variables and find $n$ when $C=300$.",
+      "steps": [
+       "$C=25n+50$",
+       "$25n+50=300$"
+      ],
+      "result": "$C$ dependent, $n$ independent; $n=10$"
+     },
+     {
+      "question": "Show that $A(1,2)$, $B(3,8)$ and $C(5,14)$ lie on one line, and find its equation.",
+      "steps": [
+       "Slope $AB=\\dfrac{6}{2}=3$, slope $BC=\\dfrac{6}{2}=3$",
+       "$y-2=3(x-1)$"
+      ],
+      "result": "Collinear; $y=3x-1$"
+     },
+     {
+      "question": "Find $k$ if the line through $(2,k)$ and $(5,7)$ is parallel to $y=2x+9$.",
+      "steps": [
+       "$\\dfrac{7-k}{3}=2$",
+       "$7-k=6$"
+      ],
+      "result": "$k=1$"
+     },
+     {
+      "question": "A spring is $12$ cm long with no load and stretches $0.5$ cm for each $100$ g. Write the length $L$ for a load of $w$ g and find the load for $L=20$ cm.",
+      "steps": [
+       "$L=12+\\dfrac{w}{200}$",
+       "$\\dfrac{w}{200}=8$"
+      ],
+      "result": "$w=1600$ g"
+     }
+    ]
    }
   ]
  },
@@ -22894,6 +28108,547 @@
        "Meet at $(6,4)$"
       ],
       "result": "$6$ cm by $4$ cm"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "Graphs show more than one solution. Three lines can form a triangle: read its vertices where the lines meet in pairs. The ratios of the coefficients tell, before drawing, whether two lines meet, are parallel or coincide."
+    ],
+    "formulas": [
+     "$\\dfrac{a_1}{a_2}\\ne\\dfrac{b_1}{b_2}$: one solution",
+     "$\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}\\ne\\dfrac{c_1}{c_2}$: no solution",
+     "$\\dfrac{a_1}{a_2}=\\dfrac{b_1}{b_2}=\\dfrac{c_1}{c_2}$: infinitely many"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 330,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        40.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        310.0,
+        110.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        180.0,
+        310.0,
+        180.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        250.0,
+        310.0,
+        250.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        320.0,
+        310.0,
+        320.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        390.0,
+        310.0,
+        390.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        460.0,
+        310.0,
+        460.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        530.0,
+        310.0,
+        530.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        600.0,
+        310.0,
+        600.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        600.0,
+        310.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        272.5,
+        600.0,
+        272.5
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        235.0,
+        600.0,
+        235.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        197.5,
+        600.0,
+        197.5
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        160.0,
+        600.0,
+        160.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        122.5,
+        600.0,
+        122.5
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        85.0,
+        600.0,
+        85.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        47.5,
+        600.0,
+        47.5
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        10.0,
+        600.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        272.5,
+        600.0,
+        272.5
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        310.0,
+        110.0,
+        10.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        40.0,
+        288.5
+       ],
+       "v": "−1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        180.0,
+        288.5
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        250.0,
+        288.5
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        288.5
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        390.0,
+        288.5
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        460.0,
+        288.5
+       ],
+       "v": "5",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        530.0,
+        288.5
+       ],
+       "v": "6",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        600.0,
+        288.5
+       ],
+       "v": "7",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        315.0
+       ],
+       "v": "−1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        240.0
+       ],
+       "v": "1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        202.5
+       ],
+       "v": "2",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        165.0
+       ],
+       "v": "3",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        127.5
+       ],
+       "v": "4",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        90.0
+       ],
+       "v": "5",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        52.5
+       ],
+       "v": "6",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        15.0
+       ],
+       "v": "7",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        596.0,
+        264.5
+       ],
+       "v": "x",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        118.0,
+        24.0
+       ],
+       "v": "y",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        47.5,
+        495.0,
+        253.8
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "text",
+       "p": [
+        499.0,
+        247.8
+       ],
+       "v": "x + y = 6",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        551.0,
+        36.3
+       ],
+       "s": "sky"
+      },
+      {
+       "t": "text",
+       "p": [
+        555.0,
+        30.3
+       ],
+       "v": "y = x",
+       "color": "purple",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        197.5,
+        530.0,
+        197.5
+       ],
+       "s": "green"
+      },
+      {
+       "t": "text",
+       "p": [
+        534.0,
+        191.5
+       ],
+       "v": "y = 2",
+       "color": "purple",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        320.0,
+        160.0
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        328.0,
+        152.0
+       ],
+       "v": "(3, 3)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        250.0,
+        197.5
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        258.0,
+        189.5
+       ],
+       "v": "(2, 2)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        390.0,
+        197.5
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        398.0,
+        189.5
+       ],
+       "v": "(4, 2)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      }
+     ],
+     "caption": "Three lines form a triangle with vertices (2, 2), (4, 2) and (3, 3). Read the vertices from the graph, then find the area: ½ × 2 × 1 = 1 square unit."
+    },
+    "examples": [
+     {
+      "question": "Draw $x+y=6$, $y=x$ and $y=2$. Find the vertices and the area of the triangle formed.",
+      "steps": [
+       "Meeting points $(3,3)$, $(2,2)$, $(4,2)$",
+       "Base $2$ on $y=2$, height $1$"
+      ],
+      "result": "Area $=1$ square unit"
+     },
+     {
+      "question": "For which $k$ does the pair $2x+ky=5$ and $4x+6y=10$ have infinitely many solutions?",
+      "steps": [
+       "$\\dfrac24=\\dfrac{k}{6}=\\dfrac{5}{10}$",
+       "$k=3$"
+      ],
+      "result": "$k=3$"
+     },
+     {
+      "question": "A boat goes $12$ km downstream in $1$ hour and $8$ km upstream in $2$ hours. Find the speed of the boat in still water and of the stream graphically.",
+      "steps": [
+       "$b+s=12$ and $b-s=4$",
+       "The lines meet at $(8,4)$"
+      ],
+      "result": "Boat $8$ km per hour, stream $4$ km per hour"
+     },
+     {
+      "question": "Solve graphically $\\dfrac{x}{2}+\\dfrac{y}{3}=2$ and $x-y=-1$.",
+      "steps": [
+       "Clear fractions: $3x+2y=12$",
+       "Table for $x-y=-1$: $(0,1)$, $(2,3)$"
+      ],
+      "result": "$x=2$, $y=3$"
      }
     ]
    }
@@ -25227,6 +30982,505 @@
        "$\\sqrt{9+16}=5$"
       ],
       "result": "Yes"
+     }
+    ]
+   },
+   {
+    "title": "Higher-order thinking",
+    "level": "challenge",
+    "explain": [
+     "To name a figure from its vertices, find all the side lengths and both diagonals. Equal sides, equal diagonals and Pythagoras then decide the type. To find an unknown point, write the given distance condition and square both sides."
+    ],
+    "formulas": [
+     "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+     "Collinear: $AB+BC=AC$",
+     "Right angle at $B$: $AB^2+BC^2=AC^2$"
+    ],
+    "picture": {
+     "kind": "draw",
+     "h": 330,
+     "items": [
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        40.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        310.0,
+        110.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        180.0,
+        310.0,
+        180.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        250.0,
+        310.0,
+        250.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        320.0,
+        310.0,
+        320.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        390.0,
+        310.0,
+        390.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        460.0,
+        310.0,
+        460.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        530.0,
+        310.0,
+        530.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        600.0,
+        310.0,
+        600.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        310.0,
+        600.0,
+        310.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        267.1,
+        600.0,
+        267.1
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        224.3,
+        600.0,
+        224.3
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        181.4,
+        600.0,
+        181.4
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        138.6,
+        600.0,
+        138.6
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        95.7,
+        600.0,
+        95.7
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        52.9,
+        600.0,
+        52.9
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        10.0,
+        600.0,
+        10.0
+       ],
+       "s": "guide"
+      },
+      {
+       "t": "line",
+       "p": [
+        40.0,
+        267.1,
+        600.0,
+        267.1
+       ]
+      },
+      {
+       "t": "line",
+       "p": [
+        110.0,
+        310.0,
+        110.0,
+        10.0
+       ]
+      },
+      {
+       "t": "text",
+       "p": [
+        40.0,
+        283.1
+       ],
+       "v": "−1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        180.0,
+        283.1
+       ],
+       "v": "1",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        250.0,
+        283.1
+       ],
+       "v": "2",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        320.0,
+        283.1
+       ],
+       "v": "3",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        390.0,
+        283.1
+       ],
+       "v": "4",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        460.0,
+        283.1
+       ],
+       "v": "5",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        530.0,
+        283.1
+       ],
+       "v": "6",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        600.0,
+        283.1
+       ],
+       "v": "7",
+       "size": "s"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        315.0
+       ],
+       "v": "−1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        229.3
+       ],
+       "v": "1",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        186.4
+       ],
+       "v": "2",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        143.6
+       ],
+       "v": "3",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        100.7
+       ],
+       "v": "4",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        57.9
+       ],
+       "v": "5",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        104.0,
+        15.0
+       ],
+       "v": "6",
+       "size": "s",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        596.0,
+        259.1
+       ],
+       "v": "x",
+       "anchor": "end"
+      },
+      {
+       "t": "text",
+       "p": [
+        118.0,
+        24.0
+       ],
+       "v": "y",
+       "anchor": "start"
+      },
+      {
+       "t": "line",
+       "p": [
+        180.0,
+        224.3,
+        460.0,
+        224.3
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        460.0,
+        224.3,
+        460.0,
+        95.7
+       ],
+       "s": "gold"
+      },
+      {
+       "t": "line",
+       "p": [
+        180.0,
+        224.3,
+        460.0,
+        95.7
+       ],
+       "s": "sky"
+      },
+      {
+       "t": "dot",
+       "p": [
+        180.0,
+        224.3
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        188.0,
+        216.3
+       ],
+       "v": "A(1, 1)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        460.0,
+        95.7
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        468.0,
+        87.7
+       ],
+       "v": "B(5, 4)",
+       "color": "orange",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "dot",
+       "p": [
+        460.0,
+        224.3
+       ],
+       "gold": true
+      },
+      {
+       "t": "text",
+       "p": [
+        468.0,
+        216.3
+       ],
+       "v": "C(5, 1)",
+       "color": "green",
+       "size": "s",
+       "anchor": "start"
+      },
+      {
+       "t": "text",
+       "p": [
+        280,
+        147.1
+       ],
+       "v": "AB = √(4² + 3²) = 5",
+       "color": "purple",
+       "size": "s",
+       "anchor": "end"
+      }
+     ],
+     "caption": "The distance AB is the hypotenuse of a right triangle with legs x₂ − x₁ = 4 and y₂ − y₁ = 3."
+    },
+    "examples": [
+     {
+      "question": "Show that $A(3,0)$, $B(6,4)$, $C(-1,3)$ form a right isosceles triangle.",
+      "steps": [
+       "$AB^2=25$, $AC^2=25$, $BC^2=50$",
+       "$AB=AC$ and $AB^2+AC^2=BC^2$"
+      ],
+      "result": "Right-angled at $A$ and isosceles"
+     },
+     {
+      "question": "Find the point on the $y$-axis equidistant from $A(5,-2)$ and $B(-3,2)$.",
+      "steps": [
+       "Take $P(0,y)$: $25+(y+2)^2=9+(y-2)^2$",
+       "$8y=-16$"
+      ],
+      "result": "$P(0,-2)$"
+     },
+     {
+      "question": "Show that $(1,-1)$, $(5,2)$, $(9,5)$ are collinear.",
+      "steps": [
+       "Distances $5$, $5$ and $10$",
+       "$5+5=10$"
+      ],
+      "result": "The points are collinear"
+     },
+     {
+      "question": "Find the centre of the circle through $(0,0)$, $(8,0)$ and $(0,6)$, and its radius.",
+      "steps": [
+       "Centre $(h,k)$ with equal distances: $h=4$, $k=3$",
+       "Radius $=\\sqrt{16+9}$"
+      ],
+      "result": "Centre $(4,3)$, radius $5$"
      }
     ]
    }

@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import FreeQuizPage from '@/app/free-quiz-page';
-import { icseQuizChapters, quizPath } from '@/lib/free-quizzes/catalog';
+import { icseQuizChapters, icse8QuizCounts, icse9QuizCounts, quizPath } from '@/lib/free-quizzes/catalog';
 
 type Props = { params: Promise<{ gradeSlug: string; chapterSlug: string }> };
 async function chapterOf({ params }: Props) {
@@ -13,6 +13,6 @@ async function chapterOf({ params }: Props) {
 }
 export async function generateMetadata(props: Props) {
   const { grade, chapter, name } = await chapterOf(props);
-  return grade === 8 || grade === 9 ? { title: `Free ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 free MCQs for ICSE Grade ${grade} ${name}, with assertion–reason questions and worked solutions.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } } : { title: `₹30 ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
+  return grade === 8 || grade === 9 ? { title: `Free ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `${(grade === 8 ? icse8QuizCounts : icse9QuizCounts)[chapter - 1] ?? 30} free MCQs for ICSE Grade ${grade} ${name}, with higher-order, assertion–reason questions and worked solutions.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } } : { title: `₹30 ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
 }
 export default async function Page(props: Props) { const { grade, chapter } = await chapterOf(props); return <FreeQuizPage chapter={chapter} grade={grade} board="ICSE" />; }
