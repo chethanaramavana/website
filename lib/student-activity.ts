@@ -15,7 +15,7 @@ export function activityPaper(id: string) {
   const practice = getG12PracticeProduct(id);
   if (practice) return { title: `Grade ${practice.grade} · ${practice.chapterTitle} · ${practice.title}`, free: false, total: practice.total, kind: 'g12practice' as const };
   const icse = quizInfo(id);
-  if (icse?.board === 'ICSE') return { title: `ICSE Grade ${icse.grade} · ${icseQuizChapters(icse.grade)[icse.chapter-1]} · MCQ`, free: false, total: 30, kind: 'quiz' as const, grade: icse.grade, chapter: icse.chapter, board: 'ICSE' as const };
+  if (icse?.board === 'ICSE') return { title: `ICSE Grade ${icse.grade} · ${icseQuizChapters(icse.grade)[icse.chapter-1]} · MCQ`, free: icse.grade === 9, total: 30, kind: 'quiz' as const, grade: icse.grade, chapter: icse.chapter, board: 'ICSE' as const };
   if (icse?.board === 'CBSE' && icse.grade === 8) return { title: `Grade 8 · ${cbse8QuizChapters[icse.chapter]} · MCQ`, free: false, total: 30, kind: 'quiz' as const, grade: 8, chapter: icse.chapter, board: 'CBSE' as const };
   if (icse?.board === 'CBSE' && icse.grade === 7) return { title: `Grade 7 · ${cbse7QuizChapters[icse.chapter-1]} · MCQ`, free: false, total: 30, kind: 'quiz' as const, grade: 7, chapter: icse.chapter, board: 'CBSE' as const };
   if (icse?.board === 'CBSE' && icse.grade === 6) return { title: `Grade 6 · ${cbse6QuizChapters[icse.chapter-1]} · MCQ`, free: false, total: 30, kind: 'quiz' as const, grade: 6, chapter: icse.chapter, board: 'CBSE' as const };

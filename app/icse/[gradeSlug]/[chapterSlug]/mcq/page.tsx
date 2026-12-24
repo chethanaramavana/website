@@ -6,13 +6,13 @@ type Props = { params: Promise<{ gradeSlug: string; chapterSlug: string }> };
 async function chapterOf({ params }: Props) {
   const { gradeSlug, chapterSlug } = await params;
   const chapter = Number(/^ch-(\d+)$/.exec(chapterSlug)?.[1]);
-  const grade = gradeSlug === 'grade-6' ? 6 : gradeSlug === 'grade-7' ? 7 : gradeSlug === 'grade-10' ? 10 : 0;
+  const grade = gradeSlug === 'grade-6' ? 6 : gradeSlug === 'grade-7' ? 7 : gradeSlug === 'grade-9' ? 9 : gradeSlug === 'grade-10' ? 10 : 0;
   const names = icseQuizChapters(grade);
   if (!grade || !Number.isInteger(chapter) || chapter < 1 || chapter > names.length) notFound();
   return { grade, chapter, name: names[chapter - 1] };
 }
 export async function generateMetadata(props: Props) {
   const { grade, chapter, name } = await chapterOf(props);
-  return { title: `₹30 ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
+  return grade === 9 ? { title: `Free ${name} MCQs — ICSE Grade 9 | Ramavana Mathematical Center`, description: `30 free MCQs for ICSE Grade 9 ${name}, with assertion–reason questions and worked solutions.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } } : { title: `₹30 ${name} MCQs — ICSE Grade ${grade} | Ramavana Mathematical Center`, description: `30 MCQs for ICSE Grade ${grade} ${name}, with 10 higher-order questions and worked solutions. ₹30 per chapter.`, alternates: { canonical: quizPath(chapter, grade, 'ICSE') } };
 }
 export default async function Page(props: Props) { const { grade, chapter } = await chapterOf(props); return <FreeQuizPage chapter={chapter} grade={grade} board="ICSE" />; }

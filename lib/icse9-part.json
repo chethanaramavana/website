@@ -1,0 +1,3982 @@
+{
+ "papers": [
+  {
+   "id": "icse9-rational-irrational-01",
+   "chapter": "Rational and Irrational Numbers",
+   "chapterNumber": 1,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Decimal forms, recurring decimals, surds and rationalisation. Show every step.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "Which of the following has a terminating decimal expansion?",
+     "options": [
+      "13/160",
+      "7/30",
+      "5/18",
+      "11/24"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "0.333… + 0.444… equals",
+     "options": [
+      "7/10",
+      "0.7",
+      "12/99",
+      "7/9"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The rationalising factor of 2 − √3 is",
+     "options": [
+      "2 + √3",
+      "2 − √3",
+      "√3",
+      "4 − 3"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "√48 − √27 equals",
+     "options": [
+      "√3",
+      "√21",
+      "3√3",
+      "7√3"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "√3 × √12 is a rational number.",
+     "reason": "The product of two irrational numbers is always irrational."
+    },
+    {
+     "number": 6,
+     "assertion": "π is an irrational number.",
+     "reason": "π = 22/7 exactly."
+    }
+   ],
+   "written": {
+    "17": "Express 0.252525… and 1.222… as fractions in lowest terms.",
+    "18": "Insert two rational numbers and one irrational number between 2/5 and 3/4.",
+    "19": "Simplify: 2√45 − 3√20 + √80.",
+    "20": "Rationalise the denominator: (i) 3/(√5 − √2), (ii) (7 + 3√5)/(7 − 3√5).",
+    "21": "If (3 + √7)/(3 − √7) = a + b√7, find the values of a and b.",
+    "22": "Prove that √3 is irrational. Hence show that 2 + √3 is irrational.",
+    "23": [
+     "x = 4 − √15.",
+     "(a) Find 1/x in the form p + q√15.",
+     "(b) Find x + 1/x.",
+     "(c) Find x² + 1/x²."
+    ],
+    "24": [
+     "(a) Write the area of the square in the simplest surd form. [1]",
+     "(b) Find the side of the square in the simplest surd form. [1]",
+     "(c) Is the perimeter rational or irrational? Give a reason. [2]"
+    ]
+   },
+   "caseStudy": "A square garden has the same area as a rectangular garden of length 3√8 m and width √2 m.",
+   "answerKey": [
+    0,
+    3,
+    0,
+    0,
+    2,
+    2
+   ],
+   "solutions": {
+    "17": "0.2525… = 25/99. 1.222… = 1 + 2/9 = 11/9.",
+    "18": "2/5 = 0.4 and 3/4 = 0.75. Rational: 1/2 and 3/5. Irrational: √0.3 ≈ 0.548 (0.4² = 0.16 < 0.3 < 0.5625 = 0.75²).",
+    "19": "2√45 = 6√5, 3√20 = 6√5, √80 = 4√5. Total = 6√5 − 6√5 + 4√5 = 4√5.",
+    "20": "(i) 3(√5 + √2)/(5 − 2) = √5 + √2. (ii) (7 + 3√5)²/(49 − 45) = (49 + 42√5 + 45)/4 = (94 + 42√5)/4 = (47 + 21√5)/2.",
+    "21": "(3 + √7)²/(9 − 7) = (9 + 6√7 + 7)/2 = 8 + 3√7. So a = 8, b = 3.",
+    "22": "Suppose √3 = p/q in lowest terms. Then p² = 3q², so 3 divides p; p = 3k gives 9k² = 3q², q² = 3k², so 3 divides q. This contradicts lowest terms. If 2 + √3 = r were rational, √3 = r − 2 would be rational, a contradiction.",
+    "23": "(a) 1/x = (4 + √15)/(16 − 15) = 4 + √15. (b) x + 1/x = 8. (c) x² + 1/x² = 8² − 2 = 62.",
+    "24": "(a) Area = 3√8 × √2 = 3√16 = 12 m². (b) Side = √12 = 2√3 m. (c) Perimeter = 8√3 m, which is irrational, because a non-zero rational times √3 is irrational."
+   }
+  },
+  {
+   "id": "icse9-compound-interest-1-01",
+   "chapter": "Compound Interest (Without using formula)",
+   "chapterNumber": 2,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Find compound interest year by year. Do not use the CI formula. Give money answers in rupees.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The CI on ₹4000 for 2 years at 10% per annum is",
+     "options": [
+      "₹800",
+      "₹880",
+      "₹420",
+      "₹840"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The interest for the second year on ₹5000 at 8% CI is",
+     "options": [
+      "₹400",
+      "₹832",
+      "₹464",
+      "₹432"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "₹2000 at 10% per annum compounded half-yearly for 1 year amounts to",
+     "options": [
+      "₹2200",
+      "₹2210",
+      "₹2205",
+      "₹2420"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The CI for two successive years are ₹1200 and ₹1296. The rate is",
+     "options": [
+      "9.6%",
+      "96%",
+      "12%",
+      "8%"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The CI on a sum for 2 years is always more than the SI, if the rate is positive.",
+     "reason": "In the second year, CI earns interest on the first year’s interest."
+    },
+    {
+     "number": 6,
+     "assertion": "A sum at 10% CI becomes 1.21 times itself in 2 years.",
+     "reason": "At 10% CI, the amount is multiplied by 1.1 each year."
+    }
+   ],
+   "written": {
+    "17": "Find the amount and the compound interest on ₹12,500 for 2 years at 8% per annum, compounded yearly.",
+    "18": "Find the compound interest on ₹15,000 for 3 years if the rates are 5%, 8% and 10% for the three years.",
+    "19": "Find the compound interest on ₹8000 for 1 year at 10% per annum compounded half-yearly.",
+    "20": "The simple interest on a sum for 2 years at 10% per annum is ₹1600. Find the compound interest on the same sum for the same time and rate.",
+    "21": "A sum of money amounts to ₹9680 in 2 years and to ₹10,648 in 3 years at compound interest. Find the rate and the sum.",
+    "22": "Ramesh borrows ₹20,000 at 10% per annum compound interest. He repays ₹8000 at the end of the first year and ₹8000 at the end of the second year. Find the amount he owes at the beginning of the third year.",
+    "23": [
+     "A machine is bought for ₹80,000. Its value depreciates at 10% per annum.",
+     "(a) Find its value after 1 year.",
+     "(b) Find its value after 2 years.",
+     "(c) Find the total depreciation in 2 years."
+    ],
+    "24": [
+     "(a) Find the population after 1 year. [1]",
+     "(b) Find the population after 2 years. [1]",
+     "(c) Find the total increase in 2 years, and the increase as a percent of the original population. [2]"
+    ]
+   },
+   "caseStudy": "The population of a town is 25,000. It grows by 4% in the first year and by 5% in the second year.",
+   "answerKey": [
+    3,
+    3,
+    2,
+    3,
+    0,
+    0
+   ],
+   "solutions": {
+    "17": "Year 1: I = 1000, A = 13,500. Year 2: I = 1080, A = 14,580. CI = ₹2080.",
+    "18": "15,000 × 1.05 = 15,750; × 1.08 = 17,010; × 1.10 = 18,711. CI = 18,711 − 15,000 = ₹3711.",
+    "19": "Rate per half-year 5%. 8000 → 8400 → 8820. CI = ₹820.",
+    "20": "SI per year = 800, so the sum = 800 × 100 ÷ 10 = ₹8000. CI: 8000 → 8800 → 9680. CI = ₹1680.",
+    "21": "10,648 ÷ 9680 = 1.1, so R = 10%. Sum = 9680 ÷ 1.21 = ₹8000.",
+    "22": "End of year 1: 20,000 + 2000 = 22,000; after paying 8000 he owes 14,000. End of year 2: 14,000 + 1400 = 15,400; after paying 8000 he owes ₹7400.",
+    "23": "(a) 80,000 − 8000 = ₹72,000. (b) 72,000 − 7200 = ₹64,800. (c) 80,000 − 64,800 = ₹15,200.",
+    "24": "(a) 25,000 × 1.04 = 26,000. (b) 26,000 × 1.05 = 27,300. (c) Increase = 2300, which is 2300 ÷ 25,000 × 100 = 9.2%."
+   }
+  },
+  {
+   "id": "icse9-compound-interest-2-01",
+   "chapter": "Compound Interest (Using formula)",
+   "chapterNumber": 3,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use A = P(1 + r/100)ⁿ. Show the formula, the substitution and the answer.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The amount on ₹4000 for 2 years at 5% per annum CI is",
+     "options": [
+      "₹4410",
+      "₹4400",
+      "₹4200",
+      "₹4420"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "₹10,000 for 1 year at 8% per annum compounded half-yearly amounts to",
+     "options": [
+      "₹10,800",
+      "₹10,816",
+      "₹10,400",
+      "₹11,664"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A sum becomes 1.331 times itself at 10% CI in",
+     "options": [
+      "2 years",
+      "3 years",
+      "4 years",
+      "1.331 years"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A machine of ₹50,000 depreciates 10% per annum. Its value after 2 years is",
+     "options": [
+      "₹40,000",
+      "₹45,000",
+      "₹41,000",
+      "₹40,500"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Compounding half-yearly gives a larger amount than compounding yearly, at the same yearly rate.",
+     "reason": "Interest starts to earn interest after 6 months instead of after one year."
+    },
+    {
+     "number": 6,
+     "assertion": "The CI on ₹1000 for 2 years at 10% is ₹200.",
+     "reason": "For 2 years, CI equals SI."
+    }
+   ],
+   "written": {
+    "17": "Find the amount and the compound interest on ₹16,000 for 3 years at 5% per annum, compounded yearly.",
+    "18": "Find the compound interest on ₹24,000 for 1 year at 10% per annum compounded half-yearly.",
+    "19": "At what rate per cent per annum will ₹6400 amount to ₹7225 in 2 years, compounded yearly?",
+    "20": "In how many years will ₹2000 amount to ₹2662 at 10% per annum compound interest?",
+    "21": "The difference between the compound interest and the simple interest on a sum for 2 years at 6% per annum is ₹72. Find the sum.",
+    "22": "A sum of money amounts to ₹13,230 in 2 years and to ₹13,891.50 in 3 years at compound interest. Find the rate and the sum.",
+    "23": [
+     "The population of a village is 12,000. It increases by 10% in the first year and decreases by 5% in the second year.",
+     "(a) Find the population after 1 year.",
+     "(b) Find the population after 2 years.",
+     "(c) Find the net percent change in 2 years."
+    ],
+    "24": [
+     "(a) Find the amount after 2 years. [1]",
+     "(b) Find the compound interest earned. [1]",
+     "(c) Find how much more this is than the simple interest for the same time and rate. [2]"
+    ]
+   },
+   "caseStudy": "Meena deposits ₹25,000 in a bank that pays 8% per annum compound interest, compounded yearly, for 2 years.",
+   "answerKey": [
+    0,
+    1,
+    1,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "A = 16,000 × (1.05)³ = 16,000 × 1.157625 = ₹18,522. CI = ₹2522.",
+    "18": "A = 24,000 × (1.05)² = 24,000 × 1.1025 = ₹26,460. CI = ₹2460.",
+    "19": "7225 ÷ 6400 = (85/80)² = (17/16)². So 1 + r/100 = 17/16, r = 6.25%.",
+    "20": "2662 ÷ 2000 = 1.331 = (1.1)³. So n = 3 years.",
+    "21": "P × (6/100)² = 72, so P × 0.0036 = 72 and P = ₹20,000.",
+    "22": "13,891.50 ÷ 13,230 = 1.05, so r = 5%. P = 13,230 ÷ 1.1025 = ₹12,000.",
+    "23": "(a) 12,000 × 1.1 = 13,200. (b) 13,200 × 0.95 = 12,540. (c) 1.1 × 0.95 = 1.045: a net increase of 4.5%.",
+    "24": "(a) A = 25,000 × (1.08)² = 25,000 × 1.1664 = ₹29,160. (b) CI = ₹4160. (c) SI = 25,000 × 8 × 2 ÷ 100 = 4000. Difference = ₹160."
+   }
+  },
+  {
+   "id": "icse9-expansions-01",
+   "chapter": "Expansions (Including Substitution)",
+   "chapterNumber": 4,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use the standard identities. Show the identity that you use.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "(x − 5)² equals",
+     "options": [
+      "x² − 25",
+      "x² − 10x + 25",
+      "x² + 25",
+      "x² − 5x + 25"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If a + b = 8 and ab = 15, then a² + b² equals",
+     "options": [
+      "64",
+      "34",
+      "49",
+      "79"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "(a + 2b)(a − 2b) equals",
+     "options": [
+      "a² − 2b²",
+      "a² + 4b²",
+      "a² − 4b²",
+      "a² − 4ab − 4b²"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If x + 1/x = 5, then x² + 1/x² equals",
+     "options": [
+      "23",
+      "25",
+      "27",
+      "10"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "(x + 1)³ = x³ + 1.",
+     "reason": "(a + b)³ = a³ + b³ + 3ab(a + b)."
+    },
+    {
+     "number": 6,
+     "assertion": "103 × 97 = 9991.",
+     "reason": "(a + b)(a − b) = a² − b²."
+    }
+   ],
+   "written": {
+    "17": "Expand: (i) (4x + 3y)², (ii) (2a − 1/(2a))².",
+    "18": "Use a suitable identity to find: (i) 998², (ii) 104 × 96.",
+    "19": "Expand (3x − 2y)³.",
+    "20": "If a − b = 4 and ab = 21, find (i) a² + b², (ii) a + b (a, b positive).",
+    "21": "If x + 1/x = 6, find (i) x² + 1/x², (ii) x − 1/x, (iii) x³ + 1/x³.",
+    "22": "If a + b + c = 12 and a² + b² + c² = 50, find ab + bc + ca.",
+    "23": [
+     "x = 2a + 3b and y = 2a − 3b.",
+     "(a) Find x² + y² in terms of a and b.",
+     "(b) Find x² − y² in terms of a and b.",
+     "(c) Find xy when a = 2 and b = 1."
+    ],
+    "24": [
+     "(a) Write the area of the whole floor as an expansion. [1]",
+     "(b) Find the area of the square rug and of the border, in terms of x. [1]",
+     "(c) Find the area of the border when x = 3. [2]"
+    ]
+   },
+   "caseStudy": "A square room has side (x + 4) m. A square rug of side (x − 2) m lies in the middle. The rest of the floor is the border.",
+   "answerKey": [
+    1,
+    1,
+    2,
+    0,
+    3,
+    0
+   ],
+   "solutions": {
+    "17": "(i) 16x² + 24xy + 9y². (ii) 4a² − 2 + 1/(4a²).",
+    "18": "(i) (1000 − 2)² = 1,000,000 − 4000 + 4 = 996,004. (ii) (100 + 4)(100 − 4) = 10,000 − 16 = 9984.",
+    "19": "(3x)³ − (2y)³ − 3(3x)(2y)(3x − 2y) = 27x³ − 8y³ − 54x²y + 36xy².",
+    "20": "(i) a² + b² = (a − b)² + 2ab = 16 + 42 = 58. (ii) (a + b)² = 58 + 42 = 100, so a + b = 10.",
+    "21": "(i) 36 − 2 = 34. (ii) (x − 1/x)² = 34 − 2 = 32, so x − 1/x = ±4√2. (iii) 216 − 3 × 6 = 198.",
+    "22": "144 = 50 + 2(ab + bc + ca), so ab + bc + ca = 47.",
+    "23": "(a) x² + y² = 2(4a² + 9b²) = 8a² + 18b². (b) x² − y² = (x + y)(x − y) = 4a × 6b = 24ab. (c) xy = 4a² − 9b² = 16 − 9 = 7.",
+    "24": "(a) (x + 4)² = x² + 8x + 16. (b) Rug = (x − 2)² = x² − 4x + 4; border = x² + 8x + 16 − (x² − 4x + 4) = 12x + 12. (c) 12(3) + 12 = 48 m²."
+   }
+  },
+  {
+   "id": "icse9-factorisation-01",
+   "chapter": "Factorisation",
+   "chapterNumber": 5,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Factorise completely. Check each answer by expanding.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "x² + 8x + 15 equals",
+     "options": [
+      "(x + 1)(x + 15)",
+      "(x − 3)(x − 5)",
+      "(x + 3)(x + 5)",
+      "(x + 8)(x + 1)"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "49a² − 64b² equals",
+     "options": [
+      "(7a − 8b)²",
+      "(49a − 64b)(a + b)",
+      "(7a + 8b)²",
+      "(7a + 8b)(7a − 8b)"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "x³ − 64 equals",
+     "options": [
+      "(x − 4)(x² − 4x + 16)",
+      "(x − 4)³",
+      "(x − 4)(x² + 4x + 16)",
+      "(x − 8)(x² + 8x + 8)"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "2x² + 7x + 3 equals",
+     "options": [
+      "(2x + 3)(x + 1)",
+      "(x + 7)(2x + 3)",
+      "(2x + 1)(x + 3)",
+      "(2x − 1)(x − 3)"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "x² − 4x + 4 = (x − 2)².",
+     "reason": "a² − 2ab + b² = (a − b)²."
+    },
+    {
+     "number": 6,
+     "assertion": "x² + 1 can be factorised into two linear factors with integer coefficients.",
+     "reason": "Every expression of degree 2 has two linear factors with integer coefficients."
+    }
+   ],
+   "written": {
+    "17": "Factorise: (i) 15x²y − 10xy², (ii) x² + 3x − xy − 3y.",
+    "18": "Factorise: (i) x² − 11x + 28, (ii) 3x² − 10x − 8.",
+    "19": "Factorise: (i) 4a² − 25b², (ii) x⁴ − 16.",
+    "20": "Factorise: (i) 125a³ + 1, (ii) 8x³ − 27y³.",
+    "21": "Factorise: a² − 6a + 9 − b².",
+    "22": "Factorise: (x² − 2x)² − 11(x² − 2x) + 24.",
+    "23": [
+     "p = x² + 6x + 9 and q = x² − 9.",
+     "(a) Factorise p.",
+     "(b) Factorise q.",
+     "(c) Hence simplify p ÷ q."
+    ],
+    "24": [
+     "(a) Factorise x² + 7x + 10. [1]",
+     "(b) Write the length and width of the plot in terms of x. [1]",
+     "(c) Find the length and width when the area is 70 m². [2]"
+    ]
+   },
+   "caseStudy": "The area of a rectangular plot is (x² + 7x + 10) m². Its length is more than its width.",
+   "answerKey": [
+    2,
+    3,
+    2,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(i) 5xy(3x − 2y). (ii) x(x + 3) − y(x + 3) = (x + 3)(x − y).",
+    "18": "(i) (x − 4)(x − 7). (ii) ac = −24: −12 and 2; 3x² − 12x + 2x − 8 = 3x(x − 4) + 2(x − 4) = (3x + 2)(x − 4).",
+    "19": "(i) (2a + 5b)(2a − 5b). (ii) (x² + 4)(x + 2)(x − 2).",
+    "20": "(i) (5a + 1)(25a² − 5a + 1). (ii) (2x − 3y)(4x² + 6xy + 9y²).",
+    "21": "(a − 3)² − b² = (a − 3 + b)(a − 3 − b).",
+    "22": "Let t = x² − 2x: t² − 11t + 24 = (t − 3)(t − 8). So (x² − 2x − 3)(x² − 2x − 8) = (x − 3)(x + 1)(x − 4)(x + 2).",
+    "23": "(a) (x + 3)². (b) (x + 3)(x − 3). (c) p ÷ q = (x + 3) ÷ (x − 3).",
+    "24": "(a) (x + 5)(x + 2). (b) Length = (x + 5) m, width = (x + 2) m. (c) x² + 7x + 10 = 70 gives x² + 7x − 60 = 0, (x + 12)(x − 5) = 0, x = 5. Length 10 m, width 7 m."
+   }
+  },
+  {
+   "id": "icse9-simultaneous-equations-01",
+   "chapter": "Simultaneous (Linear) Equations (Including Problems)",
+   "chapterNumber": 6,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Solve by the method asked. Check each solution in both equations.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The solution of x + y = 9 and x − y = 3 is",
+     "options": [
+      "x = 3, y = 6",
+      "x = 5, y = 4",
+      "x = 6, y = 3",
+      "x = 7, y = 2"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If 3x + 2y = 12 and y = 3, then x equals",
+     "options": [
+      "3",
+      "2",
+      "6",
+      "4"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The equations x + y = 5 and 2x + 2y = 10 have",
+     "options": [
+      "infinitely many solutions",
+      "no solution",
+      "exactly one solution",
+      "two solutions"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The sum of two numbers is 20 and their difference is 6. The smaller number is",
+     "options": [
+      "13",
+      "6",
+      "7",
+      "14"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "x = 3, y = 2 is the solution of 2x + y = 8 and x − y = 1.",
+     "reason": "The solution of two linear equations must satisfy both equations."
+    },
+    {
+     "number": 6,
+     "assertion": "The lines y = 2x + 1 and y = 2x − 3 meet at exactly one point.",
+     "reason": "Lines with the same slope and different intercepts are parallel."
+    }
+   ],
+   "written": {
+    "17": "Solve by substitution: 2x − y = 3, 3x + 2y = 22.",
+    "18": "Solve by elimination: 5x + 3y = 21, 2x − 5y = −4.",
+    "19": "Solve by cross-multiplication: 3x − 2y − 4 = 0, 2x + y − 5 = 0.",
+    "20": "Solve: 3/x + 2/y = 2, 9/x − 4/y = 1.",
+    "21": "Solve: 23x + 17y = 63, 17x + 23y = 57.",
+    "22": "The sum of the digits of a two-digit number is 11. The number obtained by reversing the digits is 27 more than the original number. Find the number.",
+    "23": [
+     "Five years ago, a man was 7 times as old as his son. Five years later, he will be 3 times as old as his son.",
+     "(a) Write two equations, with the present ages x (man) and y (son).",
+     "(b) Solve them.",
+     "(c) Find the sum of their ages 10 years from now."
+    ],
+    "24": [
+     "(a) Write two equations for the numbers of ₹50 and ₹100 tickets sold. [1]",
+     "(b) Solve the equations. [1]",
+     "(c) How much money came from ₹100 tickets? [2]"
+    ]
+   },
+   "caseStudy": "A school sold 300 tickets for a show. Each ticket cost ₹50 or ₹100. The total money collected was ₹21,000.",
+   "answerKey": [
+    2,
+    1,
+    0,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "y = 2x − 3; 3x + 2(2x − 3) = 22 gives 7x = 28, x = 4, y = 5.",
+    "18": "× 5 and × 3: 25x + 15y = 105, 6x − 15y = −12. Add: 31x = 93, x = 3. Then 3y = 6, y = 2.",
+    "19": "x ÷ ((−2)(−5) − (1)(−4)) = y ÷ ((−4)(2) − (−5)(3)) = 1 ÷ ((3)(1) − (2)(−2)): x ÷ 14 = y ÷ 7 = 1 ÷ 7. So x = 2, y = 1.",
+    "20": "u = 1/x, v = 1/y: 3u + 2v = 2, 9u − 4v = 1. × 2 and add: 15u = 5, u = 1/3; then v = 1/2. So x = 3, y = 2.",
+    "21": "Add: 40(x + y) = 120, x + y = 3. Subtract: 6(x − y) = 6, x − y = 1. So x = 2, y = 1.",
+    "22": "x + y = 11 and (10y + x) − (10x + y) = 27, so y − x = 3. Then y = 7, x = 4. The number is 47.",
+    "23": "(a) x − 5 = 7(y − 5) and x + 5 = 3(y + 5), that is x − 7y = −30 and x − 3y = 10. (b) Subtract: 4y = 40, y = 10, x = 40. (c) In 10 years: 50 + 20 = 70 years.",
+    "24": "(a) x + y = 300 and 50x + 100y = 21,000 (x tickets of ₹50, y tickets of ₹100). (b) x + 2y = 420, so y = 120 and x = 180. (c) 120 × 100 = ₹12,000."
+   }
+  },
+  {
+   "id": "icse9-indices-01",
+   "chapter": "Indices (Exponents)",
+   "chapterNumber": 7,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use the laws of indices. Give answers with positive indices.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "(a²b³)⁴ equals",
+     "options": [
+      "a⁸b¹²",
+      "a⁶b⁷",
+      "a⁸b⁷",
+      "4a²b³"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "9^(3/2) equals",
+     "options": [
+      "27",
+      "13.5",
+      "81",
+      "3"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If 2^(x − 2) = 16, then x equals",
+     "options": [
+      "6",
+      "4",
+      "8",
+      "2"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "(1/2)^(−3) equals",
+     "options": [
+      "8",
+      "1/8",
+      "−8",
+      "6"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "2³ × 3² = 6⁵.",
+     "reason": "aᵐ × aⁿ = aᵐ⁺ⁿ holds only when the bases are the same."
+    },
+    {
+     "number": 6,
+     "assertion": "100^(1/2) = 10.",
+     "reason": "a^(1/2) is the square root of a."
+    }
+   ],
+   "written": {
+    "17": "Simplify: (i) (3x²y³)² × 2x⁻¹y, (ii) (a⁻³b²)⁻² ÷ a⁴b.",
+    "18": "Evaluate: (i) 32^(3/5), (ii) (27/64)^(−2/3).",
+    "19": "Evaluate: 5⁰ + 16^(1/2) × 8^(−1/3) − (1/4)^(−1).",
+    "20": "Solve: (i) 3^(2x − 1) = 243, (ii) 2^(x) × 4^(x + 1) = 64.",
+    "21": "Solve: 5^(x + 1) − 5^x = 100.",
+    "22": "Simplify: (xᵃ ÷ xᵇ)^(a + b) × (xᵇ ÷ xᶜ)^(b + c) × (xᶜ ÷ xᵃ)^(c + a).",
+    "23": [
+     "p = 2^(n + 2) − 2^n and q = 2^(n + 1).",
+     "(a) Write p as a multiple of 2ⁿ.",
+     "(b) Write q as a multiple of 2ⁿ.",
+     "(c) Find p ÷ q."
+    ],
+    "24": [
+     "(a) Write the number of cells after 1 hour and after 2 hours. [1]",
+     "(b) Write a formula for the number of cells after t hours. [1]",
+     "(c) After how many hours are there 1600 cells? [2]"
+    ]
+   },
+   "caseStudy": "A lab starts with 100 cells. The number of cells doubles every hour.",
+   "answerKey": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "solutions": {
+    "17": "(i) 9x⁴y⁶ × 2x⁻¹y = 18x³y⁷. (ii) a⁶b⁻⁴ ÷ a⁴b = a²b⁻⁵ = a² ÷ b⁵.",
+    "18": "(i) (⁵√32)³ = 2³ = 8. (ii) (64/27)^(2/3) = (4/3)² = 16/9.",
+    "19": "1 + 4 × (1/2) − 4 = 1 + 2 − 4 = −1.",
+    "20": "(i) 243 = 3⁵, so 2x − 1 = 5 and x = 3. (ii) 2ˣ × 2^(2x + 2) = 2⁶, so 3x + 2 = 6 and x = 4/3.",
+    "21": "5ˣ(5 − 1) = 100, so 5ˣ = 25 and x = 2.",
+    "22": "The total index is (a − b)(a + b) + (b − c)(b + c) + (c − a)(c + a) = a² − b² + b² − c² + c² − a² = 0. So the value is x⁰ = 1.",
+    "23": "(a) p = 2ⁿ(4 − 1) = 3 × 2ⁿ. (b) q = 2 × 2ⁿ. (c) p ÷ q = 3/2.",
+    "24": "(a) 200 and 400. (b) N = 100 × 2ᵗ. (c) 100 × 2ᵗ = 1600, so 2ᵗ = 16 = 2⁴ and t = 4 hours."
+   }
+  },
+  {
+   "id": "icse9-logarithms-01",
+   "chapter": "Logarithms",
+   "chapterNumber": 8,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use the laws of logarithms. Take log 2 = 0.3010 and log 3 = 0.4771 where needed.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "log₂ 64 equals",
+     "options": [
+      "8",
+      "32",
+      "6",
+      "4"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "log 4 + log 25 equals",
+     "options": [
+      "2",
+      "log 29",
+      "100",
+      "1"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If log₃ x = 4, then x equals",
+     "options": [
+      "12",
+      "81",
+      "64",
+      "7"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "log 27 ÷ log 9 equals",
+     "options": [
+      "3",
+      "3/2",
+      "2/3",
+      "log 3"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "log₁₀ 1 = 0.",
+     "reason": "Any non-zero number to the power 0 is 1."
+    },
+    {
+     "number": 6,
+     "assertion": "log (a + b) = log a + log b for all positive a and b.",
+     "reason": "log ab = log a + log b."
+    }
+   ],
+   "written": {
+    "17": "Express in logarithmic form: (i) 2⁷ = 128, (ii) 10⁻² = 0.01. Express in exponential form: (iii) log₅ 625 = 4.",
+    "18": "Evaluate: (i) log₃ 243, (ii) log₄ (1/16), (iii) log 0.0001.",
+    "19": "Simplify: 2 log 5 + log 8 − log 2.",
+    "20": "Given log 2 = 0.3010 and log 3 = 0.4771, find (i) log 24, (ii) log 1.5, (iii) log 45.",
+    "21": "Solve: log (x + 5) + log (x − 5) = 4 log 2 + 2 log 3.",
+    "22": "If log ((a + b)/2) = ½ (log a + log b), prove that a = b.",
+    "23": [
+     "x = log₂ 8, y = log₃ 9 and z = log₅ 125.",
+     "(a) Find x, y and z.",
+     "(b) Find x + y + z.",
+     "(c) Find log₂ (2ˣ × 2ʸ)."
+    ],
+    "24": [
+     "(a) Write the exponential form 10ᵏ for the number of bacteria after 3 hours. [1]",
+     "(b) Find log of the number of bacteria after 3 hours. [1]",
+     "(c) After how many hours is the log of the number equal to 9? [2]"
+    ]
+   },
+   "caseStudy": "A colony starts with 1000 bacteria. The number becomes 10 times as large every hour.",
+   "answerKey": [
+    2,
+    0,
+    1,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(i) log₂ 128 = 7. (ii) log 0.01 = −2. (iii) 5⁴ = 625.",
+    "18": "(i) 3⁵ = 243, so 5. (ii) 4⁻² = 1/16, so −2. (iii) 10⁻⁴ = 0.0001, so −4.",
+    "19": "log 25 + log 8 − log 2 = log (25 × 8 ÷ 2) = log 100 = 2.",
+    "20": "(i) 24 = 2³ × 3: 0.9030 + 0.4771 = 1.3801. (ii) log 3 − log 2 = 0.1761. (iii) 45 = 9 × 10 ÷ 2: 0.9542 + 1 − 0.3010 = 1.6532.",
+    "21": "log (x² − 25) = log (16 × 9) = log 144. So x² − 25 = 144, x² = 169, x = 13 (x = −13 rejected, since x − 5 must be positive).",
+    "22": "(a + b)/2 = √(ab), so a + b = 2√(ab), a − 2√(ab) + b = 0, (√a − √b)² = 0, so √a = √b and a = b.",
+    "23": "(a) x = 3, y = 2, z = 3. (b) 8. (c) log₂ 2⁵ = 5.",
+    "24": "(a) 1000 × 10³ = 10⁶. (b) 6. (c) 10³ × 10ᵗ = 10⁹ gives t = 6 hours."
+   }
+  },
+  {
+   "id": "icse9-triangles-congruency-01",
+   "chapter": "Triangles (Congruency in Triangles)",
+   "chapterNumber": 9,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Write each proof as statements with reasons. Name the test of congruence.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "ΔABC ≅ ΔPQR. Which side is equal to AC?",
+     "options": [
+      "PQ",
+      "QR",
+      "PR",
+      "RQ"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Which of these is not a test of congruence?",
+     "options": [
+      "SAS",
+      "ASA",
+      "RHS",
+      "AAA"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "Two angles and the included side are equal. The test is",
+     "options": [
+      "ASA",
+      "AAS",
+      "SAS",
+      "SSS"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "Two right triangles have hypotenuse 17 cm and one side 8 cm. Their third sides are",
+     "options": [
+      "9 cm",
+      "25 cm",
+      "12 cm",
+      "15 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Two triangles with three equal sides are congruent.",
+     "reason": "Three sides fix the shape and size of a triangle."
+    },
+    {
+     "number": 6,
+     "assertion": "If AB = PQ, AC = PR and ∠B = ∠Q, then ΔABC ≅ ΔPQR.",
+     "reason": "In SAS, the angle must be included between the two sides."
+    }
+   ],
+   "written": {
+    "17": "In the figure, AB = AD and BC = DC. Prove that ΔABC ≅ ΔADC and that AC bisects ∠BAD.",
+    "18": "O is the midpoint of AB and of CD. Prove that AC = BD and AC ∥ BD.",
+    "19": "In ΔABC, AB = AC. BD ⊥ AC and CE ⊥ AB. Prove that BD = CE.",
+    "20": "P is a point on the bisector of ∠ABC. PM ⊥ BA and PN ⊥ BC. Prove that PM = PN.",
+    "21": "ABCD is a square. E is the midpoint of AB. Prove that ED = EC.",
+    "22": "In quadrilateral ABCD, AB = CD and AB ∥ CD. Prove that ΔABC ≅ ΔCDA and hence that BC = DA.",
+    "23": [
+     "ABC is a triangle. D is the midpoint of BC. AD is produced to E so that DE = AD.",
+     "(a) Prove that ΔABD ≅ ΔECD.",
+     "(b) Prove that AB = CE.",
+     "(c) Prove that AB ∥ CE."
+    ],
+    "24": [
+     "(a) Name the test that shows the two triangles are congruent. [1]",
+     "(b) Write the three pairs of equal parts with reasons. [2]",
+     "(c) Find the distance AB across the pond. [1]"
+    ]
+   },
+   "caseStudy": "To measure the width AB of a pond, Ravi walks from A to a point C and on to D so that AC = CD. He then walks from D to E, parallel to AB, until E, C and B are in a line. He measures DE = 45 m.",
+   "answerKey": [
+    2,
+    3,
+    0,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "AB = AD (given), BC = DC (given), AC = AC (common). So ΔABC ≅ ΔADC by SSS. By CPCT, ∠BAC = ∠DAC, so AC bisects ∠BAD.",
+    "18": "OA = OB, OC = OD (given), ∠AOC = ∠BOD (vertically opposite). ΔAOC ≅ ΔBOD by SAS, so AC = BD (CPCT). Also ∠OAC = ∠OBD (CPCT); these are alternate angles, so AC ∥ BD.",
+    "19": "In ΔBDC and ΔCEB: ∠BDC = ∠CEB = 90°, ∠DCB = ∠EBC (base angles, AB = AC), BC common. So ΔBDC ≅ ΔCEB by AAS, and BD = CE (CPCT).",
+    "20": "∠PMB = ∠PNB = 90°, ∠PBM = ∠PBN (BP bisects ∠B), BP common. ΔPMB ≅ ΔPNB by AAS, so PM = PN.",
+    "21": "AE = BE (E is the midpoint), AD = BC (sides of a square), ∠EAD = ∠EBC = 90°. ΔEAD ≅ ΔEBC by SAS, so ED = EC.",
+    "22": "AB = CD (given), ∠BAC = ∠DCA (alternate angles, AB ∥ CD), AC common. ΔABC ≅ ΔCDA by SAS, so BC = DA (CPCT).",
+    "23": "(a) BD = CD (D is the midpoint), AD = ED (given), ∠ADB = ∠EDC (vertically opposite): SAS. (b) AB = EC by CPCT. (c) ∠BAD = ∠CED (CPCT); these are alternate angles for AB and CE with transversal AE, so AB ∥ CE.",
+    "24": "(a) ASA. (b) AC = DC (measured equal); ∠ACB = ∠DCE (vertically opposite); ∠BAC = ∠EDC (alternate angles, AB ∥ DE). (c) ΔACB ≅ ΔDCE, so AB = DE = 45 m."
+   }
+  },
+  {
+   "id": "icse9-isosceles-triangles-01",
+   "chapter": "Isosceles Triangles",
+   "chapterNumber": 10,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Give a reason for every angle you find.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "In ΔABC, AB = AC and ∠A = 70°. ∠B equals",
+     "options": [
+      "70°",
+      "55°",
+      "110°",
+      "35°"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "In ΔPQR, ∠Q = ∠R. Which sides are equal?",
+     "options": [
+      "PQ and QR",
+      "PQ and PR",
+      "QR and PR",
+      "all three"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "Each base angle of an isosceles triangle is 65°. The top angle is",
+     "options": [
+      "65°",
+      "115°",
+      "25°",
+      "50°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "In ΔABC, AB = AC = 17 cm and BC = 16 cm. The altitude from A is",
+     "options": [
+      "8 cm",
+      "15 cm",
+      "9 cm",
+      "12 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "In an equilateral triangle, each angle is 60°.",
+     "reason": "All three angles are equal and they add up to 180°."
+    },
+    {
+     "number": 6,
+     "assertion": "If two sides of a triangle are equal, the angles opposite them are unequal.",
+     "reason": "Angles opposite equal sides are equal."
+    }
+   ],
+   "written": {
+    "17": "In ΔABC, AB = AC and ∠B = 2∠A. Find all the angles.",
+    "18": "In ΔABC, AB = AC. BC is produced to D. If ∠ACD = 112°, find ∠BAC.",
+    "19": "In ΔABC, AB = AC. D is a point on BC such that BD = DC. Prove that AD bisects ∠A and that AD ⊥ BC.",
+    "20": "In ΔABC, AB = AC. The bisectors of ∠B and ∠C meet at O. Prove that OB = OC and that AO bisects ∠A.",
+    "21": "In ΔABC, AB = AC. BA is produced to D so that AD = AB. Prove that ∠BCD = 90°.",
+    "22": "In ΔABC, AB = AC and ∠A = 36°. The bisector of ∠B meets AC at D. Prove that BC = BD = AD.",
+    "23": [
+     "In ΔABC, AB = AC = 26 cm and BC = 20 cm. AD ⊥ BC.",
+     "(a) Find BD.",
+     "(b) Find AD.",
+     "(c) Find the area of ΔABC."
+    ],
+    "24": [
+     "(a) Find each base angle of the roof triangle. [1]",
+     "(b) Find the height of the roof. [1]",
+     "(c) Find the length of each sloping side, correct to one decimal place. [2]"
+    ]
+   },
+   "caseStudy": "The front of a house roof is an isosceles triangle. The base is 8 m wide and the top angle is 90°.",
+   "answerKey": [
+    1,
+    1,
+    3,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Let ∠A = x. Then ∠B = ∠C = 2x, and 5x = 180°, so ∠A = 36°, ∠B = ∠C = 72°.",
+    "18": "∠ACB = 180° − 112° = 68° = ∠B. ∠BAC = 180° − 136° = 44°.",
+    "19": "AB = AC, BD = DC, AD common, so ΔABD ≅ ΔACD (SSS). CPCT: ∠BAD = ∠CAD and ∠ADB = ∠ADC; these form a linear pair, so each is 90°.",
+    "20": "∠B = ∠C, so ½∠B = ½∠C, that is ∠OBC = ∠OCB, so OB = OC. Then AB = AC, OB = OC, AO common: ΔABO ≅ ΔACO (SSS), so ∠BAO = ∠CAO.",
+    "21": "AB = AC gives ∠ABC = ∠ACB = x. AC = AD gives ∠ACD = ∠ADC = y. In ΔBCD, x + (x + y) + y = 180°, so x + y = 90°, which is ∠BCD.",
+    "22": "∠B = ∠C = 72°, ∠ABD = ∠DBC = 36°. In ΔBDC, ∠BDC = 180° − 36° − 72° = 72° = ∠C, so BD = BC. In ΔABD, ∠A = ∠ABD = 36°, so AD = BD.",
+    "23": "(a) BD = 10 cm (the altitude bisects the base). (b) AD = √(26² − 10²) = √576 = 24 cm. (c) Area = ½ × 20 × 24 = 240 cm².",
+    "24": "(a) (180° − 90°) ÷ 2 = 45°. (b) The height bisects the base and makes two isosceles right triangles, so height = 4 m. (c) Side = √(4² + 4²) = 4√2 ≈ 5.7 m."
+   }
+  },
+  {
+   "id": "icse9-inequalities-01",
+   "chapter": "Inequalities",
+   "chapterNumber": 11,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Give reasons. Use: greater side ↔ greater opposite angle, exterior angle, triangle inequality.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "In ΔABC, AB = 6 cm, BC = 9 cm, CA = 7 cm. The smallest angle is",
+     "options": [
+      "∠A",
+      "∠C",
+      "∠B",
+      "∠A and ∠B"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Which set of lengths can form a triangle?",
+     "options": [
+      "3 cm, 5 cm, 8 cm",
+      "6 cm, 7 cm, 12 cm",
+      "2 cm, 4 cm, 7 cm",
+      "5 cm, 5 cm, 11 cm"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "An exterior angle of a triangle is 125°. One interior opposite angle is 60°. The other is",
+     "options": [
+      "55°",
+      "60°",
+      "125°",
+      "65°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "In ΔPQR, ∠P = 45° and ∠Q = 75°. The longest side is",
+     "options": [
+      "QR",
+      "PQ",
+      "all are equal",
+      "PR"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The perpendicular from a point to a line is the shortest segment from the point to the line.",
+     "reason": "In a right triangle, the hypotenuse is the longest side."
+    },
+    {
+     "number": 6,
+     "assertion": "Two sides of a triangle can be 4 cm and 9 cm with the third side 4 cm.",
+     "reason": "The sum of any two sides of a triangle is greater than the third side."
+    }
+   ],
+   "written": {
+    "17": "In ΔABC, ∠A = 50° and ∠B = 60°. Name the longest and the shortest side.",
+    "18": "Two sides of a triangle are 6 cm and 11 cm. Write the range of the third side. How many whole-number values are possible?",
+    "19": "In ΔABC, AB = AC. D is a point on BC produced. Prove that AD > AB.",
+    "20": "O is any point inside ΔABC. Prove that AB + AC > OB + OC.",
+    "21": "In quadrilateral ABCD, prove that AB + BC + CD + DA > AC + BD.",
+    "22": "In ΔABC, AB > AC. The bisector of ∠A meets BC at D. Prove that ∠ADB > ∠ADC.",
+    "23": [
+     "In ΔPQR, PQ = 8 cm, QR = 10 cm and PR = 6 cm.",
+     "(a) Name the largest angle.",
+     "(b) Show that the triangle is right-angled.",
+     "(c) Find the shortest distance from P to QR."
+    ],
+    "24": [
+     "(a) Explain why the straight road is shorter than the road through the village. [1]",
+     "(b) The two roads through the village are 5 km and 7 km. Between which values must the straight distance lie? [1]",
+     "(c) The straight road is 9 km. How much distance does it save? [2]"
+    ]
+   },
+   "caseStudy": "Town A and town B are joined by a straight road. Another route goes from A to a village V and then from V to B.",
+   "answerKey": [
+    1,
+    1,
+    3,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "∠C = 70°. Longest side faces the largest angle ∠C: AB. Shortest side faces ∠A: BC.",
+    "18": "11 − 6 < x < 11 + 6, so 5 < x < 17. Whole numbers 6 to 16: 11 values.",
+    "19": "∠ACB = ∠ABC (AB = AC). ∠ACB is exterior to ΔACD, so ∠ACB > ∠D, hence ∠ABD > ∠D. In ΔABD, the side opposite ∠ABD is AD and the side opposite ∠D is AB, so AD > AB.",
+    "20": "Produce BO to meet AC at E. In ΔABE: AB + AE > BE = BO + OE. In ΔOEC: OE + EC > OC. Add: AB + AE + EC + OE > BO + OE + OC, so AB + AC > OB + OC.",
+    "21": "In triangles ABC, ADC, ABD and BCD: AB + BC > AC, AD + DC > AC, AB + AD > BD, BC + CD > BD. Adding gives 2(AB + BC + CD + DA) > 2(AC + BD).",
+    "22": "AB > AC gives ∠C > ∠B. ∠ADB = ∠C + ½∠A (exterior angle of ΔADC) and ∠ADC = ∠B + ½∠A (exterior angle of ΔADB). So ∠ADB > ∠ADC.",
+    "23": "(a) ∠P, opposite the longest side QR. (b) 8² + 6² = 64 + 36 = 100 = 10², so ∠P = 90°. (c) Area = ½ × 8 × 6 = 24 = ½ × 10 × h, so h = 4.8 cm.",
+    "24": "(a) A, V, B form a triangle, and AV + VB > AB. (b) 7 − 5 < AB < 7 + 5, so 2 km < AB < 12 km. (c) 5 + 7 − 9 = 3 km."
+   }
+  },
+  {
+   "id": "icse9-mid-point-theorem-01",
+   "chapter": "Mid-point and Its Converse (Including Intercept Theorem)",
+   "chapterNumber": 12,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Name the theorem you use in each step.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "D and E are mid-points of AB and AC. If BC = 18 cm, DE equals",
+     "options": [
+      "18 cm",
+      "9 cm",
+      "36 cm",
+      "6 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The mid-points of the sides of a rhombus form a",
+     "options": [
+      "rectangle",
+      "rhombus",
+      "square",
+      "kite"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In a right triangle with hypotenuse 26 cm, the median to the hypotenuse is",
+     "options": [
+      "26 cm",
+      "12 cm",
+      "24 cm",
+      "13 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A trapezium has parallel sides 14 cm and 10 cm. The segment joining the mid-points of the other two sides is",
+     "options": [
+      "12 cm",
+      "24 cm",
+      "4 cm",
+      "10 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The mid-points of the sides of any quadrilateral form a parallelogram.",
+     "reason": "Each side of that figure is parallel to a diagonal and half of it."
+    },
+    {
+     "number": 6,
+     "assertion": "The mid-point triangle has half the area of the original triangle.",
+     "reason": "The mid-point triangle has sides half as long as the original."
+    }
+   ],
+   "written": {
+    "17": "In ΔABC, D, E and F are the mid-points of AB, BC and CA. AB = 8 cm, BC = 10 cm and CA = 12 cm. Find the perimeter of ΔDEF.",
+    "18": "In ΔABC, D is the mid-point of AB. A line through D parallel to BC meets AC at E. AC = 11 cm and BC = 9 cm. Find AE and DE.",
+    "19": "Prove that the line segment joining the mid-points of two sides of a triangle is parallel to the third side and equal to half of it.",
+    "20": "ABCD is a quadrilateral. P, Q, R and S are the mid-points of AB, BC, CD and DA. Prove that PQRS is a parallelogram.",
+    "21": "ABCD is a trapezium with AB ∥ DC. E is the mid-point of AD. A line through E parallel to AB meets BC at F. Prove that F is the mid-point of BC and that EF = ½(AB + DC).",
+    "22": "In ΔABC, ∠B = 90°. M is the mid-point of AC. Prove that BM = ½ AC.",
+    "23": [
+     "AD is a median of ΔABC. E is the mid-point of AD. BE produced meets AC at F.",
+     "(a) Draw DG ∥ BF to meet AC at G. Show that G is the mid-point of FC.",
+     "(b) Show that F is the mid-point of AG.",
+     "(c) Prove that AF = ⅓ AC."
+    ],
+    "24": [
+     "(a) Why is the crossbar parallel to the ground? [1]",
+     "(b) Find the length of the crossbar. [1]",
+     "(c) A second bar joins the mid-points of the crossbar ends and the ground ends of each leg. Find its length. [2]"
+    ]
+   },
+   "caseStudy": "An A-shaped ladder has two legs of equal length. Its feet stand 1.6 m apart on level ground. A crossbar joins the mid-points of the two legs.",
+   "answerKey": [
+    1,
+    0,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Each side of ΔDEF is half a side of ΔABC. Perimeter = ½(8 + 10 + 12) = 15 cm.",
+    "18": "By the converse, E is the mid-point of AC: AE = 5.5 cm. By the mid-point theorem, DE = ½BC = 4.5 cm.",
+    "19": "Produce DE to F with EF = DE, join CF. AE = CE, DE = FE, ∠AED = ∠CEF, so ΔAED ≅ ΔCEF (SAS). Then CF = AD = DB and ∠ADE = ∠CFE, so CF ∥ DB. DBCF is a parallelogram, so DF ∥ BC and DF = BC; hence DE ∥ BC and DE = ½BC.",
+    "20": "In ΔABC, PQ ∥ AC and PQ = ½AC. In ΔADC, SR ∥ AC and SR = ½AC. So PQ ∥ SR and PQ = SR: PQRS is a parallelogram.",
+    "21": "Join AC to cut EF at G. In ΔADC, E is the mid-point of AD and EG ∥ DC, so G is the mid-point of AC and EG = ½DC. In ΔCAB, G is the mid-point of AC and GF ∥ AB, so F is the mid-point of BC and GF = ½AB. EF = EG + GF = ½(AB + DC).",
+    "22": "Through M draw MN ∥ AB to meet BC at N. N is the mid-point of BC (converse) and ∠MNC = ∠ABC = 90°. ΔMNB ≅ ΔMNC (SAS), so MB = MC = ½AC.",
+    "23": "(a) In ΔBCF, D is the mid-point of BC and DG ∥ BF, so G is the mid-point of FC. (b) In ΔADG, E is the mid-point of AD and EF ∥ DG, so F is the mid-point of AG. (c) AF = FG = GC, so AF = ⅓AC.",
+    "24": "(a) It joins the mid-points of two sides of the triangle formed by the legs and the ground (mid-point theorem). (b) ½ × 1.6 = 0.8 m. (c) The bar joins the mid-points of the two halves; it is the average of the parallel sides 0.8 m and 1.6 m: (0.8 + 1.6) ÷ 2 = 1.2 m."
+   }
+  },
+  {
+   "id": "icse9-pythagoras-01",
+   "chapter": "Pythagoras Theorem (Proof and Simple Applications with Converse)",
+   "chapterNumber": 13,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw a figure for every question. Mark the right angle.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The hypotenuse of a right triangle with legs 20 cm and 21 cm is",
+     "options": [
+      "41 cm",
+      "30 cm",
+      "29 cm",
+      "25 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Which is a right triangle?",
+     "options": [
+      "9, 40, 41",
+      "5, 6, 7",
+      "6, 8, 11",
+      "10, 20, 25"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A 13 m ladder reaches 12 m up a wall. Its foot is from the wall",
+     "options": [
+      "1 m",
+      "5 m",
+      "25 m",
+      "7 m"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The diagonals of a rhombus are 30 cm and 16 cm. Its side is",
+     "options": [
+      "23 cm",
+      "34 cm",
+      "17 cm",
+      "46 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A triangle with sides 8 cm, 15 cm and 17 cm has a right angle.",
+     "reason": "17² = 8² + 15²."
+    },
+    {
+     "number": 6,
+     "assertion": "The diagonal of a square of side 1 m is 2 m.",
+     "reason": "The diagonal of a square of side a is a√2."
+    }
+   ],
+   "written": {
+    "17": "The sides of a triangle are 11 cm, 60 cm and 61 cm. Show that it is right-angled and name the right angle if the triangle is ABC with BC = 61 cm.",
+    "18": "A rectangular field is 40 m long and has a diagonal of 41 m. Find its width and its area.",
+    "19": "Two poles of heights 7 m and 12 m stand on level ground 12 m apart. Find the distance between their tops.",
+    "20": "In ΔABC, AD ⊥ BC. Prove that AB² + CD² = AC² + BD².",
+    "21": "In ΔABC, ∠B = 90° and D is the mid-point of BC. Prove that AC² = AD² + 3CD².",
+    "22": "Prove Pythagoras theorem: in ΔABC with ∠B = 90°, AC² = AB² + BC².",
+    "23": [
+     "ABCD is a rhombus with diagonals AC = 24 cm and BD = 18 cm.",
+     "(a) Find the side of the rhombus.",
+     "(b) Find the perimeter.",
+     "(c) Find the area."
+    ],
+    "24": [
+     "(a) Draw the right triangle formed by the two journeys. [1]",
+     "(b) Find the distance between the two ships after 2 hours. [1]",
+     "(c) After how many hours will they be 75 km apart? [2]"
+    ]
+   },
+   "caseStudy": "Two ships leave a port at the same time. One sails north at 15 km/h and the other sails east at 20 km/h.",
+   "answerKey": [
+    2,
+    0,
+    1,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "11² + 60² = 121 + 3600 = 3721 = 61². So the angle opposite BC, that is ∠A, is 90°.",
+    "18": "Width = √(41² − 40²) = √81 = 9 m. Area = 40 × 9 = 360 m².",
+    "19": "The difference in heights is 5 m and the gap is 12 m. Distance = √(25 + 144) = 13 m.",
+    "20": "AB² = AD² + BD² and AC² = AD² + CD². So AB² − BD² = AC² − CD², that is AB² + CD² = AC² + BD².",
+    "21": "AC² = AB² + BC² = AB² + 4CD². AD² = AB² + BD² = AB² + CD². Subtract: AC² − AD² = 3CD².",
+    "22": "Draw BD ⊥ AC. ΔADB ~ ΔABC (common ∠A, right angles), so AD/AB = AB/AC, AB² = AD × AC. Similarly ΔBDC ~ ΔABC gives BC² = DC × AC. Adding: AB² + BC² = AC(AD + DC) = AC².",
+    "23": "(a) The diagonals bisect at right angles: halves 12 and 9, side = √(144 + 81) = 15 cm. (b) 60 cm. (c) ½ × 24 × 18 = 216 cm².",
+    "24": "(a) North leg 15t, east leg 20t, distance is the hypotenuse. (b) 30 and 40 km: √(900 + 1600) = 50 km. (c) 25t = 75, so t = 3 hours."
+   }
+  },
+  {
+   "id": "icse9-rectilinear-figures-01",
+   "chapter": "Rectilinear Figures (Quadrilaterals: Parallelogram, Rectangle, Rhombus, Square and Trapezium)",
+   "chapterNumber": 14,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "State the property used at each step.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The sum of the interior angles of a nonagon (9 sides) is",
+     "options": [
+      "1080°",
+      "1440°",
+      "1260°",
+      "900°"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Each interior angle of a regular hexagon is",
+     "options": [
+      "60°",
+      "108°",
+      "135°",
+      "120°"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In parallelogram ABCD, ∠A = 75°. ∠C equals",
+     "options": [
+      "105°",
+      "15°",
+      "285°",
+      "75°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The diagonals of a rhombus are 18 cm and 24 cm. Its side is",
+     "options": [
+      "21 cm",
+      "30 cm",
+      "15 cm",
+      "42 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A rectangle is a parallelogram.",
+     "reason": "Both pairs of opposite sides of a rectangle are parallel."
+    },
+    {
+     "number": 6,
+     "assertion": "The diagonals of every parallelogram are equal.",
+     "reason": "The diagonals of a parallelogram bisect each other."
+    }
+   ],
+   "written": {
+    "17": "The interior angles of a hexagon are x°, (x + 10)°, (x + 20)°, (x + 30)°, (x + 40)° and (x + 50)°. Find x.",
+    "18": "Each exterior angle of a regular polygon is one-fifth of its interior angle. Find the number of sides.",
+    "19": "In parallelogram ABCD, ∠A = (2x + 15)° and ∠B = (3x − 25)°. Find all the angles.",
+    "20": "Prove that the diagonals of a rectangle are equal.",
+    "21": "ABCD is a parallelogram. The bisector of ∠A meets DC at E. If AD = 5 cm and AB = 8 cm, find DE and EC.",
+    "22": "Prove that a quadrilateral whose diagonals bisect each other is a parallelogram.",
+    "23": [
+     "ABCD is a rhombus. Its diagonals AC and BD meet at O. AC = 16 cm, BD = 30 cm.",
+     "(a) Find AO and BO.",
+     "(b) Find the side of the rhombus.",
+     "(c) If ∠OAB = θ, show that ∠OBA = 90° − θ."
+    ],
+    "24": [
+     "(a) Find the sum of the interior angles of each tile. [1]",
+     "(b) Find each interior angle. [1]",
+     "(c) Explain whether these tiles can cover a floor without gaps. [2]"
+    ]
+   },
+   "caseStudy": "A floor is decorated with tiles in the shape of regular hexagons.",
+   "answerKey": [
+    2,
+    3,
+    3,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "6x + 150 = 720, so 6x = 570 and x = 95.",
+    "18": "Exterior = e, interior = 5e, e + 5e = 180°, e = 30°. Sides = 360 ÷ 30 = 12.",
+    "19": "(2x + 15) + (3x − 25) = 180, so 5x = 190 and x = 38. ∠A = ∠C = 91°, ∠B = ∠D = 89°.",
+    "20": "In ΔABC and ΔDCB: AB = DC (opposite sides), ∠ABC = ∠DCB = 90°, BC common. ΔABC ≅ ΔDCB (SAS), so AC = DB (CPCT).",
+    "21": "∠DAE = ∠EAB (bisector) and ∠EAB = ∠DEA (alternate angles, AB ∥ DC). So ∠DAE = ∠DEA and DE = AD = 5 cm. EC = 8 − 5 = 3 cm.",
+    "22": "Let the diagonals AC and BD meet at O with OA = OC, OB = OD. ΔAOB ≅ ΔCOD (SAS, vertically opposite angles), so ∠OAB = ∠OCD: alternate angles, so AB ∥ DC. Similarly ΔAOD ≅ ΔCOB gives AD ∥ BC. So ABCD is a parallelogram.",
+    "23": "(a) AO = 8 cm, BO = 15 cm. (b) Side = √(64 + 225) = 17 cm. (c) ∠AOB = 90°, so in ΔAOB, ∠OBA = 180° − 90° − θ = 90° − θ.",
+    "24": "(a) (6 − 2) × 180° = 720°. (b) 720° ÷ 6 = 120°. (c) Yes: three tiles meet at each corner and 3 × 120° = 360°, so there are no gaps."
+   }
+  },
+  {
+   "id": "icse9-construction-polygons-01",
+   "chapter": "Construction of Polygons (Using ruler and compass only)",
+   "chapterNumber": 15,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Write the steps of construction. Use only a ruler and compasses unless a protractor is allowed.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A quadrilateral is fixed by",
+     "options": [
+      "3 measurements",
+      "4 measurements",
+      "6 measurements",
+      "5 independent measurements"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A rhombus has diagonals 16 cm and 12 cm. Its side is",
+     "options": [
+      "14 cm",
+      "10 cm",
+      "20 cm",
+      "28 cm"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "Each central angle of a regular hexagon is",
+     "options": [
+      "120°",
+      "60°",
+      "30°",
+      "90°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "Three angles of a quadrilateral are 90°, 85° and 105°. The fourth angle is",
+     "options": [
+      "90°",
+      "80°",
+      "70°",
+      "100°"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A regular hexagon can be drawn in a circle by stepping the radius six times.",
+     "reason": "The side of a regular hexagon is equal to the radius of its circle."
+    },
+    {
+     "number": 6,
+     "assertion": "A quadrilateral with AB = 3 cm, BC = 4 cm and AC = 8 cm can be constructed.",
+     "reason": "The sum of two sides of a triangle is greater than the third side."
+    }
+   ],
+   "written": {
+    "17": "Construct quadrilateral ABCD with AB = 5 cm, BC = 6 cm, CD = 4.5 cm, DA = 5.5 cm and AC = 7 cm. Measure BD.",
+    "18": "Construct quadrilateral PQRS with PQ = 6 cm, ∠P = 75°, ∠Q = 60° (use compasses), PS = 4 cm and QR = 5 cm. Measure RS.",
+    "19": "Construct a rhombus with diagonals 8 cm and 6 cm. Measure and calculate its side.",
+    "20": "Construct a rectangle with one side 4.5 cm and diagonal 7.5 cm. Calculate the other side.",
+    "21": "Construct a regular hexagon of side 3 cm. Find its perimeter and the length of its longest diagonal.",
+    "22": "Construct a trapezium ABCD with AB ∥ DC, AB = 7 cm, BC = 4 cm, ∠B = 60° and DC = 4 cm.",
+    "23": [
+     "A square has diagonal 7 cm.",
+     "(a) Explain how to construct it from the diagonal.",
+     "(b) Find its side, correct to 2 decimal places.",
+     "(c) Find its area."
+    ],
+    "24": [
+     "(a) What measurement is missing to fix the shape? [1]",
+     "(b) The carpenter adds a diagonal brace of 1.5 m. Which triangle should he draw first in his plan? [1]",
+     "(c) In the plan, the sides are 1.2 m and 0.9 m around a right angle. Find the length of the brace needed. [2]"
+    ]
+   },
+   "caseStudy": "A carpenter joins four rods of lengths 1.2 m, 0.9 m, 1.2 m and 0.9 m with hinges to make a gate frame. The frame keeps changing its shape.",
+   "answerKey": [
+    3,
+    1,
+    1,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Draw ΔABC with AB = 5, BC = 6, AC = 7 (SSS). From A an arc of 5.5 cm and from C an arc of 4.5 cm meet at D. Join AD, CD. BD measures about 7.9 cm.",
+    "18": "Draw PQ = 6 cm. Construct 75° at P (bisect between 60° and 90°) and 60° at Q. Cut PS = 4 cm and QR = 5 cm. Join RS and measure it (about 2.5 cm).",
+    "19": "Draw AC = 8 cm and its perpendicular bisector through O. Mark OB = OD = 3 cm. Join ABCD. Side = √(4² + 3²) = 5 cm.",
+    "20": "Draw AB = 4.5 cm, a right angle at B, and an arc of 7.5 cm from A to cut it at C. BC = √(7.5² − 4.5²) = √36 = 6 cm. Complete the rectangle.",
+    "21": "Draw a circle of radius 3 cm and step 3 cm round it six times. Perimeter = 18 cm. The longest diagonal is a diameter = 6 cm.",
+    "22": "Draw AB = 7 cm. Make 60° at B and cut BC = 4 cm. At C draw CD ∥ AB (make ∠BCD = 120°) and cut CD = 4 cm. Join AD.",
+    "23": "(a) Draw the diagonal AC = 7 cm and its perpendicular bisector; mark 3.5 cm on each side of the mid-point to get B and D. (b) Side = 7 ÷ √2 ≈ 4.95 cm. (c) Area = ½ × 7² = 24.5 cm².",
+    "24": "(a) Four sides are 4 measurements; one more (an angle or a diagonal) is needed. (b) A triangle formed by two sides and the brace, for example sides 1.2 m and 0.9 m with the brace. (c) √(1.2² + 0.9²) = √2.25 = 1.5 m."
+   }
+  },
+  {
+   "id": "icse9-area-theorems-01",
+   "chapter": "Area Theorems (Proof and Use)",
+   "chapterNumber": 16,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Quote the theorem you use, for example “same base and between the same parallels”.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A parallelogram has base 12 cm and height 5 cm. Its area is",
+     "options": [
+      "30 cm²",
+      "17 cm²",
+      "34 cm²",
+      "60 cm²"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A triangle and a parallelogram are on the same base and between the same parallels. The parallelogram has area 70 cm². The triangle has area",
+     "options": [
+      "35 cm²",
+      "70 cm²",
+      "140 cm²",
+      "17.5 cm²"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "AD is a median of ΔABC of area 36 cm². The area of ΔABD is",
+     "options": [
+      "36 cm²",
+      "18 cm²",
+      "12 cm²",
+      "9 cm²"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The diagonals of parallelogram ABCD meet at O. If its area is 64 cm², area of ΔAOB is",
+     "options": [
+      "32 cm²",
+      "8 cm²",
+      "16 cm²",
+      "64 cm²"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Triangles on the same base and between the same parallels have equal areas.",
+     "reason": "Such triangles have equal heights."
+    },
+    {
+     "number": 6,
+     "assertion": "A median divides a triangle into two triangles that are always congruent.",
+     "reason": "A median divides a triangle into two triangles of equal area."
+    }
+   ],
+   "written": {
+    "17": "Parallelogram ABCD and rectangle ABEF have the same base AB = 9 cm and lie between the same parallels. The rectangle has perimeter 30 cm. Find the area of ABCD.",
+    "18": "In parallelogram ABCD, P is a point on DC. Prove that area of ΔAPB = ½ area of ABCD.",
+    "19": "ABCD is a trapezium with AB ∥ DC. The diagonals AC and BD meet at O. Prove that area of ΔAOD = area of ΔBOC.",
+    "20": "AD is a median of ΔABC and E is the mid-point of AD. Prove that area of ΔBED = ¼ area of ΔABC.",
+    "21": "Prove that the diagonals of a parallelogram divide it into four triangles of equal area.",
+    "22": "ABCD is a quadrilateral. A line through D parallel to AC meets BC produced at E. Prove that area of ABCD = area of ΔABE.",
+    "23": [
+     "In ΔABC, D and E are the mid-points of AB and AC.",
+     "(a) Prove that DE ∥ BC.",
+     "(b) Prove that area of ΔDBC = area of ΔEBC.",
+     "(c) Prove that area of ΔDOB = area of ΔEOC, where O is the point where BE and CD meet."
+    ],
+    "24": [
+     "(a) Why do the two plots have the same area? [1]",
+     "(b) Find the area of each plot. [1]",
+     "(c) The second plot is a triangle on the same base between the same parallels. Find its area. [2]"
+    ]
+   },
+   "caseStudy": "Two plots stand on the same 30 m frontage along a straight road. Both run back to a straight canal that is parallel to the road and 20 m away. The first plot is a rectangle and the other is a parallelogram.",
+   "answerKey": [
+    3,
+    0,
+    1,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "2(9 + h) = 30, so h = 6 cm. Area of ABCD = 9 × 6 = 54 cm² (same base, same parallels as the rectangle).",
+    "18": "ΔAPB and parallelogram ABCD stand on the same base AB and lie between the same parallels AB and DC, so area ΔAPB = ½ area ABCD.",
+    "19": "ΔADB and ΔACB stand on AB between AB and DC, so they have equal areas. Subtract area ΔAOB from both: area ΔAOD = area ΔBOC.",
+    "20": "AD is a median, so area ΔABD = ½ area ΔABC. BE is a median of ΔABD, so area ΔBED = ½ area ΔABD = ¼ area ΔABC.",
+    "21": "The diagonals bisect each other at O. In ΔABC, BO is a median, so area ΔAOB = area ΔBOC. Similarly area ΔBOC = area ΔCOD and area ΔCOD = area ΔDOA. So all four are equal.",
+    "22": "ΔACD and ΔACE stand on AC and lie between the parallels AC and DE, so they have equal areas. Add area ΔABC to both: area ABCD = area ΔABE.",
+    "23": "(a) Mid-point theorem. (b) Both stand on BC and lie between the parallels BC and DE. (c) Subtract area ΔOBC from both triangles in (b).",
+    "24": "(a) Same base (30 m frontage) and between the same parallels (road and canal). (b) 30 × 20 = 600 m² each. (c) ½ × 600 = 300 m²."
+   }
+  },
+  {
+   "id": "icse9-circle-01",
+   "chapter": "Circle",
+   "chapterNumber": 17,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw a figure for each question. Mark the centre O and the perpendicular to the chord.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "A chord of 16 cm is 6 cm from the centre. The radius is",
+     "options": [
+      "8 cm",
+      "22 cm",
+      "12 cm",
+      "10 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A chord equal to the radius subtends at the centre an angle of",
+     "options": [
+      "90°",
+      "30°",
+      "45°",
+      "60°"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In a circle of radius 13 cm, a chord at distance 12 cm from the centre has length",
+     "options": [
+      "5 cm",
+      "25 cm",
+      "24 cm",
+      "10 cm"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "Parallel chords of 10 cm and 24 cm in a circle of radius 13 cm lie on opposite sides of the centre. The distance between them is",
+     "options": [
+      "17 cm",
+      "7 cm",
+      "12 cm",
+      "5 cm"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Equal chords of a circle are equidistant from the centre.",
+     "reason": "The perpendiculars from the centre to equal chords form congruent triangles."
+    },
+    {
+     "number": 6,
+     "assertion": "A chord nearer the centre is shorter.",
+     "reason": "Half the chord = √(r² − d²), which grows as d becomes smaller."
+    }
+   ],
+   "written": {
+    "17": "A chord of a circle of radius 15 cm is 18 cm long. Find its distance from the centre.",
+    "18": "Prove that the perpendicular drawn from the centre of a circle to a chord bisects the chord.",
+    "19": "Two parallel chords of lengths 6 cm and 8 cm lie on the same side of the centre of a circle of radius 5 cm. Find the distance between them.",
+    "20": "A chord is 8 cm from the centre and is 4 cm shorter than the diameter. Find the radius of the circle.",
+    "21": "Two concentric circles have radii 17 cm and 8 cm. Find the length of a chord of the larger circle that touches the smaller circle.",
+    "22": "AB and CD are two parallel chords of a circle, on the same side of the centre. AB = 48 cm, CD = 14 cm and the distance between them is 17 cm. Find the radius.",
+    "23": [
+     "O is the centre of a circle of radius 10 cm. AB and CD are equal chords of length 12 cm.",
+     "(a) Find the distance of AB from O.",
+     "(b) What is the distance of CD from O? Give a reason.",
+     "(c) Find the angle that AB subtends at O, correct to the nearest degree."
+    ],
+    "24": [
+     "(a) Find the distance from the centre of the pipe to the water surface. [1]",
+     "(b) Find the greatest depth of the water. [1]",
+     "(c) Find the depth if the water surface were 16 cm wide instead. [2]"
+    ]
+   },
+   "caseStudy": "A circular pipe has inner radius 13 cm. Water lies in the bottom, and the water surface is a chord 24 cm wide.",
+   "answerKey": [
+    3,
+    3,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Half-chord = 9. Distance = √(15² − 9²) = √144 = 12 cm.",
+    "18": "OA = OB (radii), ∠OMA = ∠OMB = 90°, OM common. ΔOMA ≅ ΔOMB (RHS), so AM = MB.",
+    "19": "Distances: √(25 − 9) = 4 and √(25 − 16) = 3. Same side: 4 − 3 = 1 cm.",
+    "20": "Half-chord = r − 2. r² = (r − 2)² + 64, so 4r = 68 and r = 17 cm.",
+    "21": "The chord is 8 cm from the centre. Half-chord = √(289 − 64) = 15. Chord = 30 cm.",
+    "22": "Let the distance of AB from O be x. r² = 24² + x² = 7² + (x + 17)². 576 + x² = 49 + x² + 34x + 289, so 34x = 238, x = 7. r = √(576 + 49) = 25 cm.",
+    "23": "(a) √(100 − 36) = 8 cm. (b) 8 cm: equal chords are equidistant from the centre. (c) sin of half the angle = 6/10, half-angle ≈ 36.87°, angle ≈ 74°.",
+    "24": "(a) √(13² − 12²) = 5 cm. (b) 13 − 5 = 8 cm. (c) Distance = √(169 − 64) = √105 ≈ 10.25 cm; depth ≈ 13 − 10.25 = 2.75 cm."
+   }
+  },
+  {
+   "id": "icse9-statistics-01",
+   "chapter": "Statistics",
+   "chapterNumber": 18,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw graphs neatly on graph paper with a clear scale.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The class mark of 60–70 is",
+     "options": [
+      "60",
+      "70",
+      "65",
+      "130"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "Frequencies 3, 7, 12, 8 give a cumulative frequency for the third class of",
+     "options": [
+      "22",
+      "12",
+      "30",
+      "19"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "In a histogram, the width of each bar represents",
+     "options": [
+      "the frequency",
+      "the class size",
+      "the class mark",
+      "the total"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The range of 18, 34, 9, 42, 27 is",
+     "options": [
+      "42",
+      "24",
+      "9",
+      "33"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "In the classes 10–20, 20–30, the value 20 belongs to 20–30.",
+     "reason": "In exclusive classes the upper limit is not included."
+    },
+    {
+     "number": 6,
+     "assertion": "A frequency polygon joins the upper limits of the classes.",
+     "reason": "A frequency polygon joins the class marks."
+    }
+   ],
+   "written": {
+    "17": "The marks of 25 students are: 34, 12, 45, 27, 18, 39, 22, 31, 8, 26, 41, 15, 29, 37, 24, 19, 33, 28, 44, 11, 23, 36, 30, 21, 17. Make a frequency table with classes 0–10, 10–20, …, 40–50.",
+    "18": "For the table in Question 17, write the class marks and the cumulative frequencies.",
+    "19": "Convert to exclusive form: 1–10, 11–20, 21–30, 31–40.",
+    "20": "Draw a histogram for: class 10–20, 20–30, 30–40, 40–50, 50–60 with frequencies 5, 9, 14, 8, 4.",
+    "21": "Draw a frequency polygon for the data in Question 20 (without the histogram).",
+    "22": "The class marks of a distribution are 12, 17, 22, 27, 32. Find the class size and the classes.",
+    "23": [
+     "The heights (cm) of 40 plants: 0–10: 4, 10–20: 9, 20–30: 15, 30–40: 8, 40–50: 4.",
+     "(a) Make the cumulative frequency table.",
+     "(b) How many plants are shorter than 30 cm?",
+     "(c) What percent of the plants are 30 cm or taller?"
+    ],
+    "24": [
+     "(a) Find the class mark of each class. [1]",
+     "(b) Find the total number of days. [1]",
+     "(c) On what percent of the days was the waiting time less than 20 minutes? [2]"
+    ]
+   },
+   "caseStudy": "A bus stop records the waiting time (minutes) for 30 days: 0–10: 12 days, 10–20: 10 days, 20–30: 6 days, 30–40: 2 days.",
+   "answerKey": [
+    2,
+    0,
+    1,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "0–10: 1 (8). 10–20: 6 (12, 18, 15, 19, 11, 17). 20–30: 8 (27, 22, 26, 29, 24, 28, 23, 21). 30–40: 7 (34, 39, 31, 37, 33, 36, 30). 40–50: 3 (45, 41, 44). Total 1 + 6 + 8 + 7 + 3 = 25.",
+    "18": "Class marks 5, 15, 25, 35, 45. Cumulative frequencies 1, 7, 15, 22, 25.",
+    "19": "0.5–10.5, 10.5–20.5, 20.5–30.5, 30.5–40.5.",
+    "20": "Bars on the classes 10–20, …, 50–60 with heights 5, 9, 14, 8, 4, touching each other.",
+    "21": "Plot (15, 5), (25, 9), (35, 14), (45, 8), (55, 4), and close with (5, 0) and (65, 0). Join with straight lines.",
+    "22": "Class size = 17 − 12 = 5. Classes: 9.5–14.5, 14.5–19.5, 19.5–24.5, 24.5–29.5, 29.5–34.5.",
+    "23": "(a) 4, 13, 28, 36, 40. (b) 28. (c) 12 ÷ 40 × 100 = 30%.",
+    "24": "(a) 5, 15, 25, 35. (b) 30 days. (c) (12 + 10) ÷ 30 × 100 ≈ 73.3%."
+   }
+  },
+  {
+   "id": "icse9-mean-median-01",
+   "chapter": "Mean and Median (For Ungrouped Data Only)",
+   "chapterNumber": 19,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Show the table of fx or cumulative frequency where needed.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The mean of 6, 8, 10, 12, 14 is",
+     "options": [
+      "12",
+      "10",
+      "8",
+      "50"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The median of 15, 6, 9, 21, 12, 18 is",
+     "options": [
+      "12",
+      "15",
+      "9",
+      "13.5"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The mean of 8 numbers is 12. Their sum is",
+     "options": [
+      "20",
+      "1.5",
+      "84",
+      "96"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If every observation is multiplied by 2, the mean",
+     "options": [
+      "is doubled",
+      "stays the same",
+      "increases by 2",
+      "is halved"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The median of 5, 1, 9, 3, 7 is 5.",
+     "reason": "After arranging, 5 is the middle value."
+    },
+    {
+     "number": 6,
+     "assertion": "The mean of 1, 2, 3, 4, 100 represents the data well.",
+     "reason": "One extreme value pulls the mean towards it."
+    }
+   ],
+   "written": {
+    "17": "Find the mean of 23, 17, 31, 26, 19, 28, 24.",
+    "18": "Find the median of 46, 52, 38, 61, 49, 55, 43, 58.",
+    "19": "Find the mean: x = 5, 10, 15, 20, 25 with f = 4, 7, 10, 6, 3.",
+    "20": "The mean of x = 2, 4, 6, 8, 10 with f = 3, 5, k, 4, 2 is 5.6. Find k.",
+    "21": "Find the median: x = 12, 14, 16, 18, 20 with f = 3, 8, 10, 6, 3.",
+    "22": "The mean of 20 observations was found to be 45. Later, it was found that 63 was misread as 36. Find the correct mean.",
+    "23": [
+     "The marks of 10 students are 12, 15, 9, 18, 15, 11, 20, 15, 14, 21.",
+     "(a) Find the mean.",
+     "(b) Find the median.",
+     "(c) If each mark is increased by 2, write the new mean and median."
+    ],
+    "24": [
+     "(a) Find the total runs. [1]",
+     "(b) Find the mean score. [1]",
+     "(c) Find the median score and say which average describes the player better. [2]"
+    ]
+   },
+   "caseStudy": "A cricketer scores 4, 6, 3, 5, 7, 4, 102 runs in 7 innings.",
+   "answerKey": [
+    1,
+    3,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Sum = 168, mean = 168 ÷ 7 = 24.",
+    "18": "In order: 38, 43, 46, 49, 52, 55, 58, 61. Median = (49 + 52) ÷ 2 = 50.5.",
+    "19": "Σfx = 20 + 70 + 150 + 120 + 75 = 435, Σf = 30. Mean = 14.5.",
+    "20": "(6 + 20 + 6k + 32 + 20) ÷ (14 + k) = 5.6, so 78 + 6k = 78.4 + 5.6k, 0.4k = 0.4, k = 1.",
+    "21": "N = 30: the 15th and 16th values. Cumulative frequencies 3, 11, 21: both are 16. Median = 16.",
+    "22": "Wrong sum = 900. Correct sum = 900 − 36 + 63 = 927. Correct mean = 46.35.",
+    "23": "(a) Sum = 150, mean = 15. (b) In order: 9, 11, 12, 14, 15, 15, 15, 18, 20, 21: median = (15 + 15) ÷ 2 = 15. (c) Mean 17, median 17.",
+    "24": "(a) 131. (b) 131 ÷ 7 ≈ 18.7. (c) In order: 3, 4, 4, 5, 6, 7, 102; median = 5. The median describes him better, because one big score pulls the mean up."
+   }
+  },
+  {
+   "id": "icse9-area-perimeter-01",
+   "chapter": "Area and Perimeter of Plane Figures",
+   "chapterNumber": 20,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Take π = 22/7 unless told otherwise. Write the formula before you substitute.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The area of a triangle with sides 9 cm, 12 cm and 15 cm is",
+     "options": [
+      "108 cm²",
+      "36 cm²",
+      "54 cm²",
+      "90 cm²"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The circumference of a circle of radius 14 cm is",
+     "options": [
+      "44 cm",
+      "616 cm",
+      "88 cm",
+      "176 cm"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A rhombus has diagonals 20 cm and 15 cm. Its area is",
+     "options": [
+      "300 cm²",
+      "35 cm²",
+      "150 cm²",
+      "75 cm²"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The area of a ring between circles of radii 21 cm and 14 cm is",
+     "options": [
+      "154 cm²",
+      "1386 cm²",
+      "770 cm²",
+      "616 cm²"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "Heron’s formula needs only the three sides of a triangle.",
+     "reason": "A triangle is fixed by its three sides (SSS)."
+    },
+    {
+     "number": 6,
+     "assertion": "The area of a circle of radius 7 cm is 44 cm².",
+     "reason": "The circumference of a circle of radius 7 cm is 44 cm."
+    }
+   ],
+   "written": {
+    "17": "Find the area of a triangle whose sides are 26 cm, 28 cm and 30 cm.",
+    "18": "The perimeter of an equilateral triangle is 36 cm. Find its area.",
+    "19": "A trapezium has parallel sides 25 cm and 13 cm. Its non-parallel sides are 10 cm each. Find its area.",
+    "20": "The area of a circle is 1386 cm². Find its circumference.",
+    "21": "A lawn 40 m by 25 m has a path 2.5 m wide around it on the outside. Find the area of the path.",
+    "22": "A square of side 28 cm has four quadrants of radius 14 cm drawn from its four corners. Find the area of the square not covered by the quadrants.",
+    "23": [
+     "A field ABCD has AB = 24 m, BC = 7 m, CD = 15 m, DA = 20 m and ∠ABC = 90°.",
+     "(a) Find AC.",
+     "(b) Find the area of ΔACD.",
+     "(c) Find the area of the field."
+    ],
+    "24": [
+     "(a) Find the distance covered in one turn. [1]",
+     "(b) How many turns does the wheel make in 1.1 km? [1]",
+     "(c) Find the area of the wheel’s face. [2]"
+    ]
+   },
+   "caseStudy": "A bicycle wheel has diameter 70 cm.",
+   "answerKey": [
+    2,
+    2,
+    2,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "s = 42. Area = √(42 × 16 × 14 × 12) = √112896 = 336 cm².",
+    "18": "Side = 12 cm. Area = (√3/4) × 144 = 36√3 ≈ 62.35 cm².",
+    "19": "The overhang on each side is (25 − 13) ÷ 2 = 6 cm, so the height = √(100 − 36) = 8 cm. Area = ½ × 38 × 8 = 152 cm².",
+    "20": "πr² = 1386, so r² = 441 and r = 21 cm. Circumference = 2 × 22/7 × 21 = 132 cm.",
+    "21": "Outer: 45 × 30 = 1350 m². Inner: 1000 m². Path = 350 m².",
+    "22": "The four quadrants make one full circle of radius 14: area 616 cm². Square = 784 cm². Uncovered = 168 cm².",
+    "23": "(a) AC = √(24² + 7²) = 25 m. (b) s = (25 + 15 + 20) ÷ 2 = 30; area = √(30 × 5 × 15 × 10) = 150 m² (it is a right triangle 15-20-25). (c) Area ΔABC = ½ × 24 × 7 = 84 m². Field = 234 m².",
+    "24": "(a) πd = 22/7 × 70 = 220 cm. (b) 1,10,000 ÷ 220 = 500 turns. (c) π × 35² = 3850 cm²."
+   }
+  },
+  {
+   "id": "icse9-solids-01",
+   "chapter": "Solids (Surface Area and Volume of 3-D Solids)",
+   "chapterNumber": 21,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Convert all lengths into one unit before you calculate.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The volume of a cube of edge 9 cm is",
+     "options": [
+      "81 cm³",
+      "486 cm³",
+      "729 cm³",
+      "243 cm³"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The TSA of a cuboid 8 cm × 5 cm × 3 cm is",
+     "options": [
+      "120 cm²",
+      "79 cm²",
+      "158 cm²",
+      "316 cm²"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A tank 2 m × 1 m × 1.5 m can hold",
+     "options": [
+      "300 litres",
+      "3000 litres",
+      "30 litres",
+      "3 litres"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If the edge of a cube is doubled, its volume becomes",
+     "options": [
+      "8 times",
+      "2 times",
+      "4 times",
+      "6 times"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "A cube of edge 10 cm holds 1 litre.",
+     "reason": "1 litre = 1000 cm³."
+    },
+    {
+     "number": 6,
+     "assertion": "The lateral surface area of a cuboid includes its top and bottom.",
+     "reason": "Lateral surface area = 2h(l + b)."
+    }
+   ],
+   "written": {
+    "17": "Find the total surface area and the volume of a cuboid 15 cm × 10 cm × 8 cm.",
+    "18": "A cube has a total surface area of 600 cm². Find its volume and the length of its diagonal.",
+    "19": "A room is 8 m long, 6 m wide and 4 m high. Find the cost of painting its four walls and ceiling at ₹25 per m².",
+    "20": "An open rectangular tank is 3 m long, 2 m wide and 1.5 m deep. Find the area of sheet metal used and the capacity of the tank in litres.",
+    "21": "Three cubes of edges 6 cm, 8 cm and 10 cm are melted and recast into one cube. Find the edge of the new cube.",
+    "22": "A swimming pool is 20 m long and 10 m wide. Its depth increases evenly from 1 m at one end to 3 m at the other. Find the volume of water it holds.",
+    "23": [
+     "A wooden box with a lid has outer dimensions 50 cm × 40 cm × 30 cm. The wood is 2 cm thick.",
+     "(a) Find the inner dimensions.",
+     "(b) Find the inner volume.",
+     "(c) Find the volume of the wood used."
+    ],
+    "24": [
+     "(a) Find the volume of water that falls on the roof. [1]",
+     "(b) Write the volume in litres. [1]",
+     "(c) The water fills a tank of base 2 m × 1.5 m. Find the rise of the water level. [2]"
+    ]
+   },
+   "caseStudy": "A flat roof is 15 m by 12 m. Rain of 2 cm falls on it and all the water flows into a tank.",
+   "answerKey": [
+    2,
+    2,
+    1,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "TSA = 2(150 + 80 + 120) = 700 cm². Volume = 1200 cm³.",
+    "18": "6a² = 600, so a = 10 cm. Volume = 1000 cm³. Diagonal = 10√3 cm.",
+    "19": "Walls = 2 × 4 × (8 + 6) = 112 m². Ceiling = 48 m². Total = 160 m². Cost = 160 × 25 = ₹4000.",
+    "20": "Sheet = 3 × 2 + 2 × 1.5 × (3 + 2) = 6 + 15 = 21 m². Volume = 9 m³ = 9000 litres.",
+    "21": "216 + 512 + 1000 = 1728 = 12³. Edge = 12 cm.",
+    "22": "The side is a trapezium of area ½(1 + 3) × 20 = 40 m². Volume = 40 × 10 = 400 m³.",
+    "23": "(a) 46 cm × 36 cm × 26 cm. (b) 46 × 36 × 26 = 43,056 cm³. (c) Outer volume = 60,000 cm³; wood = 60,000 − 43,056 = 16,944 cm³.",
+    "24": "(a) 15 × 12 × 0.02 = 3.6 m³. (b) 3600 litres. (c) 3.6 ÷ (2 × 1.5) = 1.2 m."
+   }
+  },
+  {
+   "id": "icse9-trig-ratios-01",
+   "chapter": "Trigonometrical Ratios",
+   "chapterNumber": 22,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw the right triangle for every question. Label the opposite, adjacent and hypotenuse.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "In ΔABC, ∠B = 90°, AB = 12, BC = 5. Then cos A =",
+     "options": [
+      "5/13",
+      "5/12",
+      "12/13",
+      "13/12"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "If sin θ = 3/5, then cot θ =",
+     "options": [
+      "4/3",
+      "3/4",
+      "5/4",
+      "4/5"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "sec²θ − 1 =",
+     "options": [
+      "tan²θ",
+      "cot²θ",
+      "cos²θ",
+      "1"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "If tan A = 1, then sin A × cos A =",
+     "options": [
+      "1",
+      "√2",
+      "0",
+      "1/2"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "sin θ × cosec θ = 1.",
+     "reason": "cosec θ is the reciprocal of sin θ."
+    },
+    {
+     "number": 6,
+     "assertion": "tan θ is never greater than 1.",
+     "reason": "tan θ = sin θ ÷ cos θ."
+    }
+   ],
+   "written": {
+    "17": "In ΔPQR, ∠Q = 90°, PQ = 15 cm and PR = 17 cm. Find all six trigonometrical ratios of ∠P.",
+    "18": "If cos A = 7/25, find sin A, tan A and cosec A.",
+    "19": "If 4 tan θ = 3, evaluate (4 sin θ − cos θ) ÷ (4 sin θ + cos θ).",
+    "20": "Prove that (1 + cot²θ) sin²θ = 1.",
+    "21": "Prove that (sec θ − cos θ)(cosec θ − sin θ) = sin θ cos θ.",
+    "22": "If sec θ = 5/4, show that (sin θ − 2 cos θ) ÷ (tan θ − cot θ) = 12/7.",
+    "23": [
+     "In ΔABC, ∠C = 90°, AC = 8 cm and BC = 6 cm.",
+     "(a) Find AB.",
+     "(b) Find sin A, cos A and tan A.",
+     "(c) Verify that sin²A + cos²A = 1."
+    ],
+    "24": [
+     "(a) Draw the right triangle and find the length of the ramp. [1]",
+     "(b) Find sin θ and cos θ, where θ is the angle the ramp makes with the ground. [1]",
+     "(c) The ramp is replaced by one with the same θ that rises 1.5 m. Find its length. [2]"
+    ]
+   },
+   "caseStudy": "A ramp rises 0.9 m over a horizontal distance of 1.2 m.",
+   "answerKey": [
+    2,
+    0,
+    0,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "QR = √(289 − 225) = 8. sin P = 8/17, cos P = 15/17, tan P = 8/15, cosec P = 17/8, sec P = 17/15, cot P = 15/8.",
+    "18": "Opposite = √(625 − 49) = 24. sin A = 24/25, tan A = 24/7, cosec A = 25/24.",
+    "19": "tan θ = 3/4, so sin θ = 3/5 and cos θ = 4/5. (12/5 − 4/5) ÷ (12/5 + 4/5) = (8/5) ÷ (16/5) = 1/2.",
+    "20": "1 + cot²θ = cosec²θ, and cosec²θ × sin²θ = 1.",
+    "21": "sec θ − cos θ = (1 − cos²θ)/cos θ = sin²θ/cos θ. cosec θ − sin θ = cos²θ/sin θ. Product = sin θ cos θ.",
+    "22": "cos θ = 4/5, sin θ = 3/5, tan θ = 3/4, cot θ = 4/3. Numerator = 3/5 − 8/5 = −1. Denominator = 3/4 − 4/3 = −7/12. Quotient = 12/7.",
+    "23": "(a) AB = √(64 + 36) = 10 cm. (b) From A: opposite BC = 6, adjacent AC = 8. sin A = 3/5, cos A = 4/5, tan A = 3/4. (c) 9/25 + 16/25 = 1.",
+    "24": "(a) Ramp = √(0.81 + 1.44) = 1.5 m. (b) sin θ = 0.9/1.5 = 3/5, cos θ = 1.2/1.5 = 4/5. (c) Length × sin θ = 1.5, so length = 1.5 ÷ 0.6 = 2.5 m."
+   }
+  },
+  {
+   "id": "icse9-standard-angles-01",
+   "chapter": "Trigonometrical Ratios of Standard Angles",
+   "chapterNumber": 23,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Write the value of each ratio before you simplify. Leave answers in surd form where needed.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "sin 60° × cos 60° =",
+     "options": [
+      "√3/2",
+      "√3/4",
+      "1/4",
+      "3/4"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "tan 45° + cot 45° =",
+     "options": [
+      "1",
+      "0",
+      "2",
+      "√2"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If 2 cos θ = √3, then θ =",
+     "options": [
+      "60°",
+      "45°",
+      "90°",
+      "30°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "sec 0° + cosec 90° =",
+     "options": [
+      "2",
+      "0",
+      "1",
+      "not defined"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "sin 30° = cos 60°.",
+     "reason": "sin θ = cos (90° − θ) for an acute angle θ."
+    },
+    {
+     "number": 6,
+     "assertion": "tan 30° × tan 60° = 3.",
+     "reason": "tan 60° = √3."
+    }
+   ],
+   "written": {
+    "17": "Evaluate: sin 30° cos 60° + cos 30° sin 60°.",
+    "18": "Evaluate: (tan 60° − tan 30°) ÷ (1 + tan 60° tan 30°).",
+    "19": "Evaluate: 4 sin² 60° + 3 tan² 30° − 8 sin 45° cos 45°.",
+    "20": "Find θ if 2 sin 2θ = √3, where 2θ is acute.",
+    "21": "If A = 30°, verify that cos 2A = 1 − 2 sin² A.",
+    "22": "If sin (A + B) = √3/2 and cos (A − B) = √3/2, find A and B.",
+    "23": [
+     "An equilateral triangle ABC has side 6 cm. AD is the altitude.",
+     "(a) Find BD and AD.",
+     "(b) Use ΔABD to write sin 60° and cos 60°.",
+     "(c) Find the area of ΔABC."
+    ],
+    "24": [
+     "(a) Draw the figure and name the right angle. [1]",
+     "(b) Find the height of the kite. [1]",
+     "(c) The angle of the string changes to 45°, with the same length. Find the new height. [2]"
+    ]
+   },
+   "caseStudy": "A kite is flying on a string 100 m long. The string makes an angle of 60° with the level ground.",
+   "answerKey": [
+    1,
+    2,
+    3,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "(1/2)(1/2) + (√3/2)(√3/2) = 1/4 + 3/4 = 1.",
+    "18": "(√3 − 1/√3) ÷ (1 + 1) = (2/√3) ÷ 2 = 1/√3.",
+    "19": "4 × 3/4 + 3 × 1/3 − 8 × 1/2 = 3 + 1 − 4 = 0.",
+    "20": "sin 2θ = √3/2, so 2θ = 60° and θ = 30°.",
+    "21": "cos 60° = 1/2. 1 − 2 sin² 30° = 1 − 2 × 1/4 = 1/2. Both sides are equal.",
+    "22": "A + B = 60° and A − B = 30°. So A = 45° and B = 15°.",
+    "23": "(a) BD = 3 cm, AD = √(36 − 9) = 3√3 cm. (b) sin 60° = AD/AB = 3√3/6 = √3/2. cos 60° = BD/AB = 3/6 = 1/2. (c) Area = ½ × 6 × 3√3 = 9√3 cm² ≈ 15.59 cm².",
+    "24": "(a) The right angle is between the vertical height and the ground. (b) Height = 100 sin 60° = 50√3 ≈ 86.6 m. (c) Height = 100 sin 45° = 50√2 ≈ 70.7 m."
+   }
+  },
+  {
+   "id": "icse9-right-triangles-01",
+   "chapter": "Solution of Right Triangles",
+   "chapterNumber": 24,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Draw and label a right triangle for each question. Give answers in surd form and to two decimal places.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "In ΔABC, ∠B = 90°, ∠A = 60°, AB = 5 cm. Then BC =",
+     "options": [
+      "5/√3 cm",
+      "10 cm",
+      "5√3 cm",
+      "2.5 cm"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "A 20 m ladder makes 30° with the wall. Its foot is from the wall",
+     "options": [
+      "10√3 m",
+      "20 m",
+      "10 m",
+      "20/√3 m"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "A pole 6 m high casts a shadow 2√3 m long. The sun’s elevation is",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "In ΔPQR, ∠Q = 90°, PQ = QR = 4. Then ∠P =",
+     "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "If ∠A = 60° and AC = 10 in right ΔABC (∠B = 90°), then AB = 5.",
+     "reason": "cos 60° = 1/2."
+    },
+    {
+     "number": 6,
+     "assertion": "The hypotenuse can be shorter than a leg.",
+     "reason": "sin θ < 1 for an acute angle."
+    }
+   ],
+   "written": {
+    "17": "In ΔABC, ∠B = 90°, ∠C = 30° and AB = 8 cm. Find BC and AC.",
+    "18": "In ΔPQR, ∠Q = 90°, PQ = 6√3 cm and QR = 6 cm. Find ∠P, ∠R and PR.",
+    "19": "From a point 40 m from the foot of a tower, the angle of elevation of the top is 45°. Find the height of the tower.",
+    "20": "ABCD is a rectangle with AB = 15 cm and ∠CAB = 30°. Find BC and AC.",
+    "21": "In ΔABC, AD ⊥ BC, AD = 9 cm, ∠B = 60° and ∠C = 45°. Find BC.",
+    "22": "A tree breaks due to a storm. The broken part bends so that its top touches the ground 12 m from the foot, making 30° with the ground. Find the height of the tree before it broke.",
+    "23": [
+     "A rhombus ABCD has side 8 cm and ∠ABC = 120°.",
+     "(a) Find ∠ABD.",
+     "(b) Find the diagonals BD and AC.",
+     "(c) Find the area of the rhombus."
+    ],
+    "24": [
+     "(a) Draw the right triangle for the climb. [1]",
+     "(b) Find the height gained. [1]",
+     "(c) Find the horizontal distance covered, to two decimal places. [2]"
+    ]
+   },
+   "caseStudy": "A girl walks 300 m up a straight hill road that makes 30° with the horizontal.",
+   "answerKey": [
+    2,
+    2,
+    2,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "tan 30° = AB/BC, so BC = 8√3 ≈ 13.86 cm. sin 30° = AB/AC, so AC = 16 cm.",
+    "18": "tan P = 6 ÷ 6√3 = 1/√3, so ∠P = 30° and ∠R = 60°. PR = √(108 + 36) = 12 cm.",
+    "19": "h = 40 tan 45° = 40 m.",
+    "20": "BC = 15 tan 30° = 5√3 ≈ 8.66 cm. AC = 15 ÷ cos 30° = 10√3 ≈ 17.32 cm.",
+    "21": "BD = 9 ÷ tan 60° = 3√3. DC = 9 ÷ tan 45° = 9. BC = 9 + 3√3 ≈ 14.20 cm.",
+    "22": "Standing part = 12 tan 30° = 4√3. Broken part = 12 ÷ cos 30° = 8√3. Height = 12√3 ≈ 20.78 m.",
+    "23": "(a) The diagonal bisects ∠B, so ∠ABD = 60°. (b) ΔABD is equilateral, so BD = 8 cm. Half of AC = 8 sin 60° = 4√3, so AC = 8√3 ≈ 13.86 cm. (c) Area = ½ × 8 × 8√3 = 32√3 ≈ 55.43 cm².",
+    "24": "(a) The road is the hypotenuse, 300 m, at 30° to the horizontal. (b) Height = 300 sin 30° = 150 m. (c) Horizontal = 300 cos 30° = 150√3 ≈ 259.81 m."
+   }
+  },
+  {
+   "id": "icse9-complementary-angles-01",
+   "chapter": "Complementary Angles",
+   "chapterNumber": 25,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Pair the angles that add up to 90° before you simplify. Do not use tables.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "cos 27° ÷ sin 63° =",
+     "options": [
+      "1",
+      "0",
+      "tan 27°",
+      "−1"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "tan 15° tan 75° =",
+     "options": [
+      "1",
+      "0",
+      "√3",
+      "2"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If sin 4A = cos (A − 10°), then A =",
+     "options": [
+      "25°",
+      "16°",
+      "20°",
+      "30°"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "cosec 31° − sec 59° =",
+     "options": [
+      "1",
+      "0",
+      "2",
+      "−1"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "cos² 25° + cos² 65° = 1.",
+     "reason": "cos 65° = sin 25°."
+    },
+    {
+     "number": 6,
+     "assertion": "sin 30° = cos 30°.",
+     "reason": "sin (90° − θ) = cos θ."
+    }
+   ],
+   "written": {
+    "17": "Evaluate: sin 36° ÷ cos 54° + sec 31° ÷ cosec 59°.",
+    "18": "Evaluate: (sin² 63° + sin² 27°) ÷ (cos² 17° + cos² 73°).",
+    "19": "Express sin 81° + tan 68° in terms of ratios of angles between 0° and 45°.",
+    "20": "Find A if tan 3A = cot (A − 26°), where 3A is acute.",
+    "21": "Evaluate: tan 5° tan 25° tan 30° tan 65° tan 85°.",
+    "22": "In ΔABC, prove that sin ((A + B)/2) = cos (C/2).",
+    "23": [
+     "Use the complementary angle results.",
+     "(a) Show that cos 70° ÷ sin 20° = 1.",
+     "(b) Show that tan 48° tan 23° tan 42° tan 67° = 1.",
+     "(c) Evaluate 2 (cos 70° ÷ sin 20°) + 3 tan 48° tan 23° tan 42° tan 67°."
+    ],
+    "24": [
+     "(a) Write the third angle of the right triangle. [1]",
+     "(b) Show that sin A = cos C. [1]",
+     "(c) If sin A = 0.6, find cos C and sin C. [2]"
+    ]
+   },
+   "caseStudy": "In a right triangle ABC, ∠B = 90°. The sail of a toy boat is cut in this shape.",
+   "answerKey": [
+    0,
+    0,
+    2,
+    1,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "cos 54° = sin 36°, so the first term is 1. cosec 59° = sec 31°, so the second term is 1. Total = 2.",
+    "18": "sin 63° = cos 27°, so the numerator is cos² 27° + sin² 27° = 1. cos 73° = sin 17°, so the denominator = 1. Answer = 1.",
+    "19": "sin 81° = cos 9° and tan 68° = cot 22°. Answer: cos 9° + cot 22°.",
+    "20": "3A + A − 26° = 90°, so 4A = 116° and A = 29°.",
+    "21": "tan 5° tan 85° = 1 and tan 25° tan 65° = 1. Product = tan 30° = 1/√3.",
+    "22": "A + B + C = 180°, so (A + B)/2 = 90° − C/2. Then sin ((A + B)/2) = sin (90° − C/2) = cos (C/2).",
+    "23": "(a) sin 20° = cos 70°, so the quotient is 1. (b) tan 48° tan 42° = 1 and tan 23° tan 67° = 1. (c) 2 × 1 + 3 × 1 = 5.",
+    "24": "(a) ∠C = 90° − A. (b) sin A = BC/AC and cos C = BC/AC, so they are equal. (c) cos C = sin A = 0.6. sin C = cos A = √(1 − 0.36) = 0.8."
+   }
+  },
+  {
+   "id": "icse9-coordinate-geometry-01",
+   "chapter": "Co-ordinate Geometry",
+   "chapterNumber": 26,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use graph paper with 1 cm = 1 unit on both axes. Show your table of values.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The point (−2, −5) lies in quadrant",
+     "options": [
+      "III",
+      "I",
+      "II",
+      "IV"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The slope of the line through (0, 2) and (3, 8) is",
+     "options": [
+      "1/2",
+      "3",
+      "2",
+      "6"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The y-intercept of 4x − y + 7 = 0 is",
+     "options": [
+      "−7",
+      "4",
+      "7",
+      "−4"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "A line with inclination 30° has slope",
+     "options": [
+      "√3",
+      "1",
+      "1/2",
+      "1/√3"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The line y = 5 is parallel to the x-axis.",
+     "reason": "Every point on it has ordinate 5."
+    },
+    {
+     "number": 6,
+     "assertion": "The slope of a vertical line is 0.",
+     "reason": "A horizontal line has inclination 0°."
+    }
+   ],
+   "written": {
+    "17": "Plot A(−3, 2), B(3, 2), C(3, −2) and D(−3, −2). Name the figure ABCD and find its perimeter and area.",
+    "18": "Draw the graph of y = 3x − 2 for x from −1 to 3. From the graph, find y when x = 1.5.",
+    "19": "Find the points where 3x + 4y = 12 cuts the x-axis and the y-axis. Find the area of the triangle it makes with the axes.",
+    "20": "Find the slope and inclination of the line through (1, 2) and (4, 2 + 3√3).",
+    "21": "Find the slope and y-intercept of 2x − 5y + 10 = 0.",
+    "22": "The line y = kx + 4 passes through (2, −2). Find k and write the equation of the line.",
+    "23": [
+     "On one graph, draw the lines x = 2, y = −1 and y = x + 1.",
+     "(a) Find the point where x = 2 meets y = x + 1.",
+     "(b) Find the point where y = −1 meets y = x + 1.",
+     "(c) Find the area of the triangle formed by the three lines."
+    ],
+    "24": [
+     "(a) Write the slope and y-intercept of the line. [1]",
+     "(b) Find the cost for 8 kg. [1]",
+     "(c) For what mass is the cost ₹200? [2]"
+    ]
+   },
+   "caseStudy": "The cost y (in ₹) of x kg of rice in a shop follows the line y = 20x + 40, where ₹40 is a fixed packing charge.",
+   "answerKey": [
+    0,
+    2,
+    2,
+    3,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "ABCD is a rectangle with AB = 6 and BC = 4. Perimeter = 20 units, area = 24 square units.",
+    "18": "Table: (−1, −5), (0, −2), (1, 1), (2, 4), (3, 7). At x = 1.5, y = 2.5.",
+    "19": "x-axis: y = 0 gives (4, 0). y-axis: x = 0 gives (0, 3). Area = ½ × 4 × 3 = 6 square units.",
+    "20": "m = 3√3 ÷ 3 = √3. tan θ = √3, so θ = 60°.",
+    "21": "5y = 2x + 10, so y = (2/5)x + 2. Slope = 2/5, y-intercept = 2.",
+    "22": "−2 = 2k + 4, so k = −3. The line is y = −3x + 4.",
+    "23": "(a) (2, 3). (b) (−2, −1). (c) The third vertex is (2, −1). Base = 4, height = 4. Area = ½ × 4 × 4 = 8 square units.",
+    "24": "(a) Slope = 20 (₹20 per kg), y-intercept = 40 (the fixed charge). (b) y = 20 × 8 + 40 = ₹200. (c) 20x + 40 = 200, so x = 8 kg."
+   }
+  },
+  {
+   "id": "icse9-graphical-solution-01",
+   "chapter": "Graphical Solution (Solution of Simultaneous Linear Equations, Graphically)",
+   "chapterNumber": 27,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Use graph paper, 1 cm = 1 unit on both axes. Show a table of at least three points for each line.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The lines x + y = 7 and x − y = 3 meet at",
+     "options": [
+      "(2, 5)",
+      "(4, 3)",
+      "(5, 2)",
+      "(3, 4)"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The pair 2x + y = 3 and 4x + 2y = 9 has",
+     "options": [
+      "no solution",
+      "one solution",
+      "infinitely many solutions",
+      "two solutions"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "The area of the triangle formed by x + y = 8 and the axes is",
+     "options": [
+      "64",
+      "16",
+      "32",
+      "8"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The lines x = −1 and y = 4 meet at",
+     "options": [
+      "(−1, 4)",
+      "(4, −1)",
+      "(1, 4)",
+      "(−1, −4)"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The lines y = 2x + 1 and y = 2x − 3 do not meet.",
+     "reason": "They have the same slope and different y-intercepts."
+    },
+    {
+     "number": 6,
+     "assertion": "Every pair of linear equations has exactly one solution.",
+     "reason": "Two intersecting lines meet at one point."
+    }
+   ],
+   "written": {
+    "17": "Solve graphically: x + y = 6 and x − y = 2.",
+    "18": "Solve graphically: 2x + y = 6 and y = x.",
+    "19": "Solve graphically: 3x − 2y = 4 and x + 2y = 4. Check your answer.",
+    "20": "Draw the graphs of x + y = 4 and x + y = 7. What can you say about the solution of the pair?",
+    "21": "Solve graphically: x − 2y = −1 and 2x + y = 8. Find the area of the triangle formed by the two lines and the y-axis.",
+    "22": "Draw the graphs of 2x − y = 2 and 4x − 3y = 0 on the same axes. Find their point of intersection and the area of the triangle they form with the x-axis.",
+    "23": [
+     "Draw the lines y = 1, x = 2 and x + y = 6 on one graph.",
+     "(a) Write the vertices of the triangle they form.",
+     "(b) Find the lengths of the two sides along the grid lines.",
+     "(c) Find the area of the triangle."
+    ],
+    "24": [
+     "(a) Write two equations for the tickets. [1]",
+     "(b) Draw both lines and find the price of each ticket. [2]",
+     "(c) Find the cost for 3 adults and 4 children. [1]"
+    ]
+   },
+   "caseStudy": "For a school play, 2 adult tickets and 3 child tickets cost ₹350. 1 adult ticket and 1 child ticket cost ₹150.",
+   "answerKey": [
+    2,
+    0,
+    2,
+    0,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "Tables: x + y = 6 through (0, 6), (2, 4), (6, 0). x − y = 2 through (2, 0), (4, 2), (0, −2). The lines meet at (4, 2): x = 4, y = 2.",
+    "18": "2x + y = 6 through (0, 6), (3, 0), (2, 2). y = x through (0, 0), (2, 2). Solution x = 2, y = 2.",
+    "19": "3x − 2y = 4 through (0, −2), (2, 1), (4, 4). x + 2y = 4 through (0, 2), (2, 1), (4, 0). Solution (2, 1). Check: 6 − 2 = 4 and 2 + 2 = 4.",
+    "20": "The lines are parallel (same slope −1, different intercepts). The pair has no solution.",
+    "21": "Lines meet at (3, 2). x − 2y = −1 meets the y-axis at (0, 0.5). 2x + y = 8 meets the y-axis at (0, 8). Base on the y-axis = 7.5, height = 3. Area = ½ × 7.5 × 3 = 11.25 square units.",
+    "22": "2x − y = 2 through (1, 0), (2, 2), (3, 4). 4x − 3y = 0 through (0, 0), (3, 4). They meet at (3, 4). x-axis points (1, 0) and (0, 0): base 1, height 4. Area = 2 square units.",
+    "23": "(a) y = 1 and x = 2 meet at (2, 1). x = 2 and x + y = 6 meet at (2, 4). y = 1 and x + y = 6 meet at (5, 1). (b) 3 units and 3 units. (c) Area = ½ × 3 × 3 = 4.5 square units.",
+    "24": "(a) 2x + 3y = 350 and x + y = 150, where x is the adult price and y the child price. (b) The lines meet at (100, 50): adult ₹100, child ₹50. (c) 3 × 100 + 4 × 50 = ₹500."
+   }
+  },
+  {
+   "id": "icse9-distance-formula-01",
+   "chapter": "Distance Formula",
+   "chapterNumber": 28,
+   "paperNumber": "01",
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "focus": "Write the formula before you substitute. Leave answers in surd form where needed.",
+   "mcqs": [
+    {
+     "number": 1,
+     "question": "The distance between (2, −3) and (5, 1) is",
+     "options": [
+      "7",
+      "5",
+      "25",
+      "√7"
+     ]
+    },
+    {
+     "number": 2,
+     "question": "The distance of (−6, 8) from the origin is",
+     "options": [
+      "14",
+      "2",
+      "100",
+      "10"
+     ]
+    },
+    {
+     "number": 3,
+     "question": "If the distance between (x, 2) and (4, 2) is 3 and x > 4, then x =",
+     "options": [
+      "1",
+      "5",
+      "6",
+      "7"
+     ]
+    },
+    {
+     "number": 4,
+     "question": "The points (0, 0), (5, 0), (0, 12) form a triangle whose longest side is",
+     "options": [
+      "17",
+      "12",
+      "13",
+      "√119"
+     ]
+    }
+   ],
+   "assertions": [
+    {
+     "number": 5,
+     "assertion": "The points (2, 3), (4, 5) and (6, 7) are collinear.",
+     "reason": "For collinear A, B, C, AB + BC = AC."
+    },
+    {
+     "number": 6,
+     "assertion": "The distance between (a, b) and (b, a) is 0.",
+     "reason": "The distance formula uses the squares of the differences of coordinates."
+    }
+   ],
+   "written": {
+    "17": "Find the distance between A(−3, 5) and B(3, −3).",
+    "18": "Find x if the distance between P(x, −1) and Q(3, 2) is 5.",
+    "19": "Find the point on the x-axis that is equidistant from A(−2, 5) and B(2, −3).",
+    "20": "Show that the points A(1, −2), B(3, 6) and C(5, 10) are not collinear, and show that A(1, 2), B(3, 6), C(5, 10) are collinear.",
+    "21": "Show that the points (7, 10), (−2, 5) and (3, −4) are the vertices of an isosceles right triangle.",
+    "22": "Show that A(1, 0), B(5, 3), C(2, 7) and D(−2, 4) are the vertices of a square.",
+    "23": [
+     "P(x, y) is equidistant from A(2, 1) and B(1, −2).",
+     "(a) Write the condition PA = PB with squares.",
+     "(b) Show that x + 3y = 0.",
+     "(c) Find the point P on the x-axis that satisfies this."
+    ],
+    "24": [
+     "(a) Find the straight-line distance from the school to the library. [1]",
+     "(b) Find the straight-line distance from the library to the park. [1]",
+     "(c) Is the park nearer to the school or to the library? Show your working. [2]"
+    ]
+   },
+   "caseStudy": "On a town map with 1 unit = 100 m, the school is at S(0, 0), the library at L(6, 8) and the park at P(9, 4).",
+   "answerKey": [
+    1,
+    3,
+    3,
+    2,
+    0,
+    3
+   ],
+   "solutions": {
+    "17": "AB = √(6² + 8²) = √100 = 10 units.",
+    "18": "(x − 3)² + 9 = 25, so x − 3 = ±4. x = 7 or x = −1.",
+    "19": "Let the point be (x, 0). (x + 2)² + 25 = (x − 2)² + 9. 8x = −16, so x = −2. The point is (−2, 0).",
+    "20": "First set: AB = √68, BC = √20, AC = √160. √68 + √20 ≈ 12.72 ≠ √160 ≈ 12.65, so not collinear. Second set: AB = √20, BC = √20, AC = √80 = 2√20, so AB + BC = AC: collinear.",
+    "21": "Squares of the sides: 81 + 25 = 106, 25 + 81 = 106, 16 + 196 = 212. Two equal sides, and 106 + 106 = 212. So it is an isosceles right triangle.",
+    "22": "AB² = 16 + 9 = 25, BC² = 9 + 16 = 25, CD² = 16 + 9 = 25, DA² = 9 + 16 = 25. AC² = 1 + 49 = 50, BD² = 49 + 1 = 50. Equal sides and equal diagonals: a square.",
+    "23": "(a) (x − 2)² + (y − 1)² = (x − 1)² + (y + 2)². (b) −4x + 4 − 2y + 1 = −2x + 1 + 4y + 4, so −2x − 6y = 0, that is x + 3y = 0. (c) On the x-axis y = 0, so x = 0. P = (0, 0).",
+    "24": "(a) SL = √(36 + 64) = 10 units = 1000 m. (b) LP = √(9 + 16) = 5 units = 500 m. (c) SP = √(81 + 16) = √97 ≈ 9.85 units ≈ 985 m. LP = 500 m is less, so the park is nearer to the library."
+   }
+  }
+ ],
+ "notes": [
+  {
+   "slug": "icse9-rational-irrational",
+   "chapter": "Rational and Irrational Numbers",
+   "number": 1,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Decimal forms, recurring decimals as fractions, surds, rationalisation and surd equations",
+   "concepts": [
+    {
+     "title": "Rational numbers and their decimals",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Recurring decimals as fractions",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Irrational numbers and surds",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Simplifying surds and rationalising",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Surd equations and comparing surds",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-compound-interest-1",
+   "chapter": "Compound Interest (Without using formula)",
+   "number": 2,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Year-by-year CI, changing rates, half-yearly compounding, working backwards and depreciation",
+   "concepts": [
+    {
+     "title": "Interest on interest",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Different rates in different years",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Half-yearly compounding",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Working backwards",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Depreciation and growth problems",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-compound-interest-2",
+   "chapter": "Compound Interest (Using formula)",
+   "number": 3,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "The formula, half-yearly and quarterly compounding, finding rate and time, growth and depreciation",
+   "concepts": [
+    {
+     "title": "The compound interest formula",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Half-yearly and quarterly",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Finding the rate or the time",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Growth and depreciation formula",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Difference of CI and SI, and mixed problems",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-expansions",
+   "chapter": "Expansions (Including Substitution)",
+   "number": 4,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Squares and cubes of binomials, (a + b)(a − b), identities with 1/x, three-term squares and a³ + b³ + c³",
+   "concepts": [
+    {
+     "title": "Square of a sum and of a difference",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Product of sum and difference",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Cube of a sum and of a difference",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Using identities with x and 1/x",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Three terms, and clever substitutions",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-factorisation",
+   "chapter": "Factorisation",
+   "number": 5,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Common factors, grouping, splitting the middle term, difference of squares and sums and differences of cubes",
+   "concepts": [
+    {
+     "title": "Taking out a common factor and grouping",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Splitting the middle term",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Difference of two squares",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Sum and difference of cubes",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Tricky factorisations",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-simultaneous-equations",
+   "chapter": "Simultaneous (Linear) Equations (Including Problems)",
+   "number": 6,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Substitution, elimination, cross-multiplication, reducible equations and word problems",
+   "concepts": [
+    {
+     "title": "Two equations, one point",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Substitution",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Elimination and cross-multiplication",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Equations that become linear",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Word problems",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-indices",
+   "chapter": "Indices (Exponents)",
+   "number": 7,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Laws of indices, zero and negative powers, fractional indices, exponential equations and proofs",
+   "concepts": [
+    {
+     "title": "The laws of indices",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Zero and negative indices",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Fractional indices",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Solving exponential equations",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Proving identities with indices",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-logarithms",
+   "chapter": "Logarithms",
+   "number": 8,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Exponential and logarithmic forms, laws of logarithms, values from log 2 and log 3, equations and proofs",
+   "concepts": [
+    {
+     "title": "What a logarithm is",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The three laws",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Using log 2 and log 3",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Solving log equations",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Proofs and change of base",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-triangles-congruency",
+   "chapter": "Triangles (Congruency in Triangles)",
+   "number": 9,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "The SSS, SAS, ASA, AAS and RHS tests, writing proofs and CPCT",
+   "concepts": [
+    {
+     "title": "Congruent triangles and the four tests",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Writing a congruence proof",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "ASA, AAS and parallel lines",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Right triangles: RHS",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Longer proofs with two pairs of triangles",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-isosceles-triangles",
+   "chapter": "Isosceles Triangles",
+   "number": 10,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Equal sides and equal angles, the converse, angle chasing, bisectors and altitudes",
+   "concepts": [
+    {
+     "title": "Equal sides give equal angles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Equal angles give equal sides",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Angle chasing in isosceles figures",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Bisectors and altitudes in an isosceles triangle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Harder isosceles problems",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-inequalities",
+   "chapter": "Inequalities",
+   "number": 11,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Sides and opposite angles, the exterior angle, the triangle inequality and the shortest distance",
+   "concepts": [
+    {
+     "title": "Bigger side, bigger opposite angle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The exterior angle is greater",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Triangle inequality",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The perpendicular is the shortest",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Inequality proofs",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-mid-point-theorem",
+   "chapter": "Mid-point and Its Converse (Including Intercept Theorem)",
+   "number": 12,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "The mid-point theorem, its converse, the intercept theorem and mid-points of quadrilaterals",
+   "concepts": [
+    {
+     "title": "The mid-point theorem",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The converse",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The intercept theorem",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Mid-points in quadrilaterals",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Harder mid-point problems",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-pythagoras",
+   "chapter": "Pythagoras Theorem (Proof and Simple Applications with Converse)",
+   "number": 13,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "The theorem, a proof, the converse, applications and proofs",
+   "concepts": [
+    {
+     "title": "Pythagoras theorem",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Proof by area",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The converse: testing for a right angle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Applications",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Proofs with Pythagoras",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-rectilinear-figures",
+   "chapter": "Rectilinear Figures (Quadrilaterals: Parallelogram, Rectangle, Rhombus, Square and Trapezium)",
+   "number": 14,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Angle sums of polygons, properties of parallelograms and special quadrilaterals, and proofs",
+   "concepts": [
+    {
+     "title": "Angle sum of a polygon",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Parallelogram",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Rectangle, rhombus and square",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Trapezium and kite",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Proofs about quadrilaterals",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-construction-polygons",
+   "chapter": "Construction of Polygons (Using ruler and compass only)",
+   "number": 15,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Quadrilaterals from five measurements, special quadrilaterals, regular polygons and trapeziums",
+   "concepts": [
+    {
+     "title": "Five facts fix a quadrilateral",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Quadrilateral with sides and angles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Parallelograms, rhombuses and rectangles",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Regular polygons and trapeziums",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Constructions with a hidden step",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-area-theorems",
+   "chapter": "Area Theorems (Proof and Use)",
+   "number": 16,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Parallelograms and triangles on the same base and between the same parallels, medians and area proofs",
+   "concepts": [
+    {
+     "title": "Same base, same parallels: equal area",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "A triangle is half a parallelogram",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Triangles on the same base",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "A median halves the area",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Harder area proofs",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-circle",
+   "chapter": "Circle",
+   "number": 17,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Chord properties, equal chords, parallel chords, arcs and angles at the centre",
+   "concepts": [
+    {
+     "title": "The perpendicular from the centre bisects a chord",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Equal chords are equally far from the centre",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Chords on the same side and the same circle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Arcs, chords and angles at the centre",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Circle problems with algebra",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-statistics",
+   "chapter": "Statistics",
+   "number": 18,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Frequency tables, class marks, cumulative frequency, histograms and frequency polygons",
+   "concepts": [
+    {
+     "title": "Raw data to a frequency table",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Inclusive and exclusive classes, cumulative frequency",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Histogram",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Frequency polygon",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Reading and comparing data",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-mean-median",
+   "chapter": "Mean and Median (For Ungrouped Data Only)",
+   "number": 19,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Mean of raw and tabulated data, median, median from cumulative frequency and changes to data",
+   "concepts": [
+    {
+     "title": "Mean of raw data",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Mean from a frequency table",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Median",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Median from a frequency table",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Changes to data, and choosing an average",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-area-perimeter",
+   "chapter": "Area and Perimeter of Plane Figures",
+   "number": 20,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Triangles (including Heron’s formula), quadrilaterals, circles, rings and combined figures",
+   "concepts": [
+    {
+     "title": "Area of a triangle: base–height and Heron",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Quadrilaterals",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Circle: circumference and area",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Rings, semicircles and paths",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Combined figures",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-solids",
+   "chapter": "Solids (Surface Area and Volume of 3-D Solids)",
+   "number": 21,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Cuboids and cubes, open boxes and walls, prisms, units of capacity and recasting",
+   "concepts": [
+    {
+     "title": "Cuboid and cube",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Walls, open boxes and costs",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Prisms: volume from the cross-section",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Units and capacity",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Melting, recasting and changes",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-trig-ratios",
+   "chapter": "Trigonometrical Ratios",
+   "number": 22,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Six ratios, reciprocals, finding ratios, identities and proofs",
+   "concepts": [
+    {
+     "title": "Sine, cosine and tangent",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The reciprocal ratios",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Given one ratio, find the others",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Three identities",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Expressions and proofs",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-standard-angles",
+   "chapter": "Trigonometrical Ratios of Standard Angles",
+   "number": 23,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "45° from a square, 30° and 60° from an equilateral triangle, the table, evaluation and equations",
+   "concepts": [
+    {
+     "title": "45° from half a square",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "30° and 60° from half an equilateral triangle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The table, with 0° and 90°",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Evaluating expressions",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Finding the angle",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-right-triangles",
+   "chapter": "Solution of Right Triangles",
+   "number": 24,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Finding sides, finding angles, complete solution, two triangles and real situations",
+   "concepts": [
+    {
+     "title": "Finding a side",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Finding an angle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Solving a right triangle completely",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Two right triangles together",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Real situations",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-complementary-angles",
+   "chapter": "Complementary Angles",
+   "number": 25,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Co-ratios, evaluation, rewriting, finding angles and triangle results",
+   "concepts": [
+    {
+     "title": "Why sin(90° − θ) = cos θ",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Evaluate without tables",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Express in angles between 0° and 45°",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Find the angle",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Angles of a triangle and long products",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-coordinate-geometry",
+   "chapter": "Co-ordinate Geometry",
+   "number": 26,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Quadrants, points on the axes, graphs of lines, slope and y = mx + c",
+   "concepts": [
+    {
+     "title": "Axes, quadrants and ordered pairs",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Points on the axes and plane figures",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Graph of a linear equation",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Inclination and slope",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The form y = mx + c",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-graphical-solution",
+   "chapter": "Graphical Solution (Solution of Simultaneous Linear Equations, Graphically)",
+   "number": 27,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "Intersection, method, parallel and coincident lines, triangles and word problems",
+   "concepts": [
+    {
+     "title": "One point on both lines",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "The method step by step",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "No solution or many solutions",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Triangles formed by the lines",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Word problems by graph",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  },
+  {
+   "slug": "icse9-distance-formula",
+   "chapter": "Distance Formula",
+   "number": 28,
+   "grade": 9,
+   "board": "ICSE",
+   "book": "Selina Concise Mathematics",
+   "subtitle": "The formula, the origin, unknown coordinates, shapes and equidistant points",
+   "concepts": [
+    {
+     "title": "The formula from Pythagoras",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Distance from the origin",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Finding an unknown coordinate",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "What shape is it?",
+     "text": "Worked examples with pictures in the notes."
+    },
+    {
+     "title": "Equidistant points and circles",
+     "text": "Worked examples with pictures in the notes."
+    }
+   ],
+   "formulas": [],
+   "method": [],
+   "example": {
+    "question": "See the solved examples in the notes.",
+    "steps": [],
+    "answer": ""
+   },
+   "practice": [],
+   "tips": []
+  }
+ ]
+}
