@@ -12,6 +12,7 @@ import icse6 from './icse6.json';
 import icse10 from './icse10.json';
 import icse8 from './icse8.json';
 import icse9 from './icse9.json';
+import icse12 from './icse12.json';
 import cbse7 from './cbse7.json';
 import cbse8 from './cbse8.json';
 import { quadrilaterals8, polynomials9, coordinates9, trigonometricFunctions11 } from './public-notes-tests';
@@ -26,6 +27,7 @@ type FreeQuiz = { board: QuizBoard; grade: number; chapter: number; title: strin
 const fullQuizzes: FreeQuiz[] = banks.map((questions, i) => ({ board: 'CBSE' as QuizBoard, grade: 10, chapter: i + 1, title: freeQuizChapters[i], id: quizId(i + 1), path: quizPath(i + 1), questions })).concat([{board:'CBSE' as QuizBoard,grade:11,chapter:2,title:"Relations and Functions",id:quizId(2,11),path:quizPath(2,11),questions:relationsFunctions},{board:'CBSE' as QuizBoard,grade:12,chapter:7,title:"Integrals",id:quizId(7,12),path:quizPath(7,12),questions:integrals}]).concat(g12PracticeChapters.filter((c) => g12FreeBanks[c.number]).map((c) => ({board:'CBSE' as QuizBoard,grade:12,chapter:c.number,title:c.title as string,id:quizId(c.number,12),path:quizPath(c.number,12),questions:g12FreeBanks[c.number]}))).concat((icse7 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:7,chapter:q.chapter,title:q.title,id:quizId(q.chapter,7,'ICSE'),path:quizPath(q.chapter,7,'ICSE'),questions:q.questions}))).concat((cbse6 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'CBSE' as QuizBoard,grade:6,chapter:q.chapter,title:q.title,id:quizId(q.chapter,6),path:quizPath(q.chapter,6),questions:q.questions}))).concat((icse6 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:6,chapter:q.chapter,title:q.title,id:quizId(q.chapter,6,'ICSE'),path:quizPath(q.chapter,6,'ICSE'),questions:q.questions}))).concat((cbse7 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'CBSE' as QuizBoard,grade:7,chapter:q.chapter,title:q.title,id:quizId(q.chapter,7),path:quizPath(q.chapter,7),questions:q.questions})))
   .concat((icse8 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:8,chapter:q.chapter,title:q.title,id:quizId(q.chapter,8,'ICSE'),path:quizPath(q.chapter,8,'ICSE'),questions:q.questions})))
   .concat((icse9 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:9,chapter:q.chapter,title:q.title,id:quizId(q.chapter,9,'ICSE'),path:quizPath(q.chapter,9,'ICSE'),questions:q.questions})))
+  .concat((icse12 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:12,chapter:q.chapter,title:q.title,id:quizId(q.chapter,12,'ICSE'),path:quizPath(q.chapter,12,'ICSE'),questions:q.questions})))
   .concat((icse10 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'ICSE' as QuizBoard,grade:10,chapter:q.chapter,title:q.title,id:quizId(q.chapter,10,'ICSE'),path:quizPath(q.chapter,10,'ICSE'),questions:q.questions})))
   .concat((cbse8 as {chapter:number;title:string;questions:Question[]}[]).map((q) => ({board:'CBSE' as QuizBoard,grade:8,chapter:q.chapter,title:q.title,id:quizId(q.chapter,8),path:quizPath(q.chapter,8),questions:q.questions})));
 
@@ -64,4 +66,4 @@ export function trimQuiz(questions: Question[], n = QUIZ_LENGTH, assertions = QU
 const publicNotesBanks = [quadrilaterals8, polynomials9, coordinates9, trigonometricFunctions11];
 export const freeQuizzes: FreeQuiz[] = [...fullQuizzes, ...publicNotesQuizChapters.map((quiz, i) => ({
   ...quiz, board: 'CBSE' as QuizBoard, id: quizId(quiz.chapter, quiz.grade), path: quizPath(quiz.chapter, quiz.grade), questions: publicNotesBanks[i],
-}))].map((quiz) => ({ ...quiz, questions: trimQuiz(quiz.questions) }));
+}))].map((quiz) => ({ ...quiz, questions: trimQuiz(quiz.questions, quiz.board === 'ICSE' && [8, 9, 11, 12].includes(quiz.grade) ? 40 : QUIZ_LENGTH) }));

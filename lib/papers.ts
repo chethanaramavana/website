@@ -8,7 +8,7 @@ import { grade11PaperDefinitions } from './grade11-papers';
 import { grade12PaperDefinitions } from './grade12-papers';
 import { relationsTestDefinition } from './relations-test-definition';
 import { fixPaperDefinition } from './paper-fixes';
-import { isFullPaper, isIcseFullPaper, isThirtyMarkPaper, writtenNumbers } from './paper-format';
+import { isFullPaper, isIcseFullPaper, isIscFullPaper, isThirtyMarkPaper, writtenNumbers } from './paper-format';
 import cbse10SamplePapers from './cbse10-sample-papers.json';
 import cbse12SamplePapers from './cbse12-sample-papers.json';
 
@@ -204,7 +204,7 @@ const questionVisualTypes = new Set<QuestionVisual>([
 export function isPaperDefinition(value: unknown): value is PaperDefinition {
   if (!value || typeof value !== 'object') return false;
   const paper = value as Partial<PaperDefinition>;
-  if (!paper.id || !paper.chapter || !Array.isArray(paper.mcqs) || paper.mcqs.length !== (isIcseFullPaper(paper.id) ? 13 : isFullPaper(paper.id) ? 18 : isThirtyMarkPaper(paper.id) ? 4 : 14)) return false;
+  if (!paper.id || !paper.chapter || !Array.isArray(paper.mcqs) || paper.mcqs.length !== (isIcseFullPaper(paper.id) ? 13 : isFullPaper(paper.id) || isIscFullPaper(paper.id) ? 18 : isThirtyMarkPaper(paper.id) ? 4 : 14)) return false;
   if (!Array.isArray(paper.assertions) || paper.assertions.length !== 2 || !paper.written) return false;
   if (paper.questionVisuals && (typeof paper.questionVisuals !== 'object' || Object.entries(paper.questionVisuals).some(([number, visual]) => !Number.isInteger(Number(number)) || !questionVisualTypes.has(visual as QuestionVisual)))) return false;
   if (paper.teachingDiagrams && (typeof paper.teachingDiagrams !== 'object' || Object.entries(paper.teachingDiagrams).some(([number, spec]) => !Number.isInteger(Number(number)) || Number(number) < 1 || Number(number) > 38 || !spec || typeof spec.kind !== 'string' || typeof spec.caption !== 'string' || spec.caption.length > 1500 || (spec.values !== undefined && (!Array.isArray(spec.values) || spec.values.length > 12 || spec.values.some(value => typeof value !== 'number' || !Number.isFinite(value)))) || (spec.labels !== undefined && (!Array.isArray(spec.labels) || spec.labels.length > 12 || spec.labels.some(value => typeof value !== 'string' || value.length > 200)))))) return false;

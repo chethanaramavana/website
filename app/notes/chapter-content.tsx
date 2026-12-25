@@ -13,6 +13,7 @@ import g10ReaderNotes from '@/lib/g10-reader-notes.json';
 import icse10ReaderNotes from '@/lib/icse10-reader-notes.json';
 import icse8ReaderNotes from '@/lib/icse8-reader-notes.json';
 import icse9ReaderNotes from '@/lib/icse9-reader-notes.json';
+import isc12ReaderNotes from '@/lib/isc12-reader-notes.json';
 import g6ReaderNotes from '@/lib/g6-reader-notes.json';
 import icse6ReaderNotes from '@/lib/icse6-reader-notes.json';
 import cbse7ReaderNotes from '@/lib/cbse7-reader-notes.json';
@@ -35,7 +36,9 @@ export default async function ChapterNotesPage({ params, practiceHref }: { param
   const { slug } = await params;
   const newNotes = (cbse89Notes as unknown as Record<string, FormulaNotesData>)[slug];
   if (newNotes) return <FormulaNotes data={newNotes} />;
-  if(slug === 'g12-integrals') return <IntegralsOnline practiceHref={practiceHref} />;
+  if(slug === 'g12-integrals' || slug === 'isc12-integrals') return <IntegralsOnline practiceHref={practiceHref} />;
+  const isc12Reader = (isc12ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
+  if (isc12Reader) return <ChapterReader data={isc12Reader} />;
   const g6Reader = (g6ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];
   if (g6Reader) return <><ChapterReader data={g6Reader} /><ExploreSims slug={slug} /></>;
   const icse6Reader = (icse6ReaderNotes as unknown as Record<string, ReaderChapter>)[slug];

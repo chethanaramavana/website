@@ -9,6 +9,7 @@ import g10p2 from './icse10-papers-02.json';
 import g10sp from './icse10-sample-papers.json';
 import icse8 from './icse8-part.json';
 import icse9 from './icse9-part.json';
+import isc12 from './isc12-part.json';
 import g89 from './cbse89-content.json';
 import g7a from './cbse7-part-a.json';
 import g7b from './cbse7-part-b.json';
@@ -31,7 +32,7 @@ type PaperSeed = PaperDefinition & { answerKey: number[]; solutions: Record<numb
 type Part = { papers: unknown[]; notes: unknown[] };
 
 // ICSE Grade 10 (Selina) and CBSE Grade 7 (Ganita Prakash). Papers and notes carry their own board and grade.
-const parts: Part[] = [icse8, icse9, g10a, g10b, g10c, g10d, g10e, g10p2, g10sp, g7a, g7b, g7c, g7p2, icse7, icse7p2, g6p2, i6hots, g89, g8p2];
+const parts: Part[] = [icse8, icse9, isc12, g10a, g10b, g10c, g10d, g10e, g10p2, g10sp, g7a, g7b, g7c, g7p2, icse7, icse7p2, g6p2, i6hots, g89, g8p2];
 
 const seeds = parts.flatMap((part) => part.papers as PaperSeed[]);
 
@@ -40,7 +41,7 @@ export const icseUpperPaperDefinitions: Record<string, PaperDefinition> = Object
 );
 
 export const icseUpperPaperAssessments = Object.fromEntries(seeds.map((paper) => [paper.id, {
-  title: `${paper.chapter} · ${paper.board ?? 'ICSE'} Grade ${paper.grade} · Paper ${paper.paperNumber}`,
+  title: `${paper.chapter} · ${paper.board === 'ICSE' && (paper.grade ?? 10) >= 11 ? 'ISC' : paper.board ?? 'ICSE'} Grade ${paper.grade} · Paper ${paper.paperNumber}`,
   mcqAnswerKey: Object.fromEntries(paper.answerKey.map((answer, index) => [index + 1, answer])),
   writtenSolutions: paper.solutions,
 }]));
