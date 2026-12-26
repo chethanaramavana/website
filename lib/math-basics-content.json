@@ -734,6 +734,48 @@
           "Use nearby easy factors for products: 49 × 21 ≈ 50 × 20 = 1,000. For division, choose compatible numbers: 398 ÷ 8 ≈ 400 ÷ 8 = 50. You do not need to round both numbers to the same place.",
           "Compare an exact result with your estimate. An answer of 10,029 for 49 × 21 is far from 1,000 and signals an error; the correct product is 1,029. A close estimate helps check size but does not prove every digit is correct."
         ]
+      },
+      {
+        "title": "Higher-order thinking: trap the exact answer",
+        "explain": "An estimate can do more than give one rough number. Round every number down to get a low estimate, and round every number up to get a high estimate. The exact answer must lie between the two.",
+        "teaching": [
+          "For 48 × 63, rounding down gives 40 × 60 = 2400 and rounding up gives 50 × 70 = 3500. Every factor grew when we rounded up, so the exact product, 3024, must lie between 2400 and 3500.",
+          "This trap also tests a claimed answer. If someone says 48 × 63 = 1924, the claim is below the low estimate 2400, so it cannot be right. A narrower trap uses nearer numbers: 45 × 60 = 2700 and 50 × 65 = 3250."
+        ],
+        "steps": [
+          "Low estimate: 40 × 60 = 2400 (round both numbers down).",
+          "High estimate: 50 × 70 = 3500 (round both numbers up).",
+          "So 2400 < 48 × 63 < 3500. The exact answer is 3024."
+        ],
+        "practice": [
+          {
+            "prompt": "Round both numbers down to the tens: what is the low estimate of 37 × 52?",
+            "answer": "1500",
+            "solution": "30 × 50 = 1500.",
+            "options": null
+          },
+          {
+            "prompt": "Round both numbers up to the tens: what is the high estimate of 37 × 52?",
+            "answer": "2400",
+            "solution": "40 × 60 = 2400.",
+            "options": null
+          },
+          {
+            "prompt": "A bus seats 48 people. Is 9 buses enough for 420 people? Write the number of seats in 9 buses.",
+            "answer": "432",
+            "solution": "9 × 48 = 432, which is more than 420, so 9 buses are enough.",
+            "options": null
+          }
+        ],
+        "remember": "A low and a high estimate trap the exact answer between them.",
+        "visual": {
+          "kind": "numberline",
+          "min": 190,
+          "max": 200,
+          "start": 198,
+          "end": 200,
+          "caption": "198 is only 2 away from 200. It is 8 away from 190."
+        }
       }
     ],
     "test": [
@@ -798,6 +840,61 @@
         "options": [
           "Yes",
           "No"
+        ]
+      },
+      {
+        "prompt": "Which range must contain 38 × 71?",
+        "answer": "2100 to 3200",
+        "solution": "Low: 30 × 70 = 2100. High: 40 × 80 = 3200.",
+        "options": [
+          "2800 to 2900",
+          "2100 to 3200",
+          "3200 to 4000",
+          "1000 to 2000"
+        ]
+      },
+      {
+        "prompt": "A shop sells 198 tickets a day for 31 days. Which is the best estimate of the total?",
+        "answer": "6000",
+        "solution": "200 × 30 = 6000.",
+        "options": [
+          "6000",
+          "600",
+          "60000",
+          "5000"
+        ]
+      },
+      {
+        "prompt": "Which claim must be wrong, without exact working?",
+        "answer": "52 × 49 = 1548",
+        "solution": "50 × 50 = 2500, so 1548 is far too small.",
+        "options": [
+          "52 × 49 = 2548",
+          "31 × 29 = 899",
+          "12 × 11 = 132",
+          "52 × 49 = 1548"
+        ]
+      },
+      {
+        "prompt": "A school needs 1260 chairs. Chairs come in stacks of 18. About how many stacks are needed?",
+        "answer": "70",
+        "solution": "1260 ÷ 18 = 70 exactly; 1200 ÷ 20 = 60 is a quick check that the answer is near 60 to 70.",
+        "options": [
+          "7",
+          "700",
+          "70",
+          "50"
+        ]
+      },
+      {
+        "prompt": "Rounding to the nearest 10 gives 50. Which number cannot be the original whole number?",
+        "answer": "56",
+        "solution": "Numbers from 45 to 54 round to 50; 56 rounds to 60.",
+        "options": [
+          "45",
+          "56",
+          "54",
+          "49"
         ]
       }
     ]
@@ -1238,6 +1335,169 @@
         "answer": "26",
         "solution": "Start with 3×12=36 biscuits. Subtract 2×5=10 eaten: 36−10=26.",
         "options": null
+      }
+    ]
+  },
+  {
+    "slug": "checkpoint-basics",
+    "title": "Checkpoint test: Levels 1 to 7",
+    "tier": "base",
+    "concepts": [],
+    "test": [
+      {
+        "prompt": "Write forty-five thousand and sixty-two in figures.",
+        "answer": "45062",
+        "solution": "Forty-five thousand is 45,000. Add 62: 45,000 + 62 = 45,062. The hundreds digit is 0.",
+        "options": null
+      },
+      {
+        "prompt": "Round 38,649 to the nearest thousand.",
+        "answer": "39,000",
+        "solution": "The hundreds digit is 6, which is 5 or more. So round up: 38,649 ≈ 39,000.",
+        "options": [
+          "38,000",
+          "39,000",
+          "38,600",
+          "40,000"
+        ]
+      },
+      {
+        "prompt": "Use each of the digits 7, 0, 4 and 9 once. Write the smallest 4-digit number.",
+        "answer": "4079",
+        "solution": "A 4-digit number cannot start with 0. Start with the smallest non-zero digit 4, then write 0, 7, 9: 4079.",
+        "options": null
+      },
+      {
+        "prompt": "A school had 1,245 students. 168 students left and 312 students joined. How many students are there now?",
+        "answer": "1389",
+        "solution": "1,245 − 168 = 1,077. Then 1,077 + 312 = 1,389.",
+        "options": null
+      },
+      {
+        "prompt": "Find the missing number: 2,000 − □ = 1,264.",
+        "answer": "736",
+        "solution": "□ = 2,000 − 1,264 = 736. Check: 1,264 + 736 = 2,000.",
+        "options": null
+      },
+      {
+        "prompt": "The sum of two numbers is 900. One number is 375. How much greater is the other number than 375?",
+        "answer": "150",
+        "solution": "The other number is 900 − 375 = 525. Then 525 − 375 = 150.",
+        "options": [
+          "150",
+          "525",
+          "175",
+          "125"
+        ]
+      },
+      {
+        "prompt": "A submarine is at −120 m. It rises 45 m and then dives 30 m. What is its new position, in m?",
+        "answer": "-105",
+        "solution": "−120 + 45 = −75. Then −75 − 30 = −105. The submarine is 105 m below sea level.",
+        "options": null
+      },
+      {
+        "prompt": "Which of these has the greatest value?",
+        "answer": "(−3) × (−4)",
+        "solution": "(−3) × (−4) = 12, (−20) ÷ (−2) = 10, (−7) + 15 = 8 and 6 − (−5) = 11. The greatest is 12.",
+        "options": [
+          "(−20) ÷ (−2)",
+          "(−7) + 15",
+          "6 − (−5)",
+          "(−3) × (−4)"
+        ]
+      },
+      {
+        "prompt": "Find (−36) ÷ 4 + (−2) × (−5).",
+        "answer": "1",
+        "solution": "Divide and multiply first: (−36) ÷ 4 = −9 and (−2) × (−5) = 10. Then −9 + 10 = 1.",
+        "options": null
+      },
+      {
+        "prompt": "A cinema has 24 rows with 35 seats in each row. 697 tickets are sold. How many seats are empty?",
+        "answer": "143",
+        "solution": "24 × 35 = 840 seats. 840 − 697 = 143 seats are empty.",
+        "options": null
+      },
+      {
+        "prompt": "A number is divided by 7. The quotient is 23 and the remainder is 4. What is the number?",
+        "answer": "165",
+        "solution": "Number = divisor × quotient + remainder = 7 × 23 + 4 = 161 + 4 = 165.",
+        "options": null
+      },
+      {
+        "prompt": "Eggs are packed in trays of 12. How many trays are needed for 250 eggs?",
+        "answer": "21",
+        "solution": "250 ÷ 12 = 20 remainder 10. The 10 extra eggs need one more tray, so 21 trays are needed.",
+        "options": [
+          "21",
+          "20",
+          "22",
+          "10"
+        ]
+      },
+      {
+        "prompt": "What is the smallest number that you must add to 457 to make it divisible by 9?",
+        "answer": "2",
+        "solution": "The digit sum of 457 is 4 + 5 + 7 = 16. The next multiple of 9 is 18, so add 18 − 16 = 2. Check: 459 has digit sum 18.",
+        "options": null
+      },
+      {
+        "prompt": "Which number has exactly 4 factors?",
+        "answer": "15",
+        "solution": "The factors of 15 are 1, 3, 5 and 15. 16 has 5 factors, 9 has 3 factors and 12 has 6 factors.",
+        "options": [
+          "16",
+          "9",
+          "15",
+          "12"
+        ]
+      },
+      {
+        "prompt": "Find the sum of all the prime numbers between 20 and 40.",
+        "answer": "120",
+        "solution": "The prime numbers between 20 and 40 are 23, 29, 31 and 37. 23 + 29 + 31 + 37 = 120.",
+        "options": null
+      },
+      {
+        "prompt": "Find the HCF of 36, 54 and 90.",
+        "answer": "18",
+        "solution": "36 = 2² × 3², 54 = 2 × 3³ and 90 = 2 × 3² × 5. The common factors are 2 × 3² = 18.",
+        "options": null
+      },
+      {
+        "prompt": "Find the smallest number greater than 2 that leaves a remainder of 2 when it is divided by 6, by 8 and by 9.",
+        "answer": "74",
+        "solution": "The LCM of 6, 8 and 9 is 72. Add the remainder: 72 + 2 = 74. Check: 74 = 6 × 12 + 2 = 8 × 9 + 2 = 9 × 8 + 2.",
+        "options": null
+      },
+      {
+        "prompt": "The HCF of two numbers is 6 and their LCM is 72. One number is 18. What is the other number?",
+        "answer": "24",
+        "solution": "HCF × LCM = product of the two numbers. 6 × 72 = 432, and 432 ÷ 18 = 24.",
+        "options": [
+          "24",
+          "12",
+          "36",
+          "48"
+        ]
+      },
+      {
+        "prompt": "Find 60 − 4 × (3 + 2) ÷ 2.",
+        "answer": "50",
+        "solution": "Brackets first: 3 + 2 = 5. Then 4 × 5 = 20 and 20 ÷ 2 = 10. Last, 60 − 10 = 50.",
+        "options": null
+      },
+      {
+        "prompt": "Riya buys 3 pens at ₹15 each and 2 notebooks at ₹40 each. She pays with a ₹200 note. Which expression gives her change?",
+        "answer": "200 − (3 × 15 + 2 × 40)",
+        "solution": "The bracket finds the total cost, 45 + 80 = 125, before it is taken from 200. Her change is ₹75. Without the bracket, the 80 is added instead of taken away.",
+        "options": [
+          "200 − 3 × 15 + 2 × 40",
+          "200 − (3 × 15 + 2 × 40)",
+          "(200 − 3) × 15 + 2 × 40",
+          "200 − 3 × (15 + 2) × 40"
+        ]
       }
     ]
   },
@@ -1771,6 +2031,123 @@
           "For addition and subtraction, first make the piece sizes equal using a common denominator. For 1/3 + 1/4, use twelfths: 4/12 + 3/12 = 7/12. Add numerators while keeping the denominator.",
           "Multiplication finds a part of a part: 2/3 × 3/5 = 6/15 = 2/5. Division asks how many portions fit: 3/4 ÷ 1/8 = 6 because three quarters contain six eighths. Multiplying by the reciprocal performs this division. Never divide by zero."
         ]
+      },
+      {
+        "title": "Compare and order fractions",
+        "explain": "To compare fractions, make the pieces the same size. Write them with a common denominator, or compare with a benchmark such as 1/2.",
+        "teaching": [
+          "3/4 and 5/7 have different piece sizes. In twenty-eighths, 3/4 = 21/28 and 5/7 = 20/28. Now the pieces match, so 21/28 > 20/28 and 3/4 is larger.",
+          "With the same numerator, the smaller denominator gives bigger pieces: 3/5 > 3/8. A benchmark also helps: 4/9 is less than 1/2 because 4 is less than half of 9, and 5/8 is more than 1/2."
+        ],
+        "steps": [
+          "3/4 = 21/28 and 5/7 = 20/28.",
+          "21/28 > 20/28, so 3/4 > 5/7.",
+          "Order 1/2, 2/5, 3/4 using twentieths: 10/20, 8/20, 15/20, so 2/5 < 1/2 < 3/4."
+        ],
+        "practice": [
+          {
+            "prompt": "Which is larger, 2/3 or 3/5? Write the larger fraction.",
+            "answer": "2/3",
+            "solution": "2/3 = 10/15 and 3/5 = 9/15.",
+            "options": null
+          },
+          {
+            "prompt": "The fractions 5/6 and n/24 are equal. Find n.",
+            "answer": "20",
+            "solution": "24 = 6 × 4, so multiply the numerator by 4 too: n = 5 × 4 = 20.",
+            "options": null
+          },
+          {
+            "prompt": "Which fraction is closest to 1: 7/8, 5/6 or 9/10?",
+            "answer": "9/10",
+            "solution": "The gaps from 1 are 1/8, 1/6 and 1/10. The smallest gap is 1/10.",
+            "options": null
+          }
+        ],
+        "remember": "Compare fractions only after the pieces are the same size.",
+        "visual": {
+          "kind": "fraction",
+          "parts": 8,
+          "filled": 3
+        }
+      },
+      {
+        "title": "Fractions of quantities and of the rest",
+        "explain": "To find a fraction of a quantity, divide by the denominator and multiply by the numerator. A fraction “of the rest” acts on what is left, not on the whole.",
+        "teaching": [
+          "3/5 of 40 means 40 ÷ 5 = 8 in each fifth, and 3 fifths make 24. The denominator tells how many equal groups to make.",
+          "If Dev spends 1/4 of ₹200 and then 1/3 of the rest, he first spends ₹50 and has ₹150 left. One third of ₹150 is ₹50. He has ₹100 left, which is 1/2 of the whole, not 1 − 1/4 − 1/3."
+        ],
+        "steps": [
+          "1/4 of ₹200 = ₹50, so ₹150 is left.",
+          "1/3 of the rest = 1/3 × 150 = ₹50.",
+          "Money left = 150 − 50 = ₹100, which is 1/2 of ₹200."
+        ],
+        "practice": [
+          {
+            "prompt": "Find 5/8 of 64.",
+            "answer": "40",
+            "solution": "64 ÷ 8 = 8, and 5 × 8 = 40.",
+            "options": null
+          },
+          {
+            "prompt": "A tank holds 60 litres. It is 2/3 full. How many litres are in it?",
+            "answer": "40",
+            "solution": "60 ÷ 3 × 2 = 40.",
+            "options": null
+          },
+          {
+            "prompt": "Asha reads 1/3 of a 90-page book on Monday and 1/2 of the rest on Tuesday. How many pages are left?",
+            "answer": "30",
+            "solution": "Monday 30, rest 60; Tuesday 30, so 30 pages are left.",
+            "options": null
+          }
+        ],
+        "remember": "A fraction of the rest is a fraction of what is left.",
+        "visual": {
+          "kind": "fraction",
+          "parts": 8,
+          "filled": 3
+        }
+      },
+      {
+        "title": "Higher-order thinking: find the whole from a part",
+        "explain": "When we know the size of a part, a bar model finds the whole. If 3/5 of a number is 24, each fifth is 24 ÷ 3 = 8, and the whole is 5 × 8 = 40.",
+        "teaching": [
+          "Draw a bar for the whole and cut it into 5 equal parts. Three parts together are 24, so one part is 8. Five parts are 40. We worked backwards from the part to the whole.",
+          "The same idea solves “after spending 2/7, ₹350 is left”. The part left is 5/7 of the money, so 1/7 is ₹70 and the whole is ₹490. Always ask which fraction the known amount represents."
+        ],
+        "steps": [
+          "3/5 of the number is 24.",
+          "One fifth = 24 ÷ 3 = 8.",
+          "Whole = 5 × 8 = 40. Check: 3/5 of 40 = 24."
+        ],
+        "practice": [
+          {
+            "prompt": "2/3 of a number is 18. Find the number.",
+            "answer": "27",
+            "solution": "1/3 is 9, so the whole is 27.",
+            "options": null
+          },
+          {
+            "prompt": "After spending 2/7 of her money, Asha has ₹350 left. How much did she have?",
+            "answer": "490",
+            "solution": "₹350 is 5/7, so 1/7 is ₹70 and the whole is ₹490.",
+            "options": null
+          },
+          {
+            "prompt": "A ribbon is cut so that 3/8 of it is 15 cm. How long is the whole ribbon in cm?",
+            "answer": "40",
+            "solution": "1/8 is 5 cm, so 8/8 is 40 cm.",
+            "options": null
+          }
+        ],
+        "remember": "Find one equal part first, then build the whole.",
+        "visual": {
+          "kind": "fraction",
+          "parts": 8,
+          "filled": 3
+        }
       }
     ],
     "test": [
@@ -1863,6 +2240,61 @@
         "answer": "12",
         "solution": "One eighth is 32÷8=4 pages. Three eighths is 3×4=12 pages.",
         "options": null
+      },
+      {
+        "prompt": "Which is the largest: 5/6, 7/9 or 3/4?",
+        "answer": "5/6",
+        "solution": "In 36ths: 30/36, 28/36 and 27/36.",
+        "options": [
+          "5/6",
+          "7/9",
+          "3/4",
+          "They are equal"
+        ]
+      },
+      {
+        "prompt": "3/4 of a number is 27. What is the number?",
+        "answer": "36",
+        "solution": "1/4 is 9, so the whole is 36.",
+        "options": [
+          "20.25",
+          "30",
+          "108",
+          "36"
+        ]
+      },
+      {
+        "prompt": "Dev spends 1/2 of his money and then 1/2 of the rest. What fraction of the money is left?",
+        "answer": "1/4",
+        "solution": "Half is left, then half of that: 1/2 × 1/2 = 1/4.",
+        "options": [
+          "0",
+          "1/2",
+          "1/4",
+          "1/3"
+        ]
+      },
+      {
+        "prompt": "Which fraction lies between 1/3 and 1/2?",
+        "answer": "2/5",
+        "solution": "1/3 = 10/30, 2/5 = 12/30, 1/2 = 15/30.",
+        "options": [
+          "1/4",
+          "2/5",
+          "3/5",
+          "2/3"
+        ]
+      },
+      {
+        "prompt": "A jug is 2/5 full. After 6 cups are added it is 4/5 full. How many cups does the full jug hold?",
+        "answer": "15",
+        "solution": "2/5 of the jug is 6 cups, so 1/5 is 3 cups and the jug holds 15.",
+        "options": [
+          "15",
+          "12",
+          "30",
+          "10"
+        ]
       }
     ]
   },
@@ -1944,6 +2376,120 @@
           "For addition and subtraction, align decimal points so equal place values meet. Add trailing zeros when helpful: 12.5 + 7.75 becomes 12.50 + 7.75 = 20.25.",
           "For 3.6 × 0.4, calculate 36 × 4 = 144 and account for two decimal places to get 1.44. For division, scale both quantities equally: 4.8 ÷ 0.6 = 48 ÷ 6 = 8. Estimate to check the decimal point."
         ]
+      },
+      {
+        "title": "Compare, order and round decimals",
+        "explain": "Compare decimals place by place from the left: first the whole numbers, then tenths, then hundredths. Adding zeros at the end does not change a decimal, so 0.5 = 0.50.",
+        "teaching": [
+          "Is 0.45 or 0.5 bigger? Write 0.5 as 0.50. Now compare hundredths: 45 hundredths is less than 50 hundredths, so 0.5 is bigger. A longer decimal is not always a bigger one.",
+          "To round 3.276 to one decimal place, look at the hundredths digit, 7. It is 5 or more, so the tenths digit goes up: 3.276 ≈ 3.3. On a number line, 3.276 is nearer 3.3 than 3.2."
+        ],
+        "steps": [
+          "0.5 = 0.50, and 0.45 < 0.50.",
+          "Order 0.3, 0.29, 0.305: as thousandths they are 300, 290 and 305, so 0.29 < 0.3 < 0.305.",
+          "3.276 rounded to one decimal place is 3.3."
+        ],
+        "practice": [
+          {
+            "prompt": "Which is bigger, 0.7 or 0.65? Write the bigger number.",
+            "answer": "0.7",
+            "solution": "0.7 = 0.70, which is more than 0.65.",
+            "options": null
+          },
+          {
+            "prompt": "Round 5.348 to one decimal place.",
+            "answer": "5.3",
+            "solution": "The hundredths digit is 4, so the tenths digit stays 3.",
+            "options": null
+          },
+          {
+            "prompt": "Round 12.996 to two decimal places.",
+            "answer": "13.00",
+            "solution": "The thousandths digit is 6, so 12.99 goes up to 13.00.",
+            "options": null
+          }
+        ],
+        "remember": "Line up the places before you compare decimals.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 37
+        }
+      },
+      {
+        "title": "Fractions, decimals and money",
+        "explain": "A fraction becomes a decimal when we divide the numerator by the denominator. Fractions with denominators 10, 100 or 1000 convert directly by place value.",
+        "teaching": [
+          "1/4 = 25/100 = 0.25, and ₹0.25 is 25 paise. On a hundred square, one quarter colours 25 of the 100 cells.",
+          "3/8 does not have denominator 100, so divide: 3 ÷ 8 = 0.375. Some fractions never stop, such as 1/3 = 0.333…; we round them, for example to 0.33."
+        ],
+        "steps": [
+          "1/4 = 25/100 = 0.25.",
+          "3/8 = 3 ÷ 8 = 0.375.",
+          "0.6 = 6/10 = 3/5."
+        ],
+        "practice": [
+          {
+            "prompt": "Write 3/5 as a decimal.",
+            "answer": "0.6",
+            "solution": "3/5 = 6/10 = 0.6.",
+            "options": null
+          },
+          {
+            "prompt": "Write 0.75 as a fraction in its simplest form.",
+            "answer": "3/4",
+            "solution": "0.75 = 75/100 = 3/4.",
+            "options": null
+          },
+          {
+            "prompt": "How many paise is ₹2.05?",
+            "answer": "205",
+            "solution": "₹1 = 100 paise, so ₹2.05 = 205 paise.",
+            "options": null
+          }
+        ],
+        "remember": "A fraction is a division: numerator ÷ denominator.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 37
+        }
+      },
+      {
+        "title": "Higher-order thinking: does multiplying always make bigger?",
+        "explain": "Multiplying by a number greater than 1 makes a positive number bigger. Multiplying by a number between 0 and 1 makes it smaller. Dividing works the other way round.",
+        "teaching": [
+          "8 × 1.5 = 12, which is bigger than 8, but 8 × 0.5 = 4, which is smaller. Multiplying by 0.5 means taking half. So “multiplying makes bigger” is only true for multipliers greater than 1.",
+          "Dividing by 0.5 asks “how many halves fit?”. In 8 there are 16 halves, so 8 ÷ 0.5 = 16. Moving the decimal point helps: 4.2 ÷ 0.07 = 420 ÷ 7 = 60, because both numbers were multiplied by 100."
+        ],
+        "steps": [
+          "8 × 1.5 = 12 > 8, but 8 × 0.5 = 4 < 8.",
+          "8 ÷ 0.5 = 16 because 16 halves make 8.",
+          "4.2 ÷ 0.07 = 420 ÷ 7 = 60."
+        ],
+        "practice": [
+          {
+            "prompt": "Find 6 ÷ 0.2.",
+            "answer": "30",
+            "solution": "6 ÷ 0.2 = 60 ÷ 2 = 30.",
+            "options": null
+          },
+          {
+            "prompt": "Find 0.4 × 0.3.",
+            "answer": "0.12",
+            "solution": "4 × 3 = 12 and there are two decimal places.",
+            "options": null
+          },
+          {
+            "prompt": "Is 25 × 0.98 more or less than 25? Write the product.",
+            "answer": "24.5",
+            "solution": "0.98 is less than 1, so the product is a little less than 25: 24.5.",
+            "options": null
+          }
+        ],
+        "remember": "Multiplying by a number less than 1 makes a positive number smaller.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 37
+        }
       }
     ],
     "test": [
@@ -2006,6 +2552,61 @@
         "answer": "1.65",
         "solution": "Subtract the amount poured: 2.50−0.85=1.65 litres.",
         "options": null
+      },
+      {
+        "prompt": "Which is the smallest: 0.6, 0.06, 0.66 or 0.606?",
+        "answer": "0.06",
+        "solution": "As thousandths: 600, 60, 660 and 606.",
+        "options": [
+          "0.6",
+          "0.66",
+          "0.606",
+          "0.06"
+        ]
+      },
+      {
+        "prompt": "Without calculating, which product is less than 40?",
+        "answer": "40 × 0.9",
+        "solution": "0.9 is less than 1.",
+        "options": [
+          "40 × 1.1",
+          "40 × 2.5",
+          "40 × 0.9",
+          "40 × 1"
+        ]
+      },
+      {
+        "prompt": "Find 3.6 ÷ 0.04.",
+        "answer": "90",
+        "solution": "360 ÷ 4 = 90.",
+        "options": [
+          "9",
+          "90",
+          "0.9",
+          "900"
+        ]
+      },
+      {
+        "prompt": "Write 7/20 as a decimal.",
+        "answer": "0.35",
+        "solution": "7/20 = 35/100.",
+        "options": [
+          "0.35",
+          "0.7",
+          "3.5",
+          "0.72"
+        ]
+      },
+      {
+        "prompt": "Five pens cost ₹37.50. What is the cost of 8 pens?",
+        "answer": "₹60",
+        "solution": "One pen costs ₹7.50, so 8 pens cost ₹60.",
+        "options": [
+          "₹45",
+          "₹56",
+          "₹62.50",
+          "₹60"
+        ]
       }
     ]
   },
@@ -2103,6 +2704,141 @@
           "In direct proportion, doubling one quantity doubles the other because the rate stays fixed. If four notebooks cost 60 rupees, one costs 15 and seven cost 105. Cost divided by count stays constant.",
           "In inverse proportion, the product stays constant. For a fixed job and equally fast workers, twice as many workers take half the time, assuming they can work together without delay. Identify what stays fixed before choosing the model."
         ]
+      },
+      {
+        "title": "Equivalent ratios and sharing in a ratio",
+        "explain": "Multiplying or dividing both parts of a ratio by the same number gives an equivalent ratio. To share an amount in the ratio a : b, cut it into a + b equal parts.",
+        "teaching": [
+          "To share ₹600 between Asha and Dev in the ratio 2 : 3, make 2 + 3 = 5 equal parts. One part is 600 ÷ 5 = ₹120. Asha gets 2 parts = ₹240 and Dev gets 3 parts = ₹360.",
+          "Simplify a ratio like a fraction: 12 : 18 = 2 : 3 after dividing by 6. Both quantities must be in the same unit first, so 50 cm : 2 m becomes 50 : 200 = 1 : 4."
+        ],
+        "steps": [
+          "Total parts = 2 + 3 = 5.",
+          "One part = 600 ÷ 5 = ₹120.",
+          "Asha: 2 × 120 = ₹240; Dev: 3 × 120 = ₹360."
+        ],
+        "practice": [
+          {
+            "prompt": "Simplify 24 : 36.",
+            "answer": "2 : 3",
+            "solution": "Divide both by 12.",
+            "options": null
+          },
+          {
+            "prompt": "Share ₹450 in the ratio 4 : 5. How much is the larger share?",
+            "answer": "250",
+            "solution": "One part is 450 ÷ 9 = 50, and 5 parts are 250.",
+            "options": null
+          },
+          {
+            "prompt": "Write 75 paise : ₹3 as a simple ratio.",
+            "answer": "1 : 4",
+            "solution": "75 : 300 = 1 : 4.",
+            "options": null
+          }
+        ],
+        "remember": "Count the total parts before you share.",
+        "visual": {
+          "kind": "counters",
+          "groups": [
+            3,
+            5
+          ],
+          "labels": [
+            "Red: 3",
+            "Blue: 5"
+          ]
+        }
+      },
+      {
+        "title": "Unit rates and best buys",
+        "explain": "A unit rate tells how much for one unit: rupees per kg, km per hour. Comparing unit rates shows the better buy or the faster speed.",
+        "teaching": [
+          "A 2 kg bag of rice costs ₹130 and a 5 kg bag costs ₹310. Per kg, the small bag costs 130 ÷ 2 = ₹65 and the large bag costs 310 ÷ 5 = ₹62. The large bag is the better buy.",
+          "Speed is a rate: a car that goes 180 km in 3 hours travels 60 km in each hour. Then in 5 hours it goes 5 × 60 = 300 km, if the speed stays the same."
+        ],
+        "steps": [
+          "Small bag: ₹130 ÷ 2 = ₹65 per kg.",
+          "Large bag: ₹310 ÷ 5 = ₹62 per kg.",
+          "The 5 kg bag is cheaper per kg."
+        ],
+        "practice": [
+          {
+            "prompt": "6 pencils cost ₹42. What is the cost of one pencil in rupees?",
+            "answer": "7",
+            "solution": "42 ÷ 6 = 7.",
+            "options": null
+          },
+          {
+            "prompt": "A cyclist rides 45 km in 3 hours. How far does she ride in 5 hours at the same speed?",
+            "answer": "75",
+            "solution": "15 km per hour × 5 = 75 km.",
+            "options": null
+          },
+          {
+            "prompt": "Which costs less per litre: 2 litres for ₹96 or 3 litres for ₹141? Write the cost per litre of the cheaper one.",
+            "answer": "47",
+            "solution": "96 ÷ 2 = 48 and 141 ÷ 3 = 47.",
+            "options": null
+          }
+        ],
+        "remember": "Compare rates for one unit.",
+        "visual": {
+          "kind": "counters",
+          "groups": [
+            3,
+            5
+          ],
+          "labels": [
+            "Red: 3",
+            "Blue: 5"
+          ]
+        }
+      },
+      {
+        "title": "Higher-order thinking: what happens when a ratio changes?",
+        "explain": "Adding the same number to both parts of a ratio does not keep it equal. Equal ratios come only from multiplying or dividing both parts by the same number.",
+        "teaching": [
+          "A class has 2 boys for every 3 girls: 10 boys and 15 girls. If 5 boys and 5 girls join, the ratio becomes 15 : 20 = 3 : 4, not 2 : 3. Adding the same amount pulls the ratio towards 1 : 1.",
+          "To find how many must join to make a new ratio, use parts. If 12 boys and 18 girls need to become 1 : 1 by adding only boys, 6 boys must join. Write the new ratio and check it."
+        ],
+        "steps": [
+          "Start: 10 : 15 = 2 : 3.",
+          "Add 5 to both: 15 : 20 = 3 : 4.",
+          "2 : 3 is not equal to 3 : 4, because 2 × 4 = 8 but 3 × 3 = 9."
+        ],
+        "practice": [
+          {
+            "prompt": "A bag has red and blue beads in the ratio 3 : 5, with 15 red beads. How many blue beads are there?",
+            "answer": "25",
+            "solution": "One part is 5, so blue is 5 × 5 = 25.",
+            "options": null
+          },
+          {
+            "prompt": "The ratio of boys to girls is 4 : 5 and there are 36 children. How many girls are there?",
+            "answer": "20",
+            "solution": "36 ÷ 9 = 4 per part, girls = 5 × 4 = 20.",
+            "options": null
+          },
+          {
+            "prompt": "Asha has 12 stickers and Dev has 20. How many stickers must Dev give Asha so they have the same number?",
+            "answer": "4",
+            "solution": "Each must have 16, so Dev gives 4.",
+            "options": null
+          }
+        ],
+        "remember": "Adding the same number to both parts changes a ratio.",
+        "visual": {
+          "kind": "counters",
+          "groups": [
+            3,
+            5
+          ],
+          "labels": [
+            "Red: 3",
+            "Blue: 5"
+          ]
+        }
       }
     ],
     "test": [
@@ -2180,6 +2916,61 @@
         "answer": "4",
         "solution": "The job needs 8×6=48 worker-days. Divide by 12 workers: 48÷12=4 days.",
         "options": null
+      },
+      {
+        "prompt": "Share ₹840 in the ratio 3 : 4. What is the smaller share?",
+        "answer": "₹360",
+        "solution": "840 ÷ 7 = 120, and 3 × 120 = 360.",
+        "options": [
+          "₹280",
+          "₹480",
+          "₹360",
+          "₹420"
+        ]
+      },
+      {
+        "prompt": "A car uses 8 litres of petrol for 120 km. How much petrol does it need for 210 km?",
+        "answer": "14 litres",
+        "solution": "15 km per litre, so 210 ÷ 15 = 14.",
+        "options": [
+          "12 litres",
+          "14 litres",
+          "16 litres",
+          "15 litres"
+        ]
+      },
+      {
+        "prompt": "The ratio 2 : 3 becomes ______ if 4 is added to both parts.",
+        "answer": "6 : 7",
+        "solution": "2 + 4 = 6 and 3 + 4 = 7.",
+        "options": [
+          "6 : 7",
+          "2 : 3",
+          "8 : 12",
+          "6 : 12"
+        ]
+      },
+      {
+        "prompt": "Which is the best buy?",
+        "answer": "500 g for ₹45",
+        "solution": "Per 100 g: ₹9, ₹9.50, ₹10.",
+        "options": [
+          "200 g for ₹19",
+          "1 kg for ₹100",
+          "They are all the same",
+          "500 g for ₹45"
+        ]
+      },
+      {
+        "prompt": "A map uses 1 cm for 5 km. Two towns are 7.4 cm apart on the map. How far apart are they?",
+        "answer": "37 km",
+        "solution": "7.4 × 5 = 37.",
+        "options": [
+          "12.4 km",
+          "74 km",
+          "37 km",
+          "3.7 km"
+        ]
       }
     ]
   },
@@ -2258,6 +3049,120 @@
           "Identify the base amount before calculating. Discount is usually a percentage of marked price, while profit or loss is a percentage of cost price. Calculate the change, then add or subtract it as required.",
           "A 15% discount on 800 rupees is 120 rupees, leaving 680 rupees to pay. Simple interest uses the same principal each year: $I=\\dfrac{PRT}{100}$ when rate is percent per year and time is years. Convert months to years, and add interest to principal only when the total amount is asked."
         ]
+      },
+      {
+        "title": "Percentage increase and decrease",
+        "explain": "Percentage change compares the change with the original amount: percentage change = change ÷ original × 100. Always divide by the starting value.",
+        "teaching": [
+          "A price goes from ₹80 to ₹100. The change is ₹20, and 20 ÷ 80 × 100 = 25%, so it is a 25% increase. If the price goes back from ₹100 to ₹80, the change is still ₹20 but 20 ÷ 100 × 100 = 20%, a 20% decrease.",
+          "To increase ₹250 by 12%, find 12% of 250 = ₹30 and add it: ₹280. A quicker way multiplies by 1.12. A 15% decrease multiplies by 0.85."
+        ],
+        "steps": [
+          "Change = 100 − 80 = ₹20.",
+          "Percentage increase = 20 ÷ 80 × 100 = 25%.",
+          "Back from 100 to 80: 20 ÷ 100 × 100 = 20% decrease."
+        ],
+        "practice": [
+          {
+            "prompt": "A class grows from 40 to 46 pupils. What is the percentage increase?",
+            "answer": "15%",
+            "solution": "6 ÷ 40 × 100 = 15%.",
+            "options": null
+          },
+          {
+            "prompt": "Decrease ₹600 by 15%.",
+            "answer": "510",
+            "solution": "600 × 0.85 = 510.",
+            "options": null
+          },
+          {
+            "prompt": "A plant grows from 20 cm to 25 cm. What is the percentage increase?",
+            "answer": "25%",
+            "solution": "5 ÷ 20 × 100 = 25%.",
+            "options": null
+          }
+        ],
+        "remember": "Percentage change is always measured from the original amount.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 25
+        }
+      },
+      {
+        "title": "Find the original amount",
+        "explain": "If we know a percentage of an amount, we can work back to the whole. If 30% of a number is 45, then 1% is 45 ÷ 30 = 1.5 and 100% is 150.",
+        "teaching": [
+          "On a hundred square, 30 cells stand for 45 marbles. Each cell is 1.5 marbles, so 100 cells are 150 marbles. This is the unitary method with percentages.",
+          "After a 20% discount, a bag costs ₹480. The ₹480 is 80% of the marked price, not 100%. So 1% is ₹6 and the marked price is ₹600. Adding 20% of ₹480 would give the wrong answer, ₹576."
+        ],
+        "steps": [
+          "30% is 45.",
+          "1% is 45 ÷ 30 = 1.5.",
+          "100% is 1.5 × 100 = 150."
+        ],
+        "practice": [
+          {
+            "prompt": "25% of a number is 40. Find the number.",
+            "answer": "160",
+            "solution": "25% is a quarter, so the number is 4 × 40.",
+            "options": null
+          },
+          {
+            "prompt": "After a 10% discount a shirt costs ₹540. What was the marked price?",
+            "answer": "600",
+            "solution": "₹540 is 90%, so 10% is ₹60 and 100% is ₹600.",
+            "options": null
+          },
+          {
+            "prompt": "A town has 4800 people after a 20% increase. How many people were there before?",
+            "answer": "4000",
+            "solution": "4800 is 120%, so 1% is 40 and 100% is 4000.",
+            "options": null
+          }
+        ],
+        "remember": "First decide what percent the known amount is.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 25
+        }
+      },
+      {
+        "title": "Higher-order thinking: one change after another",
+        "explain": "Two percentage changes in a row do not simply add. The second change acts on the new amount. Multiply the factors: up 20% then down 20% gives 1.2 × 0.8 = 0.96, a 4% decrease overall.",
+        "teaching": [
+          "Start with ₹100. After a 20% increase it is ₹120. A 20% decrease takes 20% of ₹120, which is ₹24, so the price ends at ₹96. The two changes do not cancel, because they were taken from different amounts.",
+          "Two discounts of 10% give 0.9 × 0.9 = 0.81, which is a total discount of 19%, not 20%. Multipliers make chains of changes quick and exact."
+        ],
+        "steps": [
+          "₹100 → up 20% → ₹120.",
+          "₹120 → down 20% → 120 × 0.8 = ₹96.",
+          "Overall 1.2 × 0.8 = 0.96: a 4% decrease."
+        ],
+        "practice": [
+          {
+            "prompt": "A price of ₹500 rises by 10% and then by 10% again. What is the final price?",
+            "answer": "605",
+            "solution": "500 × 1.1 × 1.1 = 605.",
+            "options": null
+          },
+          {
+            "prompt": "Two discounts of 20% and 10% are given one after the other. What single discount is the same?",
+            "answer": "28%",
+            "solution": "0.8 × 0.9 = 0.72, so the total discount is 28%.",
+            "options": null
+          },
+          {
+            "prompt": "A number falls by 50% and then rises by 50%. What percent of the original is it now?",
+            "answer": "75%",
+            "solution": "0.5 × 1.5 = 0.75.",
+            "options": null
+          }
+        ],
+        "remember": "Multiply the factors for changes one after another.",
+        "visual": {
+          "kind": "hundred",
+          "filled": 25
+        }
       }
     ],
     "test": [
@@ -2320,6 +3225,61 @@
         "answer": "300",
         "solution": "$I=\\dfrac{PRT}{100}=\\dfrac{2000\\times5\\times3}{100}=300$ rupees.",
         "options": null
+      },
+      {
+        "prompt": "A price rises from ₹250 to ₹300. What is the percentage increase?",
+        "answer": "20%",
+        "solution": "50 ÷ 250 × 100 = 20%.",
+        "options": [
+          "50%",
+          "20%",
+          "16.7%",
+          "25%"
+        ]
+      },
+      {
+        "prompt": "After a 25% discount a toy costs ₹375. What was the price before the discount?",
+        "answer": "₹500",
+        "solution": "₹375 is 75%, so 100% is ₹500.",
+        "options": [
+          "₹500",
+          "₹468.75",
+          "₹400",
+          "₹450"
+        ]
+      },
+      {
+        "prompt": "A price goes up 10% and then down 10%. What is the overall change?",
+        "answer": "1% decrease",
+        "solution": "1.1 × 0.9 = 0.99.",
+        "options": [
+          "No change",
+          "1% increase",
+          "20% decrease",
+          "1% decrease"
+        ]
+      },
+      {
+        "prompt": "Which is greater: 40% of 70 or 70% of 40?",
+        "answer": "They are equal",
+        "solution": "Both are 40 × 70 ÷ 100 = 28.",
+        "options": [
+          "40% of 70",
+          "70% of 40",
+          "They are equal",
+          "It cannot be found"
+        ]
+      },
+      {
+        "prompt": "A shopkeeper marks an item 50% above cost and then gives a 20% discount. What is the profit percent?",
+        "answer": "20%",
+        "solution": "1.5 × 0.8 = 1.2.",
+        "options": [
+          "30%",
+          "20%",
+          "70%",
+          "25%"
+        ]
       }
     ]
   },
@@ -2395,6 +3355,126 @@
           "A square of side 7 has area 49 square units. A square root reverses squaring, so √49 = 7. The root symbol names the nonnegative square root, although both 7 and −7 square to 49.",
           "A cube root reverses cubing: ∛125 = 5 because 5³ = 125. Locate unfamiliar roots between known squares: 36 < 40 < 49 gives 6 < √40 < 7. Roots need not be whole numbers."
         ]
+      },
+      {
+        "title": "Laws of exponents",
+        "explain": "An exponent counts how many equal factors are multiplied. Counting factors gives the laws: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ and (aᵐ)ⁿ = aᵐⁿ. Also a⁰ = 1 for a ≠ 0.",
+        "teaching": [
+          "2³ × 2⁴ means (2×2×2) × (2×2×2×2). That is seven factors of 2, so 2³ × 2⁴ = 2⁷. We add exponents only when the bases are the same.",
+          "5⁶ ÷ 5² cancels two factors of 5, leaving 5⁴. (3²)³ means 3² × 3² × 3², which is six factors of 3, so (3²)³ = 3⁶. And 7⁰ = 1 because 7³ ÷ 7³ = 1."
+        ],
+        "steps": [
+          "2³ × 2⁴ = 2⁷ = 128.",
+          "5⁶ ÷ 5² = 5⁴ = 625.",
+          "(3²)³ = 3⁶ = 729."
+        ],
+        "practice": [
+          {
+            "prompt": "Write 3⁴ × 3² as a single power of 3. Give the exponent.",
+            "answer": "6",
+            "solution": "4 + 2 = 6.",
+            "options": null
+          },
+          {
+            "prompt": "Find 2⁵ ÷ 2².",
+            "answer": "8",
+            "solution": "2³ = 8.",
+            "options": null
+          },
+          {
+            "prompt": "Find 9⁰ + 1⁹.",
+            "answer": "2",
+            "solution": "9⁰ = 1 and 1⁹ = 1.",
+            "options": null
+          }
+        ],
+        "remember": "Add exponents only when the bases are the same.",
+        "visual": {
+          "kind": "array",
+          "rows": 5,
+          "cols": 5,
+          "caption": "5² = 5 × 5 = 25"
+        }
+      },
+      {
+        "title": "Estimate square roots and spot square patterns",
+        "explain": "A whole number that is not a perfect square has a square root between two whole numbers. Find the perfect squares on each side.",
+        "teaching": [
+          "50 lies between 49 = 7² and 64 = 8², so √50 is between 7 and 8. It is much nearer 49, so √50 is a little more than 7 (about 7.07).",
+          "Squares follow patterns. A perfect square never ends in 2, 3, 7 or 8. Also, 1 + 3 + 5 + … + (2n − 1) = n², because each odd number adds a new L-shaped layer to a square."
+        ],
+        "steps": [
+          "49 < 50 < 64.",
+          "7 < √50 < 8.",
+          "√50 ≈ 7.07, because 50 is close to 49."
+        ],
+        "practice": [
+          {
+            "prompt": "Between which two whole numbers does √90 lie? Write the smaller one.",
+            "answer": "9",
+            "solution": "81 < 90 < 100.",
+            "options": null
+          },
+          {
+            "prompt": "Find 1 + 3 + 5 + 7 + 9 + 11.",
+            "answer": "36",
+            "solution": "Six odd numbers add to 6² = 36.",
+            "options": null
+          },
+          {
+            "prompt": "What is the smallest number to multiply 18 by to make a perfect square?",
+            "answer": "2",
+            "solution": "18 × 2 = 36 = 6².",
+            "options": null
+          }
+        ],
+        "remember": "Trap a square root between two perfect squares.",
+        "visual": {
+          "kind": "array",
+          "rows": 5,
+          "cols": 5,
+          "caption": "5² = 5 × 5 = 25"
+        }
+      },
+      {
+        "title": "Higher-order thinking: patterns in powers",
+        "explain": "Powers grow very fast, and their last digits repeat in cycles. These patterns let us compare large powers and find last digits without full working.",
+        "teaching": [
+          "The last digits of 2, 4, 8, 16, 32, 64, … repeat 2, 4, 8, 6 every four powers. Since 20 is a multiple of 4, 2²⁰ ends in 6. We need the cycle, not the whole number.",
+          "To compare 2¹⁰ and 10³, work them out: 1024 > 1000. To compare 2³⁰ and 3²⁰, write both with exponent 10: 8¹⁰ and 9¹⁰. Since 9 > 8, 3²⁰ is bigger."
+        ],
+        "steps": [
+          "Last digits of powers of 2: 2, 4, 8, 6, 2, 4, 8, 6, …",
+          "20 ÷ 4 = 5 with remainder 0, so 2²⁰ ends like 2⁴: in 6.",
+          "2³⁰ = 8¹⁰ and 3²⁰ = 9¹⁰, so 3²⁰ is bigger."
+        ],
+        "practice": [
+          {
+            "prompt": "What is the last digit of 3⁸?",
+            "answer": "1",
+            "solution": "Powers of 3 end in 3, 9, 7, 1; 8 is a multiple of 4.",
+            "options": null
+          },
+          {
+            "prompt": "Which is bigger, 2⁵ or 5²? Write the bigger value.",
+            "answer": "32",
+            "solution": "2⁵ = 32 and 5² = 25.",
+            "options": null
+          },
+          {
+            "prompt": "How many zeros are at the end of 10⁶ × 10³?",
+            "answer": "9",
+            "solution": "10⁹ has 9 zeros.",
+            "options": null
+          }
+        ],
+        "remember": "Look for the repeating cycle in last digits.",
+        "visual": {
+          "kind": "array",
+          "rows": 5,
+          "cols": 5,
+          "caption": "5² = 5 × 5 = 25"
+        }
       }
     ],
     "test": [
@@ -2461,6 +3541,61 @@
           "−8",
           "−6",
           "8"
+        ]
+      },
+      {
+        "prompt": "Simplify 4³ × 4² ÷ 4⁴.",
+        "answer": "4",
+        "solution": "4³⁺²⁻⁴ = 4¹.",
+        "options": [
+          "4",
+          "4⁹",
+          "1",
+          "16"
+        ]
+      },
+      {
+        "prompt": "What is the last digit of 7⁴?",
+        "answer": "1",
+        "solution": "7, 49, 343, 2401.",
+        "options": [
+          "7",
+          "9",
+          "3",
+          "1"
+        ]
+      },
+      {
+        "prompt": "Which is the largest?",
+        "answer": "2⁸",
+        "solution": "2⁸ = 256, 3⁴ = 81, 4³ = 64, 8² = 64.",
+        "options": [
+          "3⁴",
+          "4³",
+          "2⁸",
+          "8²"
+        ]
+      },
+      {
+        "prompt": "√200 lies between which two whole numbers?",
+        "answer": "14 and 15",
+        "solution": "196 < 200 < 225.",
+        "options": [
+          "10 and 11",
+          "14 and 15",
+          "20 and 21",
+          "13 and 14"
+        ]
+      },
+      {
+        "prompt": "(2³)² ÷ 2⁴ =",
+        "answer": "4",
+        "solution": "2⁶ ÷ 2⁴ = 2².",
+        "options": [
+          "4",
+          "2",
+          "8",
+          "16"
         ]
       }
     ]
@@ -2542,6 +3677,126 @@
           "Like terms have the same letter part and powers. Three lots of x plus five lots give 3x + 5x = 8x. But x and x² are different kinds of terms and cannot be combined in this way.",
           "A factor outside brackets multiplies every term: 3(x + 4) = 3x + 12. A minus sign must also reach every term: −2(x − 3) = −2x + 6. Expand, collect like terms, then check by substituting a small value into both forms."
         ]
+      },
+      {
+        "title": "Substitute values into expressions",
+        "explain": "To evaluate an expression, replace each letter with its value and follow the order of operations. Use brackets when you substitute a negative number.",
+        "teaching": [
+          "If x = 4, then 3x + 2 means 3 × 4 + 2 = 14. The letter is a placeholder; the expression gives a different value for each x.",
+          "If x = −2, then x² = (−2)² = 4, not −4. Brackets keep the sign with the number. For 5 − 2y with y = 3, the value is 5 − 6 = −1."
+        ],
+        "steps": [
+          "x = 4: 3x + 2 = 3 × 4 + 2 = 14.",
+          "x = −2: x² = (−2)² = 4.",
+          "y = 3: 5 − 2y = 5 − 6 = −1."
+        ],
+        "practice": [
+          {
+            "prompt": "Find 2a + 7 when a = 6.",
+            "answer": "19",
+            "solution": "2 × 6 + 7 = 19.",
+            "options": null
+          },
+          {
+            "prompt": "Find x² − 3x when x = 5.",
+            "answer": "10",
+            "solution": "25 − 15 = 10.",
+            "options": null
+          },
+          {
+            "prompt": "Find 4 − 3m when m = −2.",
+            "answer": "10",
+            "solution": "4 − 3 × (−2) = 4 + 6 = 10.",
+            "options": null
+          }
+        ],
+        "remember": "Put brackets round a negative number when you substitute it.",
+        "visual": {
+          "kind": "algebra",
+          "x": 3,
+          "units": 2,
+          "caption": "3x + 2: three identical x-boxes and two units"
+        }
+      },
+      {
+        "title": "Write expressions from patterns",
+        "explain": "A growing pattern can be described by an expression. Find what is added each time and what is there at the start.",
+        "teaching": [
+          "Squares made of matchsticks in a row need 4, 7, 10, 13, … sticks. Each new square adds 3 sticks, and we begin with 1 extra stick. So n squares need 3n + 1 sticks.",
+          "Check the rule with a value you can count: for 2 squares, 3 × 2 + 1 = 7. Then use it for a value too big to draw: 50 squares need 151 sticks."
+        ],
+        "steps": [
+          "Sticks: 4, 7, 10, 13 — each step adds 3.",
+          "Rule: 3n + 1 (3 for each square, plus 1 to start).",
+          "n = 50: 3 × 50 + 1 = 151 sticks."
+        ],
+        "practice": [
+          {
+            "prompt": "A pattern has 5, 9, 13, 17, … dots. Write the number of dots in pattern 10.",
+            "answer": "41",
+            "solution": "Rule 4n + 1, so 4 × 10 + 1 = 41.",
+            "options": null
+          },
+          {
+            "prompt": "Tables are joined in a row. 1 table seats 6, 2 tables seat 10, 3 tables seat 14. How many sit at 8 tables?",
+            "answer": "34",
+            "solution": "Rule 4n + 2: 4 × 8 + 2 = 34.",
+            "options": null
+          },
+          {
+            "prompt": "A pattern follows 2n − 1. Which pattern number has 25 tiles?",
+            "answer": "13",
+            "solution": "2n − 1 = 25 gives n = 13.",
+            "options": null
+          }
+        ],
+        "remember": "Find the amount added each step: it multiplies n.",
+        "visual": {
+          "kind": "algebra",
+          "x": 3,
+          "units": 2,
+          "caption": "3x + 2: three identical x-boxes and two units"
+        }
+      },
+      {
+        "title": "Higher-order thinking: which expression is bigger?",
+        "explain": "Two expressions can swap order as x changes. Compare them by trying values, then find the value where they are equal.",
+        "teaching": [
+          "Compare 2x + 5 and 3x + 1. At x = 1, they are 7 and 4, so 2x + 5 is bigger. At x = 10, they are 25 and 31, so 3x + 1 is bigger. They are equal when 2x + 5 = 3x + 1, that is x = 4.",
+          "An expression can also be always true. 2(x + 3) and 2x + 6 are equal for every x, because the bracket multiplies both terms. A single counter-example shows that two expressions are not always equal."
+        ],
+        "steps": [
+          "x = 1: 2x + 5 = 7 and 3x + 1 = 4.",
+          "x = 10: 25 and 31.",
+          "Equal when 2x + 5 = 3x + 1, so x = 4."
+        ],
+        "practice": [
+          {
+            "prompt": "For what value of x are 4x − 3 and 2x + 7 equal?",
+            "answer": "5",
+            "solution": "4x − 3 = 2x + 7 gives 2x = 10.",
+            "options": null
+          },
+          {
+            "prompt": "The perimeter of a rectangle with sides (x + 3) and 2x is written as an expression. Find the perimeter when x = 4.",
+            "answer": "30",
+            "solution": "2(x + 3 + 2x) = 6x + 6 = 30.",
+            "options": null
+          },
+          {
+            "prompt": "Is 5(a − 2) the same as 5a − 2? Write the value of 5(a − 2) when a = 3.",
+            "answer": "5",
+            "solution": "5 × 1 = 5, but 5a − 2 = 13, so they are not the same.",
+            "options": null
+          }
+        ],
+        "remember": "One counter-example is enough to show two expressions are not always equal.",
+        "visual": {
+          "kind": "algebra",
+          "x": 3,
+          "units": 2,
+          "caption": "3x + 2: three identical x-boxes and two units"
+        }
       }
     ],
     "test": [
@@ -2624,6 +3879,61 @@
         "answer": "32",
         "solution": "Square first: (−4)²=16. Then multiply by 2: 2×16=32.",
         "options": null
+      },
+      {
+        "prompt": "Find 3x² − 2x when x = −1.",
+        "answer": "5",
+        "solution": "3 × 1 + 2 = 5.",
+        "options": [
+          "1",
+          "−5",
+          "−1",
+          "5"
+        ]
+      },
+      {
+        "prompt": "A pattern of tiles has 3, 7, 11, 15, … tiles. Which expression gives pattern n?",
+        "answer": "4n − 1",
+        "solution": "Each step adds 4; 4 × 1 − 1 = 3.",
+        "options": [
+          "3n",
+          "n + 4",
+          "4n − 1",
+          "4n + 3"
+        ]
+      },
+      {
+        "prompt": "For which value of x is 5x + 2 equal to 3x + 10?",
+        "answer": "4",
+        "solution": "2x = 8.",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "12"
+        ]
+      },
+      {
+        "prompt": "Which expression is always equal to 3(a + 4) − 2a?",
+        "answer": "a + 12",
+        "solution": "3a + 12 − 2a.",
+        "options": [
+          "a + 12",
+          "a + 4",
+          "5a + 12",
+          "a + 7"
+        ]
+      },
+      {
+        "prompt": "The sum of three consecutive whole numbers starting at n is",
+        "answer": "3n + 3",
+        "solution": "n + (n + 1) + (n + 2).",
+        "options": [
+          "3n",
+          "n + 3",
+          "3n + 6",
+          "3n + 3"
+        ]
       }
     ]
   },
@@ -2699,6 +4009,126 @@
           "Read a story once for the situation and again for the quantities. Choose a letter for the unknown, then translate each statement. Three identical tickets plus a 4-rupee fee costing 25 rupees gives 3x + 4 = 25.",
           "After solving, return to the story: x = 7 means each ticket costs 7 rupees. Substitute into the total and include the unit. A negative count of objects is a reason to revisit the model or arithmetic."
         ]
+      },
+      {
+        "title": "Letters on both sides",
+        "explain": "When the unknown appears on both sides, remove it from one side by doing the same thing to both sides. The balance stays level.",
+        "teaching": [
+          "In 5x + 3 = 2x + 15, take 2x from both pans. The balance still holds: 3x + 3 = 15. Then take 3 from both sides, 3x = 12, and divide both sides by 3: x = 4.",
+          "Check by putting x = 4 back into the original equation: 5 × 4 + 3 = 23 and 2 × 4 + 15 = 23. Both sides agree, so the answer is right."
+        ],
+        "steps": [
+          "5x + 3 = 2x + 15. Subtract 2x from both sides: 3x + 3 = 15.",
+          "Subtract 3: 3x = 12.",
+          "Divide by 3: x = 4. Check: 23 = 23."
+        ],
+        "practice": [
+          {
+            "prompt": "Solve 7y − 4 = 3y + 12.",
+            "answer": "4",
+            "solution": "4y = 16.",
+            "options": null
+          },
+          {
+            "prompt": "Solve 9 + 2p = 5p − 6.",
+            "answer": "5",
+            "solution": "15 = 3p.",
+            "options": null
+          },
+          {
+            "prompt": "Solve 6x − 5 = 4x + 9.",
+            "answer": "7",
+            "solution": "2x = 14.",
+            "options": null
+          }
+        ],
+        "remember": "Do the same thing to both sides, then check in the original equation.",
+        "visual": {
+          "kind": "balance",
+          "left": "x + 5",
+          "right": "12",
+          "caption": "Remove 5 from both sides: x = 7"
+        }
+      },
+      {
+        "title": "Equations with brackets and fractions",
+        "explain": "Expand brackets or clear fractions first. Multiplying every term by the same number keeps the equation true.",
+        "teaching": [
+          "3(x + 2) = 21 means three equal groups of (x + 2) make 21. Either divide both sides by 3 to get x + 2 = 7, or expand to 3x + 6 = 21. Both give x = 5.",
+          "For x/4 + 3 = 8, subtract 3 to get x/4 = 5, then multiply by 4: x = 20. With two fractions, such as x/2 + x/3 = 10, multiply every term by 6: 3x + 2x = 60, so x = 12."
+        ],
+        "steps": [
+          "3(x + 2) = 21, so x + 2 = 7 and x = 5.",
+          "x/4 + 3 = 8, so x/4 = 5 and x = 20.",
+          "x/2 + x/3 = 10: multiply by 6, 5x = 60, x = 12."
+        ],
+        "practice": [
+          {
+            "prompt": "Solve 4(x − 3) = 20.",
+            "answer": "8",
+            "solution": "x − 3 = 5.",
+            "options": null
+          },
+          {
+            "prompt": "Solve x/5 − 2 = 4.",
+            "answer": "30",
+            "solution": "x/5 = 6.",
+            "options": null
+          },
+          {
+            "prompt": "Solve (x + 1)/3 = 4.",
+            "answer": "11",
+            "solution": "x + 1 = 12.",
+            "options": null
+          }
+        ],
+        "remember": "Clear brackets and fractions first, then solve.",
+        "visual": {
+          "kind": "balance",
+          "left": "x + 5",
+          "right": "12",
+          "caption": "Remove 5 from both sides: x = 7"
+        }
+      },
+      {
+        "title": "Higher-order thinking: build and test equations from stories",
+        "explain": "Turn a story into an equation by naming one unknown and writing every other amount using it. Then solve and check that the answer makes sense in the story.",
+        "teaching": [
+          "Three consecutive numbers add to 72. Call the smallest n; the others are n + 1 and n + 2. So 3n + 3 = 72, 3n = 69 and n = 23. The numbers are 23, 24 and 25, which do add to 72.",
+          "Some answers must be rejected. If a story asks for a number of children and the equation gives x = 7.5, the story has no whole-number answer. Always check the meaning, not only the arithmetic."
+        ],
+        "steps": [
+          "Let the smallest number be n.",
+          "n + (n + 1) + (n + 2) = 72, so 3n + 3 = 72.",
+          "n = 23: the numbers are 23, 24 and 25."
+        ],
+        "practice": [
+          {
+            "prompt": "The sum of two consecutive numbers is 57. Find the larger number.",
+            "answer": "29",
+            "solution": "n + n + 1 = 57 gives n = 28.",
+            "options": null
+          },
+          {
+            "prompt": "Asha is 3 times as old as Dev. Their ages add to 48. How old is Asha?",
+            "answer": "36",
+            "solution": "d + 3d = 48, so d = 12 and Asha is 36.",
+            "options": null
+          },
+          {
+            "prompt": "A rectangle is 4 cm longer than it is wide. Its perimeter is 40 cm. Find its width in cm.",
+            "answer": "8",
+            "solution": "2(w + w + 4) = 40, so 4w + 8 = 40.",
+            "options": null
+          }
+        ],
+        "remember": "Name one unknown, write the rest in terms of it, then check the answer in the story.",
+        "visual": {
+          "kind": "balance",
+          "left": "x + 5",
+          "right": "12",
+          "caption": "Remove 5 from both sides: x = 7"
+        }
       }
     ],
     "test": [
@@ -2761,6 +4191,61 @@
         "answer": "25",
         "solution": "Let a notebook cost x rupees. 3x+12=87, so 3x=75 and x=25.",
         "options": null
+      },
+      {
+        "prompt": "Solve 8x − 7 = 5x + 11.",
+        "answer": "6",
+        "solution": "3x = 18.",
+        "options": [
+          "4",
+          "2",
+          "6",
+          "18"
+        ]
+      },
+      {
+        "prompt": "Solve 2(3x − 1) = 22.",
+        "answer": "4",
+        "solution": "3x − 1 = 11.",
+        "options": [
+          "3.5",
+          "4",
+          "12",
+          "23/6"
+        ]
+      },
+      {
+        "prompt": "Solve x/3 + x/6 = 9.",
+        "answer": "18",
+        "solution": "Multiply by 6: 3x = 54.",
+        "options": [
+          "18",
+          "27",
+          "6",
+          "54"
+        ]
+      },
+      {
+        "prompt": "Dev has ₹20 more than Asha. Together they have ₹140. How much does Asha have?",
+        "answer": "₹60",
+        "solution": "a + a + 20 = 140.",
+        "options": [
+          "₹80",
+          "₹70",
+          "₹120",
+          "₹60"
+        ]
+      },
+      {
+        "prompt": "The angles of a triangle are x°, 2x° and 3x°. Find the largest angle.",
+        "answer": "90°",
+        "solution": "6x = 180, so x = 30.",
+        "options": [
+          "60°",
+          "30°",
+          "90°",
+          "120°"
+        ]
       }
     ]
   },
@@ -2838,6 +4323,123 @@
           "Opposite angles at an intersection are vertically opposite and equal. Adjacent angles on a straight line add to 180°. Use these facts to work around an intersection one angle at a time.",
           "When a transversal crosses parallel lines, corresponding and alternate interior angles are equal. Interior angles on the same side total 180°. Confirm that the lines are parallel; their appearance alone is not enough. State the relationship before calculating."
         ]
+      },
+      {
+        "title": "Find unknown angles with algebra",
+        "explain": "Angle facts give equations. Angles on a straight line add to 180°, angles round a point add to 360°, and vertically opposite angles are equal.",
+        "teaching": [
+          "Two angles on a straight line are (2x + 30)° and x°. They add to 180°, so 3x + 30 = 180, 3x = 150 and x = 50. The angles are 130° and 50°.",
+          "Vertically opposite angles give an equation too: if they are (3y − 10)° and (y + 40)°, then 3y − 10 = y + 40, so y = 25 and each angle is 65°."
+        ],
+        "steps": [
+          "Straight line: (2x + 30) + x = 180.",
+          "3x = 150, so x = 50.",
+          "The angles are 130° and 50°. Check: 130 + 50 = 180."
+        ],
+        "practice": [
+          {
+            "prompt": "Angles on a straight line are x° and (x + 40)°. Find x.",
+            "answer": "70",
+            "solution": "2x + 40 = 180.",
+            "options": null
+          },
+          {
+            "prompt": "Four angles round a point are x°, 2x°, 3x° and 4x°. Find x.",
+            "answer": "36",
+            "solution": "10x = 360.",
+            "options": null
+          },
+          {
+            "prompt": "Vertically opposite angles are (4a − 20)° and (2a + 30)°. Find a.",
+            "answer": "25",
+            "solution": "2a = 50.",
+            "options": null
+          }
+        ],
+        "remember": "Write the angle fact as an equation, then solve it.",
+        "visual": {
+          "kind": "angle",
+          "degrees": 60,
+          "caption": "60° is an acute angle: smaller than a right angle."
+        }
+      },
+      {
+        "title": "Parallel lines: corresponding, alternate and co-interior angles",
+        "explain": "When a transversal crosses two parallel lines, corresponding angles are equal, alternate angles are equal, and co-interior angles add to 180°.",
+        "teaching": [
+          "On a ladder, the rungs are parallel and each side rail is a transversal. If the rail meets one rung at 70°, it meets every rung at 70° in the same position: these are corresponding angles.",
+          "Co-interior angles lie between the parallel lines on the same side of the transversal. They make a “C” shape and add to 180°: if one is 110°, the other is 70°. If co-interior angles do not add to 180°, the lines are not parallel."
+        ],
+        "steps": [
+          "Corresponding angles are equal: 70° and 70°.",
+          "Alternate angles are equal: 70° and 70°.",
+          "Co-interior angles add to 180°: 70° + 110° = 180°."
+        ],
+        "practice": [
+          {
+            "prompt": "Co-interior angles between parallel lines: one is 125°. Find the other.",
+            "answer": "55",
+            "solution": "180 − 125 = 55.",
+            "options": null
+          },
+          {
+            "prompt": "Alternate angles are (3x)° and 84°. Find x.",
+            "answer": "28",
+            "solution": "3x = 84.",
+            "options": null
+          },
+          {
+            "prompt": "Two co-interior angles are 95° and 80°. Are the lines parallel? Write the sum of the angles.",
+            "answer": "175",
+            "solution": "175 ≠ 180, so the lines are not parallel.",
+            "options": null
+          }
+        ],
+        "remember": "Equal for corresponding and alternate angles; 180° for co-interior angles.",
+        "visual": {
+          "kind": "angle",
+          "degrees": 60,
+          "caption": "60° is an acute angle: smaller than a right angle."
+        }
+      },
+      {
+        "title": "Higher-order thinking: clock hands and angle chasing",
+        "explain": "Many angle problems need several facts in a chain. Write each step with its reason. A clock face is a good example: the hands turn by fixed amounts every minute.",
+        "teaching": [
+          "The minute hand turns 360° in 60 minutes, so 6° each minute. The hour hand turns 30° each hour, so 0.5° each minute. At 3:00 the angle between them is 90°. At 3:30 the minute hand is at 180° and the hour hand at 105°, so the angle is 75°.",
+          "In angle chasing, mark each angle you find on the figure, and name the fact you used: straight line, vertically opposite, corresponding, alternate or co-interior. Every step must have a reason."
+        ],
+        "steps": [
+          "Minute hand: 6° per minute. Hour hand: 0.5° per minute.",
+          "At 3:30, minute hand at 30 × 6 = 180°; hour hand at 90 + 15 = 105°.",
+          "Angle between the hands = 180 − 105 = 75°."
+        ],
+        "practice": [
+          {
+            "prompt": "What is the angle between the hands of a clock at 4:00?",
+            "answer": "120",
+            "solution": "4 × 30 = 120°.",
+            "options": null
+          },
+          {
+            "prompt": "What is the smaller angle between the hands at 9:30?",
+            "answer": "105",
+            "solution": "Minute hand 180°, hour hand 285°: 285 − 180 = 105°.",
+            "options": null
+          },
+          {
+            "prompt": "Through how many degrees does the minute hand turn in 25 minutes?",
+            "answer": "150",
+            "solution": "25 × 6 = 150°.",
+            "options": null
+          }
+        ],
+        "remember": "Give a reason for every angle you find.",
+        "visual": {
+          "kind": "angle",
+          "degrees": 60,
+          "caption": "60° is an acute angle: smaller than a right angle."
+        }
       }
     ],
     "test": [
@@ -2905,6 +4507,61 @@
         "answer": "73",
         "solution": "Alternate interior angles are equal when the lines are parallel.",
         "options": null
+      },
+      {
+        "prompt": "Angles on a straight line are (3x + 10)° and (x + 30)°. Find x.",
+        "answer": "35",
+        "solution": "4x + 40 = 180.",
+        "options": [
+          "50",
+          "35",
+          "40",
+          "25"
+        ]
+      },
+      {
+        "prompt": "What is the smaller angle between the clock hands at 2:00?",
+        "answer": "60°",
+        "solution": "2 × 30 = 60.",
+        "options": [
+          "60°",
+          "30°",
+          "120°",
+          "90°"
+        ]
+      },
+      {
+        "prompt": "Between two parallel lines, co-interior angles are (2y)° and (y + 30)°. Find y.",
+        "answer": "50",
+        "solution": "3y + 30 = 180.",
+        "options": [
+          "60",
+          "30",
+          "40",
+          "50"
+        ]
+      },
+      {
+        "prompt": "Three angles round a point are 140°, 2x° and 3x°. Find x.",
+        "answer": "44",
+        "solution": "5x = 220.",
+        "options": [
+          "40",
+          "55",
+          "44",
+          "50"
+        ]
+      },
+      {
+        "prompt": "A transversal cuts two lines. Alternate angles are 72° and 75°. What can you say?",
+        "answer": "The lines are not parallel",
+        "solution": "For parallel lines, alternate angles are equal.",
+        "options": [
+          "The lines are parallel",
+          "The lines are not parallel",
+          "The lines are perpendicular",
+          "The angles are co-interior"
+        ]
       }
     ]
   },
@@ -2989,6 +4646,135 @@
           "A diagonal divides a quadrilateral into two triangles, so its interior angles total 360°. Side and angle properties distinguish parallelograms, rectangles, rhombuses and squares.",
           "A rectangle has four right angles; a rhombus has four equal sides. A square has both properties, so it is also a rectangle and a rhombus. A parallelogram has equal opposite sides and angles; do not assume all four are equal."
         ]
+      },
+      {
+        "title": "Exterior angles and the triangle inequality",
+        "explain": "An exterior angle of a triangle equals the sum of the two interior opposite angles. Also, any two sides of a triangle together are longer than the third side.",
+        "teaching": [
+          "Extend one side of a triangle with angles 50° and 60° at two corners. The third angle is 70°, and the exterior angle next to it is 180 − 70 = 110°. That is exactly 50 + 60, the two opposite angles.",
+          "Sides 3 cm, 4 cm and 8 cm cannot make a triangle: 3 + 4 = 7 is less than 8, so the two short sides cannot meet. Sides 3, 4 and 6 work, because 3 + 4 > 6."
+        ],
+        "steps": [
+          "Interior angles 50°, 60° and 70°.",
+          "Exterior angle at the third corner = 180 − 70 = 110°.",
+          "110° = 50° + 60°: the two interior opposite angles."
+        ],
+        "practice": [
+          {
+            "prompt": "An exterior angle of a triangle is 120°. One interior opposite angle is 45°. Find the other.",
+            "answer": "75",
+            "solution": "120 − 45 = 75.",
+            "options": null
+          },
+          {
+            "prompt": "Two sides of a triangle are 5 cm and 9 cm. What is the smallest whole number of cm the third side can be?",
+            "answer": "5",
+            "solution": "It must be more than 9 − 5 = 4.",
+            "options": null
+          },
+          {
+            "prompt": "Can 2 cm, 3 cm and 5 cm make a triangle? Write the sum of the two shorter sides.",
+            "answer": "5",
+            "solution": "2 + 3 = 5, not more than 5, so no triangle.",
+            "options": null
+          }
+        ],
+        "remember": "Exterior angle = sum of the two interior opposite angles.",
+        "visual": {
+          "kind": "triangle",
+          "labels": [
+            "50°",
+            "60°",
+            "70°"
+          ],
+          "caption": "50° + 60° + 70° = 180°"
+        }
+      },
+      {
+        "title": "Angle sum of polygons",
+        "explain": "Every polygon can be cut into triangles from one corner. A polygon with n sides gives n − 2 triangles, so its angles add to (n − 2) × 180°.",
+        "teaching": [
+          "A quadrilateral splits into 2 triangles by one diagonal, so its angles add to 2 × 180° = 360°. A pentagon splits into 3 triangles from one corner: 540°.",
+          "In a regular polygon all angles are equal. A regular hexagon has angle sum 4 × 180° = 720°, so each angle is 720 ÷ 6 = 120°. The outside turns at the corners of any polygon always add to 360°."
+        ],
+        "steps": [
+          "Pentagon: 5 − 2 = 3 triangles.",
+          "Angle sum = 3 × 180° = 540°.",
+          "Regular pentagon: each angle = 540 ÷ 5 = 108°."
+        ],
+        "practice": [
+          {
+            "prompt": "Find the angle sum of a hexagon.",
+            "answer": "720",
+            "solution": "(6 − 2) × 180 = 720.",
+            "options": null
+          },
+          {
+            "prompt": "Three angles of a quadrilateral are 80°, 95° and 110°. Find the fourth.",
+            "answer": "75",
+            "solution": "360 − 285 = 75.",
+            "options": null
+          },
+          {
+            "prompt": "Find each angle of a regular octagon.",
+            "answer": "135",
+            "solution": "(8 − 2) × 180 ÷ 8 = 135.",
+            "options": null
+          }
+        ],
+        "remember": "n sides → n − 2 triangles → (n − 2) × 180°.",
+        "visual": {
+          "kind": "triangle",
+          "labels": [
+            "50°",
+            "60°",
+            "70°"
+          ],
+          "caption": "50° + 60° + 70° = 180°"
+        }
+      },
+      {
+        "title": "Higher-order thinking: isosceles triangles and missing angles",
+        "explain": "An isosceles triangle has two equal sides, and the angles opposite them are equal. Combine this with the angle sum to find missing angles in several steps.",
+        "teaching": [
+          "If the top angle of an isosceles triangle is 40°, the two base angles share 180 − 40 = 140°, so each is 70°. If instead a base angle is 40°, the other base angle is 40° and the top angle is 100°.",
+          "Such questions can have two answers when the given angle could be either type. Always ask: is the known angle between the equal sides, or opposite one of them?"
+        ],
+        "steps": [
+          "Top angle 40°: base angles = (180 − 40) ÷ 2 = 70° each.",
+          "Base angle 40°: other base angle 40°, top angle = 180 − 80 = 100°.",
+          "One fact, two possible triangles: check which angle is given."
+        ],
+        "practice": [
+          {
+            "prompt": "The top angle of an isosceles triangle is 50°. Find each base angle.",
+            "answer": "65",
+            "solution": "(180 − 50) ÷ 2 = 65.",
+            "options": null
+          },
+          {
+            "prompt": "A base angle of an isosceles triangle is 35°. Find the top angle.",
+            "answer": "110",
+            "solution": "180 − 70 = 110.",
+            "options": null
+          },
+          {
+            "prompt": "In triangle ABC, AB = AC and the exterior angle at B (on side CB extended) is 130°. Find angle A.",
+            "answer": "80",
+            "solution": "Angle B = 50°, so angle C = 50° and angle A = 80°.",
+            "options": null
+          }
+        ],
+        "remember": "Equal sides face equal angles.",
+        "visual": {
+          "kind": "triangle",
+          "labels": [
+            "50°",
+            "60°",
+            "70°"
+          ],
+          "caption": "50° + 60° + 70° = 180°"
+        }
       }
     ],
     "test": [
@@ -3057,6 +4843,61 @@
         "answer": "68",
         "solution": "Opposite angles of a parallelogram are equal.",
         "options": null
+      },
+      {
+        "prompt": "An exterior angle of a triangle is 105° and one interior opposite angle is 40°. Find the other interior opposite angle.",
+        "answer": "65°",
+        "solution": "105 − 40 = 65.",
+        "options": [
+          "65°",
+          "75°",
+          "145°",
+          "35°"
+        ]
+      },
+      {
+        "prompt": "Which set of lengths can form a triangle?",
+        "answer": "4 cm, 5 cm, 8 cm",
+        "solution": "4 + 5 > 8.",
+        "options": [
+          "2 cm, 3 cm, 6 cm",
+          "1 cm, 2 cm, 3 cm",
+          "3 cm, 4 cm, 9 cm",
+          "4 cm, 5 cm, 8 cm"
+        ]
+      },
+      {
+        "prompt": "Each angle of a regular polygon is 140°. How many sides does it have?",
+        "answer": "9",
+        "solution": "Each outside turn is 40°, and 360 ÷ 40 = 9.",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "prompt": "The angles of a quadrilateral are x°, 2x°, 3x° and 4x°. Find the largest angle.",
+        "answer": "144°",
+        "solution": "10x = 360, so x = 36.",
+        "options": [
+          "120°",
+          "144°",
+          "90°",
+          "160°"
+        ]
+      },
+      {
+        "prompt": "An isosceles triangle has one angle of 100°. What are the other two angles?",
+        "answer": "40° and 40°",
+        "solution": "100° must be the top angle; (180 − 100) ÷ 2 = 40.",
+        "options": [
+          "40° and 40°",
+          "100° and 80°",
+          "50° and 30°",
+          "60° and 20°"
+        ]
       }
     ]
   },
@@ -3129,6 +4970,120 @@
           "Construct from the given measurements rather than copying the appearance of a sketch. Draw and label a starting side, then locate the other points with a ruler, compass or protractor. Keep construction marks that explain your method.",
           "A scale drawing keeps length ratios constant. If 1 cm represents 2 m, a 5 cm line represents 10 m. Convert units before comparing. Doubling both dimensions makes the area four times as large, so a length scale factor cannot be applied directly to area."
         ]
+      },
+      {
+        "title": "Lines of symmetry of regular polygons and letters",
+        "explain": "A line of symmetry folds a shape onto itself exactly. A regular polygon with n sides has exactly n lines of symmetry.",
+        "teaching": [
+          "An equilateral triangle has 3 lines of symmetry, a square has 4 and a regular hexagon has 6. In an odd polygon each line joins a corner to the middle of the opposite side; in an even polygon the lines join opposite corners or opposite sides.",
+          "Letters also have symmetry. A has one vertical line, B and E have one horizontal line, H has two lines, and F has none. A rectangle has only 2 lines: its diagonals are not lines of symmetry."
+        ],
+        "steps": [
+          "Equilateral triangle: 3 lines.",
+          "Square: 4 lines.",
+          "Regular hexagon: 6 lines. A rectangle: only 2."
+        ],
+        "practice": [
+          {
+            "prompt": "How many lines of symmetry does a regular pentagon have?",
+            "answer": "5",
+            "solution": "A regular n-gon has n lines.",
+            "options": null
+          },
+          {
+            "prompt": "How many lines of symmetry does the letter H have?",
+            "answer": "2",
+            "solution": "One vertical and one horizontal.",
+            "options": null
+          },
+          {
+            "prompt": "How many lines of symmetry does a rhombus (not a square) have?",
+            "answer": "2",
+            "solution": "Its two diagonals.",
+            "options": null
+          }
+        ],
+        "remember": "A regular polygon with n sides has n lines of symmetry.",
+        "visual": {
+          "kind": "symmetry",
+          "caption": "The dashed line divides this shape into matching halves."
+        }
+      },
+      {
+        "title": "Rotational symmetry",
+        "explain": "A shape has rotational symmetry if it looks the same after a turn of less than a full turn. The order is the number of times it fits onto itself in one full turn.",
+        "teaching": [
+          "A square looks the same after turns of 90°, 180°, 270° and 360°, so its order of rotational symmetry is 4. The smallest turn is 360° ÷ 4 = 90°.",
+          "A regular hexagon has order 6, with a smallest turn of 60°. The letter S and the letter Z have order 2: they look the same after a half turn, but they have no line of symmetry."
+        ],
+        "steps": [
+          "Square: fits after 90°, 180°, 270°, 360°.",
+          "Order = 4; smallest turn = 360° ÷ 4 = 90°.",
+          "Letter S: order 2, no line of symmetry."
+        ],
+        "practice": [
+          {
+            "prompt": "What is the order of rotational symmetry of an equilateral triangle?",
+            "answer": "3",
+            "solution": "It fits after 120°, 240° and 360°.",
+            "options": null
+          },
+          {
+            "prompt": "A shape has rotational symmetry of order 5. What is its smallest angle of turn in degrees?",
+            "answer": "72",
+            "solution": "360 ÷ 5 = 72.",
+            "options": null
+          },
+          {
+            "prompt": "What is the order of rotational symmetry of the letter N?",
+            "answer": "2",
+            "solution": "It looks the same after a half turn.",
+            "options": null
+          }
+        ],
+        "remember": "Order = number of matches in one full turn.",
+        "visual": {
+          "kind": "symmetry",
+          "caption": "The dashed line divides this shape into matching halves."
+        }
+      },
+      {
+        "title": "Higher-order thinking: reflections on a grid",
+        "explain": "Reflecting a point in a mirror line keeps its distance from the line but puts it on the other side. On coordinate axes, reflecting in the x-axis changes the sign of y, and reflecting in the y-axis changes the sign of x.",
+        "teaching": [
+          "The point (3, 2) is 2 units above the x-axis. Its mirror image in the x-axis is 2 units below: (3, −2). In the y-axis, (3, 2) goes to (−3, 2).",
+          "To complete a symmetric figure, reflect each corner and then join the images in the same order. Reflecting twice, first in the x-axis and then in the y-axis, sends (3, 2) to (−3, −2): the same as a half turn about the origin."
+        ],
+        "steps": [
+          "(3, 2) in the x-axis → (3, −2).",
+          "(3, 2) in the y-axis → (−3, 2).",
+          "Both reflections → (−3, −2): a half turn about the origin."
+        ],
+        "practice": [
+          {
+            "prompt": "Reflect (4, −1) in the x-axis. Write the new y-coordinate.",
+            "answer": "1",
+            "solution": "(4, −1) → (4, 1).",
+            "options": null
+          },
+          {
+            "prompt": "Reflect (−2, 5) in the y-axis. Write the new x-coordinate.",
+            "answer": "2",
+            "solution": "(−2, 5) → (2, 5).",
+            "options": null
+          },
+          {
+            "prompt": "A point and its image in the y-axis are 10 units apart. How far is the point from the y-axis?",
+            "answer": "5",
+            "solution": "Both are 5 units from the mirror.",
+            "options": null
+          }
+        ],
+        "remember": "The mirror line is halfway between a point and its image.",
+        "visual": {
+          "kind": "symmetry",
+          "caption": "The dashed line divides this shape into matching halves."
+        }
       }
     ],
     "test": [
@@ -3191,6 +5146,61 @@
         "answer": "13",
         "solution": "A midpoint divides a segment equally: 26÷2=13 cm.",
         "options": null
+      },
+      {
+        "prompt": "How many lines of symmetry does a regular octagon have?",
+        "answer": "8",
+        "solution": "A regular n-gon has n lines.",
+        "options": [
+          "4",
+          "6",
+          "16",
+          "8"
+        ]
+      },
+      {
+        "prompt": "Which letter has rotational symmetry but no line of symmetry?",
+        "answer": "Z",
+        "solution": "Z looks the same after a half turn, but it cannot be folded onto itself.",
+        "options": [
+          "A",
+          "H",
+          "Z",
+          "E"
+        ]
+      },
+      {
+        "prompt": "Reflect (−3, 4) in the x-axis.",
+        "answer": "(−3, −4)",
+        "solution": "The y-coordinate changes sign.",
+        "options": [
+          "(3, 4)",
+          "(−3, −4)",
+          "(3, −4)",
+          "(4, −3)"
+        ]
+      },
+      {
+        "prompt": "A shape fits onto itself after every 45° turn. What is its order of rotational symmetry?",
+        "answer": "8",
+        "solution": "360 ÷ 45 = 8.",
+        "options": [
+          "8",
+          "4",
+          "45",
+          "6"
+        ]
+      },
+      {
+        "prompt": "A rectangle is 6 cm by 4 cm. How many lines of symmetry does it have?",
+        "answer": "2",
+        "solution": "The lines through the middles of opposite sides; not the diagonals.",
+        "options": [
+          "4",
+          "1",
+          "0",
+          "2"
+        ]
       }
     ]
   },
@@ -3269,6 +5279,126 @@
           "A parallelogram rearranges into a rectangle with the same base and perpendicular height, so its area is base times height. A triangle is half a matching parallelogram, giving half the base times perpendicular height.",
           "Height must meet the base at a right angle; a sloping side is usually not height. A trapezium has area half the sum of its parallel sides times their perpendicular separation. Mark these lengths on the picture before substituting into a formula."
         ]
+      },
+      {
+        "title": "Circles: circumference and area",
+        "explain": "The distance round a circle is its circumference, C = 2πr. The space inside is its area, A = πr². Use π ≈ 22/7 or 3.14.",
+        "teaching": [
+          "If we roll a wheel of radius 7 cm through one turn, it moves 2 × 22/7 × 7 = 44 cm: one circumference. For every circle, circumference ÷ diameter is the same number, π.",
+          "Cut a circle into thin sectors and arrange them alternately. They make almost a rectangle with length πr (half the circumference) and height r. So the area is πr × r = πr². For r = 7 cm, A = 22/7 × 49 = 154 cm²."
+        ],
+        "steps": [
+          "r = 7 cm: C = 2 × 22/7 × 7 = 44 cm.",
+          "A = 22/7 × 7 × 7 = 154 cm².",
+          "Diameter 14 cm gives the same circle: C = π × 14 = 44 cm."
+        ],
+        "practice": [
+          {
+            "prompt": "Find the circumference of a circle of radius 14 cm. Use π = 22/7.",
+            "answer": "88",
+            "solution": "2 × 22/7 × 14 = 88 cm.",
+            "options": null
+          },
+          {
+            "prompt": "Find the area of a circle of radius 7 cm. Use π = 22/7.",
+            "answer": "154",
+            "solution": "22/7 × 49 = 154 cm².",
+            "options": null
+          },
+          {
+            "prompt": "A wheel has circumference 220 cm. Find its radius in cm. Use π = 22/7.",
+            "answer": "35",
+            "solution": "2πr = 220 gives r = 35.",
+            "options": null
+          }
+        ],
+        "remember": "C = 2πr for the boundary; A = πr² for the space inside.",
+        "visual": {
+          "kind": "area",
+          "width": 7,
+          "height": 4,
+          "caption": "7 columns × 4 rows = 28 square units; perimeter = 22 units."
+        }
+      },
+      {
+        "title": "Composite shapes and paths",
+        "explain": "A composite shape is made of simple shapes. Add the areas of the parts, or take a smaller shape away from a bigger one.",
+        "teaching": [
+          "A garden 20 m by 12 m has a path 1 m wide all round it, outside. The outer rectangle is 22 m by 14 m = 308 m². Take away the garden, 240 m², so the path is 68 m².",
+          "An L-shape can be split into two rectangles, or seen as a big rectangle with a corner removed. Both ways must give the same area, which is a good check. For perimeter, add only the outside edges."
+        ],
+        "steps": [
+          "Outer rectangle: 22 m × 14 m = 308 m².",
+          "Garden: 20 m × 12 m = 240 m².",
+          "Path = 308 − 240 = 68 m²."
+        ],
+        "practice": [
+          {
+            "prompt": "A room 6 m by 4 m has a rug 4 m by 2 m. What floor area is not covered, in m²?",
+            "answer": "16",
+            "solution": "24 − 8 = 16.",
+            "options": null
+          },
+          {
+            "prompt": "A path 2 m wide runs round the outside of a 10 m by 6 m lawn. Find the area of the path in m².",
+            "answer": "80",
+            "solution": "14 × 10 − 60 = 80.",
+            "options": null
+          },
+          {
+            "prompt": "A square of side 10 cm has a square of side 4 cm cut from one corner. Find the perimeter of the remaining shape in cm.",
+            "answer": "40",
+            "solution": "The perimeter is unchanged: 4 × 10 = 40 cm.",
+            "options": null
+          }
+        ],
+        "remember": "Add the parts, or take away the missing piece.",
+        "visual": {
+          "kind": "area",
+          "width": 7,
+          "height": 4,
+          "caption": "7 columns × 4 rows = 28 square units; perimeter = 22 units."
+        }
+      },
+      {
+        "title": "Higher-order thinking: same perimeter, different area",
+        "explain": "Shapes with the same perimeter can have very different areas. For rectangles with a fixed perimeter, the square has the largest area.",
+        "teaching": [
+          "A 24 m fence can make a 1 × 11 rectangle (area 11 m²), a 4 × 8 rectangle (32 m²) or a 6 × 6 square (36 m²). The perimeter is the same each time, but the area changes. The square encloses the most.",
+          "The opposite is also true: shapes with the same area can have different perimeters. A 36 cm² area can be 6 × 6 (perimeter 24 cm) or 1 × 36 (perimeter 74 cm). Long, thin shapes need more boundary."
+        ],
+        "steps": [
+          "Perimeter 24 m: length + breadth = 12 m.",
+          "1 × 11 = 11 m², 4 × 8 = 32 m², 6 × 6 = 36 m².",
+          "The square gives the largest area."
+        ],
+        "practice": [
+          {
+            "prompt": "A rectangle has perimeter 20 cm. What is the largest area it can have, in cm²?",
+            "answer": "25",
+            "solution": "The square 5 × 5 = 25.",
+            "options": null
+          },
+          {
+            "prompt": "A rectangle of area 24 cm² has whole-number sides. What is its smallest possible perimeter in cm?",
+            "answer": "20",
+            "solution": "4 × 6 gives 2(4 + 6) = 20.",
+            "options": null
+          },
+          {
+            "prompt": "A farmer has 40 m of fence for a rectangle against a wall, so only three sides need fence. The two equal sides are 10 m each. Find the area in m².",
+            "answer": "200",
+            "solution": "The third side is 20 m, so the area is 10 × 20 = 200.",
+            "options": null
+          }
+        ],
+        "remember": "Fixed perimeter: the square gives the largest rectangle area.",
+        "visual": {
+          "kind": "area",
+          "width": 7,
+          "height": 4,
+          "caption": "7 columns × 4 rows = 28 square units; perimeter = 22 units."
+        }
       }
     ],
     "test": [
@@ -3331,6 +5461,61 @@
         "answer": "42",
         "solution": "Perimeter=2(14+8)=44 m. Leave 2 m for the gate: 44−2=42 m.",
         "options": null
+      },
+      {
+        "prompt": "Find the area of a circle of diameter 28 cm. Use π = 22/7.",
+        "answer": "616 cm²",
+        "solution": "r = 14: 22/7 × 196 = 616.",
+        "options": [
+          "88 cm²",
+          "2464 cm²",
+          "616 cm²",
+          "154 cm²"
+        ]
+      },
+      {
+        "prompt": "A rectangle has perimeter 36 cm. Which dimensions give the largest area?",
+        "answer": "9 cm by 9 cm",
+        "solution": "The square encloses the most.",
+        "options": [
+          "17 cm by 1 cm",
+          "9 cm by 9 cm",
+          "12 cm by 6 cm",
+          "10 cm by 8 cm"
+        ]
+      },
+      {
+        "prompt": "A 1 m wide path runs inside the edge of a 12 m by 8 m garden. Find the area of the path.",
+        "answer": "36 m²",
+        "solution": "96 − 10 × 6 = 36.",
+        "options": [
+          "36 m²",
+          "40 m²",
+          "20 m²",
+          "60 m²"
+        ]
+      },
+      {
+        "prompt": "The radius of a circle is doubled. Its area becomes",
+        "answer": "4 times as big",
+        "solution": "A = πr², so doubling r multiplies the area by 4.",
+        "options": [
+          "2 times as big",
+          "8 times as big",
+          "the same",
+          "4 times as big"
+        ]
+      },
+      {
+        "prompt": "A semicircle has diameter 14 cm. Find its perimeter (curved part plus diameter). Use π = 22/7.",
+        "answer": "36 cm",
+        "solution": "Curved part 22 cm, plus 14 cm.",
+        "options": [
+          "22 cm",
+          "44 cm",
+          "36 cm",
+          "29 cm"
+        ]
       }
     ]
   },
@@ -3405,6 +5590,123 @@
           "Volume counts unit cubes inside. A cuboid has length times breadth cubes in each layer and height layers, giving length × breadth × height. Surface area measures the outside covering instead.",
           "A box 5 cm by 4 cm by 3 cm has volume 60 cubic centimetres. Its total surface area is twice the sum of its three different face areas. Use consistent units. Capacity measures what a container holds: 1 cubic centimetre equals 1 millilitre; 1,000 millilitres equals 1 litre."
         ]
+      },
+      {
+        "title": "Surface area of cubes and cuboids",
+        "explain": "The surface area of a cuboid is the total area of its 6 faces. Opposite faces are equal, so surface area = 2(lb + bh + hl). A cube of edge a has surface area 6a².",
+        "teaching": [
+          "A box 5 cm by 4 cm by 3 cm has three pairs of faces: 5 × 4 = 20, 4 × 3 = 12 and 3 × 5 = 15. Their total is 47, and two of each pair gives 2 × 47 = 94 cm². Unfold the box into a net to see all 6 faces.",
+          "A cube of edge 4 cm has 6 equal faces of 16 cm², so 96 cm². An open box has no top, so leave out one face: 5 faces of 16 cm² = 80 cm²."
+        ],
+        "steps": [
+          "Faces: 5 × 4 = 20, 4 × 3 = 12, 3 × 5 = 15.",
+          "20 + 12 + 15 = 47.",
+          "Surface area = 2 × 47 = 94 cm²."
+        ],
+        "practice": [
+          {
+            "prompt": "Find the surface area of a cube of edge 5 cm, in cm².",
+            "answer": "150",
+            "solution": "6 × 25 = 150.",
+            "options": null
+          },
+          {
+            "prompt": "Find the surface area of a cuboid 6 cm by 3 cm by 2 cm, in cm².",
+            "answer": "72",
+            "solution": "2(18 + 6 + 12) = 72.",
+            "options": null
+          },
+          {
+            "prompt": "An open box (no lid) is a cube of edge 10 cm. Find the area of card needed, in cm².",
+            "answer": "500",
+            "solution": "5 faces of 100 cm².",
+            "options": null
+          }
+        ],
+        "remember": "Surface area adds the areas of all the faces.",
+        "visual": {
+          "kind": "cube",
+          "side": 4,
+          "caption": "Cube: 6 square faces, 12 edges, 8 vertices"
+        }
+      },
+      {
+        "title": "Volume of cuboids and capacity",
+        "explain": "Volume measures the space inside a solid in cubic units. For a cuboid, volume = length × breadth × height. 1 litre = 1000 cm³, and 1 m³ = 1000 litres.",
+        "teaching": [
+          "A layer of a 5 × 4 × 3 box holds 5 × 4 = 20 unit cubes, and there are 3 layers, so the volume is 60 cm³. That is why we multiply the three measurements.",
+          "A fish tank 50 cm by 30 cm by 40 cm holds 60 000 cm³ of water. Since 1000 cm³ = 1 litre, that is 60 litres. Volume and capacity are the same space measured in different units."
+        ],
+        "steps": [
+          "One layer: 5 × 4 = 20 cubes.",
+          "3 layers: 20 × 3 = 60 cm³.",
+          "Tank 50 × 30 × 40 = 60 000 cm³ = 60 litres."
+        ],
+        "practice": [
+          {
+            "prompt": "Find the volume of a cuboid 8 cm by 5 cm by 2 cm, in cm³.",
+            "answer": "80",
+            "solution": "8 × 5 × 2 = 80.",
+            "options": null
+          },
+          {
+            "prompt": "How many litres does a tank 100 cm by 50 cm by 40 cm hold?",
+            "answer": "200",
+            "solution": "200 000 cm³ ÷ 1000 = 200.",
+            "options": null
+          },
+          {
+            "prompt": "A cuboid has volume 120 cm³, length 6 cm and breadth 5 cm. Find its height in cm.",
+            "answer": "4",
+            "solution": "120 ÷ 30 = 4.",
+            "options": null
+          }
+        ],
+        "remember": "Volume = l × b × h; 1000 cm³ = 1 litre.",
+        "visual": {
+          "kind": "cube",
+          "side": 4,
+          "caption": "Cube: 6 square faces, 12 edges, 8 vertices"
+        }
+      },
+      {
+        "title": "Higher-order thinking: scale up a solid",
+        "explain": "If every length of a solid is multiplied by k, its surface area is multiplied by k² and its volume by k³.",
+        "teaching": [
+          "Double the edge of a cube from 2 cm to 4 cm. The surface area goes from 24 cm² to 96 cm²: 4 times. The volume goes from 8 cm³ to 64 cm³: 8 times. Each face grows in two directions, and the solid grows in three.",
+          "A painted 3 × 3 × 3 cube cut into 27 small cubes shows how inside and outside differ: 8 corner cubes have 3 painted faces, 12 edge cubes have 2, 6 face-centre cubes have 1 and only the centre cube has none."
+        ],
+        "steps": [
+          "Edge × 2: surface area × 2² = 4.",
+          "Edge × 2: volume × 2³ = 8.",
+          "Cube of edge 2 cm → 4 cm: 24 → 96 cm² and 8 → 64 cm³."
+        ],
+        "practice": [
+          {
+            "prompt": "The edges of a cube are tripled. By what number is the volume multiplied?",
+            "answer": "27",
+            "solution": "3³ = 27.",
+            "options": null
+          },
+          {
+            "prompt": "How many 2 cm cubes fit in a box 10 cm by 6 cm by 4 cm?",
+            "answer": "30",
+            "solution": "5 × 3 × 2 = 30.",
+            "options": null
+          },
+          {
+            "prompt": "A 4 × 4 × 4 painted cube is cut into unit cubes. How many cubes have no paint?",
+            "answer": "8",
+            "solution": "The inner 2 × 2 × 2 block.",
+            "options": null
+          }
+        ],
+        "remember": "Lengths × k → areas × k² → volumes × k³.",
+        "visual": {
+          "kind": "cube",
+          "side": 4,
+          "caption": "Cube: 6 square faces, 12 edges, 8 vertices"
+        }
       }
     ],
     "test": [
@@ -3467,6 +5769,61 @@
         "answer": "62",
         "solution": "Use 2(lb+bh+hl)=2(15+6+10)=2×31=62 cm².",
         "options": null
+      },
+      {
+        "prompt": "Find the surface area of a cuboid 10 cm by 4 cm by 5 cm.",
+        "answer": "220 cm²",
+        "solution": "2(40 + 20 + 50) = 220.",
+        "options": [
+          "200 cm²",
+          "220 cm²",
+          "110 cm²",
+          "190 cm²"
+        ]
+      },
+      {
+        "prompt": "A tank 2 m by 1 m by 1.5 m is full of water. How many litres does it hold?",
+        "answer": "3000 litres",
+        "solution": "3 m³ = 3000 litres.",
+        "options": [
+          "3000 litres",
+          "300 litres",
+          "30 litres",
+          "30 000 litres"
+        ]
+      },
+      {
+        "prompt": "The edges of a cuboid are halved. Its volume becomes",
+        "answer": "one-eighth",
+        "solution": "(1/2)³ = 1/8.",
+        "options": [
+          "one-half",
+          "one-quarter",
+          "one-sixth",
+          "one-eighth"
+        ]
+      },
+      {
+        "prompt": "How many 3 cm cubes fit exactly into a 9 cm cube?",
+        "answer": "27",
+        "solution": "3 × 3 × 3 = 27.",
+        "options": [
+          "9",
+          "3",
+          "27",
+          "81"
+        ]
+      },
+      {
+        "prompt": "A cube has surface area 54 cm². Find its volume.",
+        "answer": "27 cm³",
+        "solution": "Each face is 9 cm², so the edge is 3 cm.",
+        "options": [
+          "9 cm³",
+          "27 cm³",
+          "54 cm³",
+          "81 cm³"
+        ]
       }
     ]
   },
@@ -3559,6 +5916,147 @@
           "List possible outcomes before finding probability. For equally likely outcomes, divide the number of favourable outcomes by the total. An impossible event has probability 0; a certain event has probability 1.",
           "A fair die has six outcomes, three of them even, so the probability of an even result is 3/6 = 1/2. Equal likelihood matters: simple outcome counting is not enough for an unfair die. Probability describes a long-run tendency, not a promise about the next throw."
         ]
+      },
+      {
+        "title": "Bar graphs and pie charts",
+        "explain": "A bar graph compares amounts with bars of matching height. A pie chart shows parts of a whole: each sector angle = (amount ÷ total) × 360°.",
+        "teaching": [
+          "In a class of 30, 12 children like cricket, 9 like football, 6 like hockey and 3 like tennis. On a bar graph each bar reaches its number. In a pie chart, cricket gets 12/30 × 360° = 144°.",
+          "Always read the scale. If each square on a bar graph stands for 5 children, a bar 4 squares tall shows 20 children. In a pie chart, a 90° sector is a quarter of the whole."
+        ],
+        "steps": [
+          "Total = 12 + 9 + 6 + 3 = 30.",
+          "Cricket: 12/30 × 360° = 144°.",
+          "Football: 9/30 × 360° = 108°; hockey 72°; tennis 36°."
+        ],
+        "practice": [
+          {
+            "prompt": "In a pie chart of 40 children, 10 walk to school. What is the sector angle for walking, in degrees?",
+            "answer": "90",
+            "solution": "10/40 × 360 = 90.",
+            "options": null
+          },
+          {
+            "prompt": "A pie chart sector is 120°. The whole chart shows 300 people. How many people does the sector show?",
+            "answer": "100",
+            "solution": "120/360 × 300 = 100.",
+            "options": null
+          },
+          {
+            "prompt": "On a bar graph each square stands for 4 cars. A bar is 7 squares tall. How many cars does it show?",
+            "answer": "28",
+            "solution": "7 × 4 = 28.",
+            "options": null
+          }
+        ],
+        "remember": "Sector angle = (amount ÷ total) × 360°.",
+        "visual": {
+          "kind": "bars",
+          "values": [
+            4,
+            7,
+            5
+          ],
+          "labels": [
+            "Monday: 4",
+            "Tuesday: 7",
+            "Wednesday: 5"
+          ]
+        }
+      },
+      {
+        "title": "Range and comparing data sets",
+        "explain": "The range is largest value minus smallest value; it shows how spread out data are. To compare two data sets, compare an average and the range.",
+        "teaching": [
+          "Asha scores 6, 7, 7, 8, 7 in five games and Dev scores 2, 12, 5, 10, 6. Both have mean 7. But Asha’s range is 8 − 6 = 2 and Dev’s range is 12 − 2 = 10. Asha is more consistent.",
+          "One very large or very small value (an outlier) pulls the mean but hardly moves the median. For 3, 4, 5, 6, 32 the mean is 10 but the median is 5, which describes most of the data better."
+        ],
+        "steps": [
+          "Both means are 35 ÷ 5 = 7.",
+          "Ranges: Asha 8 − 6 = 2; Dev 12 − 2 = 10.",
+          "Same average, different spread: Asha is more consistent."
+        ],
+        "practice": [
+          {
+            "prompt": "Find the range of 14, 9, 22, 17, 11.",
+            "answer": "13",
+            "solution": "22 − 9 = 13.",
+            "options": null
+          },
+          {
+            "prompt": "Find the mean of 3, 4, 5, 6, 32.",
+            "answer": "10",
+            "solution": "50 ÷ 5 = 10.",
+            "options": null
+          },
+          {
+            "prompt": "Find the median of 3, 4, 5, 6, 32.",
+            "answer": "5",
+            "solution": "The middle value is 5.",
+            "options": null
+          }
+        ],
+        "remember": "Compare both an average and the spread.",
+        "visual": {
+          "kind": "bars",
+          "values": [
+            4,
+            7,
+            5
+          ],
+          "labels": [
+            "Monday: 4",
+            "Tuesday: 7",
+            "Wednesday: 5"
+          ]
+        }
+      },
+      {
+        "title": "Higher-order thinking: missing values and experiments",
+        "explain": "If you know a mean, you know the total: total = mean × number of values. In probability, the result of many trials gets close to the theoretical probability, but a few trials can be very different.",
+        "teaching": [
+          "The mean of 5 numbers is 8, so they add to 40. If four of them are 6, 7, 9 and 10 (total 32), the fifth must be 40 − 32 = 8. Working with totals solves most missing-value questions.",
+          "A fair coin has P(head) = 1/2, but 10 tosses might give 7 heads. After 1000 tosses, the fraction of heads is usually very close to 1/2. Theory tells us what to expect over many trials; it does not fix any single result."
+        ],
+        "steps": [
+          "Mean 8 for 5 numbers → total 40.",
+          "Known four add to 32.",
+          "Missing value = 40 − 32 = 8."
+        ],
+        "practice": [
+          {
+            "prompt": "The mean of 4 numbers is 15. Three of them are 12, 18 and 10. Find the fourth.",
+            "answer": "20",
+            "solution": "Total 60, known 40.",
+            "options": null
+          },
+          {
+            "prompt": "The mean of 6 marks is 7. One more mark of 14 is added. What is the new mean?",
+            "answer": "8",
+            "solution": "(42 + 14) ÷ 7 = 8.",
+            "options": null
+          },
+          {
+            "prompt": "A die is rolled 600 times. About how many sixes do you expect?",
+            "answer": "100",
+            "solution": "1/6 × 600 = 100.",
+            "options": null
+          }
+        ],
+        "remember": "Total = mean × number of values.",
+        "visual": {
+          "kind": "bars",
+          "values": [
+            4,
+            7,
+            5
+          ],
+          "labels": [
+            "Monday: 4",
+            "Tuesday: 7",
+            "Wednesday: 5"
+          ]
+        }
       }
     ],
     "test": [
@@ -3631,6 +6129,61 @@
         "answer": "0",
         "solution": "The possible results are 1 through 6. Rolling 7 is impossible, so its probability is 0.",
         "options": null
+      },
+      {
+        "prompt": "The mean of 5 numbers is 12. Four of them are 10, 14, 9 and 15. Find the fifth.",
+        "answer": "12",
+        "solution": "Total 60, known 48.",
+        "options": [
+          "12",
+          "10",
+          "14",
+          "48"
+        ]
+      },
+      {
+        "prompt": "In a pie chart of 60 pupils, 15 chose art. What is the sector angle for art?",
+        "answer": "90°",
+        "solution": "15/60 × 360 = 90.",
+        "options": [
+          "15°",
+          "60°",
+          "45°",
+          "90°"
+        ]
+      },
+      {
+        "prompt": "Which average is least affected by one very large value?",
+        "answer": "Median",
+        "solution": "The middle value barely moves.",
+        "options": [
+          "Mean",
+          "Range",
+          "Median",
+          "Total"
+        ]
+      },
+      {
+        "prompt": "A bag has 3 red, 5 blue and 2 green balls. What is the probability of not picking blue?",
+        "answer": "1/2",
+        "solution": "5 of 10 are not blue.",
+        "options": [
+          "1/5",
+          "1/2",
+          "3/10",
+          "2/10"
+        ]
+      },
+      {
+        "prompt": "The mean of 10 numbers is 6. When one number is removed, the mean of the rest is 5. Which number was removed?",
+        "answer": "15",
+        "solution": "60 − 45 = 15.",
+        "options": [
+          "15",
+          "1",
+          "6",
+          "11"
+        ]
       }
     ]
   },

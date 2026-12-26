@@ -11,6 +11,7 @@ import {CirclesLab} from './circle-labs';
 import {SignedFractionLab} from './fraction-jumps';
 import {PythagorasLab,AlgebraTilesLab,InterestLab,NetFoldLab,ConePourLab,BptLab,HeightLab,LinePairLab,MeanBalanceLab,ChanceLab} from './higher-sims';
 import {BalanceExperiment,PercentExperiment,GardenExperiment} from './visual-experiments';
+import {EstimationMore,FractionMore,DecimalMore,RatioMore,PercentMore,PowerMore,AlgebraMore,EquationMore,AngleMore,ShapeMore,SymmetryMore,AreaMore,SolidMore,DataMore} from './more-labs';
 import {AddJumpLab,SubtractJumpLab,MultiplyJumpLab,DivideJumpLab,SkipCountLab,DivisibilityLab,WholeAddJumpLab,FrogsLcmLab} from './integer-jumps';
 export const investigationTopics:Record<string,ComponentType<{index:number}>>={
  circles:CirclesLab,
@@ -19,4 +20,6 @@ export const investigationTopics:Record<string,ComponentType<{index:number}>>={
 /** Topics whose later concepts have no lab yet: those concepts show the topic picture instead. */
 export const labConceptCount:Record<string,number>={};
 export function hasInvestigation(slug:string,index:number){return !!investigationTopics[slug]&&index<(labConceptCount[slug]??Infinity);}
-export default function InvestigationLab({slug,index}:{slug:string;index:number}){const Component=investigationTopics[slug];return Component?<Component key={`${slug}-${index}`} index={index}/>:null;}
+/** Extra concepts added after the original ones (topics 8–21 of the Grades 5–7 course): the first new concept index and its simulations. */
+export const moreLabs:Record<string,{from:number;Lab:ComponentType<{index:number}>}>={estimation:{from:4,Lab:()=><EstimationMore/>},fractions:{from:2,Lab:FractionMore},decimals:{from:2,Lab:DecimalMore},ratio:{from:2,Lab:RatioMore},percentages:{from:2,Lab:PercentMore},'powers-roots':{from:2,Lab:PowerMore},algebra:{from:2,Lab:AlgebraMore},equations:{from:2,Lab:EquationMore},angles:{from:2,Lab:AngleMore},shapes:{from:2,Lab:ShapeMore},symmetry:{from:2,Lab:SymmetryMore},'area-perimeter':{from:2,Lab:AreaMore},solids:{from:2,Lab:SolidMore},'data-chance':{from:2,Lab:DataMore}};
+export default function InvestigationLab({slug,index}:{slug:string;index:number}){const more=moreLabs[slug];if(more&&index>=more.from){const M=more.Lab;return <M key={`${slug}-${index}`} index={index}/>;}const Component=investigationTopics[slug];return Component?<Component key={`${slug}-${index}`} index={index}/>:null;}
